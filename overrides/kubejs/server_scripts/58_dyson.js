@@ -142,7 +142,7 @@ const byPaid = (server, calm) => {
   byGive(server, [['bottledsun:works_token', 30], ['bottledsun:sunshard', 1]])
 }
 const byDrop = (server, over, p) => {
-  const gifts = [['dysoncubeproject:solar_sail', 16], ['dysoncubeproject:beam', 8], ['bottledsun:works_token', 3], ['bottledsun:salvage', 6], ['minecraft:diamond', 2], ['northstar:titanium_ingot', 6]]
+  let gifts = [['dysoncubeproject:solar_sail', 16], ['dysoncubeproject:beam', 8], ['bottledsun:works_token', 3], ['bottledsun:salvage', 6], ['minecraft:diamond', 2], ['northstar:titanium_ingot', 6]]
   let a = Math.random() * Math.PI * 2, n = 8 + Math.floor(Math.random() * 14), x = Math.floor(p.x + Math.cos(a) * n), z = Math.floor(p.z + Math.sin(a) * n)
   if (!over.hasChunk(x >> 4, z >> 4)) return
   let y = over.getHeight(HMap.MOTION_BLOCKING_NO_LEAVES, x, z), g = gifts[Math.floor(Math.random() * gifts.length)]

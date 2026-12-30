@@ -54,24 +54,24 @@
 //
 // Gates: nothing here makes brass, plastic, a Core, a Seal or a patent, and nothing Mekanism before its chapter. Checked with solver.py on all four difficulties
 ServerEvents.recipes(event => {
-  const N = BSD.n, B = 'bottledsun:', RID = id => B + 'long/' + id
-  const by = (e, m, h, i) => [e, m, h, i][N]
-  const I = i => ({ item: i }), T = t => ({ tag: t }), F = (f, a) => ({ type: 'neoforge:single', fluid: f, amount: a }), L = (id, a) => ({ id: id, amount: a })
-  const rep = (x, n) => { let o = []; for (let k = 0; k < n; k++) o.push(x); return o }
+  let N = BSD.n, B = 'bottledsun:', RID = id => B + 'long/' + id
+  let by = (e, m, h, i) => [e, m, h, i][N]
+  let I = i => ({ item: i }), T = t => ({ tag: t }), F = (f, a) => ({ type: 'neoforge:single', fluid: f, amount: a }), L = (id, a) => ({ id: id, amount: a })
+  let rep = (x, n) => { let o = []; for (let k = 0; k < n; k++) o.push(x); return o }
   // an average amount: 2.5 becomes 2 for certain and 1 more half the time
-  const av = (id, x) => { let w = Math.floor(x + 0.001), c = Math.round((x - w) * 100) / 100, o = []; if (w > 0) o.push({ id: id, count: w }); if (c > 0.005) o.push({ id: id, count: 1, chance: c }); return o }
-  const ch = (id, count, chance) => ({ id: id, count: count, chance: Math.min(1, chance) })
-  const go = (id, j) => event.custom(j).id(RID(id))
-  const basin = (type, id, ins, outs, heat, time) => { let j = { type: 'create:' + type, ingredients: ins, results: outs }; if (heat) j.heat_requirement = heat; if (time) j.processing_time = time; go(id, j) }
-  const mix = (id, ins, outs, heat, time) => basin('mixing', id, ins, outs, heat, time), press = (id, ins, outs, heat, time) => basin('compacting', id, ins, outs, heat, time)
-  const crush = (id, inp, outs, time) => go(id, { type: 'create:crushing', ingredients: [inp], results: outs, processing_time: time || 200 })
-  const wash = (id, inp, outs) => go(id, { type: 'create:splashing', ingredients: [inp], results: outs })
-  const saw = (id, inp, outs, time) => go(id, { type: 'create:cutting', ingredients: [inp], results: outs, processing_time: time || 100 })
-  const ANYVAT = ['tfmg:cast_iron_vat', 'tfmg:steel_vat', 'tfmg:firebrick_lined_vat'], HARDVAT = ['tfmg:steel_vat', 'tfmg:firebrick_lined_vat'], ARCVAT = ['tfmg:firebrick_lined_vat']
-  const MIXER = ['tfmg:mixing'], SPIN = ['tfmg:centrifuge'], ELEC = ['tfmg:electrode', 'tfmg:electrode'], ARC = ['tfmg:graphite_electrode', 'tfmg:graphite_electrode', 'tfmg:graphite_electrode']
-  const vat = (id, machines, types, ins, outs, heat, time, size) => { let j = { type: 'tfmg:vat_machine_recipe', machines: machines, allowed_vat_types: types, ingredients: ins, results: outs, processing_time: time || 100, min_size: size || 1 }; if (heat) j.heat_level = heat; go(id, j) }
-  const ACID = 'tfmg:sulfuric_acid', COOL = 'tfmg:cooling_fluid', SPENT = B + 'spent_acid', WARM = B + 'warm_coolant', WATER = 'minecraft:water', CINDER = I(B + 'cinder')
-  const COKE = I('tfmg:coal_coke_dust'), SULFUR = T('c:dusts/sulfur'), SALT = T('c:dusts/salt'), STEEL = T('c:ingots/steel'), MANG = T('c:dusts/manganese'), ICE = [I('minecraft:ice'), I('minecraft:snow_block')]
+  let av = (id, x) => { let w = Math.floor(x + 0.001), c = Math.round((x - w) * 100) / 100, o = []; if (w > 0) o.push({ id: id, count: w }); if (c > 0.005) o.push({ id: id, count: 1, chance: c }); return o }
+  let ch = (id, count, chance) => ({ id: id, count: count, chance: Math.min(1, chance) })
+  let go = (id, j) => event.custom(j).id(RID(id))
+  let basin = (type, id, ins, outs, heat, time) => { let j = { type: 'create:' + type, ingredients: ins, results: outs }; if (heat) j.heat_requirement = heat; if (time) j.processing_time = time; go(id, j) }
+  let mix = (id, ins, outs, heat, time) => basin('mixing', id, ins, outs, heat, time), press = (id, ins, outs, heat, time) => basin('compacting', id, ins, outs, heat, time)
+  let crush = (id, inp, outs, time) => go(id, { type: 'create:crushing', ingredients: [inp], results: outs, processing_time: time || 200 })
+  let wash = (id, inp, outs) => go(id, { type: 'create:splashing', ingredients: [inp], results: outs })
+  let saw = (id, inp, outs, time) => go(id, { type: 'create:cutting', ingredients: [inp], results: outs, processing_time: time || 100 })
+  let ANYVAT = ['tfmg:cast_iron_vat', 'tfmg:steel_vat', 'tfmg:firebrick_lined_vat'], HARDVAT = ['tfmg:steel_vat', 'tfmg:firebrick_lined_vat'], ARCVAT = ['tfmg:firebrick_lined_vat']
+  let MIXER = ['tfmg:mixing'], SPIN = ['tfmg:centrifuge'], ELEC = ['tfmg:electrode', 'tfmg:electrode'], ARC = ['tfmg:graphite_electrode', 'tfmg:graphite_electrode', 'tfmg:graphite_electrode']
+  let vat = (id, machines, types, ins, outs, heat, time, size) => { let j = { type: 'tfmg:vat_machine_recipe', machines: machines, allowed_vat_types: types, ingredients: ins, results: outs, processing_time: time || 100, min_size: size || 1 }; if (heat) j.heat_level = heat; go(id, j) }
+  let ACID = 'tfmg:sulfuric_acid', COOL = 'tfmg:cooling_fluid', SPENT = B + 'spent_acid', WARM = B + 'warm_coolant', WATER = 'minecraft:water', CINDER = I(B + 'cinder')
+  let COKE = I('tfmg:coal_coke_dust'), SULFUR = T('c:dusts/sulfur'), SALT = T('c:dusts/salt'), STEEL = T('c:ingots/steel'), MANG = T('c:dusts/manganese'), ICE = [I('minecraft:ice'), I('minecraft:snow_block')]
 
   // ================================================================ loops every line shares
   // acid: sulfur is easy, ooze from the Deep is better, bad air from the Underworks brings its own
@@ -94,7 +94,7 @@ ServerEvents.recipes(event => {
   vat('nodule_leach', MIXER, ANYVAT, rep(I(B + 'nodule_fines'), 4).concat([F(ACID, by(250, 500, 500, 500))]), [L(B + 'nodule_liquor', 500)].concat(av(B + 'leach_residue', by(4, 3, 2.5, 2))), 2)
   // Hard and up: the liquor is full of iron, and iron ruins everything. It leaves as red mud, which the chip fab wants
   if (N >= 2) mix('liquor_clean', [F(B + 'nodule_liquor', 500), I('tfmg:limesand')], [L(B + 'clean_liquor', 500), ch(B + 'red_mud', 1, 0.75)])
-  const win = (id, liquor) => vat(id, ELEC, HARDVAT, [F(B + liquor, 500)], av('tfmg:nickel_ingot', by(2.5, 2, 1.75, 1.5)).concat([{ id: 'create:copper_nugget', count: by(8, 6, 5, 4) }, ch(B + 'manganese_dust', 1, by(1, 0.75, 0.6, 0.5)), L(SPENT, by(225, 450, 400, 400))]))
+  let win = (id, liquor) => vat(id, ELEC, HARDVAT, [F(B + liquor, 500)], av('tfmg:nickel_ingot', by(2.5, 2, 1.75, 1.5)).concat([{ id: 'create:copper_nugget', count: by(8, 6, 5, 4) }, ch(B + 'manganese_dust', 1, by(1, 0.75, 0.6, 0.5)), L(SPENT, by(225, 450, 400, 400))]))
   if (N < 2) win('nodule_electrowin', 'nodule_liquor')
   win('nodule_electrowin_clean', 'clean_liquor')
   wash('leach_residue', I(B + 'leach_residue'), [ch('northstar:rutile_concentrate', 1, by(1, 0.8, 0.7, 0.65)), ch(B + 'noble_sand', 1, by(0.5, 0.4, 0.35, 0.3)), ch(B + 'rare_mud', 1, by(0.4, 0.35, 0.3, 0.3))])
@@ -127,7 +127,7 @@ ServerEvents.recipes(event => {
   vat('slag_spin', SPIN, ANYVAT, [F('tfmg:molten_slag', 250)], [{ id: B + 'slag_wool', count: 2 }, ch(B + 'flue_dust', 1, 0.15)])
   if (N === 0) press('tile_easy', rep(I('tfmg:slag'), 2).concat(rep(I('tfmg:fireclay_ball'), 2), [CINDER]), [{ id: B + 'refractory_tile', count: 3 }], 'heated', 200)
   press('refractory_tile', rep(I(B + 'slag_wool'), 2).concat(rep(I('tfmg:fireclay_ball'), 2), [F(COOL, 100)]), [{ id: B + 'refractory_tile', count: 2 }, L(WARM, by(100, 90, 80, 70))], 'superheated', 200)
-  const HOT = by('heated', 'superheated', 'superheated', 'superheated')
+  let HOT = by('heated', 'superheated', 'superheated', 'superheated')
   mix('hotwork_melt', rep(I(B + 'hotwork_shard'), 3).concat(rep(STEEL, 3), [CINDER]), [L(B + 'hotwork_melt', by(576, 432, 432, 360))], HOT, 300)
   mix('hotwork_melt_manganese', rep(I(B + 'hotwork_shard'), 3).concat(rep(STEEL, 3), [CINDER, MANG]), [L(B + 'hotwork_melt', by(720, 576, 576, 504))], HOT, 300)
   mix('hotwork_quench', [F(B + 'hotwork_melt', 144), F(COOL, by(50, 50, 75, 100))], [{ id: B + 'hotwork_ingot' }, L(WARM, by(50, 45, 60, 70))])
@@ -171,7 +171,7 @@ ServerEvents.recipes(event => {
   press('supermagnet', [I(B + 'didymium_dust'), I(B + 'didymium_dust'), T('c:ingots/iron'), T('c:ingots/nickel')], [{ id: B + 'supermagnet' }], 'heated', 200)
   saw('supermagnet_cut', I(B + 'supermagnet'), [{ id: 'tfmg:magnet', count: by(6, 4, 4, 3) }])
   // the furnace: superheat, or a Cinder and ordinary heat at twice the speed, or a crucible lined with Trinity Frit for a third more. Hard and up cools it as it is pulled
-  const boule = (id, extra, silicon, n, heat, time) => press(id, extra.concat([F('tfmg:liquid_silicon', silicon)], N >= 2 ? [F(COOL, 100)] : []), av(B + 'silicon_boule', n).concat(N >= 2 ? [L(WARM, by(0, 0, 90, 80))] : []), heat, time)
+  let boule = (id, extra, silicon, n, heat, time) => press(id, extra.concat([F('tfmg:liquid_silicon', silicon)], N >= 2 ? [F(COOL, 100)] : []), av(B + 'silicon_boule', n).concat(N >= 2 ? [L(WARM, by(0, 0, 90, 80))] : []), heat, time)
   boule('boule', [I('minecraft:redstone')], 432, 1, by('heated', 'superheated', 'superheated', 'superheated'), 300)
   boule('boule_cinder', [I('minecraft:redstone'), CINDER], 432, 1.2, 'heated', 300)
   boule('boule_trinity', [I('minecraft:redstone'), CINDER, I(B + 'trinity_frit')], 432, 1.5, 'heated', 300)
@@ -186,10 +186,10 @@ ServerEvents.recipes(event => {
   saw('wafer_chips', I(B + 'doped_wafer'), [ch(B + 'chip_a', 1, by(1, 0.4, 0.2, 0.1)), { id: B + 'chip_b', count: 2 }, { id: B + 'chip_c' }].concat(N ? [ch(B + 'chip_c', 1, by(0, 0.6, 0.8, 0.9))] : []), 150)
   event.shaped(B + 'clean_bench', ['GFG', 'PLP', 'SMS'], { G: '#c:glass_blocks', F: B + 'carbon_filter', P: 'tfmg:plastic_sheet', L: 'create:electron_tube', S: '#c:plates/steel', M: 'create:encased_fan' }).id(RID('clean_bench'))
   // what each grade is for
-  const TR = B + 'incomplete_board', put = x => ({ type: 'create:deploying', ingredients: [I(TR), x], results: [{ id: TR }] })
+  let TR = B + 'incomplete_board', put = x => ({ type: 'create:deploying', ingredients: [I(TR), x], results: [{ id: TR }] })
   // anything as good as a grade A chip goes in the tag bottledsun:good_chips and works in all three. Force the product, not the method
-  const GOOD = T(B + 'good_chips')
-  const board = (id, chip, n) => go(id, { type: 'create:sequenced_assembly', ingredient: I('tfmg:empty_circuit_board'), transitional_item: { id: TR }, loops: 1, results: [{ id: 'tfmg:circuit_board', count: n }], sequence: [put(chip), put(I('tfmg:capacitor_item')), put(T('c:wires/copper'))].concat(N >= 2 ? [put(I('tfmg:resistor'))] : []) })
+  let GOOD = T(B + 'good_chips')
+  let board = (id, chip, n) => go(id, { type: 'create:sequenced_assembly', ingredient: I('tfmg:empty_circuit_board'), transitional_item: { id: TR }, loops: 1, results: [{ id: 'tfmg:circuit_board', count: n }], sequence: [put(chip), put(I('tfmg:capacitor_item')), put(T('c:wires/copper'))].concat(N >= 2 ? [put(I('tfmg:resistor'))] : []) })
   board('board_a', GOOD, by(3, 2, 2, 2)); board('board_b', I(B + 'chip_b'), by(2, 1, 1, 1))
   go('tube_c', { type: 'create:deploying', ingredients: [T('c:plates/iron'), I(B + 'chip_c')], results: [{ id: 'create:electron_tube', count: 2 }] })
   saw('print_c', I(B + 'chip_c'), [{ id: 'ae2:printed_silicon' }])
@@ -221,7 +221,7 @@ ServerEvents.recipes(event => {
 })
 // veins for the lines. Biome tags bottledsun:deep and bottledsun:underworks, the same ones 22_depths.js uses
 ServerEvents.recipes(event => {
-  const vein = (id, name, icon, biome, salt, type, output, ticks, stress) => {
+  let vein = (id, name, icon, biome, salt, type, output, ticks, stress) => {
     event.custom({ type: 'createoreexcavation:vein', name: JSON.stringify({ text: name }), icon: { id: icon, count: 1 }, finite: 'never', amountMultiplierMin: 10.0, amountMultiplierMax: 30.0, priority: 0, biomeWhitelist: biome, placement: { spacing: 16, separation: 4, salt: salt } }).id('bottledsun:vein/' + id)
     event.custom({ type: 'createoreexcavation:' + type, output: output, ticks: Math.round(ticks * BSD.drill), stress: stress, veinId: 'bottledsun:vein/' + id, drill: { tag: 'createoreexcavation:drills' }, priority: 0 }).id('bottledsun:drilling/' + id)
   }

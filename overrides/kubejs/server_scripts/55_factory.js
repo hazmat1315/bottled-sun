@@ -36,7 +36,7 @@ const bfGet = server => {
   if (bsFac) return bsFac
   let s = server.persistentData.getString('bsfactory')
   bsFac = s ? JSON.parse(s) : {}
-  const def = { done: 0, prog: 0, stand: 0, standProg: 0, seal: 0, plinth: null, built: 0, up: {}, patents: [], offer: null, pts: 0, day: -1, dayTok: 0, towns: [], townDone: 0, seen: {}, pads: {}, t0: 0, times: [] }
+  let def = { done: 0, prog: 0, stand: 0, standProg: 0, seal: 0, plinth: null, built: 0, up: {}, patents: [], offer: null, pts: 0, day: -1, dayTok: 0, towns: [], townDone: 0, seen: {}, pads: {}, t0: 0, times: [] }
   for (let k in def) if (bsFac[k] === undefined || bsFac[k] === null && def[k] !== null) bsFac[k] = def[k]
   return bsFac
 }

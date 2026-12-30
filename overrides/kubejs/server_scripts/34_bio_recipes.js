@@ -1,10 +1,10 @@
 // Bottled Sun: recipes for living computers and the Number Cruncher. What they do is in 63_bio.js
 // The jar from the first ending is needed for the tank and the cruncher, and it is never used up. So nothing here opens before chapter 10
 ServerEvents.recipes(event => {
-  const N = BSD.n, B = 'bottledsun:', JAR = B + 'bottled_sun', RID = id => B + 'bio/' + id
-  const by = (e, m, h, i) => [e, m, h, i][N], I = i => ({ item: i }), T = t => ({ tag: t }), F = (f, a) => ({ type: 'neoforge:single', fluid: f, amount: a })
-  const rep = (x, n) => { let o = []; for (let k = 0; k < n; k++) o.push(x); return o }
-  const basin = (type, id, ins, outs, heat, time) => { let j = { type: 'create:' + type, ingredients: ins, results: outs }; if (heat) j.heat_requirement = heat; if (time) j.processing_time = time; event.custom(j).id(RID(id)) }
+  let N = BSD.n, B = 'bottledsun:', JAR = B + 'bottled_sun', RID = id => B + 'bio/' + id
+  let by = (e, m, h, i) => [e, m, h, i][N], I = i => ({ item: i }), T = t => ({ tag: t }), F = (f, a) => ({ type: 'neoforge:single', fluid: f, amount: a })
+  let rep = (x, n) => { let o = []; for (let k = 0; k < n; k++) o.push(x); return o }
+  let basin = (type, id, ins, outs, heat, time) => { let j = { type: 'create:' + type, ingredients: ins, results: outs }; if (heat) j.heat_requirement = heat; if (time) j.processing_time = time; event.custom(j).id(RID(id)) }
 
   // ---------------------------------------------------------------- the machines
   event.shaped('8x ' + B + 'culture_jar', [' P ', 'G G', 'GGG'], { P: 'tfmg:plastic_sheet', G: '#c:glass_blocks/colorless' }).id(RID('jar'))
@@ -14,7 +14,7 @@ ServerEvents.recipes(event => {
   event.shaped(B + 'number_cruncher', ['SPS', 'CJC', 'SUS'], { S: '#c:plates/steel', P: 'create:precision_mechanism', C: '#' + B + 'good_chips', J: JAR, U: '#c:circuits/ultimate' }).keepIngredient(JAR).id(RID('number_cruncher'))
 
   // ---------------------------------------------------------------- supper. The honey version is for anybody who has not been to the Deep
-  const plate = [I('minecraft:sugar'), I('minecraft:sugar'), I('minecraft:bone_meal'), I('minecraft:bone_meal')], out = [{ id: B + 'culture_supper', count: 2 }]
+  let plate = [I('minecraft:sugar'), I('minecraft:sugar'), I('minecraft:bone_meal'), I('minecraft:bone_meal')], out = [{ id: B + 'culture_supper', count: 2 }]
   basin('mixing', 'supper', plate.concat([F(B + 'living_ooze', 100)]), out)
   basin('mixing', 'supper_honey', plate.concat([F('create:honey', 250)]), out, 'heated')
 

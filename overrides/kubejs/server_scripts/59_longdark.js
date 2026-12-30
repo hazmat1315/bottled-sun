@@ -73,7 +73,7 @@ const bkRun = 'r' + Math.floor(Math.random() * 1e9)
 const bkGet = server => {
   if (bkRec) return bkRec
   try { bkRec = JSON.parse(String(server.persistentData.getString('bsdark') || '{}')) } catch (x) { console.error('Long Dark record: ' + x); bkRec = {} }
-  const def = { hub: 0, fe: 0, links: [], gates: [], end: 0, cr: 0, en: null, best: 0, fin: null, t0: 0, s: [] }
+  let def = { hub: 0, fe: 0, links: [], gates: [], end: 0, cr: 0, en: null, best: 0, fin: null, t0: 0, s: [] }
   for (let k in def) if (bkRec[k] === undefined) bkRec[k] = def[k]
   for (let n = 1; n <= 9; n++) if (!bkRec.s[n]) bkRec.s[n] = { st: 0, u: 0, b: [], laid: 0 }
   return bkRec
@@ -138,8 +138,8 @@ const BKG = {
   // an island as a list of blocks. 0 is the arrival island
   land: n => {
     let M = {}, I = BKG.isle(n), Y = I[1], R = n ? 10 : 14, dep = n ? 9 : 12
-    const put = (q, id) => { M[q[0] + ',' + q[1] + ',' + q[2]] = [q[0], q[1], q[2], id] }, at = (a, b, h) => BKG.at(n, a, b, h)
-    const slab = (y0, sgn, r0, dp) => { for (let k = 0; k < dp; k++) for (let x = -r0 - 1; x <= r0 + 1; x++) for (let z = -r0 - 1; z <= r0 + 1; z++) {
+    let put = (q, id) => { M[q[0] + ',' + q[1] + ',' + q[2]] = [q[0], q[1], q[2], id] }, at = (a, b, h) => BKG.at(n, a, b, h)
+    let slab = (y0, sgn, r0, dp) => { for (let k = 0; k < dp; k++) for (let x = -r0 - 1; x <= r0 + 1; x++) for (let z = -r0 - 1; z <= r0 + 1; z++) {
       let d = Math.hypot(x, z), r = r0 * (1 - Math.pow(k / dp, 1.6)) + 0.45 * BKG.wave(x * 1.7, k, z * 1.7, n + 2) * (k ? 1 : 0.4)
       if (d <= r) put([I[0] + x, y0 + k * sgn, I[2] + z], k === 0 ? (Math.abs(d - r0 * 0.55) < 0.6 || (x === 0 || z === 0) && d < r0 * 0.5 ? 'dark_tile' : 'dark_stone') : n && BKG.hash(x, k, z) > 0.75 ? 'crust_' + n : BKG.hash(z, k, x) > 0.96 ? 'dead_ember' : 'dark_stone')
     } }
@@ -365,7 +365,7 @@ const bkFriends = (server, S) => { let c = 0, lit = 0, t = bkNow(server); for (l
 const bkPull = (server, level, pos, want) => {
   let S = bkGet(server), boxes = bfBoxes(level, pos, true); if (!boxes.length) return 0
   let have = bfCount(boxes), got = 0
-  const grab = (ids, need, add) => ids.split('|').forEach(id => { let k = Math.min(need, have[id] || 0); if (k > 0) { bfTake(boxes, id, k); have[id] -= k; need -= k; got += k; add(k, id) } })
+  let grab = (ids, need, add) => ids.split('|').forEach(id => { let k = Math.min(need, have[id] || 0); if (k > 0) { bfTake(boxes, id, k); have[id] -= k; need -= k; got += k; add(k, id) } })
   for (let n = 1; n <= 9; n++) {
     let s = S.s[n]; if (s.st !== 1 || want && want !== n) continue
     BK.suns[n].parts.forEach((p, i) => { let w = bkWant(s, n, i); if (w > 0) grab(p[0], w, k => { s.b[i] = (s.b[i] || 0) + k }) })
@@ -617,7 +617,7 @@ const bkHerd = server => {   // every 2 seconds
 const bkHaunt = server => {   // every second, while the Almost is waiting
   let S = bkGet(server), s = S.s[8], P = (bkNear[8] || []).filter(p => !p.isSpectator() && p.isAlive()); if (s.st !== 1 || !s.haunt) return
   if (!P.length) { bkSim = null; return }
-  const done = brave => { s.haunt = 0; s.brave = brave; bkSim = null; bkSave(server); bkTell(server, 'The last shift clocks off. For a moment, The Almost burns warmer.', 'white') }
+  let done = brave => { s.haunt = 0; s.brave = brave; bkSim = null; bkSave(server); bkTell(server, 'The last shift clocks off. For a moment, The Almost burns warmer.', 'white') }
   if (!bkCalm(server)) { bkSim = null; if (!bkMobEnd) { bsTitle(server, 'THE LAST SHIFT', 'They think it is still that night.', 'light_purple'); bkSpawn(server, 8, 0.8 + 0.2 * (s.q || 1), () => { if (s.haunt) done(1) }) } return }
   if (bkSim) { if (bkSim.show > 0) return; if (server.tickCount - bkSim.at > 400) bkPlay(server); return }
   let seq = []; bkTimes(3 + (s.q || 1), () => seq.push(1 + Math.floor(Math.random() * 4))); bkSim = { seq: seq, i: 0, show: 0, at: server.tickCount, done: done }

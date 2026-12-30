@@ -1,7 +1,7 @@
 // Bottled Sun 2.0: parts, fluids and blocks for the long processing lines (recipes: server_scripts/31_long_lines.js, textures: tex_lines.py)
 // Every tooltip says where the thing goes next, because nobody remembers what "residue" was for.
 StartupEvents.registry('item', e => {
-  const it = (id, name, tip, next, rarity) => { let b = e.create('bottledsun:' + id).displayName(name); if (tip) b.tooltip(Text.gray(tip)); if (next) b.tooltip(Text.darkAqua(next)); if (rarity) b.rarity(rarity); return b }
+  let it = (id, name, tip, next, rarity) => { let b = e.create('bottledsun:' + id).displayName(name); if (tip) b.tooltip(Text.gray(tip)); if (next) b.tooltip(Text.darkAqua(next)); if (rarity) b.rarity(rarity); return b }
   // ---- the Nodule Line (the Deep)
   it('nodule_fines', 'Nodule Fines', 'Ten million years of patience, crushed in four seconds.', 'Next: a mixer vat with sulfuric acid. In a hurry? Mix 4 with coke dust, heated.')
   it('nodule_matte', 'Nodule Matte', 'The lazy version, and none the worse for it.', 'Next: crushing wheels. A third of the metal, a quarter of the plumbing.')
@@ -45,7 +45,7 @@ StartupEvents.registry('item', e => {
 })
 StartupEvents.registry('fluid', e => {
   // tinted from the KubeJS base textures. Thin ones pour like water, thick ones like regret
-  const fl = (id, name, tint, tip, thick) => { let f = thick ? e.create('bottledsun:' + id, 'thick') : e.create('bottledsun:' + id); f.displayName(name); f.tint(tint); if (tip) f.bucketItem.tooltip(Text.darkAqua(tip)); return f }
+  let fl = (id, name, tint, tip, thick) => { let f = thick ? e.create('bottledsun:' + id, 'thick') : e.create('bottledsun:' + id); f.displayName(name); f.tint(tint); if (tip) f.bucketItem.tooltip(Text.darkAqua(tip)); return f }
   fl('nodule_liquor', 'Nodule Liquor', 0x3F8F5A, 'Nickel, copper and manganese in acid. Next: a steel vat with 2 copper electrodes.')
   fl('clean_liquor', 'Clean Liquor', 0x4FD08A, 'The iron is out. Next: a steel vat with 2 copper electrodes.')
   fl('spent_acid', 'Spent Acid', 0xA8A060, 'Tired, not dead. Heat it with sulfur dust, or feed it to Living Ooze, and it is acid again.')
@@ -60,7 +60,7 @@ StartupEvents.registry('fluid', e => {
   fl('rare_liquor', 'Rare Liquor', 0xC86AE0, 'Next: a centrifuge vat with kerosene. Most of the kerosene comes back.')
 })
 StartupEvents.registry('block', e => {
-  const bl = (id, name, tip, sound, hard, tool) => { let b = e.create('bottledsun:' + id).displayName(name).soundType(sound).hardness(hard).resistance(8).requiresTool(true).tagBlock(tool === 'shovel' ? 'minecraft:mineable/shovel' : 'minecraft:mineable/pickaxe'); if (tip) b.item(i => i.tooltip(Text.gray(tip))); return b }
+  let bl = (id, name, tip, sound, hard, tool) => { let b = e.create('bottledsun:' + id).displayName(name).soundType(sound).hardness(hard).resistance(8).requiresTool(true).tagBlock(tool === 'shovel' ? 'minecraft:mineable/shovel' : 'minecraft:mineable/pickaxe'); if (tip) b.item(i => i.tooltip(Text.gray(tip))); return b }
   // ---- the chip fab. It looks at its barrel once every ten seconds and at nothing in between
   bl('clean_bench', 'Clean Bench', 'Sits on a barrel of Doped Wafers. Wants a roof, a Carbon Filter, clean air and nobody breathing on it.', 'metal', 3).resistance(1200).modelGenerator(m => m.parent('bottledsun:block/clean_bench_base')).blockEntity(b => { b.serverTicking(); b.tickFrequency(200) })
   // ---- the Deep

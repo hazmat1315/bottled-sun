@@ -73,7 +73,7 @@ const blGet = server => {
   if (blS) return blS
   let s = String(server.persistentData.getString('bsspace') || ''), o = {}
   try { if (s) o = JSON.parse(s) } catch (x) { console.error('space: could not read the save: ' + x) }
-  const def = { cd: {}, calls: {}, jobs: [], done: 0, crew: [], sites: {}, claim: {}, chart: {}, all: false, masts: [], crates: [], up: {}, boost: 0, box: 0, id: 1, track: null, day: -1, swaps: 0, met: {}, suns: 0 }
+  let def = { cd: {}, calls: {}, jobs: [], done: 0, crew: [], sites: {}, claim: {}, chart: {}, all: false, masts: [], crates: [], up: {}, boost: 0, box: 0, id: 1, track: null, day: -1, swaps: 0, met: {}, suns: 0 }
   for (let k in def) if (o[k] === undefined) o[k] = def[k]
   if (!o.track || o.track.d) o.track = {}
   for (let k in o.calls) if (o.calls[k].built === 1) o.calls[k].built = 0
@@ -711,7 +711,7 @@ ServerEvents.tick(ev => {
 
 // ------------------------------------------------------------------ recipes
 ServerEvents.recipes(event => {
-  const RID = id => 'bottledsun:space_life/' + id, I = i => ({ item: i })
+  let RID = id => 'bottledsun:space_life/' + id, I = i => ({ item: i })
   event.shaped('4x bottledsun:survey_beacon', [' G ', ' C ', 'T T'], { G: 'minecraft:glowstone', C: 'northstar:circuit', T: 'northstar:titanium_ingot' }).id(RID('survey_beacon'))
   event.shaped('2x bottledsun:relay_mast', [' L ', 'TCT', 'PPP'], { L: 'minecraft:lightning_rod', T: 'northstar:titanium_ingot', C: 'northstar:circuit', P: 'bottledsun:works_plating' }).id(RID('relay_mast'))
   event.shaped('4x bottledsun:flare_flask', ['GTG', 'G G', 'GGG'], { G: 'minecraft:tinted_glass', T: 'northstar:titanium_ingot' }).id(RID('flare_flask'))

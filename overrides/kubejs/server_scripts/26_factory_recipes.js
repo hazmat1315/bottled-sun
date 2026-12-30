@@ -1,6 +1,6 @@
 // Bottled Sun: recipes for factory orders, perks, patents, drones, and fixed oil yields
 ServerEvents.recipes(event => {
-  const RID = id => 'bottledsun:works/' + id, I = i => ({ item: i }), T = t => ({ tag: t }), P = 'bottledsun:works_plating'
+  let RID = id => 'bottledsun:works/' + id, I = i => ({ item: i }), T = t => ({ tag: t }), P = 'bottledsun:works_plating'
   event.shaped('bottledsun:intake', ['PFP', 'PAP', 'PPP'], { P: P, F: 'minecraft:hopper', A: 'bottledsun:andesite_core' }).id(RID('intake'))
   event.shaped('bottledsun:surplus_bin', ['PCP', 'PHP', 'PPP'], { P: P, C: 'minecraft:composter', H: 'minecraft:hopper' }).id(RID('surplus_bin'))
   event.shaped('bottledsun:dispatch_hatch', ['WHW', 'WCW', 'WWW'], { W: '#minecraft:planks', H: 'minecraft:hopper', C: 'minecraft:chest' }).id(RID('dispatch_hatch'))
@@ -13,16 +13,16 @@ ServerEvents.recipes(event => {
   event.shaped('bottledsun:upgrade_venus', ['AHA', 'HPH', 'AHA'], { A: 'northstar:volcanic_ash_item', H: 'minecraft:hopper', P: 'create:precision_mechanism' }).id(RID('up_venus'))
   event.shaped('bottledsun:upgrade_mercury', ['WLW', 'LDL', 'WLW'], { W: 'northstar:raw_tungsten_ore', L: 'minecraft:lapis_block', D: 'bottledsun:prospector_drone' }).id(RID('up_mercury'))
   // perk tools: kept in the grid, and AE2 can use them too
-  const keep = (out, inp, tool, id) => { inp.push(tool); event.shapeless(out, inp).keepIngredient(tool).id(RID(id)) }
-  const rep = (i, n) => { let o = []; for (let k = 0; k < n; k++) o.push(i); return o }, eight = i => rep(i, 8)
-  const DIE = 'bottledsun:stamping_die', JIG = 'bottledsun:pipe_jig', MOULD = 'bottledsun:casting_mould'
+  let keep = (out, inp, tool, id) => { inp.push(tool); event.shapeless(out, inp).keepIngredient(tool).id(RID(id)) }
+  let rep = (i, n) => { let o = []; for (let k = 0; k < n; k++) o.push(i); return o }, eight = i => rep(i, 8)
+  let DIE = 'bottledsun:stamping_die', JIG = 'bottledsun:pipe_jig', MOULD = 'bottledsun:casting_mould'
   keep('8x create:iron_sheet', eight('minecraft:iron_ingot'), DIE, 'die_iron'); keep('8x create:copper_sheet', eight('minecraft:copper_ingot'), DIE, 'die_copper'); keep('8x create:golden_sheet', eight('minecraft:gold_ingot'), DIE, 'die_gold'); keep('8x create:brass_sheet', eight('create:brass_ingot'), DIE, 'die_brass')
   keep('32x create:fluid_pipe', ['create:copper_sheet', 'create:copper_sheet', 'minecraft:copper_ingot', 'minecraft:copper_ingot'], JIG, 'jig_pipe'); keep('16x create:chute', ['create:iron_sheet', 'create:iron_sheet', 'minecraft:iron_ingot'], JIG, 'jig_chute')
   keep('16x create:andesite_funnel', ['create:andesite_alloy', 'create:andesite_alloy', 'create:andesite_alloy', 'minecraft:dried_kelp'], JIG, 'jig_funnel'); keep('8x create:brass_funnel', ['create:brass_ingot', 'create:brass_ingot', 'create:electron_tube', 'minecraft:dried_kelp'], JIG, 'jig_brass_funnel'); keep('16x create:belt_connector', ['minecraft:dried_kelp', 'minecraft:dried_kelp', 'minecraft:dried_kelp', 'minecraft:dried_kelp'], JIG, 'jig_belt')
   keep('8x tfmg:heavy_plate', eight('#c:ingots/steel'), MOULD, 'mould_heavy'); keep('8x sta:steel_sheet', eight('#c:ingots/steel'), MOULD, 'mould_sheet'); keep('4x tfmg:cast_iron_pipe', rep('#c:ingots/cast_iron', 3), MOULD, 'mould_pipe'); keep('8x tfmg:steel_pipe', rep('#c:ingots/steel', 3), MOULD, 'mould_steel_pipe')
   // patents and sunshards: a deployer holds them and never uses them up
-  const deploy = (id, input, tool, results) => event.custom({ type: 'create:deploying', keep_held_item: true, ingredients: [input, I(tool)], results: results }).id(RID(id))
-  const pat = (k, input, results) => deploy('patent_' + k, input, 'bottledsun:patent_' + k, results)
+  let deploy = (id, input, tool, results) => event.custom({ type: 'create:deploying', keep_held_item: true, ingredients: [input, I(tool)], results: results }).id(RID(id))
+  let pat = (k, input, results) => deploy('patent_' + k, input, 'bottledsun:patent_' + k, results)
   pat('cold_alloy', I('minecraft:andesite'), [{ id: 'create:andesite_alloy' }])
   pat('tube', I('create:polished_rose_quartz'), [{ id: 'create:electron_tube', count: 2 }])
   pat('one_pass', I('create:golden_sheet'), [{ id: 'create:precision_mechanism', chance: 0.66 }, { id: 'minecraft:gold_nugget', count: 3, chance: 0.34 }])
@@ -36,15 +36,15 @@ ServerEvents.recipes(event => {
   pat('cast_vessel', I('sta:steel_casing'), [{ id: 'sta:steel_vat', count: 2 }])
   pat('cold_infuse', I('minecraft:copper_ingot'), [{ id: 'mekanism:alloy_infused' }])
   pat('seeding', I('sta:nuclear_waste'), [{ id: 'mekanism:pellet_polonium', chance: 0.125 }])
-  const RAW = { iron: 'minecraft:raw_iron', copper: 'minecraft:raw_copper', gold: 'minecraft:raw_gold', zinc: 'create:raw_zinc', osmium: 'mekanism:raw_osmium', tin: 'mekanism:raw_tin', lead: 'mekanism:raw_lead', nickel: 'tfmg:raw_nickel', uranium: 'sta:raw_uranium' }
+  let RAW = { iron: 'minecraft:raw_iron', copper: 'minecraft:raw_copper', gold: 'minecraft:raw_gold', zinc: 'create:raw_zinc', osmium: 'mekanism:raw_osmium', tin: 'mekanism:raw_tin', lead: 'mekanism:raw_lead', nickel: 'tfmg:raw_nickel', uranium: 'sta:raw_uranium' }
   for (let k in RAW) if (Item.exists(RAW[k])) deploy('sunshard_' + k, I(RAW[k]), 'bottledsun:sunshard', [{ id: 'create:crushed_raw_' + k, count: 4 }])
   // oil: the tower gave so little naphtha that one plastic sheet took three buckets of crude
   // the main tower recipe itself is in 10_gates.js
-  const F = (f, a) => ({ type: 'neoforge:single', fluid: f, amount: a })
+  let F = (f, a) => ({ type: 'neoforge:single', fluid: f, amount: a })
   event.custom({ type: 'tfmg:vat_machine_recipe', machines: ['tfmg:mixing'], allowed_vat_types: ['tfmg:cast_iron_vat', 'tfmg:steel_vat', 'tfmg:firebrick_lined_vat'], ingredients: [F('tfmg:lpg', 500)], results: [{ id: 'tfmg:propylene', amount: 350 }], min_size: 1, heat_level: 2 }).id(RID('lpg_cracking'))
   // steel: the furnace should beat the basin, and nobody gets to cast three ingots from two
   event.remove({ id: 'tfmg:industrial_blasting/steel_from_raw_iron' }); event.remove({ id: 'tfmg:industrial_blasting/steel' }); event.remove({ id: 'createbigcannons:compacting/forge_steel_ingot' })
-  const blast = (id, input, steel, time, air) => event.custom({ type: 'tfmg:industrial_blasting', ingredients: [input, T('tfmg:flux')], results: [{ id: 'tfmg:molten_steel', amount: steel }, { id: 'tfmg:molten_slag', amount: steel }, { id: 'tfmg:furnace_gas', amount: 200 }], processing_time: time, hot_air_usage: air }).id(RID(id))
+  let blast = (id, input, steel, time, air) => event.custom({ type: 'tfmg:industrial_blasting', ingredients: [input, T('tfmg:flux')], results: [{ id: 'tfmg:molten_steel', amount: steel }, { id: 'tfmg:molten_slag', amount: steel }, { id: 'tfmg:furnace_gas', amount: 200 }], processing_time: time, hot_air_usage: air }).id(RID(id))
   blast('blast_raw', T('c:raw_materials/iron'), 288, 15, 40); blast('blast_crushed', I('create:crushed_raw_iron'), 144, 8, 20)
   event.custom({ type: 'create:compacting', ingredients: [{ type: 'neoforge:tag', tag: 'c:molten_steel', amount: 144 }], results: [{ id: 'mekanism:ingot_steel' }] }).id(RID('forge_steel'))
   // chapter 8: factory plastic can become Mekanism plastic, so the reaction chamber can wait until polonium

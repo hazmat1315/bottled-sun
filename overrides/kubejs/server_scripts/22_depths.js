@@ -1,8 +1,8 @@
 // Bottled Sun: recipes for the way down, and what you bring back
 ServerEvents.recipes(event => {
-  const I = i => ({ item: i }), T = t => ({ tag: t }), ID = i => 'bottledsun:depths/' + i, W = (f, a) => ({ type: 'neoforge:single', fluid: f, amount: a }), O = (id, count) => ({ id: id, count: count || 1 })
-  const mech = (id, pattern, key, out, count) => event.custom({ type: 'create:mechanical_crafting', accept_mirrored: true, pattern: pattern, key: key, result: O(out, count) }).id(ID(id))
-  const make = (id, type, inp, out, heat, time) => { let j = { type: 'create:' + type, ingredients: inp, results: out }; if (heat) j.heat_requirement = heat; if (time) j.processing_time = time; event.custom(j).id(ID(id)) }
+  let I = i => ({ item: i }), T = t => ({ tag: t }), ID = i => 'bottledsun:depths/' + i, W = (f, a) => ({ type: 'neoforge:single', fluid: f, amount: a }), O = (id, count) => ({ id: id, count: count || 1 })
+  let mech = (id, pattern, key, out, count) => event.custom({ type: 'create:mechanical_crafting', accept_mirrored: true, pattern: pattern, key: key, result: O(out, count) }).id(ID(id))
+  let make = (id, type, inp, out, heat, time) => { let j = { type: 'create:' + type, ingredients: inp, results: out }; if (heat) j.heat_requirement = heat; if (time) j.processing_time = time; event.custom(j).id(ID(id)) }
   // ways down
   mech('pit_cage', ['CPC', 'BKB', 'SGS'], { C: I('minecraft:chain'), P: I('create:rope_pulley'), B: I('create:brass_casing'), K: I('bottledsun:deep_core'), S: T('c:plates/iron'), G: I('create:large_cogwheel') }, 'bottledsun:pit_cage')
   mech('dive_bell', ['CPC', 'GKG', 'CSC'], { C: T('c:plates/copper'), P: I('create:hose_pulley'), G: T('c:glass_blocks'), K: I('bottledsun:pressure_core'), S: T('c:ingots/steel') }, 'bottledsun:dive_bell')
@@ -32,7 +32,7 @@ ServerEvents.recipes(event => {
 })
 // endless veins that only exist down there. Richer than anything at home, if you can keep a drill alive
 ServerEvents.recipes(event => {
-  const vein = (id, name, item, out, biome, salt, ticks, stress, drill) => {
+  let vein = (id, name, item, out, biome, salt, ticks, stress, drill) => {
     event.custom({ type: 'createoreexcavation:vein', name: JSON.stringify({ text: name }), icon: { id: item, count: 1 }, finite: 'never', amountMultiplierMin: 10.0, amountMultiplierMax: 30.0, priority: 0, biomeWhitelist: biome, placement: { spacing: 16, separation: 4, salt: salt } }).id('bottledsun:vein/' + id)
     event.custom({ type: 'createoreexcavation:drilling', output: out, ticks: Math.round(ticks * BSD.drill), stress: stress, veinId: 'bottledsun:vein/' + id, drill: { tag: drill || 'createoreexcavation:drills' }, priority: 0 }).id('bottledsun:drilling/' + id)
   }
@@ -43,7 +43,7 @@ ServerEvents.recipes(event => {
 })
 // the handheld scanner: late enough that the Create Ore Excavation finder still matters
 ServerEvents.recipes(event => {
-  const S = 'scannable:'
+  let S = 'scannable:'
   ;['scanner', 'rare_ores_module', 'block_module', 'chest_module', 'range_module'].forEach(i => event.remove({ id: S + i }))
   event.shaped(S + 'scanner', ['I I', 'BQB', 'BEB'], { I: '#c:plates/iron', B: '#c:plates/brass', Q: 'bottledsun:brass_core', E: 'create:precision_mechanism' }).id('bottledsun:depths/scanner')
   event.shapeless(S + 'rare_ores_module', [S + 'blank_module', 'minecraft:diamond', 'bottledsun:core_sample']).id('bottledsun:depths/rare_ores_module')

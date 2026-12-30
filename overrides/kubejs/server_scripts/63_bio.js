@@ -49,7 +49,7 @@ let biRec = null, biAsk = {}, biLast = {}, biEnvs = {}, biSaid = {}, biLive = {}
 const biGet = server => {
   if (biRec) return biRec
   try { biRec = JSON.parse(String(server.persistentData.getString('bsbio') || '{}')) } catch (x) { console.error('Living computers record: ' + x); biRec = {} }
-  const def = { m: {}, n: 0, p: 0, best: {}, shelf: [], seen: {}, job: 'print', at: '' }
+  let def = { m: {}, n: 0, p: 0, best: {}, shelf: [], seen: {}, job: 'print', at: '' }
   for (let k in def) if (biRec[k] === undefined) biRec[k] = def[k]
   return biRec
 }

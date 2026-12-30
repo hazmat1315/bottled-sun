@@ -1,11 +1,11 @@
 // Bottled Sun: missiles from factory goods. Conventional warheads are cheap on purpose: bombard things.
 // Untouched here: missiletier1, CIWS, laser and railgun turrets, rocket launcher (35_combat), control panels, nuclear and antimatter (10_gates).
 ServerEvents.recipes(event => {
-  const RID = id => 'bottledsun:missiles/' + id, B = 'ballistix:', K = 'bottledsun:'
-  const I = i => ({ item: i }), T = t => ({ tag: t })
+  let RID = id => 'bottledsun:missiles/' + id, B = 'ballistix:', K = 'bottledsun:'
+  let I = i => ({ item: i }), T = t => ({ tag: t })
   // replace the mod's own recipe with ours
-  const swap = (old, out, pat, key) => { event.remove({ id: B + old }); event.shaped(out, pat, key).id(RID(old.replace('_noelectro', ''))) }
-  const ST = '#c:plates/steel', GP = '#c:gunpowders', RS = '#c:dusts/redstone'
+  let swap = (old, out, pat, key) => { event.remove({ id: B + old }); event.shaped(out, pat, key).id(RID(old.replace('_noelectro', ''))) }
+  let ST = '#c:plates/steel', GP = '#c:gunpowders', RS = '#c:dusts/redstone'
 
   // ---------------------------------------------------------------- chapter 4: steel. Tier 1 warheads
   swap('explosive_condensive', '4x ballistix:condensive', ['TRT', ' S '], { T: 'minecraft:tnt', R: RS, S: ST })

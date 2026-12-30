@@ -1,6 +1,6 @@
 // Bottled Sun: custom items and blocks
 StartupEvents.registry('item', e => {
-  const core = (id, name, tip, rarity) => e.create('bottledsun:' + id).displayName(name).tooltip(Text.gray(tip)).rarity(rarity || 'uncommon')
+  let core = (id, name, tip, rarity) => e.create('bottledsun:' + id).displayName(name).tooltip(Text.gray(tip)).rarity(rarity || 'uncommon')
   core('andesite_core', 'Andesite Core', 'Chapter 1. The first thing that turns because you told it to.')
   core('brass_core', 'Brass Core', 'Chapter 2. Precise enough to trust with a drill.')
   core('deep_core', 'Deep Core', 'Chapter 3. Tuned with stone from far below.')
@@ -18,7 +18,7 @@ StartupEvents.registry('item', e => {
   e.create('bottledsun:helium3').displayName('Helium-3 Canister').rarity('rare').tooltip(Text.aqua('Skimmed off the Moon. A shortcut to fusion fuel.'))
 
   // factory orders
-  const ROM = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII']
+  let ROM = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII']
   for (let i = 1; i <= 8; i++) e.create('bottledsun:seal_' + i).displayName('Works Seal ' + ROM[i - 1]).rarity(i > 5 ? 'epic' : i > 3 ? 'rare' : 'uncommon').tooltip(Text.gray(i < 8 ? 'Proof your factory can keep up. The next Core needs one per run.' : 'Everything you ever built, all at once. The fusion controller needs it.'))
   e.create('bottledsun:stamping_die').displayName('Stamping Die').maxStackSize(1).rarity('uncommon').tooltip(Text.gray('Ends hand-pressing. Craft it with 8 ingots for 8 sheets. Never used up.'))
   e.create('bottledsun:pipe_jig').displayName('Fitting Jig').maxStackSize(1).rarity('uncommon').tooltip(Text.gray('Ends fiddly plumbing. Pipes, funnels, chutes and belts in bulk. Never used up.'))
@@ -26,7 +26,7 @@ StartupEvents.registry('item', e => {
   // exploration
   e.create('bottledsun:sealed_patent').displayName('Lost Patent').rarity('rare').glow(true).tooltip(Text.gold('Right-click to open it and choose one of three.'))
   e.create('bottledsun:sunshard').displayName('Sunshard').rarity('epic').glow(true).maxStackSize(16).tooltip(Text.gold('Give it to a deployer over raw ore: four crushed ore each. Never used up. Very few exist.'))
-  const PAT = { cold_alloy: 'Cold Alloy', tube: 'Tube Stamping', one_pass: 'One-Pass Mechanism', assay: 'Deep Assay', direct_steel: 'Direct Reduction', dry_coke: 'Dry Coking', bioplastic: 'Kelp Plastic', printed: 'Printed Circuits', rich_ore: 'Rich Leach', fluor: 'Fluoride Bloom', cast_vessel: 'Cast Vessel', cold_infuse: 'Cold Infusion', seeding: 'Polonium Seeding' }
+  let PAT = { cold_alloy: 'Cold Alloy', tube: 'Tube Stamping', one_pass: 'One-Pass Mechanism', assay: 'Deep Assay', direct_steel: 'Direct Reduction', dry_coke: 'Dry Coking', bioplastic: 'Kelp Plastic', printed: 'Printed Circuits', rich_ore: 'Rich Leach', fluor: 'Fluoride Bloom', cast_vessel: 'Cast Vessel', cold_infuse: 'Cold Infusion', seeding: 'Polonium Seeding' }
   for (let k in PAT) e.create('bottledsun:patent_' + k).displayName('Patent: ' + PAT[k]).maxStackSize(1).rarity('rare').texture('bottledsun:item/patent').tooltip(Text.gray('Put it in a deployer. Never used up. JEI shows what it does.'))
   // space
   e.create('bottledsun:prospector_drone').displayName('Prospector Drone').maxStackSize(16).tooltip(Text.gray('Goes in the barrel under a Drone Pad, with 4 firework rockets for fuel.'))
@@ -36,19 +36,19 @@ StartupEvents.registry('item', e => {
   e.create('bottledsun:upgrade_mercury').displayName('Mercurial Drive').rarity('rare').tooltip(Text.aqua('Use on the Bottle Plinth: drones bring back double.'))
 })
 StartupEvents.registry('block', e => {
-  const mach = (id, name, tip) => e.create('bottledsun:' + id).displayName(name).soundType('metal').hardness(3).resistance(1200).requiresTool(true).tagBlock('minecraft:mineable/pickaxe').item(i => i.tooltip(Text.gray(tip))).modelGenerator(m => m.parent('bottledsun:block/' + id + '_base'))
+  let mach = (id, name, tip) => e.create('bottledsun:' + id).displayName(name).soundType('metal').hardness(3).resistance(1200).requiresTool(true).tagBlock('minecraft:mineable/pickaxe').item(i => i.tooltip(Text.gray(tip))).modelGenerator(m => m.parent('bottledsun:block/' + id + '_base'))
   mach('intake', 'Works Intake', 'Sits on a barrel. Uses the 3x3 of barrels underneath it. Eats factory orders.')
   mach('surplus_bin', 'Surplus Bin', 'Sits on a barrel. Turns spare factory goods into Works Tokens.')
   mach('dispatch_hatch', 'Dispatch Hatch', 'Sits on a barrel. Ships goods for the town orders.')
   mach('drone_pad', 'Drone Pad', 'Sits on a barrel holding drones and fuel. Cargo lands in the same barrel.')
   mach('bottle_plinth', 'Bottle Plinth', 'The Bottle grows here: 9 wide, 19 tall. Pick somewhere with a view.')
   // parts of the Bottle. They drop nothing, because they were never yours, they are the blueprint's
-  const bot = (id, name) => e.create('bottledsun:' + id).displayName(name).hardness(2).resistance(1200).noDrops()
+  let bot = (id, name) => e.create('bottledsun:' + id).displayName(name).hardness(2).resistance(1200).noDrops()
   bot('bottle_frame', 'Bottle Frame').soundType('metal').lightLevel(0.47); bot('bottle_glass', 'Bottle Glass').soundType('glass').notSolid().renderType('translucent').defaultTranslucent()
   bot('bottle_light', 'Captive Daylight').soundType('glass').lightLevel(1)
   e.create('bottledsun:smog_scrubber').displayName('Smog Scrubber').soundType('metal').hardness(3).resistance(6).requiresTool(true).tagBlock('minecraft:mineable/pickaxe').modelGenerator(m => m.parent('bottledsun:block/smog_scrubber_base'))
   e.create('bottledsun:bottled_sun').displayName('Bottled Sun').soundType('glass').hardness(1).resistance(1200).lightLevel(1).notSolid().renderType('translucent').box(4, 0, 4, 12, 15, 12, true).modelGenerator(m => m.parent('bottledsun:block/bottled_sun_base'))
-  const deco = (id, name) => e.create('bottledsun:' + id).displayName(name).soundType('metal').hardness(3).resistance(8).requiresTool(true).tagBlock('minecraft:mineable/pickaxe')
+  let deco = (id, name) => e.create('bottledsun:' + id).displayName(name).soundType('metal').hardness(3).resistance(8).requiresTool(true).tagBlock('minecraft:mineable/pickaxe')
   deco('works_plating', 'Works Plating'); deco('works_panel', 'Riveted Works Panel'); deco('hazard_plating', 'Hazard Plating')
   deco('hazard_corner', 'Worn Hazard Plating'); deco('works_grille', 'Works Grille'); deco('works_brick', 'Soot Brick'); deco('works_sign_nine', 'Halden Works Sign')
   deco('works_lamp', 'Works Lamp').lightLevel(1)

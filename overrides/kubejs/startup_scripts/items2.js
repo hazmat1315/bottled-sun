@@ -1,6 +1,6 @@
 // Bottled Sun 2.0: items and blocks for the Deep, the Underworks, the Crater and the raider camps
 StartupEvents.registry('item', e => {
-  const it = (id, name, tip, rarity) => { let b = e.create('bottledsun:' + id).displayName(name); if (tip) b.tooltip(Text.gray(tip)); if (rarity) b.rarity(rarity); return b }
+  let it = (id, name, tip, rarity) => { let b = e.create('bottledsun:' + id).displayName(name); if (tip) b.tooltip(Text.gray(tip)); if (rarity) b.rarity(rarity); return b }
   it('abyssal_nodule', 'Abyssal Nodule', 'A potato made of metal. It took ten million years to grow.')
   it('pressure_alloy', 'Pressure Alloy Ingot', 'Titanium, steel and something from very far down. It does not bend.', 'uncommon')
   it('pressure_liner', 'Pressure Liner', 'Carry it. Your suit is rated 140 blocks deeper.', 'uncommon').maxStackSize(1)
@@ -8,7 +8,7 @@ StartupEvents.registry('item', e => {
   it('coolant_cell', 'Coolant Cell', 'Carry a few in the Underworks. You will use one by yourself when it gets bad.')
   it('sea_scooter', 'Sea Scooter', 'Hold right-click under water. Hold on.', 'uncommon').maxStackSize(1).maxDamage(900)
   it('camp_intel', 'Camp Intel', 'Right-click to read. Mostly a rota, but it may give away a camp.', 'uncommon').maxStackSize(16)
-  const note = (n, name, tip) => it('notes_' + n, 'Notes, Revision ' + n + ': ' + name, tip, 'rare').maxStackSize(1).glow(true)
+  let note = (n, name, tip) => it('notes_' + n, 'Notes, Revision ' + n + ': ' + name, tip, 'rare').maxStackSize(1).glow(true)
   note(3, 'Too Hot', 'From the Underworks. The margins are scorched. So is the middle.')
   note(5, 'Too Deep', 'From the Deep. Written in grease pencil. The last page is a wave.')
   note(7, 'Too High', 'From orbit. The handwriting floats off the page.')
@@ -18,8 +18,8 @@ StartupEvents.registry('item', e => {
   it('seal_10', 'Works Seal X', 'The Sky Order, filled. Every railgun uses one up.', 'epic')
 })
 StartupEvents.registry('block', e => {
-  const base = (id, name, tip, sound, hard, tool) => { let b = e.create('bottledsun:' + id).displayName(name).soundType(sound || 'metal').hardness(hard || 3).resistance(8).requiresTool(true).tagBlock('minecraft:mineable/pickaxe'); if (tool) b.tagBlock('minecraft:needs_' + tool + '_tool'); if (tip) b.item(i => i.tooltip(Text.gray(tip))); return b }
-  const mach = (id, name, tip) => base(id, name, tip, 'metal', 3).resistance(1200).modelGenerator(m => m.parent('bottledsun:block/' + id + '_base'))
+  let base = (id, name, tip, sound, hard, tool) => { let b = e.create('bottledsun:' + id).displayName(name).soundType(sound || 'metal').hardness(hard || 3).resistance(8).requiresTool(true).tagBlock('minecraft:mineable/pickaxe'); if (tool) b.tagBlock('minecraft:needs_' + tool + '_tool'); if (tip) b.item(i => i.tooltip(Text.gray(tip))); return b }
+  let mach = (id, name, tip) => base(id, name, tip, 'metal', 3).resistance(1200).modelGenerator(m => m.parent('bottledsun:block/' + id + '_base'))
   // travel. They never drop from the far side (the arrival pad is free)
   mach('dive_bell', 'Dive Bell', 'Put it touching water in the Overworld and right-click. Down.')
   mach('pit_cage', 'Pit Cage', 'Put it below Y 0 in the Overworld and right-click. Further down.')

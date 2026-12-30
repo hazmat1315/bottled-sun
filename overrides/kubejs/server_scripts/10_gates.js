@@ -3,16 +3,16 @@ const BS = 'bottledsun:'
 const R_ID = id => 'bottledsun:' + id
 
 ServerEvents.recipes(event => {
-  const rm = ids => ids.forEach(id => event.remove({ id: id }))
-  const I = i => ({ item: i }), T = t => ({ tag: t })
-  const ing = s => s.startsWith('#') ? T(s.substring(1)) : I(s)
-  const out = (id, count) => ({ id: id, count: count || 1 })
-  const add = (id, json) => event.custom(json).id(R_ID(id))
-  const fluid = (id, amount) => ({ type: 'neoforge:single', fluid: id, amount: amount })
+  let rm = ids => ids.forEach(id => event.remove({ id: id }))
+  let I = i => ({ item: i }), T = t => ({ tag: t })
+  let ing = s => s.startsWith('#') ? T(s.substring(1)) : I(s)
+  let out = (id, count) => ({ id: id, count: count || 1 })
+  let add = (id, json) => event.custom(json).id(R_ID(id))
+  let fluid = (id, amount) => ({ type: 'neoforge:single', fluid: id, amount: amount })
 
   // assembly line helper: steps are item ids / tags, 'press', '!item' (kept) or {fluid,amount}
-  const INC = BS + 'incomplete_core'
-  const line = (id, base, steps, result, count, hardExtra) => add('assembly/' + id, {
+  let INC = BS + 'incomplete_core'
+  let line = (id, base, steps, result, count, hardExtra) => add('assembly/' + id, {
     type: 'create:sequenced_assembly', ingredient: ing(base), loops: 1, transitional_item: { id: INC },
     results: [out(result, bsOut(count))],
     sequence: (BSD.n >= 3 && hardExtra ? hardExtra.concat(steps) : steps).map(s => {
@@ -25,7 +25,7 @@ ServerEvents.recipes(event => {
       return j
     })
   })
-  const basin = (id, type, inputs, outputs, heat, time) => {
+  let basin = (id, type, inputs, outputs, heat, time) => {
     let j = { type: 'create:' + type, ingredients: inputs, results: outputs }
     if (heat) j.heat_requirement = heat
     if (time) j.processing_time = time
@@ -113,7 +113,7 @@ ServerEvents.recipes(event => {
 
   // ---------------------------------------------------------------- Armoury: big weapons follow the big science
   rm(['sta:mechanical_crafting/nuclear_bomb_small', 'sta:mechanical_crafting/nuclear_bomb_medium'])
-  const nk = { C: I('sta:steel_casing'), F: I('sta:firing_set'), I: I('sta:neutron_initiator'), L: I('sta:explosive_lens'), P: I('sta:uranium_pit'), R: I('sta:reactor_glass_casing'), X: I('create:sturdy_sheet'), K: I(BS + 'critical_core') }
+  let nk = { C: I('sta:steel_casing'), F: I('sta:firing_set'), I: I('sta:neutron_initiator'), L: I('sta:explosive_lens'), P: I('sta:uranium_pit'), R: I('sta:reactor_glass_casing'), X: I('create:sturdy_sheet'), K: I(BS + 'critical_core') }
   add('gate/bomb_small', { type: 'create:mechanical_crafting', accept_mirrored: false, pattern: ['XCKCX', 'CLRLC', 'LIPFL', 'CLRLC', 'XCLCX'], key: nk, result: out('sta:nuclear_bomb_small') })
   add('gate/bomb_medium', { type: 'create:mechanical_crafting', accept_mirrored: false, pattern: ['XBCKCBX', 'BCLLLCB', 'CLRPRLC', 'CLFTILC', 'CLRPRLC', 'BCLLLCB', 'XBGCGBX'], key: Object.assign({ B: I('create:brass_casing'), G: I('create:precision_mechanism'), T: I('sta:depleted_uranium_tamper') }, nk), result: out('sta:nuclear_bomb_medium') })
   event.forEachRecipe({ output: 'ballistix:nuclear' }, r => event.remove({ id: r.getId() }))

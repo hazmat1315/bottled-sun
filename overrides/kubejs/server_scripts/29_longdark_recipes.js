@@ -1,7 +1,7 @@
 // Bottled Sun: recipes for the Long Dark (chapter 13). Everything here is built round the Swarm Heart, which only a full swarm gives, and which is never used up
 ServerEvents.recipes(event => {
-  const RID = id => 'bottledsun:dark/' + id, H = 'bottledsun:swarm_heart', B = 'bottledsun:'
-  const heart = (out, pat, key, id) => { key.H = H; event.shaped(out, pat, key).keepIngredient(H).id(RID(id)) }
+  let RID = id => 'bottledsun:dark/' + id, H = 'bottledsun:swarm_heart', B = 'bottledsun:'
+  let heart = (out, pat, key, id) => { key.H = H; event.shaped(out, pat, key).keepIngredient(H).id(RID(id)) }
   heart(B + 'star_gate', ['ATA', 'PHP', 'RKR'], { A: B + 'answer_book', T: 'mekanism:teleportation_core', P: B + 'pressure_alloy', R: 'mekanism:ingot_refined_obsidian', K: B + 'plasma_core' }, 'star_gate')
   // one for each dead sun, and one more
   heart(B + 'ignition_dock', ['CLC', 'SHS', 'IWI'], { W: B + 'answer_book', C: '#c:circuits/elite', L: 'mekanismgenerators:hohlraum', S: 'sta:steel_casing', I: 'create:industrial_iron_block' }, 'ignition_dock')

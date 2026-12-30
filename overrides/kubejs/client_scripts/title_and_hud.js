@@ -18,15 +18,15 @@ NativeEvents.onEvent('net.neoforged.neoforge.client.event.ScreenEvent$Init$Post'
   let w = 200, h = 20, x = sc.width / 2 - 100, y = sc.height - 34, realms = null
   ev.getListenersList().forEach(l => { try { if (/realms/i.test(l.getMessage().getString())) realms = l } catch (e) { } })
   if (realms) { x = realms.getX(); y = realms.getY(); w = realms.getWidth(); h = realms.getHeight(); ev.removeListener(realms) }
-  const label = () => BSComp.literal('Difficulty: ').append(BSComp.literal(BSC.names[bsDiff]).withColor(BSC.cols[bsDiff]))
+  let label = () => BSComp.literal('Difficulty: ').append(BSComp.literal(BSC.names[bsDiff]).withColor(BSC.cols[bsDiff]))
   let b = BSButton.builder(label(), btn => {
     bsDiff = (bsDiff + 1) % 4
     bsWrite()
     btn.setMessage(label()); btn.setTooltip(BSTip.create(BSComp.literal(BSC.tips[bsDiff])))
   }).bounds(x, y, Math.floor(w * 0.6) - 2, h).tooltip(BSTip.create(BSComp.literal(BSC.tips[bsDiff]))).build()
   ev.addListener(b)
-  const cl = () => BSComp.literal('Combat: ').append(BSComp.literal(bsCombat ? 'On' : 'Off').withColor(bsCombat ? 0xFF8A3D : 0x7CE38B))
-  const ct = () => BSTip.create(BSComp.literal(bsCombat ? 'Raids, camps and monsters. The pack as designed.' : 'No raids, no camps, no monsters, ever. Anything monsters used to drop can be made in the factory. Same story, same chapters.'))
+  let cl = () => BSComp.literal('Combat: ').append(BSComp.literal(bsCombat ? 'On' : 'Off').withColor(bsCombat ? 0xFF8A3D : 0x7CE38B))
+  let ct = () => BSTip.create(BSComp.literal(bsCombat ? 'Raids, camps and monsters. The pack as designed.' : 'No raids, no camps, no monsters, ever. Anything monsters used to drop can be made in the factory. Same story, same chapters.'))
   let c = BSButton.builder(cl(), btn => { bsCombat = !bsCombat; bsWrite(); btn.setMessage(cl()); btn.setTooltip(ct()) }).bounds(x + Math.floor(w * 0.6) + 2, y, w - Math.floor(w * 0.6) - 2, h).tooltip(ct()).build()
   ev.addListener(c)
 })

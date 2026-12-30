@@ -1,8 +1,8 @@
 // Bottled Sun: combat off. Everything a monster used to drop can be made instead, at about the point in the game you would have met the monster.
 ServerEvents.recipes(event => {
   if (BSD.combat) return
-  const I = i => ({ item: i }), T = t => ({ tag: t }), ID = i => 'bottledsun:calm/' + i, W = (f, a) => ({ type: 'neoforge:single', fluid: f, amount: a })
-  const mk = (id, type, inp, out, heat, time) => { let j = { type: 'create:' + type, ingredients: inp, results: out }; if (heat) j.heat_requirement = heat; if (time) j.processing_time = time; event.custom(j).id(ID(id)) }
+  let I = i => ({ item: i }), T = t => ({ tag: t }), ID = i => 'bottledsun:calm/' + i, W = (f, a) => ({ type: 'neoforge:single', fluid: f, amount: a })
+  let mk = (id, type, inp, out, heat, time) => { let j = { type: 'create:' + type, ingredients: inp, results: out }; if (heat) j.heat_requirement = heat; if (time) j.processing_time = time; event.custom(j).id(ID(id)) }
   // the overworld shift
   mk('gunpowder', 'mixing', [T('minecraft:coals'), I('minecraft:flint'), I('minecraft:bone_meal')], [{ id: 'minecraft:gunpowder', count: 2 }])
   mk('bone', 'compacting', [I('minecraft:bone_meal'), I('minecraft:bone_meal'), I('minecraft:bone_meal')], [{ id: 'minecraft:bone' }])
@@ -48,6 +48,8 @@ ServerEvents.recipes(event => {
 })
 // and nobody hostile turns up, even if someone changes the world's difficulty by hand
 EntityEvents.checkSpawn(e => { if (String(e.entity.type).startsWith('mekanismadditions:')) { e.cancel(); return } if (!BSD.combat && e.entity.isMonster && e.entity.isMonster()) e.cancel() })
+// chests that bite come with the scenery instead of spawning, so they are asked to leave as they load
+EntityEvents.spawned('artifacts:mimic', e => { if (!BSD.combat) e.cancel() })
 // the dragon retires as you arrive, which opens the way home and the outer islands
 ServerEvents.tick(e => {
   if (BSD.combat || e.server.tickCount % 100 !== 50) return

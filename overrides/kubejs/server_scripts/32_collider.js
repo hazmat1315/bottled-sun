@@ -1,10 +1,10 @@
 // Bottled Sun: recipes for the Halden Collider (mod haldencollider), the bridge between fusion and antimatter.
 // Inputs, energy in TeV, fe on top of what the ring itself uses, time in ticks at exactly that energy. A stronger beam is faster (up to 4x) and luckier with 'rare' (up to 3x)
 ServerEvents.recipes(event => {
-  const bqN = BSD.n, bqBy = (a, b, c, d) => [a, b, c, d][bqN]
-  const bqId = id => 'bottledsun:collider/' + id, C = 'haldencollider:', B = 'bottledsun:', JAR = B + 'bottled_sun'
-  const bqHas = (id, other) => Item.exists(id) ? id : other
-  const bqPt = Item.exists(B + 'platinum_ingot'), CHIP = bqHas(B + 'chip_a', '#c:circuits/ultimate')
+  let bqN = BSD.n, bqBy = (a, b, c, d) => [a, b, c, d][bqN]
+  let bqId = id => 'bottledsun:collider/' + id, C = 'haldencollider:', B = 'bottledsun:', JAR = B + 'bottled_sun'
+  let bqHas = (id, other) => Item.exists(id) ? id : other
+  let bqPt = Item.exists(B + 'platinum_ingot'), CHIP = bqHas(B + 'chip_a', '#c:circuits/ultimate')
 
   // ---------------------------------------------------------------- the parts. The jar is only given out by the first ending, and it is never used up
   event.shaped(C + 'collider_controller', ['CKC', 'UPU', 'SOS'], { C: CHIP, K: JAR, U: '#c:circuits/ultimate', P: C + 'beam_pipe', S: '#c:plates/steel', O: B + 'plasma_core' }).keepIngredient(JAR).id(bqId('desk'))
@@ -21,9 +21,9 @@ ServerEvents.recipes(event => {
   event.shaped(bqBy(20, 16, 16, 10) + 'x ' + C + 'detector_yoke', ['SSS', 'SRS', 'SSS'], { S: '#c:ingots/steel', R: 'minecraft:red_dye' }).id(bqId('yoke'))
 
   // ---------------------------------------------------------------- collisions
-  const bqTag = (tag, count) => ({ tag: tag, count: count || 1 }), bqItem = (item, count) => ({ item: item, count: count || 1 })
-  const bqOut = (id, count, chance) => ({ id: id, count: count || 1, chance: chance === undefined ? 1 : chance }), bqRare = (id, count, chance) => ({ id: id, count: count || 1, chance: chance, rare: true })
-  const bqGo = (id, inputs, energy, mfe, time, results) => event.custom({ type: 'haldencollider:colliding', inputs: inputs, energy: energy, fe: mfe * 1000000, time: time, results: results }).id(bqId('colliding/' + id))
+  let bqTag = (tag, count) => ({ tag: tag, count: count || 1 }), bqItem = (item, count) => ({ item: item, count: count || 1 })
+  let bqOut = (id, count, chance) => ({ id: id, count: count || 1, chance: chance === undefined ? 1 : chance }), bqRare = (id, count, chance) => ({ id: id, count: count || 1, chance: chance, rare: true })
+  let bqGo = (id, inputs, energy, mfe, time, results) => event.custom({ type: 'haldencollider:colliding', inputs: inputs, energy: energy, fe: mfe * 1000000, time: time, results: results }).id(bqId('colliding/' + id))
 
   // cheap metals into dearer ones. The first three are for the first small ring
   bqGo('gold', [bqTag('c:ingots/lead', 8)], bqBy(25, 30, 35, 40), 80, 300, [bqOut('minecraft:gold_ingot', bqBy(6, 4, 3, 2)), bqRare('minecraft:gold_ingot', 4, 0.2)])

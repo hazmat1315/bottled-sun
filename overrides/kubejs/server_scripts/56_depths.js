@@ -178,7 +178,7 @@ const bdPost = (server, level, m) => {
 const bdReg = (server, id, dim, x, y, z) => { let D = bdGet(server), k = dim + '/' + x + ',' + y + ',' + z; if (!D.m[k]) { D.m[k] = { id: id, dim: dim, x: x, y: y, z: z, hp: 0, store: 0, built: 0 }; bdSave(server) } return D.m[k] }
 ;['bottledsun:habitat_core', 'bottledsun:coolant_post'].forEach(id => {
   let hab = id === 'bottledsun:habitat_core', dim = hab ? BD.deep : BD.under
-  const look = e => {
+  let look = e => {
     let p = e.player, b = e.block, d = String(e.level.dimension); if (!p || !e.server) return
     if (d !== dim) { p.tell(Text.of(hab ? 'This belongs in the Deep.' : 'This belongs in the Underworks.').gray()); return }
     if (bdBlk(e.level, b.x, b.y - 1, b.z) !== 'minecraft:barrel') { p.tell(Text.of('It needs a barrel directly underneath.').red()); return }

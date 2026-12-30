@@ -82,7 +82,7 @@ const SMG = {
   // steps from one part to every cell of its wire
   walk: (g, net, from) => {
     let dist = {}, prev = {}, q = []
-    const cost = j => g[j] === '-' ? SMG.cost.trace : SMG.cost.via
+    let cost = j => g[j] === '-' ? SMG.cost.trace : SMG.cost.via
     ;(net.touch[from] || []).forEach(j => { if (dist[j] === undefined) { dist[j] = cost(j); prev[j] = -1; q.push(j) } })
     while (q.length) { let j = q.shift(); SMG.next(g, j).forEach(n => { let k = n[0]; if (SMG.isPart(g[k])) return; let t = dist[j] + n[1] + cost(k); if (dist[k] === undefined || t < dist[k]) { dist[k] = t; prev[k] = j; q.push(k) } }) }
     return { dist: dist, prev: prev }
@@ -122,7 +122,7 @@ const SMG = {
       else errs.push(['A wire joins ' + n.who.split('').map(SMG.name).join(' and ') + ', and they have no business together.', n.cells.slice(0, 12)])
     })
     let use = [], best = null
-    const time = () => {
+    let time = () => {
       let L = {}; links.forEach(l => { L[l.from + l.to] = 1e6 })
       cand.forEach((n, i) => { let w = B.wires[use[i]]; if (!n.walks) n.walks = {}; let k = n.walks[w[0]] || (n.walks[w[0]] = SMG.walk(g, n, w[0])); w[1].split('').forEach(t => { (n.touch[t] || []).forEach(j => { if (k.dist[j] < L[w[0] + t]) L[w[0] + t] = k.dist[j] }) }) })
       let miss = 0; for (let k in L) if (L[k] >= 1e6) miss++
@@ -130,7 +130,7 @@ const SMG = {
       if (!best || miss < best.miss || miss === best.miss && worst < best.steps) best = { miss: miss, steps: worst, trip: trip, L: L, use: use.slice() }
     }
     let left = 3000   // plenty for any sane chip, and a stop for the other kind
-    const pick = i => { if (i >= cand.length) { left--; time(); return } cand[i].ok.forEach((w, k) => { if (k && left < 0) return; use[i] = w; pick(i + 1) }) }
+    let pick = i => { if (i >= cand.length) { left--; time(); return } cand[i].ok.forEach((w, k) => { if (k && left < 0) return; use[i] = w; pick(i + 1) }) }
     pick(0)
     links.forEach(l => { let s = best.L[l.from + l.to]; l.done = s < 1e6; l.steps = s })
     let R = { errs: errs, links: links, box: box, pos: pos, cand: cand, use: best.use, ok: false }
@@ -163,7 +163,7 @@ let smRec = null, smGrid = null, smRun = null, smWork = null, smIn = {}, smAsk =
 const smGet = server => {
   if (smRec) return smRec
   try { smRec = JSON.parse(String(server.persistentData.getString('bssmall') || '{}')) } catch (x) { console.error('Small record: ' + x); smRec = {} }
-  const def = { ver: 0, tiles: [], laid: 0, homes: {}, seen: {}, brief: 1, open: 1, best: {}, low: {}, draft: {}, slot: {}, undo: null, notes: [] }
+  let def = { ver: 0, tiles: [], laid: 0, homes: {}, seen: {}, brief: 1, open: 1, best: {}, low: {}, draft: {}, slot: {}, undo: null, notes: [] }
   for (let k in def) if (smRec[k] === undefined) smRec[k] = def[k]
   return smRec
 }
@@ -225,7 +225,7 @@ const smSize = (server, p, k) => { server.runCommandSilent('attribute ' + p.user
 const smMeter = (server, p) => { let S = smGet(server), m = S.best[S.brief]; p.sendData('bottledsun_meter', { t: SMG.briefs[S.brief].name + (m ? ': best ' + smSum(m.m) + ' of 9' : ': not working yet'), v: m ? Math.min(100, Math.round(smSum(m.m) * 100 / 9)) : 0, c: 0xC79BFF }) }
 
 // ------------------------------------------------------------------ the scenery. 25 pieces, laid once, the die first, a piece every few ticks
-const smTiles = (() => { let o = []; for (let a = 0; a < 5; a++) for (let b = 0; b < 5; b++) o.push([a, b]); const far = t => Math.abs(t[0] - 2) + Math.abs(t[1] - 2) + Math.max(Math.abs(t[0] - 2), Math.abs(t[1] - 2)); o.sort((p, q) => far(p) - far(q)); return o })()
+const smTiles = (() => { let o = []; for (let a = 0; a < 5; a++) for (let b = 0; b < 5; b++) o.push([a, b]); let far = t => Math.abs(t[0] - 2) + Math.abs(t[1] - 2) + Math.max(Math.abs(t[0] - 2), Math.abs(t[1] - 2)); o.sort((p, q) => far(p) - far(q)); return o })()
 const smBuild = server => {
   let S = smGet(server); if (S.ver === SM.ver || smWork) return
   if (S.next !== SM.ver) { S.next = SM.ver; S.tiles = [] }
@@ -252,7 +252,7 @@ const smShrink = (server, p) => {
   if (smIn[id] === 'going') return
   smIn[id] = 'going'; S.homes[id] = [String(p.level.dimension), p.x, p.y, p.z]; smSave(server); smBuild(server)
   ;[-0.25, -0.5, -0.7, -0.83, -0.9].forEach((k, i) => server.scheduleInTicks(1 + i * 5, () => { smSize(server, p, k); server.runCommandSilent('execute at ' + who + ' run playsound minecraft:block.beacon.power_select master @a[distance=..16] ~ ~ ~ 0.6 ' + (0.8 + i * 0.28)); server.runCommandSilent('execute at ' + who + ' run particle minecraft:reverse_portal ~ ~0.6 ~ 0.4 0.5 0.4 0.05 20') }))
-  const go = n => {
+  let go = n => {
     let q = server.getPlayerList().getPlayerByName(who); if (!q) { delete smIn[id]; return }
     if (!smReady(server)) { if (n > 60) { smSize(server, q, 0); delete smIn[id]; q.tell(Text.of('The Reducer gives up and puts you back to full size. Try again in a minute.').red()); return } if (n === 6) q.setStatusMessage(Text.of('Building the Small. The first trip takes a few seconds.').lightPurple()); server.scheduleInTicks(10, () => go(n + 1)); return }
     if (String(smLevel(server).getBlock(new BPos(0, SM.y - 1, 0)).id) !== 'bottledsun:sm_die') { smGet(server).ver = 0; smGet(server).tiles = []; smSize(server, q, 0); delete smIn[id]; q.tell(Text.of('The die did not build properly. Try again, and look in the log if it keeps happening.').red()); return }
@@ -274,7 +274,7 @@ const smTidy = (server, p) => { smStrip(p); smFly(server, p, false); p.sendData(
 const smLeave = (server, p) => {
   let S = smGet(server), h = S.homes[String(p.uuid)], lv = h ? server.getLevel(h[0]) : null, x, y, z; smDraft(server); smSave(server)
   if (lv) {   // the spot you left from, or the first gap above it if somebody has built there since
-    x = h[1]; z = h[3]; y = null; const gap = a => { let c = lv.getBlockState(new BPos(Math.floor(x), a, Math.floor(z))); return !c.blocksMotion() && c.getFluidState().isEmpty() }
+    x = h[1]; z = h[3]; y = null; let gap = a => { let c = lv.getBlockState(new BPos(Math.floor(x), a, Math.floor(z))); return !c.blocksMotion() && c.getFluidState().isEmpty() }
     if (gap(Math.floor(h[2] + 0.01)) && gap(Math.floor(h[2] + 0.01) + 1)) y = h[2]; for (let i = 1; i < 24 && y === null; i++) { let a = Math.floor(h[2]) + i; if (gap(a) && gap(a + 1)) y = a }
   }
   if (!lv || y === null) { lv = server.getLevel(SM.home); let s = lv.getSharedSpawnPos(); x = s.getX() + 0.5; y = s.getY() + 1; z = s.getZ() + 0.5; h = [SM.home] }
@@ -298,12 +298,12 @@ const smBoard = server => {
   let left = [{ text: 'BRIEF ' + S.brief + ': ' + B.name.toUpperCase() + '\n', color: 'light_purple', bold: true }, { text: SM.say[S.brief] + '\n\n', color: 'white', bold: false }]
   B.wires.forEach(w => { left.push({ text: SMG.name(w[0]) + ' > ', color: 'white', bold: false }); w[1].split('').forEach((c, i) => left.push({ text: (i ? ', ' : '') + SMG.name(c), color: done[w[0] + c] ? 'green' : 'yellow', bold: false })); left.push({ text: '\n', color: 'white' }) })
   let R = smCheck, right = []
-  const row = (name, v, i, unit) => { let n = R.stars[i]; right.push({ text: name + ' ', color: 'white', bold: false }, { text: v + '  ', color: 'white', bold: false }, { text: smStars(n, 3) + '\n', color: 'gold', bold: false }, { text: n < 3 ? '   next star at ' + lim[i][n - 1] + ' ' + unit + '\n' : '   Halden got ' + SM.par[S.brief][i][2] + ' ' + unit + '\n', color: 'gray', bold: false }) }
+  let row = (name, v, i, unit) => { let n = R.stars[i]; right.push({ text: name + ' ', color: 'white', bold: false }, { text: v + '  ', color: 'white', bold: false }, { text: smStars(n, 3) + '\n', color: 'gold', bold: false }, { text: n < 3 ? '   next star at ' + lim[i][n - 1] + ' ' + unit + '\n' : '   Halden got ' + SM.par[S.brief][i][2] + ' ' + unit + '\n', color: 'gray', bold: false }) }
   if (R && R.ok) { right.push({ text: 'IT WORKS\n', color: 'green', bold: true }); row('Speed', smGHz(R.steps) + ', ' + R.steps + ' steps', 0, 'steps'); row('Heat', R.heat + ' degrees', 1, 'degrees'); row('Area', R.w + ' by ' + R.h + ', ' + R.area + ' cells', 2, 'cells') }
   else right.push({ text: R ? 'NOT YET\n' : 'NOT TESTED\n', color: 'red', bold: true }, { text: R ? 'Green wires on the list are done.\nYellow ones are not.\n' : 'Right-click the air with the Probe,\nor press Test.\n', color: 'white', bold: false })
   right.push({ text: '\n' + (m ? 'Best so far: ' + smStars(smSum(m.m), m.m[4] ? 10 : 9) : 'No working design yet'), color: 'yellow', bold: false })
   smCmd(server, 'kill @e[type=minecraft:text_display,tag=bssm]')
-  const put = (x, a) => smCmd(server, 'summon minecraft:text_display ' + x + ' ' + (SM.y + 2.2) + ' -16.8 {Tags:["bssm"],alignment:"left",line_width:154,background:0,brightness:{sky:15,block:15},view_range:2f,transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[3.2f,3.2f,3.2f]},text:\'' + JSON.stringify([''].concat(a)).split('\\').join('\\\\').split("'").join("\\'") + '\'}')
+  let put = (x, a) => smCmd(server, 'summon minecraft:text_display ' + x + ' ' + (SM.y + 2.2) + ' -16.8 {Tags:["bssm"],alignment:"left",line_width:154,background:0,brightness:{sky:15,block:15},view_range:2f,transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[3.2f,3.2f,3.2f]},text:\'' + JSON.stringify([''].concat(a)).split('\\').join('\\\\').split("'").join("\\'") + '\'}')
   put(-7.2, left); put(7.2, right)
 }
 
@@ -313,9 +313,9 @@ const smGlow = (level, r, i, sig) => { if (sig) r.lit[i] = 1; else delete r.lit[
 // [tick] -> list of [cell, signal]. A driver starts when everything it waits for has arrived. The wire that goes back is not waited for
 const smPulse = (g, R, b) => {
   let B = SMG.briefs[b], back = B.back || '', ready = {}, wait = {}, ev = [], end = 0
-  const at = (t, i, s) => { t = Math.round(t); (ev[t] || (ev[t] = [])).push([i, s]) }
+  let at = (t, i, s) => { t = Math.round(t); (ev[t] || (ev[t] = [])).push([i, s]) }
   R.links.forEach(l => { if (l.from + l.to !== back) (wait[l.to] || (wait[l.to] = [])).push(l) })
-  const when = c => { if (ready[c] !== undefined) return ready[c]; let t = 0; (wait[c] || []).forEach(l => { t = Math.max(t, when(l.from) + l.steps) }); return ready[c] = t + (SMG.parts[c][2] && wait[c] ? SMG.cost.gate : 0) }
+  let when = c => { if (ready[c] !== undefined) return ready[c]; let t = 0; (wait[c] || []).forEach(l => { t = Math.max(t, when(l.from) + l.steps) }); return ready[c] = t + (SMG.parts[c][2] && wait[c] ? SMG.cost.gate : 0) }
   smParts(b).forEach(c => { let i = R.pos[c][1] * 24 + R.pos[c][0]; at(when(c), i, 1); end = Math.max(end, when(c)) })
   R.cand.forEach((n, k) => { let w = R.use[k], d = B.wires[w][0], W = SMG.walk(g, n, d), t0 = when(d); n.cells.forEach(j => { let t = W.dist[j]; if (t === undefined) return; at(t0 + t, j, 1 + w % 4); at(t0 + t + 7, j, 0); end = Math.max(end, t0 + t + 7) }) })
   return { ev: ev, end: end }
@@ -354,10 +354,10 @@ const smJudge = (server, r) => {
 }
 const smDone = (server, r) => {
   let S = smGet(server), R = r.R, b = r.brief, lim = smLim(b), m = [b, R.stars[0], R.stars[1], R.stars[2], smHal(b, R)], old = S.best[b], B = SMG.briefs[b], sum = smSum(m)
-  const worth = (q, v) => smSum(q) * 100 - v[0] / lim[0][0] - v[1] / lim[1][0] - v[2] / lim[2][0]
+  let worth = (q, v) => smSum(q) * 100 - v[0] / lim[0][0] - v[1] / lim[1][0] - v[2] / lim[2][0]
   let V = [R.steps, R.heat, R.area], better = !old || worth(m, V) > worth(old.m, old.v) + 1e-6, gain = old ? Math.max(0, sum - smSum(old.m)) : sum
   let low = S.low[b] || [999, 999, 999]; S.low[b] = low.map((v, i) => Math.min(v, V[i]))
-  const line = (t, i, n) => smTell(server, Text.of('  ' + t + '  ').white().append(Text.of(smStars(R.stars[i], 3)).gold()).append(Text.of(R.stars[i] < 3 ? '  next star at ' + lim[i][R.stars[i] - 1] + n : V[i] < low[i] && low[i] < 999 ? '  your best yet' : '').gray()))
+  let line = (t, i, n) => smTell(server, Text.of('  ' + t + '  ').white().append(Text.of(smStars(R.stars[i], 3)).gold()).append(Text.of(R.stars[i] < 3 ? '  next star at ' + lim[i][R.stars[i] - 1] + n : V[i] < low[i] && low[i] < 999 ? '  your best yet' : '').gray()))
   smTell(server, Text.of(B.name + ' works. ' + Math.min(9, sum) + ' of 9 stars.').green())
   line('Speed: ' + smGHz(R.steps) + '. The slowest trip is ' + smWay(R.trip) + ', ' + R.steps + ' steps', 0, ' steps'); line('Heat: ' + R.heat + ' degrees at ' + SMG.name(R.hot), 1, ''); line('Area: ' + R.w + ' by ' + R.h + ', ' + R.area + ' cells', 2, ' cells')
   if (m[4]) smTell(server, Text.of('  That beats all three of Halden\'s own numbers. Ten stars.').lightPurple())

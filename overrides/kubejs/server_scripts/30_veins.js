@@ -1,6 +1,6 @@
 // Bottled Sun: every important ore exists as an endless drillable vein
 ServerEvents.recipes(event => {
-  const vein = (id, name, item, o) => {
+  let vein = (id, name, item, o) => {
     o = o || {}
     event.custom({ type: 'createoreexcavation:vein', name: JSON.stringify({ text: name }), icon: { id: item, count: 1 }, finite: 'never', amountMultiplierMin: 10.0, amountMultiplierMax: 30.0, priority: 0, biomeWhitelist: 'minecraft:is_overworld', placement: { spacing: o.spacing || 40, separation: 6, salt: o.salt } }).id('bottledsun:vein/' + id)
     event.custom({ type: 'createoreexcavation:drilling', output: (o.out || [{ id: item }]), ticks: Math.round((o.ticks || 400) * BSD.drill), stress: o.stress || 128, veinId: 'bottledsun:vein/' + id, drill: o.drill ? { tag: o.drill } : { tag: 'createoreexcavation:drills' }, priority: 0 }).id('bottledsun:drilling/' + id)
@@ -15,7 +15,7 @@ ServerEvents.recipes(event => {
   vein('bauxite', 'Bauxite', 'tfmg:bauxite', { salt: 70010008 })
   vein('quartz', 'Quartz', 'minecraft:quartz', { salt: 70010009, spacing: 48 })
   vein('sulfur', 'Sulfur', 'tfmg:sulfur', { salt: 70010010 })
-  const D = 'bottledsun:hard_drills'
+  let D = 'bottledsun:hard_drills'
   vein('uranium', 'Uranium', 'sta:raw_uranium', { salt: 70010011, spacing: 48, drill: D, stress: 256 })
   vein('fluorite', 'Fluorite', 'sta:raw_fluorite', { salt: 70010012, spacing: 48, drill: D, stress: 256 })
   vein('zirconium', 'Zirconium', 'sta:raw_zirconium', { salt: 70010013, spacing: 48, drill: D, stress: 256 })
