@@ -1,10 +1,10 @@
-mods/
+/mods/
 overrides/mods/*
 !overrides/mods/halden*.jar
-server/
-client/
-dumps/
-dist/
+/server/
+/client/
+/dumps/
+/dist/
 __pycache__/
 *.pyc
 .DS_Store
