@@ -1,0 +1,30 @@
+{
+ "values": {
+  "minecraft:snow_block": {
+   "cold": 3000,
+   "power": 15
+  },
+  "minecraft:ice": {
+   "cold": 6000,
+   "power": 20
+  },
+  "minecraft:packed_ice": {
+   "cold": 18000,
+   "power": 30
+  },
+  "minecraft:blue_ice": {
+   "cold": 48000,
+   "power": 40
+  },
+  "bottledsun:coolant_cell": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:item_exists",
+     "item": "bottledsun:coolant_cell"
+    }
+   ],
+   "cold": 72000,
+   "power": 60
+  }
+ }
+}

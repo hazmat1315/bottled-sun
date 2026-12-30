@@ -1,0 +1,1 @@
+{"variants":{"axis=z,scorched=false":{"model":"haldencollider:block/accelerator_cavity"},"axis=x,scorched=false":{"model":"haldencollider:block/accelerator_cavity","y":90},"axis=z,scorched=true":{"model":"haldencollider:block/accelerator_cavity_scorched"},"axis=x,scorched=true":{"model":"haldencollider:block/accelerator_cavity_scorched","y":90}}}

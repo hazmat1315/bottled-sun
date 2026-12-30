@@ -13,6 +13,7 @@ b("ftbultimine.change_shape.next",""); b("ftbultimine.change_shape.prev",""); b(
 b("key.effortlessbuilding.undo.desc","z","CONTROL"); b("key.effortlessbuilding.redo.desc","y","CONTROL"); b("key.effortlessbuilding.anchor","comma"); b("key.constructionstick.undo",""); b("key.constructionstick.open_gui","period")
 # guns: both gun mods answer to the same keys, only the one in your hand listens
 b("key.ntgl.inspect","h"); b("key.ntgl.fire_select","g"); b("key.ntgl.unload","r","ALT"); b("key.ntgl.ammo_select","y"); b("key.ntgl.key_tips",""); b("key.ntgl.leave",""); b("key.tacz.zoom.desc","x"); b("key.tacz.interact.desc","i"); b("key.tacz.open_config.desc","")
+b("keybinds.combat_roll.roll","z"); b("key.tacz.refit.desc","semicolon"); b("key.ntgl.attachments","semicolon")   # dodge sits under the left hand, attachments can wait
 # flying and driving
 b("key.jetpack.toggle_active.description","j"); b("key.jetpack.toggle_hover.description","k"); b("key.immersive_aircraft.boost","left.control"); b("key.immersive_aircraft.dismount","j","ALT"); b("key.immersive_aircraft.mouse_control","m","ALT")
 b("tfmg.keyinfo.transmission_shift_up","right.bracket"); b("tfmg.keyinfo.transmission_shift_down","left.bracket"); b("tfmg.keyinfo.custom_button","i","ALT")

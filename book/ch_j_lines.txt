@@ -1,0 +1,246 @@
+CHAPTER "THE LONG LINES": FACTS AND DRAFT QUESTS FOR THE QUEST WRITER
+All numbers come from server_scripts/31_long_lines.js and are for Medium. Easy gives more and has shorter recipes, Hard and Impossible give less. JEI always shows the player's own numbers.
+Everything here is optional. Charts are made by charts2.py; the {image:...} lines below already have the right size, so they can stay as ordinary text lines.
+l_start has no parent ("needs none"). Everything else depends only on l_ keys.
+
+==================================================================
+A. PLAYER GUIDE
+==================================================================
+MACHINE NOTES, TRUE FOR EVERY LINE
+- Chemical vat: one block is enough unless a recipe says 3x3. It has room for 4 kinds of item and 4 fluids going in, and the same coming out. It stops when 64 of one item or 4,000 mB of one fluid is waiting, so pump the waste away first.
+- Mixer vat = Industrial Mixer on the top centre with a Mixer Blade in it, 30 RPM or faster. Centrifuge vat = the same block with a Centrifuge in it instead. A vat cannot have a mixer and electrodes.
+- Electrode vat = 2 Electrode Holders touching the vat, each with a Copper Electrode and at least 5 amps. Goggles say if it is short.
+- Arc vat = a 3x3 of Fireproof Chemical Vats with 3 Electrode Holders and Graphite Electrodes.
+- Heat 2 under a vat = 2 fed Blaze Burners side by side under a vat 2 blocks wide, or 1 burner on Cinder or Blaze Cake under a vat 1 block wide.
+- Superheated = a burner on Cinder or Blaze Cake. Cinder is an ingredient as well in some recipes, so give the burner and the basin separate funnels.
+- A Black Smoker in the Deep counts as a fed burner for ever. Build on top of it. It breaks if you dig it up.
+- Fan over water = an Encased Fan blowing through a water source.
+
+THE NODULE LINE (Deep, chapter 5 on), 16 nodules a minute
+1. Crushing Wheels: 16 nodules make 24 Nodule Fines.
+2. Mixer vat, heat 2: 4 fines + 500 mB sulfuric acid = 500 mB Nodule Liquor + 3 Leach Residue.
+   Hard and Impossible only: mix 500 mB liquor with 1 limesand first. It leaves Clean Liquor and some Red Mud.
+3. Steel electrode vat: 500 mB liquor = 2 nickel, 6 copper nuggets, 75% manganese, 450 mB Spent Acid.
+4. Fan over water: residue gives rutile 80%, Noble Sand 40%, Rare Mud 35%.
+5. Superheated mixer: 2 rutile + 2 salt + 1 coke dust = 1,000 mB Titanium Tetrachloride. Heated mixer: 500 mB of that + 3 aluminium nuggets = 1 titanium and 1 salt back.
+6. Royal Water, mixer vat, no heat: 250 mB acid + 1 nitrate + 2 salt = 500 mB.
+7. Steel mixer vat, heat 2: 4 Noble Sand + 500 mB Royal Water = 500 mB Noble Liquor + 1 Benthic Residue.
+8. Mixer: 500 mB Noble Liquor + 1 zinc = 6 platinum nuggets. Superheated press: 1 Benthic Residue + 50 mB Cooling Fluid = 3 benthium nuggets.
+Lazy: heated mixer, 4 fines + 1 coke dust = 1 Nodule Matte, then crush it.
+16 nodules the lazy way: 36 nickel, 42 titanium, 3.6 platinum, 1.8 benthium nuggets. The full line: 108, 130, 10.8, 5.4.
+Layout: vats in a row with one pipe for fresh acid along the front and one for Spent Acid along the back. The residue belt goes the other way, past the fan, into three filtered funnels.
+
+THE CINDER AND SLAG LINE (Underworks, chapter 4 on)
+1. Crushing Wheels: 1 Lost Machine = 4 Machine Scrap. A drill on a Buried Works vein gives scrap for ever. Scrap Heaps give 2.
+2. Fan over water: scrap gives a Hotwork Shard 35% of the time, plus iron and copper nuggets.
+3. Superheated mixer: 3 shards + 3 steel + 1 Cinder = 432 mB Hotwork Melt. Add 1 manganese dust for 576.
+4. Mixer: 144 mB + 50 mB Cooling Fluid = 1 Hotwork Steel. No coolant yet? A Casting Basin takes 144 mB and works 2 times in 3.
+5. Superheated mixer: 3 slag + 1 Cinder = 4 Slag Wool + Flue Dust 70%. Or a centrifuge vat, no heat: 250 mB molten slag = 2 wool.
+6. Superheated press: 2 wool + 2 fireclay + 100 mB Cooling Fluid = 2 Refractory Tiles.
+Lazy: heated mixer, 4 scrap + 1 steel + 1 Cinder = 72 mB of melt, half an ingot. Heated press, 4 fireclay + 1 slag = 1 tile.
+10 machines: 5 ingots lazy, 14 full, 18 with manganese.
+Slag: 1 slag block (20 mB) now crushes to 1 slag a quarter of the time. It used to give 2.3, which turned one steel ingot back into 17 iron nuggets.
+
+THE TRINITY LINE (Crater, chapter 11 on)
+1. Crush Crater Glass for 2 frit, Crater Rock for 1 or 2 grit. Both sometimes give Hot Fines.
+2. Arc vat: 3 frit + 1 copper = 750 mB Trinity Melt.
+3. Spout: 1 grit + 100 mB melt = 1 seed.
+4. Steel electrode vat: 1 seed + 250 mB melt + 100 mB Cooling Fluid = 1 Quasicrystal. With helium-3 instead of coolant: 3 seeds + 750 mB + 1 helium-3 = 3, in the time of one.
+5. Heated press: 1 crystal + 1 platinum nugget + 2 plastic = 24 Mirror Film (15 with 6 osmium nuggets). 4 film + 1 aluminium sheet = 16 solar sails.
+6. Antiprotonic Nucleosynthesizer: 1 crystal + 10 mB antimatter = 1 Exotic Matter.
+Lazy: superheated mixer, 4 frit + 2 grit + 1 copper = 1 crystal.
+Split the melt 2 to 5: for every 100 mB that goes to the spout, 250 mB goes to the electrode vat.
+
+THE CHIP FAB (chapter 5 on), one boule
+1. Blast Furnace: 11 quartz = 440 mB liquid silicon.
+2. Superheated press: 432 mB + 1 redstone = 1 Silicon Boule. Add a Cinder and ordinary heat will do, in half the time. Add a Cinder and a Trinity Frit and 648 mB makes 2.
+3. Mechanical Saw: 8 wafers.
+4. Mixer vat, no heat: 4 wafers + 200 mB acid, 160 mB Spent Acid back. With 250 mB Smoker Brine it is 3 times faster and needs no acid.
+5. Heated mixer: 8 etched wafers + 1 gallium, or 16 + 1 Flue Dust.
+6. Clean Bench on a barrel: 8 wafers every 10 seconds, 4 chips each.
+   Points: a roof, a Carbon Filter in the barrel, clean air, nobody within 3 blocks, helium-3 in the barrel.
+   0 points 10% A, 50% B, 40% C. 4 points 58, 30, 12. 5 points 70, 24, 6. Right-click it for the score.
+   Lazy: a Mechanical Saw. 10% A, 50% B, 40% C.
+7. Assembly line on a blank Empty Circuit Board: chip, capacitor, copper wire (and a resistor on Hard and up), all by Deployer. Grade A makes 2 boards, grade B makes 1. Grade C: Deployer onto an iron sheet for 2 electron tubes, or saw it into Printed Silicon.
+Gallium: 4 Rare Mud + 250 mB acid in a steel mixer vat at heat 2, then 500 mB Rare Liquor + 100 mB kerosene in a steel centrifuge vat = 2 didymium + 2 gallium, 90 mB kerosene back.
+Rare Mud comes from Leach Residue, Red Mud (4 + coke dust, heated), leached uranium, stripped nuclear waste and Hot Fines.
+Red Mud: arc vat, 3 bauxite powder + 1 fluoride = 2 aluminium + 1 Red Mud.
+Layout: the bench goes in its own small room, with belts through the wall. Keep the acid outside.
+
+SHARED LOOPS
+- Acid: heated mixer, 500 mB Spent Acid + 1 sulfur dust = 450 mB. With 100 mB Living Ooze instead, no heat, 475 mB.
+- Platinum acid: mixer vat, heat 2, 3 sulfur dust + 1,000 mB water + 1 platinum nugget = 1,000 mB. The nugget survives 95% of the time.
+- Bad air: Extractor on a Bad Air Pocket in the Underworks. Heated mixer, 500 mB = 250 mB Spent Acid + 1 sulfur dust + nitrate 35%.
+- Coolant: mixer, no heat, 250 mB Warm Coolant + 1 ice or snow block = 240 mB Cooling Fluid. With 1,000 mB of water instead, 200 mB. Machines cannot collect snow layers, so water is the version that runs by itself.
+- Ooze: press 2 Spore Lamps for 250 mB. An Ooze Bed (mud + 1 lamp + 500 mB ooze, mixed) grows a lamp about every two and a half minutes with water above it. About 14 beds feed one Nodule Line.
+- Leave a tank between a loop and its line. A loop with no slack stops at the first hiccup.
+
+==================================================================
+B. DRAFT QUESTS
+==================================================================
+l_start | The Long Lines | Optional, and worth it | needs none
+Four long factory lines, one for each place that failed and one for home. Each starts with a &blazy version&r that uses machines you already own and gets about a third of the metal. Build that first, then add to it.
+The numbers in this chapter are for Medium. Press R on anything in JEI to see yours.
+Vats do most of the work here. &bHeat 2&r means two fed Blaze Burners under a vat two blocks wide, or one burner on Cinder under a vat one block wide.
+  TASKS [('check','I have read the bit about heat')]   REWARDS ['2 create:goggles']
+
+l_n_lazy | Potato Soup | The Nodule Line, lazy version | needs l_start
+{image:bottledsun:textures/gui/lines/nodule.png width:300 height:129 align:center}
+Crush Abyssal Nodules. Put 4 fines and 1 coke dust in a &bheated mixer&r, then crush the Nodule Matte that comes out.
+Sixteen nodules make about 4 nickel, 4 titanium and a pinch of platinum and benthium. Build everything else on this chart when that stops being enough.
+  TASKS ['8 bottledsun:nodule_matte']   REWARDS ['16 bottledsun:abyssal_nodule', '4 bottledsun:works_token']
+
+l_n_leach | Leave It To Soak | Same nodules, three times the metal | needs l_n_lazy
+Send the fines to a &bmixer vat at heat 2&r with sulfuric acid: 4 fines and 500 mB make 500 mB of Nodule Liquor and 3 Leach Residue. The liquor has the nickel in it. The residue has everything expensive.
+At 16 nodules a minute you need 3,000 mB of acid a minute, so make a tank of it before you start. A cast iron vat will do.
+On Hard and up, mix each 500 mB of liquor with 1 limesand before the next step.
+  TASKS ['bottledsun:nodule_liquor_bucket', '16 bottledsun:leach_residue']   REWARDS ['16 mekanism:dust_sulfur', '3 bottledsun:works_token']
+
+l_n_win | Nickel Plating The Inside | Two electrodes and some patience | needs l_n_leach
+Pipe the liquor into a &bsteel vat&r with 2 Electrode Holders and Copper Electrodes. Each holder needs 5 amps. Every 500 mB gives 2 nickel, 6 copper nuggets, usually a manganese dust, and 450 mB of Spent Acid.
+Take the Spent Acid out by a separate pipe. At 4,000 mB the vat stops, and it does not say why.
+Manganese is worth keeping. One dust in a superheated mixer turns 432 mB of molten steel into 576.
+  TASKS ['16 tfmg:nickel_ingot', '4 bottledsun:manganese_dust']   REWARDS ['2 tfmg:copper_electrode', '4 bottledsun:works_token']
+
+l_n_ti | Titanium By Post | The salt has a return ticket | needs l_n_leach
+Wash the residue under a fan. Four in five give rutile, two in five give Noble Sand, and a third give Rare Mud, so put three filtered funnels after the fan.
+&bSuperheated mixer&r: 2 rutile, 2 salt, 1 coke dust. Then a &bheated mixer&r: 500 mB of what comes out and 3 aluminium nuggets for 1 titanium. The second mixer gives the salt back, so run a belt from it to the first one.
+Salt lies in white blocks at the bottom of rivers and shallow seas. One stack will last you.
+  TASKS ['16 northstar:rutile_concentrate', '8 northstar:titanium_ingot']   REWARDS ['16 mekanism:salt', '4 bottledsun:works_token']
+
+l_n_noble | Royal Water | It is orange and it eats gold | needs l_n_ti
+Mix 250 mB acid, 1 nitrate dust and 2 salt in a mixer vat, no heat. Then a &bsteel mixer vat at heat 2&r: 4 Noble Sand and 500 mB of Royal Water.
+Mix the liquor with 1 zinc for 6 platinum nuggets. The black residue goes in the next quest.
+This line only drinks 900 mB of Royal Water a minute, so one small vat and a tank is plenty.
+  TASKS ['bottledsun:royal_water_bucket', '8 bottledsun:platinum_nugget']   REWARDS ['8 tfmg:nitrate_dust', '5 bottledsun:works_token']
+
+l_n_press | Under Pressure | It misses the sea bed | needs l_n_noble
+Put 1 Benthic Residue and 50 mB of Cooling Fluid in a &bsuperheated basin under a press&r. You get 3 benthium nuggets and most of the coolant back, warm.
+Two benthium nuggets go in every batch of Pressure Alloy. A full line at 16 nodules a minute makes enough for 5 alloy a minute.
+  TASKS ['bottledsun:benthium_ingot']   REWARDS ['bottledsun:sealed_patent', 'xp 200']
+
+l_c_lazy | Melt The Lot | The Cinder and Slag Line, lazy version | needs l_start
+{image:bottledsun:textures/gui/lines/cinder.png width:300 height:108 align:center}
+Crush a Lost Machine for scrap. Put 4 scrap, 1 steel and 1 Cinder in a &bheated mixer&r for 72 mB of Hotwork Melt. Two batches fill a Casting Basin, and two pours in three come out as &bHotwork Steel&r.
+It stays hard when it glows, so it makes a netherite-grade ore drill without the netherite.
+  TASKS ['16 bottledsun:machine_scrap', 'bottledsun:hotwork_ingot']   REWARDS ['16 bottledsun:cinder', '3 bottledsun:works_token']
+
+l_c_sort | Sorting The Scrap | Somebody filed all of this under "misc" | needs l_c_lazy
+Blow the scrap through water instead of melting it. One piece in three holds a &bHotwork Shard&r, and the rest is iron and copper nuggets, which pay for the fan.
+For a steady supply, look for a &bBuried Works&r vein in the Underworks and put a drill on it. It never runs out, and it runs faster the faster you turn it.
+  TASKS ['12 bottledsun:hotwork_shard']   REWARDS ['8 bottledsun:cinder', '3 bottledsun:works_token']
+
+l_c_melt | Proper Hotwork | Three shards, three steel, one Cinder | needs l_c_sort
+Put 3 shards, 3 steel and 1 Cinder in a &bsuperheated mixer&r for 432 mB, which is 3 ingots. Add 1 manganese dust from the Deep and it is 4.
+Cool it in a second mixer: 144 mB of melt and 50 mB of Cooling Fluid. Unlike the Casting Basin, that never fails. Put the two basins side by side with one pipe between them, because the melt is no use anywhere else.
+  TASKS ['16 bottledsun:hotwork_ingot']   REWARDS ['8 bottledsun:manganese_dust', '5 bottledsun:works_token']
+
+l_c_wool | A Jumper Made Of Slag | Knitted by a fan the size of a van | needs l_c_lazy
+Put 3 slag and 1 Cinder in a &bsuperheated mixer&r for 4 Slag Wool and, most of the time, a &bFlue Dust&r. Keep the dust. The chip fab wants it.
+Short of Cinder? Pipe molten slag straight from the blast furnace into a &bcentrifuge vat&r with no heat. It makes 2 wool from 250 mB, about half as much.
+  TASKS ['32 bottledsun:slag_wool', '2 bottledsun:flue_dust']   REWARDS ['16 tfmg:slag', '3 bottledsun:works_token']
+
+l_c_tile | Tiles | For bathrooms at 1,600 degrees | needs l_c_wool
+The quick way is a &bheated press&r with 4 fireclay and 1 slag for 1 tile. The good way is a &bsuperheated press&r with 2 wool, 2 fireclay and 100 mB of Cooling Fluid for 2.
+Tiles make fireproof bricks, blast furnace linings and the vat in the next quest.
+  TASKS ['16 bottledsun:refractory_tile']   REWARDS ['16 tfmg:fireclay_ball', '3 bottledsun:works_token']
+
+l_c_arc | The Arc Vat | Nine blocks, three sticks of lightning | needs l_c_tile, l_c_melt
+Two steel vats, 6 tiles and 1 Hotwork Steel make 2 &bFireproof Chemical Vats&r. Build a flat 3x3 of them and put 3 Electrode Holders with Graphite Electrodes against it. It needs no burner.
+It smelts bauxite twice as well as the starter cell if you add fluoride, and it is the only thing that will melt Trinity Frit.
+  TASKS ['9 tfmg:fireproof_chemical_vat', '3 tfmg:graphite_electrode']   REWARDS ['bottledsun:sealed_patent', 'xp 200']
+
+l_t_lazy | One Bad Morning | The Trinity Line, lazy version | needs l_start
+{image:bottledsun:textures/gui/lines/trinity.png width:300 height:86 align:center}
+Crush Crater Glass into frit and Crater Rock into grit. Put 4 frit, 2 grit and 1 copper in a &bsuperheated mixer&r for a &bQuasicrystal&r.
+Real ones were found in the glass from the first bomb test. Nobody had meant to make them.
+  TASKS ['bottledsun:quasicrystal']   REWARDS ['16 bottledsun:crater_glass', '4 bottledsun:works_token']
+
+l_t_melt | Glass Again | Two customers, one pipe | needs l_t_lazy, l_c_arc
+Put 3 frit and 1 copper in the &b3x3 arc vat&r for 750 mB of Trinity Melt. Then use a &bSpout&r to put 100 mB on each Shocked Grit, which makes a seed.
+Each seed drinks another 250 mB later. Give the spout its own small tank, or it will take everything and leave nothing to grow them with.
+  TASKS ['bottledsun:trinity_melt_bucket', '8 bottledsun:quasi_seed']   REWARDS ['8 bottledsun:shocked_grit', '4 bottledsun:works_token']
+
+l_t_grow | Growing Pains | A shape that should not exist, on a timer | needs l_t_melt
+&bSteel vat, 2 Copper Electrodes&r, no heat: 1 seed, 250 mB of melt and 100 mB of Cooling Fluid make 1 crystal in 10 seconds. That is nearly three times what the lazy way gets from the same glass.
+With helium-3 the vat takes 3 seeds at once and needs no coolant, so one vat does the work of three.
+  TASKS ['16 bottledsun:quasicrystal']   REWARDS ['4 bottledsun:helium3', '6 bottledsun:works_token']
+
+l_t_film | Mirror Film | Twice as many sails | needs l_t_grow
+In a &bheated press&r: 1 crystal, 1 platinum nugget and 2 plastic for 24 film. No platinum? Six osmium nuggets work, and you get 15.
+Four film and an aluminium sheet make 16 solar sails. The plain recipe makes 8.
+  TASKS ['64 bottledsun:mirror_film']   REWARDS ['8 bottledsun:platinum_nugget', '6 bottledsun:works_token']
+
+l_t_exotic | Exotic Matter | The box has five corners | needs l_t_grow
+Put a crystal in an &bAntiprotonic Nucleosynthesizer&r with 10 mB of antimatter. It takes 20 seconds and a lot of power.
+The far end of the game asks for this, so leave the machine running and forget about it.
+  TASKS ['bottledsun:exotic_matter']   REWARDS ['bottledsun:sunshard', 'xp 400']
+
+l_t_bloom | A Garden Of Glass | It chimes when there is a storm | needs l_t_melt
+Mix 1 Crater Rock, 1 Glass Bloom and 250 mB of Trinity Melt, no heat, for &bSeeded Rock&r. Put it down in the Crater under open sky and it grows a new bloom about every two and a half minutes.
+Each bloom crushes to 3 frit. A row of twenty, with a drill on a cart going past, is more glass than most people can use.
+  TASKS ['4 bottledsun:bloom_bed']   REWARDS ['16 bottledsun:glass_bloom', '3 bottledsun:works_token']
+
+l_f_boule | One Good Crystal | The Chip Fab, lazy version, part one | needs l_start
+{image:bottledsun:textures/gui/lines/chips.png width:300 height:108 align:center}
+Smelt quartz in the &bblast furnace&r for liquid silicon, 40 mB each. Put 432 mB and 1 redstone in a &bsuperheated basin under a press&r for a Silicon Boule, then run it through a &bMechanical Saw&r for 8 wafers.
+  TASKS ['bottledsun:silicon_boule', '8 bottledsun:silicon_wafer']   REWARDS ['16 minecraft:quartz', '3 bottledsun:works_token']
+
+l_f_saw | Chips With Everything | The lazy version, part two | needs l_f_boule
+Etch 4 wafers in a &bmixer vat&r with 200 mB of acid, no heat. Then dope them in a &bheated mixer&r: 16 etched wafers to 1 Flue Dust, or 8 to 1 gallium.
+Now saw them up. Every Doped Wafer gives 4 chips. On an open saw one in ten is grade A, half are grade B, and the rest can count to three.
+  TASKS ['8 bottledsun:doped_wafer', '8 bottledsun:chip_b']   REWARDS ['8 tfmg:empty_circuit_board', '4 bottledsun:works_token']
+
+l_f_board | What The Grades Are For | None of them go in the bin | needs l_f_saw
+Start an assembly line from a blank &bEmpty Circuit Board&r, not an etched one. Three Deployers add a chip, a capacitor and a copper wire. On Hard and up a fourth adds a resistor.
+Grade A makes 2 circuit boards. Grade B makes 1. A Deployer puts grade C on an iron sheet for 2 electron tubes, or a saw turns it into Printed Silicon for the network.
+Put a filtered funnel for each grade right after the saw. Mixed chips on one belt will stop the first Deployer.
+  TASKS ['8 tfmg:circuit_board', '8 bottledsun:chip_c']   REWARDS ['8 tfmg:capacitor_item', '5 bottledsun:works_token']
+
+l_f_bench | The Clean Bench | You are the dust | needs l_f_saw
+Put the bench on a barrel and the Doped Wafers in the barrel. It does 8 every 10 seconds and puts the chips back in the same barrel, so leave three slots free.
+It wants four things: &ba roof, a Carbon Filter in the barrel, clean air and nobody within 3 blocks&r. With all four, 58% come out grade A. Helium-3 in the barrel makes it 70%. Right-click it to see your score.
+Build it a small room, bring the wafers in on a belt, and look through the window. A filter lasts about 24 wafers.
+  TASKS ['bottledsun:clean_bench', '32 bottledsun:chip_a']   REWARDS ['16 bottledsun:carbon_filter', '6 bottledsun:works_token']
+
+l_f_mud | Priced Like Perfume | Gallium, from things you threw away | needs l_f_saw
+&bRare Mud&r turns up in Leach Residue, leached uranium, and Red Mud from an arc vat smelting bauxite powder with fluoride. Four Red Mud and a coke dust in a heated mixer make one or two.
+&bSteel mixer vat, heat 2&r: 4 Rare Mud and 250 mB of acid. Then a &bsteel centrifuge vat&r, no heat: 500 mB of that and 100 mB of kerosene, for 2 gallium and 2 didymium. Pipe the kerosene back in, because 90 mB of it survives.
+  TASKS ['4 bottledsun:gallium_dust', '4 bottledsun:didymium_dust']   REWARDS ['8 bottledsun:rare_mud', '4 bottledsun:works_token']
+
+l_f_magnet | Keep Away From Belts | Also buttons, watches and each other | needs l_f_mud
+Two didymium, 1 iron and 1 nickel in a &bheated press&r make a Supermagnet. Saw it into 4 ordinary magnets when you need generators.
+  TASKS ['2 bottledsun:supermagnet']   REWARDS ['4 bottledsun:works_token']
+
+l_f_faster | Help From Downstairs | Every place has something for the fab | needs l_f_saw
+&bCinder&r in the basin with the silicon: no superheat, and a boule in half the time. Add a &bTrinity Frit&r as well and 648 mB makes 2 boules.
+&bSmoker Brine&r from the Deep: 250 mB etches 4 wafers three times as fast as acid. Get it with an Extractor on a Smoker Field and bring it home in tanks.
+&bFrozen Lightning&r from the Storm Halls: 2 blocks melt into 432 mB of liquid silicon in a superheated mixer, with no quartz at all.
+  TASKS ['bottledsun:smoker_brine_bucket', '4 bottledsun:fulgurite']   REWARDS ['8 bottledsun:cinder', '4 bottledsun:works_token']
+
+l_l_tank | Put It In A Tank | Shared loops, lazy version | needs l_start
+{image:bottledsun:textures/gui/lines/loops.png width:300 height:108 align:center}
+Every line gives something back: Spent Acid, Warm Coolant, salt, kerosene. If you are not ready to recycle it, pipe it into a big tank and carry on. It keeps.
+Do not pour it away. Everything in that tank becomes useful in the next few quests.
+  TASKS ['bottledsun:spent_acid_bucket']   REWARDS ['4 tfmg:steel_fluid_tank']
+
+l_l_acid | Second-Hand Acid | One careful owner | needs l_l_tank
+Put 500 mB of Spent Acid and 1 sulfur dust in a &bheated mixer&r. You get 450 mB of fresh acid. Pipe it back to the start and top the tank up with about a tenth.
+One heated mixer at 128 RPM keeps up with a Nodule Line at 16 a minute. Put a tank on each side of it so one stuck pipe does not stop the whole loop.
+The Underworks sells it by the lungful. An Extractor on a &bBad Air Pocket&r gives Foul Condensate, and 500 mB in a heated mixer is Spent Acid, sulfur and sometimes nitrate.
+  TASKS ['4 tfmg:sulfuric_acid_bucket']   REWARDS ['16 mekanism:dust_sulfur', '3 bottledsun:works_token']
+
+l_l_cool | Ice In The Pipes | Warm in, cold out | needs l_l_tank
+Put 250 mB of Warm Coolant and 1,000 mB of water in a &bmixer&r, no heat, for 200 mB of Cooling Fluid. It needs one pump and no attention. One mixer can serve every hot machine in the factory.
+Use 1 ice or snow block instead of the water and you get 240 mB. A drill gets nothing from a layer of snow, so that means you, a shovel and a hat.
+  TASKS ['bottledsun:warm_coolant_bucket', '2 tfmg:cooling_fluid_bucket']   REWARDS ['16 minecraft:packed_ice', '3 bottledsun:works_token']
+
+l_l_ooze | The Night Staff | It eats acid and asks for nothing | needs l_l_acid
+Press 2 Spore Lamps from the trench gardens for 250 mB of &bLiving Ooze&r. Mix 100 mB with 500 mB of Spent Acid for 475 mB of fresh, with no heat and no sulfur.
+To grow your own, mix mud, a lamp and 500 mB of ooze into an &bOoze Bed&r and put it under water. A new lamp grows on it about every two and a half minutes. Break the lamp and leave the bed. Fourteen beds feed one Nodule Line.
+  TASKS ['bottledsun:living_ooze_bucket', '4 bottledsun:ooze_bed']   REWARDS ['8 bottledsun:spore_lamp', '4 bottledsun:works_token']
+
+l_l_plat | The Same Nugget, Again | Dirt can go back to being dirt | needs l_l_acid, l_n_noble
+In a &bmixer vat at heat 2&r: 3 sulfur dust, a bucket of water and 1 platinum nugget make 1,000 mB of acid. That is twice the old recipe with no nitrate, and the nugget comes back 19 times in 20.
+Filter platinum out of the vat and send it straight back in at the top.
+  TASKS ['8 bottledsun:platinum_nugget', '8 tfmg:sulfuric_acid_bucket']   REWARDS ['bottledsun:platinum_ingot', '6 bottledsun:works_token']

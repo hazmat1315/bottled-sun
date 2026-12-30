@@ -1,0 +1,1 @@
+{"variants": {"lit=false": {"model": "bottledsun:block/sm_gate_cell2_base"}, "lit=true": {"model": "bottledsun:block/sm_gate_cell2_lit"}}}

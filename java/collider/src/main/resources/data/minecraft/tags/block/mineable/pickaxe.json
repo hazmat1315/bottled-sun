@@ -1,0 +1,13 @@
+{
+ "values": [
+  "haldencollider:collider_controller",
+  "haldencollider:beam_pipe",
+  "haldencollider:bending_magnet",
+  "haldencollider:accelerator_cavity",
+  "haldencollider:injector",
+  "haldencollider:cryo_pump",
+  "haldencollider:detector",
+  "haldencollider:detector_tracker",
+  "haldencollider:detector_yoke"
+ ]
+}

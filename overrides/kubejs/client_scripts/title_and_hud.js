@@ -34,22 +34,29 @@ NativeEvents.onEvent('net.neoforged.neoforge.client.event.ScreenEvent$Init$Post'
 NetworkEvents.dataReceived('bottledsun_hud', e => { bsHud = { smog: e.data.getInt('smog'), waste: e.data.getInt('waste'), threat: e.data.getInt('threat'), raid: e.data.getInt('raid'), sun: e.data.getBoolean('sun'), calm: e.data.getBoolean('calm'), goal: e.data.getString('goal'), eta: e.data.getInt('eta') }; bsHudAt = Date.now() })
 NetworkEvents.dataReceived('bottledsun_meter', e => { let t = String(e.data.getString('t')); bsMeter = t ? { t: t, v: e.data.getInt('v'), c: e.data.getInt('c') } : null; bsMeterAt = Date.now() })
 const BSN = ['Clear skies', 'Hazy', 'Smoggy', 'Choking', 'Pea Souper'], BSL = [0x7CE38B, 0xE8E27A, 0xFFB84D, 0xFF6B4A, 0xC23B3B]
+// always a Component and always whole numbers, so there is only one drawString it could mean
+const bsText = (g, f, t, x, y, c) => g.drawString(f, BSComp.literal(String(t)), Math.floor(x), Math.floor(y), c | 0)
+let bsHudBad = 0
 NativeEvents.onEvent('net.neoforged.neoforge.client.event.RenderGuiEvent$Post', ev => {
+  if (bsHudBad > 5) return   // a broken line of text is not worth a crash
+  try { bsDrawHud(ev) } catch (x) { bsHudBad++; console.error('Bottled Sun display: ' + x) }
+})
+const bsDrawHud = ev => {
   let mc = Client
   if (!bsHud || !mc.player || mc.options.hideGui || mc.screen || Date.now() - bsHudAt > 30000) return
   let g = ev.getGuiGraphics(), f = mc.font, y = g.guiHeight() - 30
   let home = String(mc.level.dimension).indexOf('overworld') >= 0
   if (bsMeter && Date.now() - bsMeterAt < 8000) {
-    g.drawString(f, bsMeter.t, 5, y, bsMeter.c | 0)
+    bsText(g, f, bsMeter.t, 5, y, bsMeter.c | 0)
     if (bsMeter.v > 0) { g.fill(5, y + 10, 65, y + 13, 0x90000000 | 0); g.fill(5, y + 10, 5 + Math.round(0.6 * bsMeter.v), y + 13, (0xFF000000 | bsMeter.c) | 0) }
-    if (bsHud.goal) g.drawString(f, bsHud.goal, 5, y - 11, 0xFFD25A | 0); return
+    if (bsHud.goal) bsText(g, f, bsHud.goal, 5, y - 11, 0xFFD25A | 0); return
   }
-  if (!home || bsHud.sun && bsHud.calm) { if (bsHud.goal) g.drawString(f, bsHud.goal, 5, y, 0xFFD25A | 0); return }
-  g.drawString(f, 'Air: ' + BSN[bsHud.smog], 5, y, BSL[bsHud.smog] | 0)
+  if (!home || bsHud.sun && bsHud.calm) { if (bsHud.goal) bsText(g, f, bsHud.goal, 5, y, 0xFFD25A | 0); return }
+  bsText(g, f, 'Air: ' + BSN[bsHud.smog], 5, y, BSL[bsHud.smog] | 0)
   if (!bsHud.calm) g.fill(5, y + 10, 65, y + 13, 0x90000000 | 0)
   if (!bsHud.calm) g.fill(5, y + 10, 5 + Math.round(60 * Math.min(100, bsHud.threat) / 100), y + 13, (bsHud.raid > 0 ? 0xFFFF3030 : 0xFFFF9A3D) | 0)
   let extra = bsHud.raid > 0 ? 'Raiders: ' + bsHud.raid : (bsHud.waste > 0 ? 'Waste: ' + bsHud.waste : '')
-  if (bsHud.raid < 1 && bsHud.eta > 0 && bsHud.eta < 100) g.drawString(f, '~' + bsHud.eta + 'm', 69, y + 7, 0xBBBBBB | 0)
-  if (extra) g.drawString(f, extra, 5, y - 11, (bsHud.raid > 0 ? 0xFF6B4A : 0x9BE37C) | 0)
-  if (bsHud.goal) g.drawString(f, bsHud.goal, 5, y - (extra ? 22 : 11), 0xFFD25A | 0)
-})
+  if (bsHud.raid < 1 && bsHud.eta > 0 && bsHud.eta < 100) bsText(g, f, '~' + bsHud.eta + 'm', 69, y + 7, 0xBBBBBB | 0)
+  if (extra) bsText(g, f, extra, 5, y - 11, (bsHud.raid > 0 ? 0xFF6B4A : 0x9BE37C) | 0)
+  if (bsHud.goal) bsText(g, f, bsHud.goal, 5, y - (extra ? 22 : 11), 0xFFD25A | 0)
+}

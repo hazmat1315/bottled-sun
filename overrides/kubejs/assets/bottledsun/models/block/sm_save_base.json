@@ -1,0 +1,1 @@
+{"parent": "minecraft:block/cube", "textures": {"particle": "bottledsun:block/sm_desk_side", "up": "bottledsun:block/sm_save", "down": "bottledsun:block/sm_desk_side", "north": "bottledsun:block/sm_save", "south": "bottledsun:block/sm_save", "east": "bottledsun:block/sm_desk_side", "west": "bottledsun:block/sm_desk_side"}}

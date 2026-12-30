@@ -1,0 +1,1 @@
+{"variants":{"axis=z,formed=false":{"model":"haldencollider:block/detector"},"axis=x,formed=false":{"model":"haldencollider:block/detector","y":90},"axis=z,formed=true":{"model":"haldencollider:block/formed"},"axis=x,formed=true":{"model":"haldencollider:block/formed"}}}

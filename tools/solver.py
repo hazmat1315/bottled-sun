@@ -71,6 +71,8 @@ MACH={
  "farmersdelight:cutting":[("farmersdelight:cutting_board",)],"farmersdelight:cooking":[("farmersdelight:cooking_pot",)],"sliceanddice:cutting":[("sliceanddice:slicer",)],
  "create_dragons_plus:ending":None,"create_dragons_plus:freezing":None,"create_enchantment_industry:grinding":[("create_enchantment_industry:mechanical_grindstone",)],
  "createoreexcavation:vein":None,"northstar:electrolysis":[("northstar:electrolysis_machine",)],"northstar:freezing":[("northstar:ice_box",)],"northstar:engraving":[("northstar:circuit_engraver",)],"tacz:gun_smith_table_crafting":[("tacz:gun_smith_table",)],"almostunified:client_recipe_tracker":None,"createaddition:liquid_burning":None,
+ "computercraft:transform_shaped":[],"computercraft:transform_shapeless":[],
+ "haldencollider:colliding":[("haldencollider:%s"%x,) for x in("collider_controller","beam_pipe","bending_magnet","accelerator_cavity","injector","cryo_pump","detector","detector_tracker","detector_yoke")],
  "minecraft:smithing_transform":[("minecraft:smithing_table",)],"minecraft:stonecutting":[("minecraft:stonecutter",)],
 }
 SKIPOUT={"type","category","group"}
@@ -153,7 +155,7 @@ def build(R):
                 if o and (o&tr): continue
                 need.append(o)
         if t=="createoreexcavation:drilling": need.append(opts("#"+d["drill"]["tag"]) if isinstance(d["drill"],dict) and "tag" in d["drill"] else opts(d["drill"]))
-        for vk,pl in(("nodule_field","deep"),("cinder_seam","under"),("mixed_lode","under"),("trinity_bed","crater")):
+        for vk,pl in(("nodule_field","deep"),("cinder_seam","under"),("mixed_lode","under"),("trinity_bed","crater"),("smoker_field","deep"),("bad_air","under"),("buried_works","under")):
             if d.get("veinId")=="bottledsun:vein/"+vk: need.append({"special:"+pl})
         h=d.get("heat_requirement")
         if h in("heated","superheated"): need.append({"create:blaze_burner","createaddition:liquid_blaze_burner","createdieselgenerators:burner"})
@@ -209,14 +211,19 @@ def extra():
     # ---- 2.0: new places. Loot from our own chests counts once you can get there
     CH=lambda *n:[i for k in n for i in loot_items(LOOT.get("bottledsun:chests/"+k,{}))]
     BL=lambda *n:[i for k in n for i in [f"bottledsun:{k}"]+list(loot_items(LOOT.get("bottledsun:blocks/"+k,{})))]
-    e("under",["special:under"]+CH("under_hall","under_boiler","under_cathedral","under_turbine")+BL("cinder_ore","lost_machine"),"bottledsun:pit_cage")
-    e("deep",["special:deep"]+CH("deep_outpost","deep_lab","deep_leviathan")+BL("nodule_ore","vent_crystal"),"bottledsun:dive_bell",("create:copper_diving_helmet","create:netherite_diving_helmet","mekanism:scuba_mask"))
-    e("crater",["special:crater"]+CH("crater_cache","crater_lens","rev8")+BL("crater_glass","crater_rock"),"bottledsun:crater_gate")
+    e("under",["special:under"]+CH("under_hall","under_boiler","under_cathedral","under_turbine","under_wreck")+BL("cinder_ore","lost_machine","scrap_heap","slag_crust","fulgurite"),"bottledsun:pit_cage")
+    e("deep",["special:deep"]+CH("deep_outpost","deep_lab","deep_leviathan","deep_wreck")+BL("nodule_ore","vent_crystal","manganese_crust","spore_lamp"),"bottledsun:dive_bell",("create:copper_diving_helmet","create:netherite_diving_helmet","mekanism:scuba_mask"))
+    e("crater",["special:crater"]+CH("crater_cache","crater_lens","rev8")+BL("crater_glass","crater_rock","fallout_ash","glass_bloom"),"bottledsun:crater_gate")
     e("station",CH("orbital_station","notes_7","space_orbit_freighter","space_orbit_ring","space_orbit_yard","space_pod","space_crate"),"special:orbit")
     e("moonloot",CH("space_moon_freighter","space_moon_observatory","space_moon_outpost"),"special:orbit"); e("planetloot",CH(*[k.split("chests/")[1] for k in LOOT if re.match(r"bottledsun:chests/space_(mars|venus|mercury)",k)]),"special:orbit","northstar:interplanetary_navigator")
     for n in(3,5,7,8): pass
     e("plan",["bottledsun:rev10_plan"],"special:crater",*["bottledsun:notes_%d"%n for n in(3,5,7,8)])
     e("swarm",["special:swarm","bottledsun:swarm_heart"],"dysoncubeproject:em_railejector_controller","dysoncubeproject:beam","dysoncubeproject:solar_sail")
+    e("dark",["special:dark"]+["bottledsun:keep_%d"%n for n in range(1,10)]+["bottledsun:sun_%d"%n for n in range(1,10)]+CH(*[k.split("chests/")[1] for k in LOOT if re.match(r"bottledsun:chests/(dark|ld|works)_",k)]),"special:swarm","bottledsun:star_gate")
+    e("small",["bottledsun:mask"],"bottledsun:reducer"); e("small_chip",["bottledsun:chip_s"],"bottledsun:mask","bottledsun:clean_bench","bottledsun:doped_wafer")
+    e("cruncher",["bottledsun:solution"],"bottledsun:number_cruncher",("bottledsun:chip_c","bottledsun:chip_b","bottledsun:chip_a"))
+    e("culture",["bottledsun:culture","bottledsun:spent_jelly"],"bottledsun:culture_jar","bottledsun:culture_tank")
+    e("bench",["bottledsun:chip_a","bottledsun:chip_b","bottledsun:chip_c"],"bottledsun:clean_bench","bottledsun:doped_wafer")
     e("camps",["bottledsun:camp_banner","bottledsun:camp_intel"],"bottledsun:brass_core")
     e("quest_sun",["bottledsun:bottled_sun"],"special:fusion")
     e("orbit",["special:orbit"],"northstar:rocket_controls","northstar:rocket_station","northstar:rocket_thruster","northstar:iron_space_suit_chestpiece",("northstar:liquid_oxygen_bucket","fluid:northstar:liquid_oxygen","fluid:northstar:oxygen","fluid:createdieselgenerators:gasoline","fluid:tfmg:gasoline","fluid:northstar:hydrocarbon"))

@@ -1,0 +1,8 @@
+{
+ "values": [
+  "haldencollider:collider_controller",
+  "haldencollider:detector",
+  "haldencollider:injector",
+  "haldencollider:cryo_pump"
+ ]
+}

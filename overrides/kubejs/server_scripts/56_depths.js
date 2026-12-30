@@ -124,12 +124,12 @@ const bdPlayers = (server, t) => server.players.forEach(p => {
     if (h >= 100) { bdHurt(server, p, 2, 'hot_floor'); bdFx(p, 'slowness', 4) } else if (h > 70) bdFx(p, 'weakness', 4)
   } else {
     server.runCommandSilent('attribute ' + p.username + ' minecraft:generic.gravity modifier add bottledsun:crater -0.052 add_value')
-    if (p.y < 4) { let q = pad || [150, 90, 0]; bdGo(server, p, dim, q[0], q[1], q[2]); bdFx(p, 'slow_falling', 5); p.tell(Text.of('Something throws you back. Even the hole does not want you.').light_purple()); return }
+    if (p.y < 4) { let q = pad || [150, 90, 0]; bdGo(server, p, dim, q[0], q[1], q[2]); bdFx(p, 'slow_falling', 5); p.tell(Text.of('Something throws you back. Even the hole does not want you.').lightPurple()); return }
     let r = bdRad[p.uuid] || 0, haz = bdHaz(p); r = Math.max(0, Math.min(100, r + (atPad ? -10 : haz >= 4 ? -3 : (4 - haz) * [0.3, 0.5, 0.6, 0.8][BSD.n]))); bdRad[p.uuid] = r
     bdMeter(p, haz >= 4 ? 'Dose: suit sealed' : 'Dose: ' + (4 - haz) + ' gap' + (haz === 3 ? '' : 's') + ' in your suit', r, r > 70 ? 0xFF4BD8 : 0xC79BFF)
     if (calm) return
     if (r >= 100) bdHurt(server, p, 2, 'magic'); else if (r > 60) bdFx(p, 'nausea', 5)
-    let swell = t % 3600; if (swell === 3400) p.setStatusMessage(Text.of('The ground lets go in ten seconds. Hold something.').light_purple()); if (swell < 40 && t > 3600 && !atPad) { bdFx(p, 'levitation', 4, 1); server.scheduleInTicks(85, () => { try { bdFx(p, 'slow_falling', 12) } catch (x) { } }) }
+    let swell = t % 3600; if (swell === 3400) p.setStatusMessage(Text.of('The ground lets go in ten seconds. Hold something.').lightPurple()); if (swell < 40 && t > 3600 && !atPad) { bdFx(p, 'levitation', 4, 1); server.scheduleInTicks(85, () => { try { bdFx(p, 'slow_falling', 12) } catch (x) { } }) }
   }
 })
 
@@ -232,9 +232,9 @@ ServerEvents.basicPublicCommand('notes', e => {
 BlockEvents.rightClicked('bottledsun:revision_core', e => {
   if (String(e.hand) !== 'MAIN_HAND' || !e.server) return
   let s = e.server, p = e.player, D = bdGet(s), miss = [3, 5, 7, 8].filter(n => D.notes.indexOf(n) < 0)
-  if (D.plan) { p.tell(Text.of('It is quiet now. It got what it wanted: somebody read it properly.').light_purple()); if (p.inventory.count('bottledsun:rev10_plan') < 1) p.give('bottledsun:rev10_plan'); return }
-  if (miss.length) { p.tell(Text.of('It is still running, just. You cannot tell what went wrong without the notes from Revision ' + miss.join(', ') + '. (/notes)').light_purple()); return }
-  if (bdFight) { p.tell(Text.of('It is already awake.').light_purple()); return }
+  if (D.plan) { p.tell(Text.of('It is quiet now. It got what it wanted: somebody read it properly.').lightPurple()); if (p.inventory.count('bottledsun:rev10_plan') < 1) p.give('bottledsun:rev10_plan'); return }
+  if (miss.length) { p.tell(Text.of('It is still running, just. You cannot tell what went wrong without the notes from Revision ' + miss.join(', ') + '. (/notes)').lightPurple()); return }
+  if (bdFight) { p.tell(Text.of('It is already awake.').lightPurple()); return }
   bdFight = { x: e.block.x, y: e.block.y, z: e.block.z, wave: 0, next: s.tickCount + 60, m: [], calm: bsPeace(s.getLevel(BD.home)) }
   bsTitle(s, 'REVISION EIGHT', bdFight.calm ? 'Stay close. Let it finish its sentence.' : 'It remembers the staff.', 'light_purple')
 })

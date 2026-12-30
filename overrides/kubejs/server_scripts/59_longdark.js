@@ -237,7 +237,7 @@ const bkEnter = (server, p, n, g) => {
     if (!S.t0) S.t0 = bkNow(server)
     server.scheduleInTicks(40, () => {
       server.runCommandSilent('title ' + p.username + ' subtitle {"text":"' + BK.hello[1] + '","color":"gray"}'); server.runCommandSilent('title ' + p.username + ' title {"text":"' + BK.hello[0] + '","color":"dark_purple","bold":true}')
-      ;['Give your eyes a moment. Eight dead suns are hanging out there.', 'Right-click a Sling Pad at the edge to be thrown at one. It is safer than it sounds.', 'If you fall off, you come back here. /stars shows how far you have got.'].forEach(s => p.tell(Text.of(s).light_purple()))
+      ;['Give your eyes a moment. Eight dead suns are hanging out there.', 'Right-click a Sling Pad at the edge to be thrown at one. It is safer than it sounds.', 'If you fall off, you come back here. /stars shows how far you have got.'].forEach(s => p.tell(Text.of(s).lightPurple()))
     })
   }
 }
@@ -290,7 +290,7 @@ bkClick('sling_pad', e => {
   let q = to ? BKG.at(to, -6, 0, 1) : [Math.round(BKG.dir(n)[0] * 9), BK.floor + 1, Math.round(BKG.dir(n)[1] * 9)], p = e.player
   p.stopRiding(); bkRide[p.username] = { p: p, a: [p.x, p.y + 0.5, p.z], b: [q[0] + 0.5, q[1] + 0.3, q[2] + 0.5], to: to, t: 0 }
   bkSound(e.server, 'item.trident.riptide_3', b.x, b.y, b.z, 1.5, 0.8)
-  p.setStatusMessage(Text.of(to ? BK.suns[to].name + '. Keep your arms in.' : 'Back to the middle.').light_purple())
+  p.setStatusMessage(Text.of(to ? BK.suns[to].name + '. Keep your arms in.' : 'Back to the middle.').lightPurple())
 })
 const bkSling = server => {
   for (let k in bkRide) {
@@ -624,7 +624,7 @@ const bkPadHit = i => e => {
   if (m.show > 0) { e.player.setStatusMessage(Text.of('Watch first.').gray()); return }
   bkFlash(e.server, i); m.at = e.server.tickCount
   if (m.seq[m.i] === i) { m.i++; if (m.i >= m.seq.length) { bkSim = null; m.done(1) } return }
-  m.i = 0; e.player.setStatusMessage(Text.of('Not quite. Watch again.').light_purple()); m.at = e.server.tickCount; e.server.scheduleInTicks(30, () => { if (bkSim === m) bkPlay(e.server) })
+  m.i = 0; e.player.setStatusMessage(Text.of('Not quite. Watch again.').lightPurple()); m.at = e.server.tickCount; e.server.scheduleInTicks(30, () => { if (bkSim === m) bkPlay(e.server) })
 }
 bkTimes(4, i => bkClick('echo_pad_' + (i + 1), bkPadHit(i + 1)))
 // who is near what, once a second. Also the bar at the top, the cold, and the vents
@@ -793,7 +793,7 @@ EntityEvents.death('minecraft:player', e => {
   if (why === 'genericKill' || why === 'outOfWorld' || last > 0 && t - last < 12000 && t >= last) return
   p.persistentData.putDouble('bkWind', t); p.setHealth(Math.max(4, p.getMaxHealth() * 0.3)); p.clearFire()
   p.potionEffects.add('minecraft:resistance', 80, 3, false, false); p.potionEffects.add('minecraft:regeneration', 100, 1, false, false)
-  p.tell(Text.of('It was working. It still is. (The Almost needs ten minutes before it can do that again.)').light_purple())
+  p.tell(Text.of('It was working. It still is. (The Almost needs ten minutes before it can do that again.)').lightPurple())
   s.runCommandSilent('execute at ' + p.username + ' run playsound minecraft:item.totem.use master @a ~ ~ ~ 0.6 1.3')
   e.cancel()
 })

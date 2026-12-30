@@ -28,11 +28,11 @@ C("chips","The Chip Fab, one boule",{
  "ew":(5,1,"i","8 etched wafers",""),"dp":(4,1,"m","Heated mixer","8 wafers, 1 gallium"),"dw":(3,1,"i","8 Doped Wafers",""),"cb":(2,1,"m","Clean Bench","on a barrel"),"c":(1,1,"i","32 chips","19 of them grade A"),"o":(0,1,"o","47 circuit boards",""),
  "ga":(4,2,"i","2 gallium","or Flue Dust"),"sp":(5,2,"m","Centrifuge vat","100 mB kerosene"),"z":(3,2,"m","Lazy: saw them","3 of 32 grade A"),"zo":(2,2,"o","22 circuit boards","and 26 tubes"),
  "bx":(0,3,"i","3 bauxite powder","+ 1 fluoride"),"ar":(1,3,"m","3x3 arc vat","2 aluminium, 1 red mud"),"rd":(2,3,"m","Heated mixer","4 red mud + coke dust"),"rm":(3,3,"i","Rare Mud","also from residue"),"rl":(4,3,"m","Mixer vat, heat 2","4 mud, 250 mB acid"),"rq":(5,3,"f","Rare Liquor","500 mB")},
- [("si","b"),("b","bo"),("bo","sw"),("sw","w"),("w","e"),("e","ew"),("ew","dp"),("dp","dw"),("dw","cb"),("cb","c"),("c","o"),("dw","z"),("z","zo"),("ga","dp"),("sp","ga"),("rq","sp"),("rl","rq"),("rm","rl"),("rd","rm"),("ar","rd"),("bx","ar")],note="rare mud and doping vats are steel")
+ [("si","b"),("b","bo"),("bo","sw"),("sw","w"),("w","e"),("e","ew"),("ew","dp"),("dp","dw"),("dw","cb"),("cb","c"),("c","o"),("dw","z"),("z","zo"),("ga","dp"),("sp","ga"),("rq","sp"),("rl","rq"),("rm","rl"),("rd","rm"),("ar","rd"),("bx","ar")],note="both rare mud vats must be steel")
 C("loops","Things that come back",{
  "u":(0,1,"m","Any acid job","leach, etch, split"),"s":(1,0,"w","Spent Acid","500 mB"),"h":(2,0,"m","Heated mixer","+ 1 sulfur dust"),"a":(3,0,"f","Sulfuric acid","450 mB, or 475"),"o":(2,1,"m","Mixer, no heat","+ 100 mB Living Ooze"),"pv":(4,0,"m","Mixer vat, heat 2","3 sulfur, 1,000 water"),"pt":(5,0,"i","Platinum Nugget","95% comes back"),
  "fc":(4,1,"f","Foul Condensate","500 mB"),"fm":(5,1,"m","Heated mixer","250 spent acid, sulfur"),
- "u2":(0,3,"m","Any hot job","quench, tiles, crystals"),"w":(1,2,"f","Warm Coolant","250 mB"),"c":(2,2,"m","Mixer, no heat","+ 1 ice or snow block"),"cf":(3,2,"f","Cooling Fluid","240 mB"),
+ "u2":(0,3,"m","Any hot job","quench, tiles, crystals"),"w":(1,2,"f","Warm Coolant","250 mB"),"c":(2,2,"m","Mixer, no heat","ice, snow or water"),"cf":(3,2,"f","Cooling Fluid","240 mB, or 200"),
  "s1":(4,2,"i","2 salt","in with the rutile"),"s2":(5,2,"o","2 salt","out with the titanium"),"k1":(4,3,"f","Kerosene","100 mB to split mud"),"k2":(5,3,"f","Kerosene","90 mB back")},
  [("u","s"),("s","h"),("h","a"),("s","o"),("o","a"),("a","u"),("pt","pv"),("pv","a"),("fc","fm"),("u2","w"),("w","c"),("c","cf"),("cf","u2"),("s1","s2"),("k1","k2")],note="green lines go round again. top up, do not refill")
 json.dump(S,open("charts2.json","w")); print(S)

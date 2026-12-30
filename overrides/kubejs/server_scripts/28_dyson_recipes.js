@@ -17,8 +17,8 @@ ServerEvents.recipes(event => {
   // ---------------------------------------------------------------- the swarm. Revision 10 is a drawing, so it is kept. Each railgun uses up one Works Seal X
   ;['em_railejector_controller', 'ray_receiver_controller', 'solar_sail', 'solar_sail_package', 'beam', 'beam_package'].forEach(i => event.remove({ id: 'dysoncubeproject:' + i }))
   const D = 'dysoncubeproject:'
-  event.shaped(D + 'em_railejector_controller', ['BSB', 'UKU', 'PAP'], { B: D + 'beam', S: 'bottledsun:seal_10', U: '#c:circuits/ultimate', K: PLAN, P: 'bottledsun:pressure_alloy', A: '#c:pellets/antimatter' }).keepIngredient(PLAN).id(RID('railgun'))
-  event.shaped(D + 'ray_receiver_controller', ['SSS', 'TKT', 'PEP'], { S: D + 'solar_sail', T: '#c:plates/titanium', K: PLAN, P: 'bottledsun:pressure_alloy', E: '#c:circuits/elite' }).keepIngredient(PLAN).id(RID('receiver'))
+  event.shaped(D + 'em_railejector_controller', ['BSB', 'UKU', 'PAW'], { B: D + 'beam', S: 'bottledsun:seal_10', U: '#c:circuits/ultimate', K: PLAN, P: 'bottledsun:pressure_alloy', A: '#c:pellets/antimatter', W: 'bottledsun:answer_book' }).keepIngredient(PLAN).id(RID('railgun'))
+  event.shaped(D + 'ray_receiver_controller', ['SSS', 'TKT', 'PEW'], { S: D + 'solar_sail', T: '#c:plates/titanium', K: PLAN, P: 'bottledsun:pressure_alloy', E: '#c:circuits/elite', W: 'bottledsun:answer_book' }).keepIngredient(PLAN).id(RID('receiver'))
   // plain crafting on purpose: hands, mechanical crafters and AE2 can all make them
   event.shaped('8x ' + D + 'solar_sail', ['GPG', 'SAS', ' A '], { G: '#c:glass_panes/colorless', P: 'tfmg:plastic_sheet', S: ['ae2:silicon', 'tfmg:silicon_ingot'], A: '#c:plates/aluminum' }).id(RID('solar_sail'))
   event.shaped(D + 'solar_sail_package', ['SSS', 'SFS', 'SSS'], { S: D + 'solar_sail', F: '#c:plates/steel' }).id(RID('solar_sail_package'))

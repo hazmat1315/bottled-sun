@@ -207,7 +207,7 @@
 		{
 			id: "3B13810BF3E2F776"
 			x: 9.6d
-			y: -6.02d
+			y: -6.92d
 			dependencies: [
 				"1468A58D12EC7A3C"
 			]
@@ -350,7 +350,7 @@
 		{
 			id: "342D9428338E04DC"
 			x: 9.6d
-			y: -0.32d
+			y: -1.22d
 			dependencies: [
 				"32FAFE8B2B3359E5"
 			]
@@ -379,7 +379,7 @@
 		{
 			id: "37B83F6571BB7567"
 			x: 12.0d
-			y: -3.93d
+			y: -5.19d
 			dependencies: [
 				"342D9428338E04DC"
 			]
@@ -408,7 +408,7 @@
 		{
 			id: "1E1861BB4502F659"
 			x: 14.399999999999999d
-			y: -3.93d
+			y: -5.19d
 			dependencies: [
 				"37B83F6571BB7567"
 			]
@@ -445,7 +445,7 @@
 		{
 			id: "1AD08F7C33B475FB"
 			x: 9.6d
-			y: 1.58d
+			y: 0.68d
 			dependencies: [
 				"32FAFE8B2B3359E5"
 			]
@@ -474,7 +474,7 @@
 		{
 			id: "12C7D4AC95EF30C1"
 			x: 12.0d
-			y: -2.03d
+			y: -3.29d
 			dependencies: [
 				"1AD08F7C33B475FB"
 			]
@@ -512,7 +512,7 @@
 		{
 			id: "12B9626D741ABFCF"
 			x: 9.6d
-			y: 3.48d
+			y: 2.58d
 			dependencies: [
 				"32FAFE8B2B3359E5"
 			]
@@ -540,7 +540,7 @@
 		{
 			id: "31B11226F6EE1CB0"
 			x: 12.0d
-			y: -0.13d
+			y: -1.39d
 			dependencies: [
 				"12B9626D741ABFCF"
 			]
@@ -571,7 +571,7 @@
 		{
 			id: "3F870C9292BB59F6"
 			x: 12.0d
-			y: 1.77d
+			y: 0.51d
 			dependencies: [
 				"12B9626D741ABFCF"
 			]
@@ -600,7 +600,7 @@
 		{
 			id: "170D5A4BCE33D91D"
 			x: 12.0d
-			y: 3.67d
+			y: 2.41d
 			dependencies: [
 				"12B9626D741ABFCF"
 			]
@@ -629,7 +629,7 @@
 		{
 			id: "19B048C58DBC28D5"
 			x: 12.0d
-			y: 5.57d
+			y: 4.31d
 			dependencies: [
 				"12B9626D741ABFCF"
 			]
@@ -658,7 +658,7 @@
 		{
 			id: "3B7D89DCDFC76A63"
 			x: 12.0d
-			y: 7.47d
+			y: 6.21d
 			dependencies: [
 				"12B9626D741ABFCF"
 			]
@@ -687,7 +687,7 @@
 		{
 			id: "1A2E6ADF4AEC1BBD"
 			x: 12.0d
-			y: 9.37d
+			y: 8.11d
 			dependencies: [
 				"12B9626D741ABFCF"
 			]
@@ -716,7 +716,7 @@
 		{
 			id: "369B63D4DF0A9501"
 			x: 14.399999999999999d
-			y: 5.57d
+			y: 4.31d
 			dependencies: [
 				"3F870C9292BB59F6"
 				"170D5A4BCE33D91D"
@@ -759,7 +759,7 @@
 		{
 			id: "11B9D16483A2CE74"
 			x: 9.6d
-			y: 5.38d
+			y: 4.48d
 			dependencies: [
 				"32FAFE8B2B3359E5"
 			]
@@ -797,7 +797,7 @@
 		{
 			id: "13C0E50CB5EDDAF2"
 			x: 9.6d
-			y: 7.28d
+			y: 6.38d
 			dependencies: [
 				"32FAFE8B2B3359E5"
 			]
@@ -826,7 +826,7 @@
 		{
 			id: "32399F64BAE19A73"
 			x: 12.0d
-			y: 11.27d
+			y: 10.01d
 			dependencies: [
 				"13C0E50CB5EDDAF2"
 			]
@@ -857,7 +857,7 @@
 		{
 			id: "15BC8DF93D32507A"
 			x: 12.0d
-			y: -9.63d
+			y: -10.89d
 			dependencies: [
 				"3B13810BF3E2F776"
 			]
@@ -880,6 +880,68 @@
 						id: "bottledsun:black_box"
 					}
 					count: 2
+				}
+			]
+		}
+		{
+			id: "3547381580BF104C"
+			x: 9.6d
+			y: 8.28d
+			dependencies: [
+				"32FAFE8B2B3359E5"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "1A2A845CBAAB7913"
+					type: "item"
+					item: {
+						count: 1
+						id: "haldensub:shuttle"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "14F391C8E41C5853"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:helium3"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "1130D62105D89A03"
+			x: 12.0d
+			y: 11.91d
+			dependencies: [
+				"3547381580BF104C"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "339F4D47709996D6"
+					type: "item"
+					item: {
+						count: 1
+						id: "haldensub:hauler"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "129C897475E82D09"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 12
 				}
 			]
 		}

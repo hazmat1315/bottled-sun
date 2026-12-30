@@ -11,4 +11,8 @@ LootJS.modifiers(event => {
   // bunkers were stocked by people who knew something
   const bunk = (c, id, n) => event.addTableModifier(/.*bunker.*/).randomChance(c).addLoot(LootEntry.of(id).setCount(n))
   bunk(0.7, 'minecraft:gunpowder', [4, 12]); bunk(0.5, 'sta:potassium_iodide', [1, 4]); bunk(0.35, 'sta:geiger_counter', [1, 1]); bunk(0.5, 'bottledsun:carbon_filter', [4, 12]); bunk(0.4, 'cgs:paper_cartridge', [8, 24])
+  // something alive, in the places where nobody has cleaned
+  ;['deep_lab', 'under_hall', 'crater_cache', 'space_mars_greenhouse', 'orbital_station'].forEach(t => event.addTableModifier('bottledsun:chests/' + t).randomChance(0.3).addLoot(LootEntry.of('bottledsun:culture')))
+  // the seventh set of notes turns up on the old station
+  event.addTableModifier('bottledsun:chests/orbital_station').randomChance(0.5).addLoot(LootEntry.of('bottledsun:notes_7'))
 })

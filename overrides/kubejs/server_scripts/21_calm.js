@@ -36,4 +36,4 @@ ServerEvents.recipes(event => {
   event.shaped('minecraft:breeze_rod', ['Q', 'A', 'Q'], { Q: 'minecraft:quartz', A: 'minecraft:amethyst_shard' }).id(ID('breeze_rod'))
 })
 // and nobody hostile turns up, even if someone changes the world's difficulty by hand
-EntityEvents.checkSpawn(e => { if (!BSD.combat && e.entity.isMonster && e.entity.isMonster()) e.cancel() })
+EntityEvents.checkSpawn(e => { if (String(e.entity.type).startsWith('mekanismadditions:')) { e.cancel(); return } if (!BSD.combat && e.entity.isMonster && e.entity.isMonster()) e.cancel() })

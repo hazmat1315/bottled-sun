@@ -1,0 +1,35 @@
+# Halden Works Ponders
+
+A small client-side mod. Hold W on one of our blocks and Create's Ponder window plays a scene about it. All scenes are under the tag "Halden Works" in the Ponder index.
+
+- `build.sh` draws the schematics, compiles, and writes `../overrides/mods/haldenponder-1.0.0.jar`.
+- `tools/check.sh` tests everything, writes the lang file, then builds the jar. **Use this one after any change to a scene.** The text only reaches players through the lang file. It takes a minute or two.
+- `tools/check.sh railgun` runs and draws only the scenes with "railgun" in their id.
+
+Neither one starts the game. `check.sh` loads the real Create, Ponder, Ballistix and Dyson code in a plain JVM and plays each scene tick by tick, including rewind. Pictures of every text land in `build/preview/`. Look at them.
+
+## Adding a scene
+
+1. **Schematic.** Add a function with `@scene("my_block/first", width, height, depth)` to `tools/schematics.py`. Helpers: `put`, `fill`, `barrel`, `belt`, `drive`, `funnel`. The camera sees the north and west sides, so put the interesting part at low x and z.
+2. **Scene.** Write a method like the ones in `src/main/java/works/halden/ponder/scenes/`. Everything goes through `Stage`:
+
+       static void first(SceneBuilder b, SceneBuildingUtil u) {
+           Stage s = new Stage(b, u, "my_block", "What it does", 0, 7);   // unique id, title, plate offset, plate size
+           s.plate();
+           s.show(s.box(3, 1, 3, 3, 2, 3), Direction.DOWN); s.wait(12);
+           s.feed(s.at(0, 1, 3), s.at(2, 1, 3), Direction.WEST, 24, "create:iron_sheet");   // keeps running by itself
+           s.say(s.top(3, 2, 3), "Text waits until it has been read, and is a stop on the time line");
+           s.done();
+       }
+
+3. **Shelf.** In the class: `s.add("my_block/first", MyScenes::first, "namespace:my_block")`. A new class also needs one line in `AllScenes`.
+4. Run `tools/check.sh my_block`, look at the picture, then run `tools/check.sh` once without a name.
+
+## Rules that save time
+
+- Blocks and items go by name (`Things`). An id that does not exist is skipped, and its scene is not registered.
+- Wait with `s.wait(n)`, never with `s.b.idle(n)`, or the belts stop.
+- No percent signs in text. The lang system reads them as gaps to fill in.
+- Ponder sets no blocks outside the box the schematic fills. If a scene builds upwards, put an invisible `light` block in the far top corner (see `habitat_core/dome`).
+- Blocks from mods that `check.sh` does not load are plain stand-ins there. If such a block has its own block entity (Mekanism, AE2, haldencollider), its ticking has not been tested: use a plain block for decoration, or load the mod in `tools/harness/Harness.java`.
+- The pictures leave out particles, birds and most spinning parts.

@@ -35,17 +35,18 @@
 //   1 crush 10 machines          1 pair of wheels      40 scrap
 //   2 wash 40 scrap              1 fan over water      14 shards, 72 iron nuggets, 40 copper nuggets
 //   3 fume 3 slag + 1 cinder     1 superheated mixer   4 wool, 70% flue dust. Or spin 250 mB of molten slag straight from the furnace: 2 wool
+//                                                      250 mB cast into blocks and crushed is 3 slag, so spinning is half the wool and no Cinder
 //   4 tile: 2 wool, 2 fireclay   1 superheated press   2 tiles, for 100 mB coolant
 //   5 melt 3 shards + 3 steel    1 superheated mixer   432 mB, or 576 with manganese
 //   6 quench 144 mB              1 mixer               1 ingot, for 50 mB coolant. A casting basin needs no coolant, and one pour in three comes out as nothing
-//   7 chill 250 warm + 1 ice     1 mixer               240 mB. Round trip: 86% of the coolant
+//   7 chill 250 warm + 1 ice     1 mixer               240 mB. Round trip: 86% of the coolant. A bucket of water does it too, for 200 mB: 72%
 //   10 machines give 14 ingots, or 18.7 with manganese. The lazy version (melt the scrap unsorted, then quench) gives 5, so 2.8 to 3.7 times
 //
 // THE TRINITY LINE, per quasicrystal: 0.7 crater glass, 0.67 crater rock, 0.47 copper, 14 mB coolant. The lazy way: 2, 1.33 and 1. So 2 to 2.9 times
 //   1 crystal makes 24 mirror film, or goes one for one into exotic matter with 10 mB of antimatter
 //
 // THE CHIP FAB, per boule (8 wafers, 32 chips): 432 mB liquid silicon, 400 mB acid (320 back), 1 gallium, a third of a carbon filter
-//   a bench with everything right: 19 grade A, 9 grade B, 4 grade C = 47 circuit boards and 8 tubes
+//   a bench with 4 of its 5 points: 19 grade A, 9 grade B, 4 grade C = 47 circuit boards and 8 tubes. Helium-3 is the fifth: 22, 8 and 2 = 52 boards
 //   the saw instead:                3 grade A, 16 grade B, 13 grade C = 22 circuit boards and 26 tubes
 //   a board costs about 77 raw the old way, about 40 from a grade B chip and about 20 from a grade A (most of that is the plastic, so it still needs oil)
 //
@@ -80,6 +81,8 @@ ServerEvents.recipes(event => {
   // platinum makes the acid itself: twice as much, and no dirt was harmed for nitrate
   vat('acid_platinum', MIXER, ANYVAT, rep(SULFUR, 3).concat([T('c:nuggets/platinum'), F(WATER, 1000)]), [L(ACID, 1000), ch(B + 'platinum_nugget', 1, by(1, 0.95, 0.9, 0.85))], 2)
   mix('chill', [F(WARM, 250), ICE], [L(COOL, by(250, 240, 230, 220))])
+  // machines get nothing from a layer of snow, so without this the coolant loop would need a person with a shovel
+  mix('chill_water', [F(WARM, 250), F(WATER, 1000)], [L(COOL, by(225, 200, 185, 170))])
 
   // ================================================================ 1. THE NODULE LINE
   // Easy 7 steps, Medium 11 and the shared chiller, Hard and Impossible 12 with a third loop and thinner returns

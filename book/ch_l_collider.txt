@@ -1,0 +1,105 @@
+THE COLLIDER: FACTS AND DRAFT QUESTS FOR THE QUEST WRITER
+Mod haldencollider 1.0.0, recipes in server_scripts/32_collider.js. Difficulty order everywhere: Easy / Medium / Hard / Impossible.
+The ring was run in a simulation with the real code. It has not been seen in the game yet.
+Goes into chapter 10 "The Quiet Kind" as a side branch after am0. Optional: antimatter can still come from the Phase Shifter.
+
+==================================================================
+A. FACTS
+==================================================================
+WHAT IT IS
+- You build a ring of Beam Pipe, any closed loop on one level, 20 to 400 blocks long. Two things race round it in opposite directions and meet in the middle of a detector. Out comes something else.
+- It is the only machine in the book where the shape is up to you.
+
+PARTS
+- Collider Desk: exactly one, part of the ring. Its screen has a map of the ring, the beam, the cold, the power and a list of what is wrong. Click a line of that list and the place is marked with a red light.
+- Beam Pipe: joins up by itself. A wrench turns it.
+- Bending Magnet: one in every corner. Click a corner pipe with a magnet to swap it.
+- Accelerator Cavity: makes the beam strong. Also takes cables, so power can come in anywhere.
+- Injector: exactly one. Two slots. Belts, funnels, hoppers and pipes work.
+- Cryo Pump: at least one. Ice, packed ice, blue ice, Coolant Cells, cooling fluid, liquid oxygen.
+- Detector: at least one, with two straight pipes on each side. Then 40 Tracker Shells and 80 Iron Yokes round it, 5 x 5 x 5 in all. Hold the shells and click the Detector: it puts them in place, eight per click. An empty hand on it shows what is missing. The tube must be two blocks above the floor, or dig a pit.
+- Results come out of any block of the hall. Belts and hoppers welcome.
+- The barrel opens at the first collision and then every 8 seconds, layer by layer. Worth standing next to.
+
+ENERGY
+- Energy in TeV = 10 x square root of (cavities x voltage / sharpness).
+- Sharpness is added up over the corners: 1 / r each. r = (2 x shorter straight + longer straight) / 3, in blocks.
+- In plain words: four times as many cavities, or four times as long a ring, gives double. More than four corners hurts. A square is best. A long thin ring in a corridor loses about a sixth.
+- Voltage on the desk goes from 50% to 150%. Energy follows its square root, power goes up with it, and cavity heat with its square.
+- More than a collision needs: up to 4 times as fast, and rare results up to 3 times as likely. Every extra detector hall gets its own chance at the rare ones.
+
+COLD
+- Heat per tick: 10 for each cavity at 100%, 3 for each magnet, 0.1 for each block of ring.
+- Cooling per pump: snow 15, ice 20, packed ice 30, blue ice 40, cooling fluid 50, Coolant Cell 60, liquid oxygen 80.
+- A Blue Ice lasts one pump 1 minute at full work, a Coolant Cell the same. Cooling down takes about 20 seconds.
+- Slightly too little cooling only makes the beam weaker. Half as much heat again as cooling is too much and it refuses to start.
+
+WHEN IT GOES WRONG
+- No coolant: about 5 seconds of warning beeps. No power for the ring itself: at once. Then the beam leaves, the run is lost and one part is scorched. Mend it with a wrench or a metal sheet. The goods stay in the Injector. It never explodes.
+- Too little power for the collision only makes it slower.
+- Redstone on the desk, the off button, or opening the ring by hand stop it without harm. If part of the ring is in a sleeping chunk it waits. A comparator reads the progress.
+
+TWO LAYOUTS (computed with the mod's own code; halls need 40 shells and 80 yokes on top)
+- The first one, 12 x 12, 44 blocks: 1 desk, 1 injector, 1 detector, 4 magnets, 6 cavities, 2 pumps, 29 pipes. 38.7 TeV. 168,000 FE per tick. Heat 76, so two pumps on Blue Ice. Enough on Medium for gold and helium-3.
+- The proper one, 32 x 32, 124 blocks: 1 desk, 1 injector, 1 detector, 4 magnets, 16 cavities, 4 pumps, 97 pipes. 109.5 TeV. 420,000 FE per tick. Heat 184, so four pumps on Coolant Cells. Enough on Medium for antimatter.
+- For strange matter: 51 x 51, 200 blocks, 24 cavities, 5 pumps. 171.5 TeV, 621,000 FE per tick.
+- Other ways to the same place: 22 x 22 with 36 cavities reaches 134 TeV in a small room, but wants 923,000 FE per tick and 7 pumps. 101 x 101 with only 10 cavities reaches 157 TeV on 269,000 FE per tick.
+
+COLLISIONS (TeV; FE on top of the ring; seconds at exactly that energy)
+- 8 lead: 6/4/3/2 gold, rarely 4 more. 25/30/35/40 TeV, 80 million FE, 15 s.
+- 4 lithium dust: 4/3/2/2 helium-3, rarely 2 more. 25/32/40/45 TeV, 150 million, 20 s.
+- 8 iron: 4/3/2/2 titanium, rarely 2 osmium. 35/42/50/60 TeV, 200 million, 20 s.
+- 6 lead and 6 iron: 4/3/2/2 tungsten, very rarely a Netherite Scrap. 50/62/75/85 TeV, 300 million, 25 s.
+- 4 gold: 2/1/1/1 platinum, rarely another. 55/70/80/95 TeV, 400 million, 30 s.
+- 6 nuclear waste (the solid sort): 4 lead, 100/80/65/50% a plutonium pellet, rarely a polonium pellet. 60/75/90/100 TeV, 500 million, 30 s.
+- 4 osmium and 2 helium-3: 100/80/65/50% an antimatter pellet, rarely a second. 80/100/120/140 TeV, 5/8/12/16 billion FE, 3/5/6/7.5 minutes. No polonium. On Medium the Phase Shifter needs 50 pellets worth of polonium, 20 billion FE and about 20 minutes for one.
+- 1 antimatter pellet and 4 refined obsidian: 4 helium-3, and 60/40/30/25% one Strange Matter (counts as rare, so a strong beam and more halls help). 120/150/180/210 TeV, 4/8/12/16 billion FE, 4 minutes.
+- 1 Strange Matter and 16 osmium: 5/4/3/3 antimatter pellets, rarely one more. Same energy, 6/12/18/24 billion FE, 4 minutes.
+- Crafting: 1 Strange Matter and 4 quasicrystals make 4 Exotic Matter.
+- The desk, the detector and the cavities need the Bottled Sun in the grid. It stays there.
+
+==================================================================
+B. DRAFT QUESTS
+==================================================================
+Tasks written ('adv', id, text) use silent advancements that the mod grants to the owner of the desk and to anyone within 48 blocks, so they tick themselves off. All work with combat off.
+Also there: haldencollider:dump (lost a beam). Never use it as a requirement. That would be mean.
+
+co_ring | Going In Circles | On purpose, this time | needs am0
+Take two very small things. Throw them at each other. Look at what falls out. That is all of modern physics, and you are about to do it in a shed.
+Build a loop of Beam Pipe, any size from 20 blocks to 400. Put a Bending Magnet in each corner and a Collider Desk somewhere you would like to sit.
+The desk has opinions. If the ring is wrong it tells you what, and where. Click the complaint and it shines a red light on it.
+  TASKS ['haldencollider:collider_controller', '16 haldencollider:beam_pipe', '4 haldencollider:bending_magnet', ('adv','haldencollider:ring','Close the loop')]   REWARDS ['32 haldencollider:beam_pipe']
+
+co_hall | The Onion | Peeling it is the machine's job | needs co_ring
+The Detector goes in a straight, with two plain pipes on each side. It wants 40 Tracker Shells and 80 Iron Yokes round it. Don't count. Hold them, click the Detector, and it puts them where they go. Eight at a time.
+Leave two blocks of air under the pipe, or dig. Everybody forgets this. We forgot this.
+  TASKS ['haldencollider:detector', ('adv','haldencollider:hall','Finish a detector hall')]   REWARDS ['8 bottledsun:works_token']
+
+co_cold | Colder Than Space | Bring a cardigan | needs co_ring
+Warm magnets do not magnet. A Cryo Pump drinks ice, Coolant Cells, cooling fluid or liquid oxygen. The desk shows heat on the left and cooling on the right. The right one should win.
+If it runs dry, the desk beeps for five seconds. Then the beam goes home without you, through a wall. Nothing explodes, but one part gets scorched. A wrench fixes it.
+  TASKS ['2 haldencollider:cryo_pump', '6 haldencollider:accelerator_cavity']   REWARDS ['16 bottledsun:coolant_cell']
+
+co_first | Bang | Technically a very small one | needs co_hall, co_cold
+Put 8 lead in the Injector and give the desk some power. Then listen. The hum goes up, the lights chase each other round the building, and the big red barrel opens like it has something to show you.
+It does. It is gold. Alchemists tried this for two thousand years, and their mistake was not owning a ring road.
+  TASKS [('adv','haldencollider:collision','Collide something')]   REWARDS ['32 minecraft:gold_ingot', '6 bottledsun:works_token']
+
+co_big | The Long Way Round | Corners are where beams go to sulk | needs co_first
+Every corner costs the beam energy, and tight corners cost more. So: long straights, four corners, no wiggles. Four times the ring gives double the beam. So does four times the cavities, but the electricity bill will want a word.
+Got more than a recipe needs? It runs faster, and the rare results are less rare.
+  TASKS [('adv','haldencollider:energy_100','Reach 100 TeV')]   REWARDS ['8 haldencollider:accelerator_cavity']
+
+co_anti | The Back Door | No polonium was harmed | needs co_big
+There are two ways to make antimatter. The Phase Shifter eats fifty pellets of polonium for one. This eats four osmium, two helium-3 and a lot of floor space.
+Out of helium-3? Lithium dust makes it. In here. The ring feeds the ring.
+  TASKS [('adv','haldencollider:energy_100','Reach 100 TeV'), '4 mekanism:pellet_antimatter']   REWARDS ['bottledsun:sealed_patent', '12 bottledsun:works_token']
+
+co_waste | Somebody Else's Problem, Solved | Yours, mostly | needs co_first
+Remember all that nuclear waste? The bit you put in a chest and stopped opening? Collide it. You get lead, plutonium, and the unfamiliar feeling of having tidied up.
+  TASKS ['4 mekanism:pellet_plutonium']   REWARDS ['16 bottledsun:helium3']
+
+co_strange | Strange Matter | It would like you to be strange too | needs co_anti | big, gear shape
+Up, down and strange: three quarks in a trenchcoat. It takes 150 TeV on Medium and an antimatter pellet a go, and sometimes it just does not happen. Build a second detector on the same ring. Two people looking are twice as likely to see something.
+One lump turns osmium into a handful of antimatter. Keep it off the carpet.
+  TASKS [('adv','haldencollider:strange_matter','See something strange'), 'haldencollider:strange_matter']   REWARDS ['16 bottledsun:works_token', '64 minecraft:firework_rocket']

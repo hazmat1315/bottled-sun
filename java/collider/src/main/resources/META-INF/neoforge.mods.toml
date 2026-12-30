@@ -1,0 +1,34 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "See the Bottled Sun repository"
+
+[[mods]]
+modId = "haldencollider"
+version = "1.0.0"
+displayName = "Halden Collider"
+authors = "Halden Works"
+description = '''
+A particle collider in whatever shape you like, as long as the shape is a loop.
+Two atoms go in. Something else comes out. Nobody signs for it.
+'''
+
+[[dependencies.haldencollider]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.200,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.haldencollider]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.haldencollider]]
+modId = "jei"
+type = "optional"
+versionRange = "[19,)"
+ordering = "NONE"
+side = "BOTH"

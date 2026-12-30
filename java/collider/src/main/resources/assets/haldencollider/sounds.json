@@ -1,0 +1,34 @@
+{
+ "hum": {
+  "sounds": [
+   {
+    "name": "haldencollider:hum",
+    "attenuation_distance": 20
+   }
+  ]
+ },
+ "collide": {
+  "sounds": [
+   {
+    "name": "haldencollider:collide",
+    "attenuation_distance": 32
+   }
+  ]
+ },
+ "dump": {
+  "sounds": [
+   {
+    "name": "haldencollider:dump",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "form": {
+  "sounds": [
+   {
+    "name": "haldencollider:form",
+    "attenuation_distance": 32
+   }
+  ]
+ }
+}

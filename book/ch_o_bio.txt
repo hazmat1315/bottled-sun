@@ -1,0 +1,110 @@
+LIVING COMPUTERS: FACTS AND DRAFT QUESTS FOR THE QUEST WRITER
+Numbers come from server_scripts/63_bio.js and 34_bio_recipes.js. Lines marked (check) were not seen in the game yet.
+Opens after the first ending (chapter 10): the Culture Tank and the Number Cruncher both need the Bottled Sun in the grid. It is kept.
+Difficulty order everywhere below: Easy / Medium / Hard / Impossible.
+
+==================================================================
+A. FACTS
+==================================================================
+WHAT IT IS FOR
+- Worked Solutions. 4 / 8 / 12 / 16 of them and a sheet of paper, pressed in a basin, make one Book of Answers. Late machines ask for books.
+- 2 books and paper also make a Lost Patent.
+
+THE DULL WAY: NUMBER CRUNCHER
+- Sits on a barrel. One solution every 2 minutes for 8 / 10 / 12 / 16 points of chips. Grade C is 1 point, B is 2, A is 4, S is 10. It eats the worst ones first.
+- On Medium that is 30 solutions an hour from about 75 grade A chips. You can build several.
+
+THE CLEVER WAY: CULTURES
+- Right-click something that grows with a Specimen Jar. Canteen Mould: a composter or brown mushroom at home. Lamp Ooze: Spore Lamps and Ooze Beds in the Deep. Rust Slime: Scrap Heaps and Slag Crust in the Underworks. Glass Spore: Glass Bloom in the Crater. Star Frost: frost, fungus and vines on any planet.
+- Right-click a Culture Tank with the jar to pour it in. An empty jar on a full tank takes a sample and leaves the rest. Pouring into a full tank gives you the old one back in a jar. Nothing is ever lost.
+- Empty hand on a tank: the full report. Rename a jar on an anvil and the culture keeps the name.
+
+TRAITS, 1 to 10, shown as bars on the jar
+- Speed and Memory: how much it thinks. Hardiness: how well it copes in the wrong place. Appetite: how much it eats, so low is good. Temper: a wild one has young that change more, and now and then it sulks for a minute.
+
+A BRAIN
+- Tanks that touch, on any side, make one brain. Put a barrel under one of them. Food goes in, solutions come out, all in that barrel.
+- Food: sugar, bone meal or bio fuel. Culture Supper lasts six times as long and adds 20%.
+- Each different kind touching a tank adds 20%, its friend 40%, up to 80%. An exact copy touching it takes off 10%. Each extra kind anywhere in the brain adds 5% to all of it.
+- Twelve tanks can think together. Leave a gap and build a second brain.
+- Warmth is judged by what is within 2 blocks: lava, magma, campfires and lit burners are warm, ice and snow are cold, neither is mild. Light: 12 and up is bright, 6 to 11 dim, under 6 dark. Open sky counts as bright.
+- No food: they fall asleep. Food wakes them up. Nobody dies.
+- Spent Jelly comes out in the same barrel. Over 64 of it and the brain works at half speed, so take it away with a filtered funnel. It makes bone meal, slimeballs, rare mud, and turns spent acid back into acid.
+
+KINDS: likes / friend
+- Canteen Mould: mild, dim / Choir.  Lamp Ooze: cold, dark / Glass Spore.  Rust Slime: warm, dark / Star Frost.  Glass Spore: mild, bright / Lamp Ooze.  Star Frost: cold, bright / Rust Slime.
+- Clerk (Mould and Ooze): mild, dark / Ember Jelly.  Ember Jelly (Slime and Spore): warm, dim / Clerk.  Choir (Ooze and Frost): cold, dim / Mould.  Little Sun (any two different bred kinds): warm, bright / everybody.
+- A bred kind turns up about 3 times in 10 from the right parents, Little Sun 2 in 10.
+
+BREEDING
+- A Culture Nursery touching two awake tanks makes a young one every 1 / 1.5 / 2 / 2.5 minutes, for 4 food. Each trait comes from one parent and sometimes moves by one, up or down.
+- Collect with a Specimen Jar, or put jars in a barrel right under the nursery and they fill themselves. Sneak and right-click: keep record breakers only.
+
+SEED BANK
+- Remembers the best of every kind you have had, by itself, plus twelve you choose. A copy costs one Specimen Jar. One bank shows the same list as any other. /cultures is the field guide.
+
+JOBS AT HOME, one brain at a time. 100 thoughts a minute does it at full strength. It prints nothing meanwhile
+- Run the Intake: up to twice as fast.  Fly the drones: home in down to half the time.
+- Watch the sky: meteor showers, flares, storms and distress calls up to twice as often, with about three minutes of warning. Raids build up as much as 40% slower. Works with combat off.
+
+WHAT TO EXPECT ON MEDIUM (simulated)
+- First solution 8 to 12 minutes after two tanks are fed. About 13 an hour at half an hour of breeding, 27 at one hour, 66 at two, over 100 at four.
+
+==================================================================
+B. DRAFT QUESTS
+==================================================================
+Tasks written ('adv', id, text) use silent advancements that 63_bio.js grants. All work with combat off.
+
+o_start | Answers Wanted | Two ways to get them | needs the first ending
+From here on, the big machines ask for a Book of Answers. A book is a stack of Worked Solutions pressed with a sheet of paper, and there are two ways to get solutions.
+The Number Cruncher eats chips. It is slow, it is simple, and you could build one today. The other way is alive, and gets far more out of far less.
+  TASKS [('check','Read this')]   REWARDS ['8 bottledsun:culture_jar']
+
+o_crunch | The Number Cruncher | It counts so that you do not have to | needs o_start | optional
+Put it on a barrel and send chips into the barrel. Every two minutes it prints a solution into the same one. Better chips are worth more points, but it eats the worst ones first, so this is a good home for your grade C.
+  TASKS ['bottledsun:number_cruncher']   REWARDS ['32 bottledsun:chip_c']
+
+o_jar | Something Behind The Kettle | Halden's canteen was never cleaned | needs o_start
+Right-click a composter or a brown mushroom with a Specimen Jar. You will get a Canteen Mould, which is not a genius, but it is willing.
+Better ones live further away: in the Deep, the Underworks, the Crater and on the planets. Hover over a jar to read its five traits.
+  TASKS [('adv','bottledsun:bio/culture','Take a sample')]   REWARDS ['8 bottledsun:culture_jar']
+
+o_tank | Moving In | Two tanks, one barrel, a stack of sugar | needs o_jar
+Place two Culture Tanks side by side with a barrel under one of them, then pour a different kind into each. Put sugar or bone meal in the barrel. Tanks that touch share the food and think together.
+Right-click a tank with an empty hand to see how it is getting on. If the food runs out they fall asleep, and food wakes them up again.
+  TASKS ['2 bottledsun:culture_tank']   REWARDS ['64 minecraft:sugar']
+
+o_first | It Said Something | And showed its working | needs o_tank
+The first solution takes about ten minutes, and the first four are easier than the rest. They land in the barrel with the food.
+Spent Jelly lands there too. Put a filtered funnel on the barrel to take it away, because more than a stack of it halves their speed.
+  TASKS [('adv','bottledsun:bio/solution','Get a solution from a brain')]   REWARDS ['8 bottledsun:culture_supper']
+
+o_young | The Nursery | Congratulations, it's a Trevor | needs o_first
+Put a Culture Nursery so that it touches two tanks that are awake. In a minute or two there is a young one, with each trait taken from one parent and now and then a small change. Collect it with a Specimen Jar.
+If it is better than a parent, pour it into that parent's tank and go again. Thirty rounds of that will more than double what they can do.
+  TASKS [('adv','bottledsun:bio/young','Breed a culture')]   REWARDS ['16 bottledsun:culture_jar']
+
+o_bank | The Seed Bank | Insurance against butterfingers | needs o_young
+It remembers the best culture of every kind you have ever had, without being asked, and keeps twelve more of your choice. A copy costs one Specimen Jar.
+Leave jars in a barrel under a Nursery and they fill themselves. Sneak and right-click the Nursery to keep only the ones that beat your records.
+  TASKS ['bottledsun:seed_bank']   REWARDS ['16 bottledsun:culture_jar']
+
+o_six | Good Company | Seating plans matter | needs o_young
+A tank thinks faster beside a different kind, and much faster beside its friend. The jar tells you who that is. Exact copies get in each other's way, so do not fill a brain with your favourite.
+Each kind also likes a certain warmth and light. Lava or a campfire within two blocks makes a warm spot, ice makes a cold one, and a hardy culture does not mind much either way.
+  TASKS [('adv','bottledsun:bio/brain6','Have six tanks awake in one brain')]   REWARDS ['16 bottledsun:culture_supper']
+
+o_kinds | Mixed Marriages | Some of them were not in the book | needs o_six
+Certain pairs have young of a kind that does not exist in the wild. Mould and Ooze sometimes make a Clerk. /cultures lists the others, including the ones you have not met.
+Every extra kind in a brain makes the whole brain 5% faster.
+  TASKS [('adv','bottledsun:bio/newkind','Breed a new kind')]   REWARDS ['12 bottledsun:works_token']
+
+o_job | Gainful Employment | It would like to be useful | needs o_six
+Right-click a tank and choose [change] to give the brain a job at home. It can run the Works Intake up to twice as fast, bring the drones home sooner, or watch the sky for meteors, flares and raids.
+Only one brain can have a job at a time, and it prints no solutions while it does it. A hundred thoughts a minute does the job at full strength.
+  TASKS [('adv','bottledsun:bio/job','Give a brain a job at home')]   REWARDS ['16 bottledsun:works_token']
+
+o_all | The Full Set | Nine kinds, one of them glowing | needs o_kinds | big, optional
+The ninth is a Little Sun. It sometimes comes from two different kinds that were themselves bred, it is friends with everybody, and it belongs in the middle.
+Revision Ten was drawn up with a pencil. You have a tank of these.
+  TASKS [('adv','bottledsun:bio/kinds9','Find all nine kinds')]   REWARDS ['2 bottledsun:answer_book', '32 bottledsun:works_token']
