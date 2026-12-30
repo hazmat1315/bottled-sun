@@ -247,7 +247,7 @@ const bkHome = (server, p) => {
   let g = bkGet(server).gates[0]; if (g) { bkSend(server, p, g.d, g.x + 0.5 + (g.ax ? 0 : 2), g.y, g.z + 0.5 + (g.ax ? 2 : 0), 0); return }
   let s = server.getLevel('minecraft:overworld').getSharedSpawnPos(); bkSend(server, p, 'minecraft:overworld', s.getX() + 0.5, s.getY() + 1, s.getZ() + 0.5, 0)
 }
-const bkThrough = (server, p, g) => { if ((bkCool[p.username] || 0) > server.tickCount) return; if (bkIn(p)) bkHome(server, p); else bkEnter(server, p, 0, g) }
+const bkThrough = (server, p, g) => { if ((bkCool[p.username] || 0) > server.tickCount) return; if (!bkIn(p) && bsData(server).getInt('stage') < 12) { p.setStatusMessage(Text.of('It needs a full swarm to hold it open.').lightPurple()); return } if (bkIn(p)) bkHome(server, p); else bkEnter(server, p, 0, g) }
 BlockEvents.placed('bottledsun:star_gate', e => {
   if (!e.server) return
   if (String(e.level.dimension) === BK.dim) { if (e.player) e.player.tell(Text.of('One gate at each end is enough. This one is just furniture.').gray()); return }
@@ -259,7 +259,7 @@ BlockEvents.placed('bottledsun:star_gate', e => {
   let level = e.level, server = e.server
   list.sort((p, q) => p[1] - q[1]).forEach((q, i) => server.scheduleInTicks(5 + i + (q[3] === 'gate_veil' ? 40 : 0), () => { let st = level.getBlockState(new BPos(q[0], q[1], q[2])); if ((st.isAir() || st.canBeReplaced()) && S.gates.some(g => g.x === b.x && g.y === b.y && g.z === b.z)) bkSet(level, q[0], q[1], q[2], q[3], true) }))
   server.runCommandSilent('playsound minecraft:block.end_portal.spawn master @a ' + b.x + ' ' + b.y + ' ' + b.z + ' 0.6 0.7')
-  bsSay(server, 'The swarm leans on a point in the air until it gives way. Walk through when you are ready.', 'light_purple')
+  bsSay(server, bsData(server).getInt('stage') < 12 ? 'The ring is up. It opens when the swarm is full.' : 'The swarm leans on a point in the air until it gives way. Walk through when you are ready.', 'light_purple')
 })
 BlockEvents.broken('bottledsun:star_gate', e => {
   if (!e.server) return
@@ -377,7 +377,12 @@ const bkPull = (server, level, pos, want) => {
 const bkRound = server => {
   let S = bkGet(server), level = bkLevel(server)
   // a full swarm gives everyone at the works a Swarm Heart, once. /stars heart prints another
-  if (!S.heart && bsData(server).getInt('stage') >= 12 && server.players.size()) { S.heart = 1; server.players.forEach(p => p.give('bottledsun:swarm_heart')); bkTell(server, 'Something the size of a fist drops out of the swarm and lands in your hands. It hums. This is a Swarm Heart, and everything past here is built around it.', 'gold') }
+  if (!S.heart && (bsData(server).getInt('stage') >= 12 || byProgress(server) >= 75) && server.players.size()) { S.heart = 1; server.players.forEach(p => p.give('bottledsun:swarm_heart')); bkTell(server, 'Something the size of a fist drops out of the swarm and lands in your hands. It hums. This is a Swarm Heart, and everything past here is built around it.', 'gold') }
+  if (S.end === 2 && !S.back) { let up = false; server.players.forEach(p => { if (String(p.level.dimension) === 'minecraft:overworld') up = true }); if (up) {
+    S.back = 1; bkSave(server); let t = byTime(server.getLevel('minecraft:overworld')); server.runCommandSilent('time add ' + ((18000 - t + 24000) % 24000)); server.runCommandSilent('weather clear 24000'); byRockets(server, 40, 10)
+    bsTitle(server, 'HOME', 'The whole valley stayed up.', 'gold')
+    bkTell(server, 'Lower Halden Parish Council: "Every house has left a lamp on tonight. We did not organise it. We would like that minuted."', 'yellow'); bkTell(server, 'A man called Terry: "I counted nine. Is that right?"', 'yellow')
+  } }
   if (!level) return
   // uplinks: goods and power, from any world that is loaded
   let asleep = !S.s.some(s => s && s.st === 1) && !S.en
@@ -603,6 +608,8 @@ const bkSpawn = (server, n, scale, end) => {
 EntityEvents.spawned(e => { let m = e.entity; if (m.persistentData && m.persistentData.contains('bkEcho') && String(m.persistentData.getString('bkEcho')) !== bkRun && e.server) e.server.scheduleInTicks(1, () => m.discard()) })
 const bkHerd = server => {   // every 2 seconds
   if (!bkMobEnd) return
+  let here = 0; server.players.forEach(p => { if (bkIn(p) && p.isAlive() && !p.isSpectator()) here++ })
+  if (!here && !bkCalm(server)) { bkMobs.forEach(m => m.discard()); bkMobs = []; bkMobEnd = null; return }   // nobody left to win it, so it starts again
   bkMobAge += 40; bkMobs = bkMobs.filter(m => m.isAlive() && !m.isRemoved() && m.y > 20)
   if (bkMobAge > 3600 || bkCalm(server)) { bkMobs.forEach(m => m.discard()); bkMobs = [] }
   if (!bkMobs.length) { let f = bkMobEnd; bkMobEnd = null; f() }
@@ -751,7 +758,9 @@ const bkRank = r => { let t = 'Retired'; BK.ranks.forEach(x => { if (r >= x[0]) 
 const bkDeal = server => {
   let S = bkGet(server), r = S.en ? S.en.r + 1 : 0, pool = [], parts = []
   for (let n = 1; n <= 8; n++) BK.suns[n].parts.forEach(p => pool.push(p))
-  while (parts.length < 3) { let p = pool.splice(Math.floor(Math.random() * pool.length), 1)[0]; if (!parts.some(q => q[2] === p[2])) parts.push([p[0], Math.max(1, Math.ceil(p[1] * 20 * Math.pow(1.12, r) * BK.mult[BSD.n])), p[2], 0]) }
+  let side = []; if (biGet(server).n > 0) side.push(['bottledsun:solution', 0.3, 'Worked Solutions']); if (smGet(server).best[1]) side.push(['bottledsun:chip_s', 2, 'Grade S Chips'])
+  if (side.length && r % 2) pool = [side[Math.floor(Math.random() * side.length)]].concat(pool)
+  while (parts.length < 3) { let p = pool.splice(side.length && r % 2 && !parts.length ? 0 : Math.floor(Math.random() * pool.length), 1)[0]; if (!parts.some(q => q[2] === p[2])) parts.push([p[0], Math.max(1, Math.ceil(p[1] * 20 * Math.pow(1.12, r) * BK.mult[BSD.n])), p[2], 0]) }
   S.en = { r: r, parts: parts, t: bkNow(server) }
 }
 const bkNext = server => {
@@ -832,7 +841,7 @@ ServerEvents.tick(e => {
 // one line for the screen
 const bkGoal = server => {
   let S = bkGet(server), st = bsData(server).getInt('stage'); if (st < 12 && !S.gates.length && !S.hub) return ''
-  if (S.end === 2) return ''
+  if (S.end === 2) { let q = S.en && S.en.parts.some(p => p[3] > 0) ? S.en.parts.filter(p => p[3] < p[1])[0] : null; return q ? 'Open order ' + (S.en.r + 1) + ': ' + q[2] + ' ' + q[3] + ' of ' + q[1] : '' }
   if (S.end === 1) return 'Listen'
   if (!S.hub) return 'Next: build a Star Gate'
   let best = 0, lit = bkLitCount(S)
@@ -851,7 +860,7 @@ ServerEvents.basicPublicCommand('stars', e => {
     say(a[0] === 'clear' ? 'The rain apologises and leaves.' : 'Tick. It is ' + a[0] + ' now.', 'yellow'); return
   }
   if (a[0] === 'heart' && p) {
-    if (!S.heart) say('Finish the swarm first.', 'red'); else if (p.inventory.count('bottledsun:swarm_heart') > 0) say('You are holding one. It is humming.')
+    if (!S.heart) say('The swarm drops the first one at 75%.', 'red'); else if (p.inventory.count('bottledsun:swarm_heart') > 0) say('You are holding one. It is humming.')
     else if (p.inventory.count('bottledsun:works_token') < 10) say('A replacement Swarm Heart costs 10 Works Tokens.', 'red'); else { bfPay(p, 'bottledsun:works_token', 10); p.give('bottledsun:swarm_heart'); say('One heart. Do try to keep hold of it.', 'gold') }
     return
   }

@@ -4,9 +4,10 @@ A small client-side mod. Hold W on one of our blocks and Create's Ponder window 
 
 - `build.sh` draws the schematics, compiles, and writes `../overrides/mods/haldenponder-1.0.0.jar`.
 - `tools/check.sh` tests everything, writes the lang file, then builds the jar. **Use this one after any change to a scene.** The text only reaches players through the lang file. It takes a minute or two.
+- `HEAP=1200m tools/check.sh` does the same in less memory. Use it when the game is running on the same machine.
 - `tools/check.sh railgun` runs and draws only the scenes with "railgun" in their id.
 
-Neither one starts the game. `check.sh` loads the real Create, Ponder, Ballistix and Dyson code in a plain JVM and plays each scene tick by tick, including rewind. Pictures of every text land in `build/preview/`. Look at them.
+Neither one starts the game. `check.sh` loads the real Create, Ponder, Ballistix, Dyson and Halden Collider code in a plain JVM and plays each scene tick by tick, including rewind. Pictures of every text land in `build/preview/`. Look at them.
 
 ## Adding a scene
 
@@ -27,9 +28,11 @@ Neither one starts the game. `check.sh` loads the real Create, Ponder, Ballistix
 
 ## Rules that save time
 
-- Blocks and items go by name (`Things`). An id that does not exist is skipped, and its scene is not registered.
+- Blocks and items go by name (`Things`). `bottledsun:culture#3` is an item with picture 3. An id that does not exist is skipped, and its scene is not registered.
 - Wait with `s.wait(n)`, never with `s.b.idle(n)`, or the belts stop.
 - No percent signs in text. The lang system reads them as gaps to fill in.
 - Ponder sets no blocks outside the box the schematic fills. If a scene builds upwards, put an invisible `light` block in the far top corner (see `habitat_core/dome`).
-- Blocks from mods that `check.sh` does not load are plain stand-ins there. If such a block has its own block entity (Mekanism, AE2, haldencollider), its ticking has not been tested: use a plain block for decoration, or load the mod in `tools/harness/Harness.java`.
+- Blocks from mods that `check.sh` does not load are plain stand-ins there. If such a block has its own block entity (Mekanism, AE2), its ticking has not been tested: use a plain block for decoration, or load the mod in `tools/harness/Harness.java`.
+- Our own blocks with states (Culture Tank, Trace) are stand-ins with the same states. They are listed in `Harness.props`, so add new ones there.
+- The collider's barrel is drawn by the collider's own renderer, in the game and in `check.sh`. To make it, set `formed=true` on the Detector and all 120 shells at once, and call `triggerEvent(1, n)` on the Detector to open it. The mod's beam of light is only drawn near the player's real position, so `ColliderScenes.race` uses particles instead.
 - The pictures leave out particles, birds and most spinning parts.

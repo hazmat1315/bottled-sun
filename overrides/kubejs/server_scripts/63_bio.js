@@ -220,6 +220,7 @@ const biSwap = (level, B, k, c) => {
   let at = null
   BI_SIDES.forEach(s => { let x = biStep(k, s), r = B.m[x]; if (r && r.t === 'T' && r.c && r.c[0] === c[0] && biScore(r.c) < biScore(c) && (!at || biScore(r.c) < biScore(B.m[at].c))) at = x })
   if (!at) return false
+  let was = B.m[at].c; if (B.shelf.length < 12 && !B.shelf.some(o => biSame(o, was))) B.shelf.push(was)
   B.m[at].c = c; B.m[at].l = -1; biLook(level, at, B.m[at]); return true
 }
 // a nursery: two awake neighbours, a little food, and patience
@@ -233,7 +234,7 @@ const biRaise = (server, level, k, have, bite) => {
   let c = biBreed(near[i], near[j]), keep = r.k !== 'best' || biBest(B, c)
   r.g = 0; biNote(server, c); biAdv(server, 'young')
   if (!keep) { biFx(server, k, 'minecraft:bubble_pop', null); return }   // let go in the canal, where they do very well
-  // better than a parent of its own kind? Then it moves straight in. The Seed Bank still remembers the parent
+  // better than a parent of its own kind? Then it moves straight in. The parent goes on a Seed Bank shelf if there is room
   if (r.k === 'best' && biSwap(level, B, k, c)) { biFx(server, k, 'minecraft:heart', 'minecraft:entity.frog.lay_spawn', 1.3); return }
   r.c = c; biFx(server, k, 'minecraft:heart', 'minecraft:entity.frog.lay_spawn', 1.3)
   biShelve(server, level, k)

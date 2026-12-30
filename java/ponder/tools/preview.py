@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Draws the frames that tools/check.sh wrote, so that the scenes can be looked at without the game.
 python3 tools/preview.py <dump dir> <out dir> [scene name part]   One contact sheet per scene, one picture per text.
-Same camera as Ponder. Block entity models (spinning parts, chests) and particles are not drawn, and blended glass is only roughly right."""
+Same camera as Ponder. Block entity models (spinning parts, chests) and particles are not drawn, except the collider's barrel, and blended glass is only roughly right."""
 import io, json, math, pathlib, re, sys, zipfile
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 PACK = pathlib.Path(__file__).resolve().parent.parent.parent
-JARS = [zipfile.ZipFile(p) for p in [next((PACK / "client/libraries/net/minecraft/client").glob("*/*-extra.jar"))] + [next((PACK / "mods").glob(g)) for g in ("create-1*.jar", "ballistix*.jar", "dysoncube*.jar", "Northstar*.jar", "Mekanism-1*.jar", "tfmg*.jar", "createaddition*.jar", "voltaic*.jar") if list((PACK / "mods").glob(g))]]
+JARS = [zipfile.ZipFile(p) for p in [next((PACK / "client/libraries/net/minecraft/client").glob("*/*-extra.jar"))] + [next((PACK / "mods").glob(g)) for g in ("create-1*.jar", "ballistix*.jar", "dysoncube*.jar", "Northstar*.jar", "Mekanism-1*.jar", "tfmg*.jar", "createaddition*.jar", "voltaic*.jar") if list((PACK / "mods").glob(g))] + sorted((PACK / "overrides/mods").glob("haldencollider-*.jar"))[-1:]]
 FILES = {n: z for z in JARS for n in z.namelist() if n.startswith("assets/")}
 def raw(path):
     p = PACK / "overrides/kubejs" / path
@@ -16,6 +16,7 @@ def ns(s, d="minecraft"): return s.split(":") if ":" in s else (d, s)
 _t, _m = {}, {}
 def tex(name):
     if name not in _t:
+        if name == "light": _t[name] = np.ones((1, 1, 4), np.float32); return _t[name]
         a, b = ns(name); d = raw(f"assets/{a}/textures/{b}.png")
         if d is None: _t[name] = np.ones((1, 1, 4), np.float32) * np.array([.8, .2, .8, 1], np.float32)
         else:
@@ -102,7 +103,8 @@ def draw(s, fr):
         if not ok.any(): return
         q = tex(t); th, tw = q.shape[:2]; px = q[np.clip(((a * UV[0, 1] + b * UV[1, 1] + g * UV[2, 1]) % 1.00001 * th).astype(int), 0, th - 1), np.clip(((a * UV[0, 0] + b * UV[1, 0] + g * UV[2, 0]) % 1.00001 * tw).astype(int), 0, tw - 1)]
         cc = c[y0:y1 + 1, x0:x1 + 1]; col = px[..., :3] * sh * np.array(tint)
-        if glass: al = np.clip(px[..., 3], 0, .75)[..., None]; cc[ok] = (cc * (1 - al) + col * al)[ok]
+        if t == "light": cc[ok] = np.minimum(1, cc[ok] + np.array(tint))
+        elif glass: al = np.clip(px[..., 3], 0, .75)[..., None]; cc[ok] = (cc * (1 - al) + col * al)[ok]
         else: ok &= px[..., 3] > .5; cc[ok] = col[ok]; zz[ok] = Z[ok]
     def quad(P, UV, t, glass=False, tint=(1, 1, 1), both=False):
         S = pr(P); n = np.cross(P[1] - P[0], P[2] - P[0]); L = np.linalg.norm(n)
@@ -120,6 +122,9 @@ def draw(s, fr):
                 if m and (FULL.search(m) and not clear(m) or g and m == b): continue
             if g: late.append((float((R @ (P.mean(0) + off))[2]), P + off, UV, t, (.25, .45, 1) if b.startswith("minecraft:water") else (1, 1, 1)))
             else: quad(P + off, UV, t)
+    for m in fr.get("mesh", []):   # the barrel of the collider, as its own renderer drew it. Light is added at the end
+        if m[0]: v = np.array(m[1:], float).reshape(4, 5); quad(v[:, :3], v[:, 3:], m[0])
+        else: v = np.array(m[1:], float).reshape(4, 7); late.append((9e9, v[:, :3], np.zeros((4, 2)), "light", v[:, 3:6].mean(0) * v[:, 6].max()))
     for i in fr["items"]:
         a, b = ns(i[3]); v = np.array(i[:3]); r = .55 if i[4] else .3
         if i[3] == "ballistix:condensive" or raw(f"assets/{a}/textures/item/{b}.png") is None and (raw(f"assets/{a}/blockstates/{b}.json") or raw(f"assets/{a}/models/item/{b}.json")):
@@ -128,7 +133,7 @@ def draw(s, fr):
             continue
         t = f"{a}:item/{b}"; m = model(f"{a}:item/{b}")["textures"].get("layer0"); t = m or t; ex, ey = R.T @ [1, 0, 0], R.T @ [0, 1, 0]
         quad(np.array([v - ex * r - ey * r, v - ex * r + ey * r, v + ex * r + ey * r, v + ex * r - ey * r]) / 1, np.array([(0, 0), (0, 1), (1, 1), (1, 0)], float), t, both=True)
-    for _, P, UV, t, tint in sorted(late, key=lambda q: q[0]): quad(P, UV, t, True, tint)
+    for _, P, UV, t, tint in sorted(late, key=lambda q: q[0]): quad(P, UV, t, True, tint, t == "light")
     im = Image.fromarray((np.clip(c, 0, 1) * 255).astype(np.uint8)); d = ImageDraw.Draw(im); f = ImageFont.load_default(15)
     for tx in fr["text"]:
         X, Y = pr([tx[:3]])[0][:2] if tx[0] is not None else (w * .4, h * .3); words, lines = tx[3].split(), [""]

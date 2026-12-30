@@ -146,7 +146,7 @@
 	quest.100D7D4C7C11777B.quest_desc: [
 		"Better than iron at everything, and the start of proper industry."
 		""
-		"From here on almost everything wants it, so put a belt on the furnace and leave it running."
+		"From here on almost everything wants it, so put a funnel and a belt on the casting basins and leave it running."
 	]
 	quest.100D7D4C7C11777B.quest_subtitle: "Bessemer sends his regards"
 	quest.100D7D4C7C11777B.title: "Steel"
@@ -160,7 +160,7 @@
 	quest.1011D6760DDCC283.quest_subtitle: "15 wide, sea view, no garden"
 	quest.1011D6760DDCC283.title: "A Dry Room"
 	quest.1029A21CF26E9819.quest_desc: [
-		"Spin it and you get electricity, which is how you power AE2 without coal. It comes from Create Crafts and Additions. The &belectric motor&r is the same thing backwards."
+		"Spin it and you get electricity, which is how you power AE2 without coal. Wire it to an &bEnergy Acceptor&r on the network. It comes from Create Crafts and Additions. The &belectric motor&r is the same thing backwards."
 	]
 	quest.1029A21CF26E9819.quest_subtitle: "Tier 2. SU into FE."
 	quest.1029A21CF26E9819.title: "Alternator"
@@ -382,6 +382,8 @@
 		"Mix the liquor with 1 zinc for 6 platinum nuggets. The black residue goes in the next quest."
 		""
 		"This line only drinks 900 mB of Royal Water a minute, so one small vat and a tank is plenty."
+		""
+		"Nitrate is the hungry part: a full line eats about 36 dirt a minute. An Extractor on a &bBad Air Pocket&r in the Underworks gives it for nothing."
 	]
 	quest.1269E2D05A1EDD42.quest_subtitle: "It is orange and it eats gold"
 	quest.1269E2D05A1EDD42.title: "Royal Water"
@@ -538,6 +540,8 @@
 		"Crush Abyssal Nodules. Put 4 fines and 1 coke dust in a &bheated mixer&r, then crush the Nodule Matte that comes out."
 		""
 		"Sixteen nodules make about 4 nickel, 4 titanium and a pinch of platinum and benthium. Build everything else on this chart when that stops being enough."
+		""
+		"Nodules shed copper nuggets as they crush. Filter them out, or they fill up the mixer."
 	]
 	quest.13AA3EFCBB2B40D7.quest_subtitle: "The Nodule Line, lazy version"
 	quest.13AA3EFCBB2B40D7.title: "Potato Soup"
@@ -585,7 +589,7 @@
 		""
 		"It can do maths now. It mostly uses this to count the days."
 		""
-		"Two books open here. &bUpwards&r is rockets, and &bThe Long Lines&r is where nodules, slag and sand turn into better metals and chips."
+		"The &bUpwards&r book opens here. It is about rockets."
 	]
 	quest.146763CD068FBDD2.quest_subtitle: "Chapter 5 complete"
 	quest.146763CD068FBDD2.title: "The Logic Core"
@@ -655,14 +659,14 @@
 	quest.15168581219014B7.quest_subtitle: "Halden's canteen was never cleaned"
 	quest.15168581219014B7.title: "Something Behind The Kettle"
 	quest.151DC7808D385966.quest_desc: [
-		"A full swarm has a pulse, apparently. This is it. Everything in this chapter is crafted around the Swarm Heart, and it always stays in the grid."
+		"At three quarters, a swarm has a pulse. This is it. Everything in this chapter is crafted around the Swarm Heart, and it always stays in the grid."
 		""
 		"Do not put it in the Surplus Bin. Lost it anyway? /stars heart."
 	]
 	quest.151DC7808D385966.quest_subtitle: "It is humming"
 	quest.151DC7808D385966.title: "Something Fell Off"
 	quest.153F73ABCB14DE77.quest_desc: [
-		"Coal in, power out. Alternatively, a &bCreate alternator&r from the Power Routes section runs it off your water wheel."
+		"Coal in, power out. Alternatively, a &bCreate alternator&r from the Power Routes section runs it off your water wheel, through an &bEnergy Acceptor&r on the network."
 	]
 	quest.153F73ABCB14DE77.quest_subtitle: "It burns coal and hums"
 	quest.153F73ABCB14DE77.title: "Power the Network"
@@ -748,7 +752,7 @@
 		""
 		"&bL&r this book   &bM&r map   &bB&r backpack   &bO&r wireless terminal   &bP&r parcels   &bU&r waypoints"
 		""
-		"&b`&r mine a whole vein (hold, then Shift and scroll for shapes)   &b\\\\&r build menu   &b.&r construction stick   &bCtrl Z&r undo a build"
+		"&b`&r mine a whole vein (hold, then Shift and scroll for shapes)   &b\\\\&r build menu   &b.&r construction stick   &bCmd Z&r undo a build (Ctrl Z on Windows)"
 		""
 		"&bR&r reload   &bG&r fire mode   &bV&r melee   &bX&r zoom   &b;&r attachments   &bZ&r dodge roll   &bC&r crawl"
 		""
@@ -765,7 +769,7 @@
 		""
 		"The Diesel Generators tower makes fuel only. &bPlastic needs naphtha&r, and naphtha needs TFMG's."
 		""
-		"&aOn Easy&r the tower gives more than twice as much naphtha."
+		"&aOn Easy&r the tower gives 200 mB of naphtha from 340 mB of crude. On Medium it is 140."
 	]
 	quest.15D6626EE33C21B5.quest_subtitle: "It is just a very tall kettle"
 	quest.15D6626EE33C21B5.title: "Distillation"
@@ -792,6 +796,8 @@
 		"The next chapter starts with looking for oil, so pack for a walk."
 		""
 		"A Pressure Core also makes a &bDive Bell&r. The Deep has titanium, and nothing else at this stage does."
+		""
+		"&bThe Long Lines&r book opens here too. It is where nodules, slag and sand turn into better metals and chips."
 	]
 	quest.160D3B03BA7A9D4D.quest_subtitle: "Chapter 4 complete"
 	quest.160D3B03BA7A9D4D.title: "The Pressure Core"
@@ -825,6 +831,8 @@
 		"&bRare Mud&r turns up in Leach Residue, leached uranium, and Red Mud from an arc vat smelting bauxite powder with fluoride. Four Red Mud and a coke dust in a heated mixer make one or two."
 		""
 		"&bSteel mixer vat, heat 2&r: 4 Rare Mud and 250 mB of acid. Then a &bsteel centrifuge vat&r, no heat: 500 mB of that and 100 mB of kerosene, for 2 gallium and 2 didymium. Pipe the kerosene back in, because 90 mB of it survives."
+		""
+		"The first vat leaves a &bcement&r every batch. Take it out, or the vat stops at 64."
 	]
 	quest.16B72CED0BA2654F.quest_subtitle: "Gallium, from things you threw away"
 	quest.16B72CED0BA2654F.title: "Priced Like Perfume"
@@ -913,9 +921,9 @@
 	quest.1795DA8C49A8CE49.quest_subtitle: "Homework, forty years late"
 	quest.1795DA8C49A8CE49.title: "Four Sets of Notes"
 	quest.17AA1C8652DC125A.quest_desc: [
-		"&bCinder&r in the basin with the silicon: no superheat, and a boule in half the time. Add a &bTrinity Frit&r as well and 648 mB makes 2 boules."
+		"&bCinder&r in the basin with the silicon: ordinary heat is enough, and one boule in five comes out double. Add a &bTrinity Frit&r as well and every second one does."
 		""
-		"&bSmoker Brine&r from the Deep: 250 mB etches 4 wafers three times as fast as acid. Get it with an Extractor on a Smoker Field and bring it home in tanks."
+		"&bSmoker Brine&r from the Deep: 250 mB etches 4 wafers three times as fast as acid, and leaves a copper nugget to filter out. Put a drill in an Extractor on a Smoker Field, and carry it home in a Mekanism &bBasic Fluid Tank&r, which stays full when you pick it up."
 		""
 		"&bFrozen Lightning&r from the Storm Halls: 2 blocks melt into 432 mB of liquid silicon in a superheated mixer, with no quartz at all."
 	]
@@ -1061,7 +1069,7 @@
 	quest.1935259E7495F34C.quest_subtitle: "The first one is free"
 	quest.1935259E7495F34C.title: "Belts"
 	quest.1945892DE4398748.quest_desc: [
-		"Eight revisions made a light. Eight lights went out. They all went to the same place, and now you have enough power to hold the door open."
+		"Eight revisions made a light. Eight lights went out. They all went to the same place, and a full swarm has the power to hold the door open."
 		""
 		"Put it down somewhere clear, 9 wide and 9 tall, and walk through. Bring lunch. The gate takes two Books of Answers and a Plasma Core."
 	]
@@ -1181,6 +1189,8 @@
 		"Steel casings, engineering processors and a great deal of steel. You own a nuclear reactor. Be rude about electricity. Each processor eats a diamond, so get a &bdiamond drill&r running first."
 		""
 		"&aPerk:&r &6Site radio&r: you move faster, and prospector drones can fly."
+		""
+		"A &bGrade A Chip&r counts as a processor here."
 	]
 	quest.1A358DC24DE6F367.quest_subtitle: "Powered by the thing you just turned on"
 	quest.1A358DC24DE6F367.title: "The Casing Order"
@@ -1206,6 +1216,8 @@
 		"One Blaze is enough for this quest, though you will want more burners later."
 		""
 		"While you are there, mine about &b200 quartz&r and a few &bglowstone&r. You will need both, and it saves a second trip."
+		""
+		"With Combat off there are no Blazes. Bring home glowstone, magma blocks and lava. Two glowstone dust, a magma block and a splash of lava in a mixer make &bblaze powder&r. Craft the empty burner with one powder, a magma block and a gold ingot."
 	]
 	quest.1A6EDEEE5F58F17B.quest_subtitle: "Twenty minutes, tops. Famous last words."
 	quest.1A6EDEEE5F58F17B.title: "A Brief Trip to Hell"
@@ -1231,6 +1243,8 @@
 		"If you tore something down, this is where you find out. If you never did, you get to stand in the middle and watch the entire works run at once. Take a screenshot."
 		""
 		"&aPerk:&r Fly anywhere in the Overworld. And the seal for the fusion controller."
+		""
+		"Any &bGrade A&r or &bGrade B Chip&r counts as a basic circuit here."
 	]
 	quest.1AEF49390877EE0D.quest_subtitle: "Everybody, all at once"
 	quest.1AEF49390877EE0D.title: "First Light"
@@ -1267,7 +1281,7 @@
 		""
 		"Faster machines use more SU. If everything stops at once, the network is overstressed, so add another wheel."
 		""
-		"A &blarge water wheel&r is a cheap upgrade, and it looks right on the side of a cottage."
+		"A &blarge water wheel&r makes twice the power but turns at half the speed, so it needs one more pair of cogs. It looks right on the side of a cottage."
 	]
 	quest.1BC78E8497578332.quest_subtitle: "Rated for one (1) river"
 	quest.1BC78E8497578332.title: "Water Wheel"
@@ -1509,6 +1523,8 @@
 	quest.1E6CAB27323D1531.title: "Thermobaric"
 	quest.1E86986347CC88D4.quest_desc: [
 		"The mornings are a touch dimmer. The Lower Halden Parish Council has written to you about its tomatoes. It will write again. It has found a printer."
+		""
+		"&aYours for good:&r the swarm holds you up, so you can fly in every world it reaches."
 	]
 	quest.1E86986347CC88D4.quest_subtitle: "25 percent"
 	quest.1E86986347CC88D4.title: "Noticed"
@@ -1633,6 +1649,8 @@
 		"Items go in from &bunderneath&r: an AE2 export bus or a Mekanism transporter. Hoppers cannot push up. Power goes in underneath or into the pillar, up to 256,000 FE a tick at full tilt."
 		""
 		"One gun fires beams or sails, not both. Build two."
+		""
+		"The guns only fire while their chunks are loaded. Give them, and the lines that feed them, a &bchunk loader&r before you leave the Overworld."
 	]
 	quest.300562AFF2A826E9.quest_subtitle: "Items underneath. Neighbours inside"
 	quest.300562AFF2A826E9.title: "The Big Gun"
@@ -1737,6 +1755,8 @@
 		"One &bhatch in the wall&r lets hot air in. A second hatch in the top hole collects furnace gas. In goes coke, limesand (crushed limestone), and &braw or crushed iron&r. It will not take ingots."
 		""
 		"&bBlast stoves&r, 3 tall, burn creosote first and then that furnace gas. They breathe through &bair intakes&r: a 3x3 of nine at 128 RPM and one stove feed a furnace on crushed iron. Raw iron makes twice the steel, but wants 192 RPM and two stoves. Hold W on the output block to see it all move."
+		""
+		"Steel comes out of the output block as a &bliquid&r, and so does &bslag&r. Pump the steel into &bCasting Basins&r, which make 6 ingots a minute each. Send the slag to basins of its own or a big tank, because the furnace stops when either one backs up. A &bSmart Fluid Pipe&r on each branch keeps them apart."
 	]
 	quest.310EDB0EEDEC2DEE.quest_subtitle: "Not the 3x3 crafting recipe one"
 	quest.310EDB0EEDEC2DEE.title: "The Blast Furnace"
@@ -1746,6 +1766,8 @@
 		"Seal IX opens the way to the Crater. The perk makes you break blocks half again as fast."
 		""
 		"When it fills, the night shift finds out you are still in business. With combat on, they come back better dressed."
+		""
+		"While it fills, find the notes from Revisions Three, Five and Seven. Seven is in orbit, and if you have never built a rocket that is the longest job in the next chapter."
 	]
 	quest.311721A07CAA03F5.quest_subtitle: "Order 9. Works Seal IX"
 	quest.311721A07CAA03F5.title: "The Quiet Order"
@@ -1884,6 +1906,11 @@
 	]
 	quest.33193CF6CD766FFD.quest_subtitle: "He kept his numbers"
 	quest.33193CF6CD766FFD.title: "Beat The Boss"
+	quest.332756FA2230B1F8.quest_desc: [
+		"The Parish Council bought it for the bunting and then read your letters. 32 packages of sails and 12 of beams, about 1% of the swarm on Medium."
+	]
+	quest.332756FA2230B1F8.quest_subtitle: "20 tokens"
+	quest.332756FA2230B1F8.title: "Shop: Council Foil"
 	quest.33442A65E0F53AA0.quest_desc: [
 		"Eight ender pearls, one careful owner."
 	]
@@ -2011,6 +2038,8 @@
 	quest.3479819F559C70A9.title: "Gainful Employment"
 	quest.3480B0FBDD1BC9F1.quest_desc: [
 		"Mix two clay balls and a sand for four fireclay balls. Smelt each into a brick, then craft four bricks into a block. They line the blast furnace so that the inside stays inside."
+		""
+		"That is 128 bricks. Blow a fan through lava at a belt or a pile of them and it bakes whole stacks at once."
 	]
 	quest.3480B0FBDD1BC9F1.quest_subtitle: "Bricks with a thick skin"
 	quest.3480B0FBDD1BC9F1.title: "Fireproof Bricks"
@@ -2074,6 +2103,8 @@
 	quest.34B4AA80197AF639.title: "It Gets Hot"
 	quest.34EA6B2F9D4671E8.quest_desc: [
 		"With combat on, two waves come at the next dusk. With it off, spare parts fall from the sky for you to collect."
+		""
+		"At 75 percent something drops out of it. The next chapter is built round that, so you can make the parts while the last sails go up."
 	]
 	quest.34EA6B2F9D4671E8.quest_subtitle: "50 percent"
 	quest.34EA6B2F9D4671E8.title: "Half a Star"
@@ -2102,6 +2133,8 @@
 		"Works like the Intake: put it on a 3x3 of barrels and run your belts in. It also needs a serious power cable, and a Book of Answers to build."
 		""
 		"Whatever you feed it turns up at the suns at once, whether or not you are there, so you can stop carrying things."
+		""
+		"It stops when its chunk is not loaded, so give the uplink and the lines that feed it a &bchunk loader&r."
 	]
 	quest.3536B88667EAB44B.quest_subtitle: "Your parcel has been left with a neighbour, 900 light years away"
 	quest.3536B88667EAB44B.title: "Post Room"
@@ -2420,6 +2453,8 @@
 		"{image:bottledsun:textures/gui/lines/chips.png width:300 height:108 align:center}"
 		""
 		"Smelt quartz in the &bblast furnace&r for liquid silicon, 40 mB each. Put 432 mB and 1 redstone in a &bsuperheated basin under a press&r for a Silicon Boule, then run it through a &bMechanical Saw&r for 8 wafers."
+		""
+		"Half the boules leave a silicon ingot as well. Give it its own funnel, or it ends up in the etching vat."
 	]
 	quest.39772578C9418173.quest_subtitle: "The Chip Fab, lazy version, part one"
 	quest.39772578C9418173.title: "One Good Crystal"
@@ -2718,7 +2753,7 @@
 		""
 		"The gold line above your air tells you what to do next. &b/goal&r hides it."
 		""
-		"Attacks come from camps in the hills. You can go and find them, or you can post them something. See &cThe War Room&r."
+		"Attacks come from camps in the hills. You can go and find them, or you can post them something. &cThe War Room&r book covers it, and opens after the Brass Core."
 	]
 	quest.3CF91B87B62782D1.quest_subtitle: "How everything here connects"
 	quest.3CF91B87B62782D1.title: "The Valley Is Watching"
@@ -2888,11 +2923,13 @@
 		"Two steel vats, 6 tiles and 1 Hotwork Steel make 2 &bFireproof Chemical Vats&r. Build a flat 3x3 of them and put 3 Electrode Holders with Graphite Electrodes against it. It needs no burner."
 		""
 		"It smelts bauxite twice as well as the starter cell if you add fluoride, and it is the only thing that will melt Trinity Frit."
+		""
+		"Bauxite gives off carbon dioxide in here too, so it needs a pump and an &bexhaust&r."
 	]
 	quest.3E9F8B009D25558B.quest_subtitle: "Nine blocks, three sticks of lightning"
 	quest.3E9F8B009D25558B.title: "The Arc Vat"
 	quest.3F102D0A4F87A17B.quest_desc: [
-		"Put a &6Surplus Bin&r on a barrel and send your overflow there. It pays a token per 100 points: a steel ingot is 3, a mechanism 12, a circuit board 40. After 40 tokens in a day it pays half, because the valley only has so many cakes."
+		"Put a &6Surplus Bin&r on a barrel and send your overflow there. It pays a token per 100 points: a steel ingot is 3, a mechanism 12, a circuit board 20. After 40 tokens in a day it pays half, because the valley only has so many cakes."
 		""
 		"The best use is at the &bend of a full line&r, so nothing upstream ever jams."
 	]
@@ -2923,6 +2960,8 @@
 		"&bAbyssal Nodules&r lie on the sea floor from about &b150 m&r down, which is far past a copper helmet. Until you have a better one, find a &bNodule Field&r vein under the shallow shelf and put a drill on it. Each one is a lump of several metals that do not want to be separated."
 		""
 		"The quick way gets you a little. The &blong line&r gets you nearly everything. Both are in the Long Lines book."
+		""
+		"The finder names the nearest field, which is often in a trench. Keep swimming: a shallow one is usually within 350 blocks."
 	]
 	quest.3F62541D6A2D714C.quest_subtitle: "They grow a millimetre every million years. You have a drill"
 	quest.3F62541D6A2D714C.title: "Metal Potatoes"
@@ -2932,6 +2971,8 @@
 		"Circuit boards need it. So does anything that flies."
 		""
 		"The last step is four powder in a &bsteel vat&r (not cast iron) with two copper electrodes and heat level 2."
+		""
+		"It also makes &bcarbon dioxide&r. Pump that into an &bexhaust&r, or the vat stops after eight batches."
 	]
 	quest.3F67649A8B3E577C.quest_subtitle: "Or aluminum. We are not doing this today."
 	quest.3F67649A8B3E577C.title: "Aluminium"

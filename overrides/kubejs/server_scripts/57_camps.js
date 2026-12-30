@@ -59,6 +59,7 @@ const bcGet = server => {
   try { if (s) o = JSON.parse(s) } catch (e) { console.error('camps: could not read saved camps: ' + e) }
   let def = { n: 1, list: [], due: [], wr: [], fall: 0, calm: 0, kills: 0, radio: 0, hold: [] }
   for (let k in def) if (o[k] === undefined || o[k] === null) o[k] = def[k]
+  o.list.forEach(c => { if (c.fl && c.fx === undefined) { c.fx = c.x; c.fz = c.z } })
   bcS = o
   return bcS
 }
@@ -524,7 +525,7 @@ const bcLaunch = (server, over, c, now, all) => {
     bsTitle(server, 'FUEL ALERT', 'The ' + T.name + ' to the ' + bcDir(c.x - H.x, c.z - H.z) + ' is fuelling up.', 'red'); bcSiren(server)
     bsSay(server, 'They launch in ' + warn / 20 + ' seconds. Power the defences, or flatten the site first: X ' + c.x + '  Z ' + c.z, 'red'); return
   }
-  if (now < c.wn) { let left = Math.round((c.wn - now) / 20); if (left % 15 === 0) { bcSiren(server); bsSay(server, 'Launch in ' + left + '.', 'red') } return }
+  if (now < c.wn) { let left = Math.round((c.wn - now) / 20); if (left > 0 && left % 15 === 0) { bcSiren(server); bsSay(server, 'Launch in ' + left + '.', 'red') } return }
   c.wn = 0; c.nx = now + Math.round(BC.fire[BSD.n] * 1200 * (0.8 + Math.random() * 0.4)); bcDirty = true
   let n = T.fire === 3 ? 3 : c.st >= 8 ? 2 : 1, aim = bcTarget(server, over, n)
   if (!aim.length) { bsSay(server, 'They argued about the coordinates and went to bed.', 'gray'); c.nx = now + 12000; return }

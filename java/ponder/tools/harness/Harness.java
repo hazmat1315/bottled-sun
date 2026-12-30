@@ -1,8 +1,8 @@
 import java.lang.reflect.*; import java.nio.file.*; import java.util.*; import java.util.function.*;
-import net.minecraft.*; import net.minecraft.core.registries.*; import net.minecraft.resources.*; import net.minecraft.server.Bootstrap; import net.minecraft.world.item.*; import net.minecraft.world.level.block.*; import net.minecraft.world.level.block.state.*;
+import net.minecraft.*; import net.minecraft.core.registries.*; import net.minecraft.resources.*; import net.minecraft.server.Bootstrap; import net.minecraft.world.item.*; import net.minecraft.world.level.block.*; import net.minecraft.world.level.block.state.*; import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.neoforged.api.distmarker.Dist; import net.neoforged.bus.api.*; import net.neoforged.fml.*; import net.neoforged.fml.config.*; import net.neoforged.fml.event.IModBusEvent; import net.neoforged.fml.loading.*; import net.neoforged.neoforge.registries.*; import net.neoforged.neoforgespi.language.*;
 import com.electronwill.nightconfig.core.CommentedConfig;
-/** Test only. Boots Minecraft's registries with Create, Ponder, Ballistix and Dyson in a plain JVM: no game, no window, no server. */
+/** Test only. Boots Minecraft's registries with Create, Ponder, Ballistix, Dyson and Halden Collider in a plain JVM: no game, no window, no server. */
 public class Harness {
   static sun.misc.Unsafe U; static { try { Field f = sun.misc.Unsafe.class.getDeclaredField("theUnsafe"); f.setAccessible(true); U = (sun.misc.Unsafe) f.get(null); } catch (Exception e) { throw new Error(e); } }
   static Field fld(Class<?> c, String n) { for (Class<?> k = c; k != null; k = k.getSuperclass()) try { return k.getDeclaredField(n); } catch (NoSuchFieldException e) { } throw new Error(c + "." + n); }
@@ -37,14 +37,14 @@ public class Harness {
     FMLPaths.loadAbsolutePaths(tmp);
     LoadingModList lml = LoadingModList.of(List.of(), List.of(), List.of(), List.of(), Map.of()); setS(FMLLoader.class, "loadingModList", lml);
     ModList ml = ModList.of(List.of(), List.of());
-    for (String s : new String[]{"minecraft", "neoforge", "ponder", "flywheel", "create", "voltaic", "ballistix", "titanium", "dysoncubeproject", "bottledsun"}) MODS.put(s, new Box(info(s)));
+    for (String s : new String[]{"minecraft", "neoforge", "ponder", "flywheel", "create", "voltaic", "ballistix", "titanium", "dysoncubeproject", "haldencollider", "bottledsun"}) MODS.put(s, new Box(info(s)));
     set(ml, "mods", new ArrayList<ModContainer>(MODS.values())); set(ml, "sortedContainers", new ArrayList<ModContainer>(MODS.values())); Map<String, ModContainer> ix = new HashMap<>(MODS); set(ml, "indexedMods", ix); set(ml, "sortedList", MODS.values().stream().map(ModContainer::getModInfo).toList()); set(ml, "modFileScanData", new ArrayList<>());
     Map<String, Object> files = new HashMap<>(); for (String q : MODS.keySet()) { Object mf = U.allocateInstance(net.neoforged.fml.loading.moddiscovery.ModFile.class), fi = U.allocateInstance(net.neoforged.fml.loading.moddiscovery.ModFileInfo.class); set(mf, "fileModFileScanData", new ModFileScanData()); set(fi, "modFile", mf); files.put(q, fi); } set(ml, "fileById", files);
     SharedConstants.tryDetectVersion(); Bootstrap.bootStrap(); GameData.unfreezeData(); ((net.minecraft.core.MappedRegistry<?>) (Object) BuiltInRegistries.REGISTRY).unfreeze();
     mod("neoforge", "net.neoforged.neoforge.common.NeoForgeMod");
     mod("ponder", "net.createmod.ponder.NeoForgePonder");
     mod("create", "com.simibubi.create.Create");
-    for (String[] m : new String[][]{{"voltaic", "voltaic.Voltaic"}, {"ballistix", "ballistix.Ballistix"}, {"dysoncubeproject", "com.buuz135.dysoncubeproject.DysonCubeProject"}}) try { mod(m[0], m[1]); } catch (Throwable t) { System.err.println("!! " + m[0] + " did not load"); t.printStackTrace(); }
+    for (String[] m : new String[][]{{"voltaic", "voltaic.Voltaic"}, {"ballistix", "ballistix.Ballistix"}, {"dysoncubeproject", "com.buuz135.dysoncubeproject.DysonCubeProject"}, {"haldencollider", "works.halden.collider.HaldenCollider"}, {"haldencollider", "works.halden.collider.client.ColliderClient"}}) try { mod(m[0], m[1]); } catch (Throwable t) { System.err.println("!! " + m[0] + " did not load"); t.printStackTrace(); }
     MODS.get("bottledsun").bus.addListener((RegisterEvent e) -> { try { for (String l : Files.readAllLines(ids)) { String[] w = l.split(" "); ResourceLocation r = ResourceLocation.parse(w[1]); if (missing.contains(w[1])) continue;
       if (w[0].equals("block")) e.register(Registries.BLOCK, r, () -> stub(r)); else e.register(Registries.ITEM, r, () -> BuiltInRegistries.BLOCK.containsKey(r) ? new BlockItem(BuiltInRegistries.BLOCK.get(r), new Item.Properties()) : new Item(new Item.Properties())); } } catch (java.io.IOException x) { throw new RuntimeException(x); } });
     setS(net.minecraft.client.Minecraft.class, "instance", U.allocateInstance(net.minecraft.client.Minecraft.class));
@@ -57,7 +57,16 @@ public class Harness {
     BlockBehaviour.Properties p = BlockBehaviour.Properties.of();
     if (r.getPath().equals("smoker_vent")) return new Block(p) { protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> b) { b.add(com.simibubi.create.content.processing.burner.BlazeBurnerBlock.HEAT_LEVEL); } };
     if (r.getPath().equals("spore_lamp")) return new Block(p) { protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> b) { b.add(net.minecraft.world.level.block.state.properties.BlockStateProperties.WATERLOGGED); } };
+    if (r.getNamespace().equals("bottledsun")) { var own = props(r.getPath()); if (!own.isEmpty()) return new Block(p) { protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> b) { props(r.getPath()).forEach(b::add); } }; }
     return new Block(p);
   }
+  /** the same block states as in items6.js and items7.js, so that a wrong value shows up here */
+  static List<net.minecraft.world.level.block.state.properties.Property<?>> props(String id) {
+    if (id.equals("culture_tank")) return List.of(TANK); if (id.equals("culture_nursery")) return List.of(NURSERY);
+    if (id.equals("sm_trace")) return List.of(BlockStateProperties.NORTH, BlockStateProperties.EAST, BlockStateProperties.SOUTH, BlockStateProperties.WEST, BlockStateProperties.AGE_5);
+    if (id.equals("sm_via")) return List.of(BlockStateProperties.HORIZONTAL_FACING, BlockStateProperties.AGE_5);
+    return id.startsWith("sm_gate_") || id.startsWith("sm_pad_") ? List.of(BlockStateProperties.LIT) : List.of();
+  }
+  static final net.minecraft.world.level.block.state.properties.IntegerProperty TANK = net.minecraft.world.level.block.state.properties.IntegerProperty.create("look", 0, 18), NURSERY = net.minecraft.world.level.block.state.properties.IntegerProperty.create("look", 0, 10);
   public static void main(String[] a) throws Exception { boot(Path.of(a[0]), Set.of()); System.out.println(BuiltInRegistries.BLOCK.get(ResourceLocation.parse("create:belt"))); System.exit(0); }
 }

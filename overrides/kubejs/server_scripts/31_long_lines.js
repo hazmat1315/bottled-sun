@@ -94,7 +94,7 @@ ServerEvents.recipes(event => {
   vat('nodule_leach', MIXER, ANYVAT, rep(I(B + 'nodule_fines'), 4).concat([F(ACID, by(250, 500, 500, 500))]), [L(B + 'nodule_liquor', 500)].concat(av(B + 'leach_residue', by(4, 3, 2.5, 2))), 2)
   // Hard and up: the liquor is full of iron, and iron ruins everything. It leaves as red mud, which the chip fab wants
   if (N >= 2) mix('liquor_clean', [F(B + 'nodule_liquor', 500), I('tfmg:limesand')], [L(B + 'clean_liquor', 500), ch(B + 'red_mud', 1, 0.75)])
-  const win = (id, liquor) => vat(id, ELEC, HARDVAT, [F(B + liquor, 500)], av('tfmg:nickel_ingot', by(2.5, 2, 1.75, 1.5)).concat([{ id: 'create:copper_nugget', count: by(8, 6, 5, 4) }, ch(B + 'manganese_dust', 1, by(1, 0.75, 0.6, 0.5)), L(SPENT, by(450, 450, 400, 400))]))
+  const win = (id, liquor) => vat(id, ELEC, HARDVAT, [F(B + liquor, 500)], av('tfmg:nickel_ingot', by(2.5, 2, 1.75, 1.5)).concat([{ id: 'create:copper_nugget', count: by(8, 6, 5, 4) }, ch(B + 'manganese_dust', 1, by(1, 0.75, 0.6, 0.5)), L(SPENT, by(225, 450, 400, 400))]))
   if (N < 2) win('nodule_electrowin', 'nodule_liquor')
   win('nodule_electrowin_clean', 'clean_liquor')
   wash('leach_residue', I(B + 'leach_residue'), [ch('northstar:rutile_concentrate', 1, by(1, 0.8, 0.7, 0.65)), ch(B + 'noble_sand', 1, by(0.5, 0.4, 0.35, 0.3)), ch(B + 'rare_mud', 1, by(0.4, 0.35, 0.3, 0.3))])
@@ -106,7 +106,7 @@ ServerEvents.recipes(event => {
   if (N === 0) mix('noble_easy', rep(I(B + 'noble_sand'), 4).concat([F(ACID, 250)]), [{ id: B + 'platinum_nugget', count: 8 }, { id: B + 'benthium_nugget', count: 4 }, L(SPENT, 200)], 'heated')
   vat('royal_water', MIXER, ANYVAT, [I('tfmg:nitrate_dust'), SALT, SALT, F(ACID, 250)], [L(B + 'royal_water', by(500, 500, 400, 400))])
   vat('noble_dissolve', MIXER, HARDVAT, rep(I(B + 'noble_sand'), 4).concat([F(B + 'royal_water', 500)]), [L(B + 'noble_liquor', 500), { id: B + 'benthic_residue' }], 2)
-  mix('platinum_drop', [F(B + 'noble_liquor', 500), T('c:ingots/zinc')], [{ id: B + 'platinum_nugget', count: by(8, 6, 5, 4) }, L(SPENT, by(400, 400, 375, 350))])
+  mix('platinum_drop', [F(B + 'noble_liquor', 500), T('c:ingots/zinc')], [{ id: B + 'platinum_nugget', count: by(8, 6, 5, 4) }, L(SPENT, by(200, 400, 375, 350))])
   press('benthium_squeeze', [I(B + 'benthic_residue'), F(COOL, 50)], av(B + 'benthium_nugget', by(4, 3, 2.5, 2)).concat([L(WARM, by(50, 45, 40, 35))]), 'superheated', 200)
   // manganese pays rent in the steelworks: one more ingot from every three
   mix('manganese_steel', [F('tfmg:molten_steel', 432), MANG], [L('tfmg:molten_steel', 576)], 'superheated')
@@ -171,10 +171,10 @@ ServerEvents.recipes(event => {
   press('supermagnet', [I(B + 'didymium_dust'), I(B + 'didymium_dust'), T('c:ingots/iron'), T('c:ingots/nickel')], [{ id: B + 'supermagnet' }], 'heated', 200)
   saw('supermagnet_cut', I(B + 'supermagnet'), [{ id: 'tfmg:magnet', count: by(6, 4, 4, 3) }])
   // the furnace: superheat, or a Cinder and ordinary heat at twice the speed, or a crucible lined with Trinity Frit for a third more. Hard and up cools it as it is pulled
-  const boule = (id, extra, silicon, n, heat, time) => press(id, extra.concat([F('tfmg:liquid_silicon', silicon)], N >= 2 ? [F(COOL, 100)] : []), [{ id: B + 'silicon_boule', count: n }].concat(N >= 2 ? [L(WARM, by(0, 0, 90, 80))] : []), heat, time)
+  const boule = (id, extra, silicon, n, heat, time) => press(id, extra.concat([F('tfmg:liquid_silicon', silicon)], N >= 2 ? [F(COOL, 100)] : []), av(B + 'silicon_boule', n).concat(N >= 2 ? [L(WARM, by(0, 0, 90, 80))] : []), heat, time)
   boule('boule', [I('minecraft:redstone')], 432, 1, by('heated', 'superheated', 'superheated', 'superheated'), 300)
-  boule('boule_cinder', [I('minecraft:redstone'), CINDER], 432, 1, 'heated', 150)
-  boule('boule_trinity', [I('minecraft:redstone'), CINDER, I(B + 'trinity_frit')], 648, 2, 'heated', 300)
+  boule('boule_cinder', [I('minecraft:redstone'), CINDER], 432, 1.2, 'heated', 300)
+  boule('boule_trinity', [I('minecraft:redstone'), CINDER, I(B + 'trinity_frit')], 432, 1.5, 'heated', 300)
   saw('boule_cut', I(B + 'silicon_boule'), [{ id: B + 'silicon_wafer', count: by(8, 8, 7, 6) }, ch('tfmg:silicon_ingot', 1, 0.5)], 300)
   // etching: acid is slow and four fifths of it comes back. Brine is fast, and leaves its copper behind
   vat('wafer_etch', MIXER, ANYVAT, rep(I(B + 'silicon_wafer'), 4).concat([F(ACID, 200)]), [{ id: B + 'etched_wafer', count: 4 }, L(SPENT, by(180, 160, 150, 140))], 0, 200)

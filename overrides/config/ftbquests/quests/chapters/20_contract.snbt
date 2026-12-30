@@ -107,7 +107,7 @@
 		{
 			id: "1CDD75B7F8D34F53"
 			x: 4.8d
-			y: -7.6d
+			y: -8.34d
 			dependencies: [
 				"1DDE20EE6C010749"
 			]
@@ -140,7 +140,7 @@
 		{
 			id: "394B6EE9A0DBF86D"
 			x: 4.8d
-			y: -5.7d
+			y: -6.44d
 			dependencies: [
 				"1DDE20EE6C010749"
 			]
@@ -176,7 +176,7 @@
 		{
 			id: "193437474292B6FD"
 			x: 7.199999999999999d
-			y: -5.7d
+			y: -6.44d
 			dependencies: [
 				"394B6EE9A0DBF86D"
 			]
@@ -355,7 +355,7 @@
 		{
 			id: "10AC109DC7A222FF"
 			x: 4.8d
-			y: -3.8d
+			y: -4.54d
 			dependencies: [
 				"1EB1E1942F9A91E3"
 				"1A6EDEEE5F58F17B"
@@ -450,7 +450,7 @@
 		{
 			id: "3F102D0A4F87A17B"
 			x: 4.8d
-			y: 3.8d
+			y: 3.06d
 			dependencies: [
 				"34712F38E6DF0D38"
 			]
@@ -480,7 +480,7 @@
 		{
 			id: "3FE21927FB5A1D92"
 			x: 4.8d
-			y: 5.7d
+			y: 4.96d
 			dependencies: [
 				"34712F38E6DF0D38"
 			]
@@ -512,7 +512,7 @@
 		{
 			id: "1320DA08F1FBEED4"
 			x: 7.199999999999999d
-			y: 5.7d
+			y: 4.96d
 			dependencies: [
 				"3FE21927FB5A1D92"
 			]
@@ -544,7 +544,7 @@
 		{
 			id: "134574CDE579F35E"
 			x: 4.8d
-			y: 7.6d
+			y: 6.86d
 			dependencies: [
 				"34712F38E6DF0D38"
 				"17D7B8F744DC9B90"
@@ -578,7 +578,7 @@
 		{
 			id: "37D223F16DCDD11F"
 			x: 4.8d
-			y: 9.5d
+			y: 8.76d
 			dependencies: [
 				"34712F38E6DF0D38"
 				"195CB54EE03B5EF1"
@@ -612,7 +612,7 @@
 		{
 			id: "1EE5CE5A2A869A0B"
 			x: 4.8d
-			y: 11.4d
+			y: 10.66d
 			dependencies: [
 				"34712F38E6DF0D38"
 			]
@@ -657,6 +657,49 @@
 						id: "bottledsun:works_lamp"
 					}
 					count: 16
+				}
+			]
+		}
+		{
+			id: "332756FA2230B1F8"
+			x: 4.8d
+			y: 12.56d
+			dependencies: [
+				"34712F38E6DF0D38"
+				"300562AFF2A826E9"
+			]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "30EF7FDD6A4C9A7D"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 20L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "1BEF9C430A9E1D3A"
+					type: "item"
+					item: {
+						count: 1
+						id: "dysoncubeproject:solar_sail_package"
+					}
+					count: 32
+				}
+				{
+					id: "1C34521DAC7C2663"
+					type: "item"
+					item: {
+						count: 1
+						id: "dysoncubeproject:beam_package"
+					}
+					count: 12
 				}
 			]
 		}

@@ -69,7 +69,7 @@ const byRead = server => {
 }
 const byProgress = server => bsData(server).getDouble('dyson')
 const byDone = server => bsData(server).getInt('dysonStep') >= 5
-const byFlies = p => byDone(p.server) && !BY.grounded[String(p.level.dimension)]
+const byFlies = p => bsData(p.server).getInt('dysonStep') >= 3 && !BY.grounded[String(p.level.dimension)]
 const byShow = n => n >= 99.995 ? '100' : n >= 10 ? n.toFixed(1) : n.toFixed(2)
 const byBig = n => n >= 1000000 ? (n / 1000000).toFixed(1) + ' million' : n >= 1000 ? Math.round(n / 1000) + ' thousand' : String(Math.round(n))
 const byTime = over => over.getLevelData().getDayTime() % 24000
@@ -109,6 +109,7 @@ const byEvent = (server, step) => {
   } else if (step === 3) {
     bsTitle(server, 'A QUARTER OF THE SUN', 'The Parish Council has bought stamps.', 'gold'); byRing(server)
     bsSay(server, 'Mornings will be a little dim from now on, and there will be letters. /swarm letters stops both.', 'gold')
+    bsSay(server, 'Yours for good: the swarm holds you up, so you can fly in every world it reaches.', 'aqua')
     byGive(server, [['bottledsun:works_token', 20], ['bottledsun:sealed_patent', 1]])
   } else if (step === 4) {
     bsTitle(server, 'HALF THE SKY', 'The other half has noticed.', 'dark_purple'); byRing(server)
@@ -121,7 +122,7 @@ const byEvent = (server, step) => {
     byGive(server, [['bottledsun:works_token', 64], ['bottledsun:sunshard', 2]])
     server.scheduleInTicks(100, () => {
       bsSay(server, 'Nine revisions tried to make a sun. The tenth just asked nicely for the one we had.', 'gold')
-      bsSay(server, 'Yours for good: the swarm holds you up, so you can fly in every world it reaches. The Bottle turns gold, and the sun pays you 5 tokens every morning.', 'aqua')
+      bsSay(server, 'Yours for good: the Bottle turns gold, and the sun pays you 5 tokens and 8 helium-3 every morning.', 'aqua')
     })
     server.scheduleInTicks(260, () => {
       bsTitle(server, 'ONE MORE THING', 'All that light has shown you where it is darkest.', 'dark_purple')
@@ -190,17 +191,17 @@ const byMorning = (server, over) => {
   let day = Math.floor(over.getLevelData().getDayTime() / 24000), t = byTime(over)
   if (t > 2000 || d.getInt('dysonDay') === day + 1 || !server.players.size()) return
   d.putInt('dysonDay', day + 1)
-  if (step >= 5) byGive(server, [['bottledsun:works_token', 5]])
+  if (step >= 5) byGive(server, [['bottledsun:works_token', 5], ['bottledsun:helium3', 8]])
   if (d.getBoolean('dysonHush')) return
   let pool = step >= 5 ? BY.thanks : BY.letters, i = d.getInt('dysonPost'); d.putInt('dysonPost', i + 1)
-  if (step >= 5) bsSay(server, 'Sunrise wage: 5 tokens.', 'gold')
+  if (step >= 5) bsSay(server, 'Sunrise wage: 5 tokens and 8 helium-3.', 'gold')
   bsSay(server, pool[i % pool.length], step >= 5 ? 'green' : 'yellow')
   if (step < 5) server.players.forEach(p => { if (p.level === over && !p.isSpectator() && over.canSeeSky(p.blockPosition().above())) p.potionEffects.add('minecraft:darkness', 100, 0, true, false) })
 }
 
 // ------------------------------------------------------------------ the permanent rewards
 const byWings = server => {
-  if (!byDone(server)) return
+  if (bsData(server).getInt('dysonStep') < 3) return
   server.players.forEach(p => {
     let want = byFlies(p); if (want === !!p.persistentData.getBoolean('bySwarmFly')) return
     p.persistentData.putBoolean('bySwarmFly', want)

@@ -298,6 +298,84 @@ def _(p):
     p.put(4, 3, 4, B + "star_uplink")
     p.drive(0, 1, 4, "z", 5, p.belt(0, 4, 2, 4)); p.funnel(2, 2, 4, "west")
 
+# ------------------------------------------------------------------ the collider. Pipes know their own shape: the two sides that are open
+C = "haldencollider:"
+def track(p, x0, z0, x1, z1, y, parts, corner="bending_magnet"):
+    """a closed ring of beam pipe. parts: what stands where instead of a straight pipe, as (x, z): name. The way it runs is worked out here"""
+    for x in range(x0, x1 + 1):
+        for z in range(z0, z1 + 1):
+            ew, ns = z in (z0, z1), x in (x0, x1)
+            if not (ew or ns): continue
+            if ew and ns: p.put(x, y, z, f"{C}{corner}[scorched=false,shape={'s' if z == z0 else 'n'}{'e' if x == x0 else 'w'}]"); continue
+            what = parts.get((x, z), "beam_pipe"); axis = "x" if ew else "z"
+            if what == "beam_pipe": p.put(x, y, z, f"{C}beam_pipe[scorched=false,shape={'ew' if ew else 'ns'}]")
+            elif what == "collider_controller": p.put(x, y, z, f"{C}{what}[active=false,facing={'north' if ew else 'west'}]")
+            elif what == "accelerator_cavity": p.put(x, y, z, f"{C}{what}[axis={axis},scorched=false]")
+            elif what.startswith("detector"): p.put(x, y, z, f"{C}detector[axis={axis},formed={'true' if what.endswith('!') else 'false'}]")
+            else: p.put(x, y, z, f"{C}{what}[axis={axis}]")
+def hall(p, cx, cy, cz, formed="false"):
+    """40 shells and 80 yokes round a detector whose tube runs along x"""
+    for x in range(cx - 2, cx + 3):
+        for y in range(-2, 3):
+            for z in range(-2, 3):
+                r = max(abs(y), abs(z))
+                if r: p.put(x, cy + y, cz + z, f"{C}detector_{'tracker' if r == 1 else 'yoke'}[formed={formed}]")
+def posts(p, *at):
+    for x, z in at: p.fill(x, 1, z, x, 2, z, B + "works_brick")
+@scene("collider/ring", 9, 6, 9, 0, 9)
+def _(p):
+    posts(p, (0, 0), (8, 0), (0, 8), (8, 8))
+    track(p, 0, 0, 8, 8, 3, {(4, 0): "collider_controller", (0, 4): "injector", (2, 0): "accelerator_cavity", (6, 0): "accelerator_cavity", (8, 3): "accelerator_cavity", (8, 5): "accelerator_cavity", (0, 2): "cryo_pump", (0, 6): "cryo_pump", (4, 8): "detector"}, "beam_pipe")   # the scene swaps the corners
+@scene("collider/hall", 11, 7, 11, 0, 11)
+def _(p):
+    posts(p, (0, 5), (10, 5))
+    for x in range(11): p.put(x, 3, 5, C + ("detector[axis=x,formed=false]" if x == 5 else "beam_pipe[scorched=false,shape=ew]"))
+    hall(p, 5, 3, 5)
+@scene("collider/cold", 13, 7, 13, 0, 12)
+def _(p):
+    posts(p, (0, 5), (11, 5), (0, 11), (11, 11))
+    track(p, 0, 5, 11, 11, 3, {(1, 5): "cryo_pump", (2, 5): "cryo_pump", (3, 5): "accelerator_cavity", (4, 5): "accelerator_cavity", (8, 5): "detector!", (0, 7): "collider_controller", (0, 9): "injector"})
+    hall(p, 8, 3, 5, "true")
+    p.put(1, 4, 5, "hopper[facing=down,enabled=true]")
+    p.fill(4, 1, 5, 4, 2, 5, "waxed_copper_block"); p.fill(4, 1, 0, 4, 1, 4, "waxed_copper_block")
+    p.drive(8, 1, 2, "x", 9, p.belt(8, 2, 8, 1)); p.funnel(8, 2, 2, "north", "brass"); p.put(8, 1, 0, B + "works_brick"); p.barrel(8, 2, 0); p.funnel(8, 2, 1, "south")
+
+# ------------------------------------------------------------------ living computers. look: 0 empty, 1 to 9 a kind that is awake, 10 to 18 the same ones asleep
+def inout(p, top):
+    """one barrel, a belt that brings things from the west and one that takes them away to the north"""
+    onebarrel(p, top)
+    p.drive(0, 1, 3, "z", 4, p.belt(0, 3, 2, 3)); p.funnel(2, 2, 3, "west")
+    p.drive(3, 1, 2, "x", 4, p.belt(3, 2, 3, 1)); p.funnel(3, 2, 2, "north", "brass"); p.put(3, 1, 0, B + "works_brick"); p.barrel(3, 2, 0); p.funnel(3, 2, 1, "south")
+@scene("culture_tank/first", 8, 7, 8)
+def _(p):
+    inout(p, "culture_tank[look=0]"); p.fill(4, 1, 3, 4, 2, 3, B + "works_brick"); p.put(4, 3, 3, B + "culture_tank[look=0]"); p.put(1, 1, 1, "composter[level=0]")
+@scene("culture_tank/company", 8, 6, 8)
+def _(p):
+    p.fill(1, 1, 2, 3, 1, 3, B + "works_plating"); p.barrel(2, 1, 2)
+    for x, z, k in ((1, 2, 2), (2, 2, 4), (3, 2, 3), (1, 3, 5), (2, 3, 4), (3, 3, 7)): p.put(x, 2, z, B + f"culture_tank[look={k}]")
+    p.fill(0, 1, 2, 0, 1, 3, "packed_ice"); p.fill(5, 1, 2, 5, 1, 3, "magma_block")
+@scene("culture_nursery/breed", 8, 7, 8)
+def _(p):
+    onebarrel(p, "culture_nursery[look=0]")
+    for x, k in ((2, 1), (4, 2)): p.fill(x, 1, 3, x, 2, 3, B + "works_brick"); p.put(x, 3, 3, B + f"culture_tank[look={k}]")
+    p.drive(3, 1, 0, "x", 4, p.belt(3, 0, 3, 2)); p.funnel(3, 2, 2, "north")
+@scene("seed_bank/copies", 8, 6, 8)
+def _(p): p.put(3, 1, 3, B + "works_plating"); p.put(3, 2, 3, B + "seed_bank"); p.put(5, 1, 1, B + "works_plating"); p.put(5, 2, 1, B + "seed_bank")
+@scene("number_cruncher/chips", 8, 7, 8)
+def _(p): inout(p, "number_cruncher")
+
+# ------------------------------------------------------------------ the Small
+@scene("reducer/trip", 9, 8, 9, 0, 9)
+def _(p):
+    p.fill(3, 1, 3, 5, 1, 5, B + "works_plating"); p.put(4, 2, 4, B + "reducer")
+    # the die hangs in the air up here. The scene brings it down three blocks when it is wanted. As in small.py the desk is on the south side, with the way home at its left end
+    p.fill(0, 4, 8, 8, 4, 8, B + "sm_silicon"); p.fill(0, 4, 0, 8, 4, 7, B + "sm_rim"); p.fill(1, 4, 1, 7, 4, 6, B + "sm_die")
+    for i, n in enumerate(("exit", "brief", "tray", "test", "save", "print", "wipe")): p.put(1 + i, 5, 8, B + "sm_" + n)
+    p.put(1, 5, 4, B + "sm_pad_a[lit=false]"); p.put(4, 5, 4, B + "sm_gate_amp[lit=false]"); p.put(7, 5, 4, B + "sm_pad_q[lit=false]")
+    for x in (2, 3, 5, 6): p.put(x, 5, 4, B + "sm_trace[north=false,east=true,south=false,west=true,age=0]")
+@scene("reducer/mask", 8, 7, 8)
+def _(p): inout(p, "clean_bench")
+
 def main():
     known = set(json.loads(DUMP.read_text())["block"]) if DUMP.exists() else None
     if known: known |= {"minecraft:air"}

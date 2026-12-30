@@ -203,7 +203,7 @@ const BD_RESCUE = /^(bottledsun:(deep|underworks|crater|long_dark)|northstar:)/
 EntityEvents.death(e => {
   let p = e.entity; if (!p.isPlayer || !p.isPlayer() || !e.server || BSD.n >= 3 || !BD_RESCUE.test(bdDim(p))) return
   let fee = Math.min(p.inventory.count('bottledsun:works_token'), [0, 3, 8][BSD.n]); if (fee > 0) bfPay(p, 'bottledsun:works_token', fee)
-  p.setHealth(p.getMaxHealth()); p.setRemainingFireTicks(0); p.removeAllEffects(); e.server.scheduleInTicks(1, () => { bdHome(e.server, p); bdFx(p, 'weakness', BSD.n >= 2 ? 300 : 60); bdFx(p, 'slow_falling', 10) })
+  p.setHealth(p.getMaxHealth()); p.setRemainingFireTicks(0); p.removeAllEffects(); e.server.scheduleInTicks(1, () => { if (bdDim(p) === 'bottledsun:long_dark') bkHome(e.server, p); else bdHome(e.server, p); bdFx(p, 'weakness', BSD.n >= 2 ? 300 : 60); bdFx(p, 'slow_falling', 10) })
   p.tell(Text.of('The Halden Recovery Team drags you home, pockets and all.' + (fee ? ' They invoice you ' + fee + ' tokens.' : ' This one is on the house.')).gold()); e.cancel()
 })
 
