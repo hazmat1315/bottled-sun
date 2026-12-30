@@ -1,0 +1,2794 @@
+{
+"keys": [
+[
+"key.attack",
+"key.mouse.left",
+"NONE",
+"IN_GAME",
+"key.categories.gameplay",
+"Attack/Destroy",
+"Gameplay"
+],
+[
+"key.use",
+"key.mouse.right",
+"NONE",
+"UNIVERSAL",
+"key.categories.gameplay",
+"Use Item/Place Block",
+"Gameplay"
+],
+[
+"key.forward",
+"key.keyboard.w",
+"NONE",
+"IN_GAME",
+"key.categories.movement",
+"Walk Forwards",
+"Movement"
+],
+[
+"key.left",
+"key.keyboard.a",
+"NONE",
+"IN_GAME",
+"key.categories.movement",
+"Strafe Left",
+"Movement"
+],
+[
+"key.back",
+"key.keyboard.s",
+"NONE",
+"IN_GAME",
+"key.categories.movement",
+"Walk Backwards",
+"Movement"
+],
+[
+"key.right",
+"key.keyboard.d",
+"NONE",
+"IN_GAME",
+"key.categories.movement",
+"Strafe Right",
+"Movement"
+],
+[
+"key.jump",
+"key.keyboard.space",
+"NONE",
+"IN_GAME",
+"key.categories.movement",
+"Jump",
+"Movement"
+],
+[
+"key.sneak",
+"key.keyboard.left.shift",
+"NONE",
+"IN_GAME",
+"key.categories.movement",
+"Sneak",
+"Movement"
+],
+[
+"key.sprint",
+"key.keyboard.left.control",
+"NONE",
+"IN_GAME",
+"key.categories.movement",
+"Sprint",
+"Movement"
+],
+[
+"key.drop",
+"key.keyboard.q",
+"NONE",
+"UNIVERSAL",
+"key.categories.inventory",
+"Drop Selected Item",
+"Inventory"
+],
+[
+"key.inventory",
+"key.keyboard.e",
+"NONE",
+"UNIVERSAL",
+"key.categories.inventory",
+"Open/Close Inventory",
+"Inventory"
+],
+[
+"key.chat",
+"key.keyboard.t",
+"NONE",
+"IN_GAME",
+"key.categories.multiplayer",
+"Open Chat",
+"Multiplayer"
+],
+[
+"key.playerlist",
+"key.keyboard.tab",
+"NONE",
+"IN_GAME",
+"key.categories.multiplayer",
+"List Players",
+"Multiplayer"
+],
+[
+"key.pickItem",
+"key.mouse.middle",
+"NONE",
+"UNIVERSAL",
+"key.categories.gameplay",
+"Pick Block",
+"Gameplay"
+],
+[
+"key.command",
+"key.keyboard.slash",
+"NONE",
+"IN_GAME",
+"key.categories.multiplayer",
+"Open Command",
+"Multiplayer"
+],
+[
+"key.socialInteractions",
+"key.keyboard.p",
+"NONE",
+"UNIVERSAL",
+"key.categories.multiplayer",
+"Social Interactions Screen",
+"Multiplayer"
+],
+[
+"key.screenshot",
+"key.keyboard.f2",
+"NONE",
+"UNIVERSAL",
+"key.categories.misc",
+"Take Screenshot",
+"Miscellaneous"
+],
+[
+"key.togglePerspective",
+"key.keyboard.f5",
+"NONE",
+"IN_GAME",
+"key.categories.misc",
+"Toggle Perspective",
+"Miscellaneous"
+],
+[
+"key.smoothCamera",
+"key.keyboard.unknown",
+"NONE",
+"IN_GAME",
+"key.categories.misc",
+"Toggle Cinematic Camera",
+"Miscellaneous"
+],
+[
+"key.fullscreen",
+"key.keyboard.f11",
+"NONE",
+"UNIVERSAL",
+"key.categories.misc",
+"Toggle Fullscreen",
+"Miscellaneous"
+],
+[
+"key.spectatorOutlines",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.categories.misc",
+"Highlight Players (Spectators)",
+"Miscellaneous"
+],
+[
+"key.swapOffhand",
+"key.keyboard.f",
+"NONE",
+"UNIVERSAL",
+"key.categories.inventory",
+"Swap Item With Off Hand",
+"Inventory"
+],
+[
+"key.saveToolbarActivator",
+"key.keyboard.c",
+"NONE",
+"UNIVERSAL",
+"key.categories.creative",
+"Save Hotbar Activator",
+"Creative Mode"
+],
+[
+"key.loadToolbarActivator",
+"key.keyboard.x",
+"NONE",
+"UNIVERSAL",
+"key.categories.creative",
+"Load Hotbar Activator",
+"Creative Mode"
+],
+[
+"key.advancements",
+"key.keyboard.l",
+"NONE",
+"UNIVERSAL",
+"key.categories.misc",
+"Advancements",
+"Miscellaneous"
+],
+[
+"key.hotbar.1",
+"key.keyboard.1",
+"NONE",
+"UNIVERSAL",
+"key.categories.inventory",
+"Hotbar Slot 1",
+"Inventory"
+],
+[
+"key.hotbar.2",
+"key.keyboard.2",
+"NONE",
+"UNIVERSAL",
+"key.categories.inventory",
+"Hotbar Slot 2",
+"Inventory"
+],
+[
+"key.hotbar.3",
+"key.keyboard.3",
+"NONE",
+"UNIVERSAL",
+"key.categories.inventory",
+"Hotbar Slot 3",
+"Inventory"
+],
+[
+"key.hotbar.4",
+"key.keyboard.4",
+"NONE",
+"UNIVERSAL",
+"key.categories.inventory",
+"Hotbar Slot 4",
+"Inventory"
+],
+[
+"key.hotbar.5",
+"key.keyboard.5",
+"NONE",
+"UNIVERSAL",
+"key.categories.inventory",
+"Hotbar Slot 5",
+"Inventory"
+],
+[
+"key.hotbar.6",
+"key.keyboard.6",
+"NONE",
+"UNIVERSAL",
+"key.categories.inventory",
+"Hotbar Slot 6",
+"Inventory"
+],
+[
+"key.hotbar.7",
+"key.keyboard.7",
+"NONE",
+"UNIVERSAL",
+"key.categories.inventory",
+"Hotbar Slot 7",
+"Inventory"
+],
+[
+"key.hotbar.8",
+"key.keyboard.8",
+"NONE",
+"UNIVERSAL",
+"key.categories.inventory",
+"Hotbar Slot 8",
+"Inventory"
+],
+[
+"key.hotbar.9",
+"key.keyboard.9",
+"NONE",
+"UNIVERSAL",
+"key.categories.inventory",
+"Hotbar Slot 9",
+"Inventory"
+],
+[
+"key.craftingtweaks.rotate",
+"key.keyboard.unknown",
+"NONE",
+"GUI",
+"key.categories.craftingtweaks",
+"Rotate Grid",
+"Crafting Tweaks"
+],
+[
+"key.craftingtweaks.rotate_counter_clockwise",
+"key.keyboard.unknown",
+"NONE",
+"GUI",
+"key.categories.craftingtweaks",
+"Rotate Grid (CCW)",
+"Crafting Tweaks"
+],
+[
+"key.craftingtweaks.balance",
+"key.keyboard.unknown",
+"NONE",
+"GUI",
+"key.categories.craftingtweaks",
+"Balance Grid",
+"Crafting Tweaks"
+],
+[
+"key.craftingtweaks.spread",
+"key.keyboard.unknown",
+"NONE",
+"GUI",
+"key.categories.craftingtweaks",
+"Spread Grid",
+"Crafting Tweaks"
+],
+[
+"key.craftingtweaks.clear",
+"key.keyboard.unknown",
+"NONE",
+"GUI",
+"key.categories.craftingtweaks",
+"Clear Grid",
+"Crafting Tweaks"
+],
+[
+"key.craftingtweaks.force_clear",
+"key.keyboard.unknown",
+"NONE",
+"GUI",
+"key.categories.craftingtweaks",
+"Force Clear Grid",
+"Crafting Tweaks"
+],
+[
+"key.craftingtweaks.compress_one",
+"key.keyboard.k",
+"CONTROL",
+"GUI",
+"key.categories.craftingtweaks",
+"Compress Item",
+"Crafting Tweaks"
+],
+[
+"key.craftingtweaks.compress_stack",
+"key.keyboard.k",
+"NONE",
+"GUI",
+"key.categories.craftingtweaks",
+"Compress Stack",
+"Crafting Tweaks"
+],
+[
+"key.craftingtweaks.compress_all",
+"key.keyboard.k",
+"SHIFT",
+"GUI",
+"key.categories.craftingtweaks",
+"Compress All",
+"Crafting Tweaks"
+],
+[
+"key.craftingtweaks.decompress_one",
+"key.keyboard.unknown",
+"NONE",
+"GUI",
+"key.categories.craftingtweaks",
+"Decompress Item",
+"Crafting Tweaks"
+],
+[
+"key.craftingtweaks.decompress_stack",
+"key.keyboard.unknown",
+"NONE",
+"GUI",
+"key.categories.craftingtweaks",
+"Decompress Stack",
+"Crafting Tweaks"
+],
+[
+"key.craftingtweaks.decompress_all",
+"key.keyboard.unknown",
+"NONE",
+"GUI",
+"key.categories.craftingtweaks",
+"Decompress All",
+"Crafting Tweaks"
+],
+[
+"key.craftingtweaks.refill_last",
+"key.keyboard.tab",
+"CONTROL",
+"GUI",
+"key.categories.craftingtweaks",
+"Refill Last",
+"Crafting Tweaks"
+],
+[
+"key.craftingtweaks.refill_last_stack",
+"key.keyboard.tab",
+"NONE",
+"GUI",
+"key.categories.craftingtweaks",
+"Refill Last Stack",
+"Crafting Tweaks"
+],
+[
+"key.craftingtweaks.transfer_stack",
+"key.keyboard.unknown",
+"NONE",
+"GUI",
+"key.categories.craftingtweaks",
+"Transfer to Crafting Grid",
+"Crafting Tweaks"
+],
+[
+"create_mobile_packages.keyinfo.open_portable_stock_ticker",
+"key.keyboard.g",
+"NONE",
+"UNIVERSAL",
+"Create: Mobile Packages",
+"Open Portable Stock Ticker",
+"Create: Mobile Packages"
+],
+[
+"create_mobile_packages.keyinfo.open_player_networks_screen",
+"key.keyboard.h",
+"NONE",
+"UNIVERSAL",
+"Create: Mobile Packages",
+"Open Network Settings",
+"Create: Mobile Packages"
+],
+[
+"key.immersive_aircraft.fallback_control_left",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"itemGroup.immersive_aircraft.immersive_aircraft_tab",
+"Left",
+"Immersive Aircraft"
+],
+[
+"key.immersive_aircraft.fallback_control_right",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"itemGroup.immersive_aircraft.immersive_aircraft_tab",
+"Right",
+"Immersive Aircraft"
+],
+[
+"key.immersive_aircraft.fallback_control_forward",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"itemGroup.immersive_aircraft.immersive_aircraft_tab",
+"Forward",
+"Immersive Aircraft"
+],
+[
+"key.immersive_aircraft.fallback_control_backward",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"itemGroup.immersive_aircraft.immersive_aircraft_tab",
+"Backward",
+"Immersive Aircraft"
+],
+[
+"key.immersive_aircraft.fallback_control_up",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"itemGroup.immersive_aircraft.immersive_aircraft_tab",
+"Up",
+"Immersive Aircraft"
+],
+[
+"key.immersive_aircraft.fallback_control_down",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"itemGroup.immersive_aircraft.immersive_aircraft_tab",
+"Down",
+"Immersive Aircraft"
+],
+[
+"key.immersive_aircraft.fallback_control_throttle_up",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"itemGroup.immersive_aircraft.immersive_aircraft_tab",
+"Throttle up",
+"Immersive Aircraft"
+],
+[
+"key.immersive_aircraft.fallback_control_throttle_down",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"itemGroup.immersive_aircraft.immersive_aircraft_tab",
+"Throttle down",
+"Immersive Aircraft"
+],
+[
+"key.immersive_aircraft.fallback_control_pull",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"itemGroup.immersive_aircraft.immersive_aircraft_tab",
+"Pull",
+"Immersive Aircraft"
+],
+[
+"key.immersive_aircraft.fallback_control_push",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"itemGroup.immersive_aircraft.immersive_aircraft_tab",
+"Push",
+"Immersive Aircraft"
+],
+[
+"key.immersive_aircraft.fallback_use",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"itemGroup.immersive_aircraft.immersive_aircraft_tab",
+"Use weapon",
+"Immersive Aircraft"
+],
+[
+"key.immersive_aircraft.dismount",
+"key.keyboard.r",
+"NONE",
+"UNIVERSAL",
+"itemGroup.immersive_aircraft.immersive_aircraft_tab",
+"Dismount",
+"Immersive Aircraft"
+],
+[
+"key.immersive_aircraft.boost",
+"key.keyboard.b",
+"NONE",
+"UNIVERSAL",
+"itemGroup.immersive_aircraft.immersive_aircraft_tab",
+"Boost",
+"Immersive Aircraft"
+],
+[
+"key.immersive_aircraft.mouse_control",
+"key.keyboard.grave.accent",
+"NONE",
+"UNIVERSAL",
+"itemGroup.immersive_aircraft.immersive_aircraft_tab",
+"Toggle mouse steering",
+"Immersive Aircraft"
+],
+[
+"key.immersive_aircraft.free_look",
+"key.keyboard.left.alt",
+"NONE",
+"UNIVERSAL",
+"itemGroup.immersive_aircraft.immersive_aircraft_tab",
+"Free look (hold)",
+"Immersive Aircraft"
+],
+[
+"key.sophisticatedcore.sort",
+"key.mouse.middle",
+"NONE",
+"net.p3pp3rf1y.sophisticatedcore.client.ClientEventHandler$SophisticatedScreenKeyConflictContext@43fe949c",
+"key.category.sophisticatedcore.main",
+"Sort Storage/Backpack",
+"Sophisticated Mods"
+],
+[
+"key.sophisticatedcore.transfer_to_storage",
+"key.keyboard.left.bracket",
+"NONE",
+"net.p3pp3rf1y.sophisticatedcore.client.ClientEventHandler$ContainerScreenKeyConflictContext@43c6b862",
+"key.category.sophisticatedcore.main",
+"Transfer to Storage",
+"Sophisticated Mods"
+],
+[
+"key.sophisticatedcore.transfer_to_inventory",
+"key.keyboard.right.bracket",
+"NONE",
+"net.p3pp3rf1y.sophisticatedcore.client.ClientEventHandler$ContainerScreenKeyConflictContext@43c6b862",
+"key.category.sophisticatedcore.main",
+"Transfer to Inventory",
+"Sophisticated Mods"
+],
+[
+"key.ntgl.reload",
+"key.keyboard.r",
+"NONE",
+"UNIVERSAL",
+"key.categories.ntgl",
+"Reload",
+"NTGL Weapons"
+],
+[
+"key.ntgl.unload",
+"key.keyboard.u",
+"NONE",
+"UNIVERSAL",
+"key.categories.ntgl",
+"Unload",
+"NTGL Weapons"
+],
+[
+"key.ntgl.attachments",
+"key.keyboard.z",
+"NONE",
+"UNIVERSAL",
+"key.categories.ntgl",
+"Modify Attachments",
+"NTGL Weapons"
+],
+[
+"key.ntgl.inspect",
+"key.keyboard.i",
+"NONE",
+"UNIVERSAL",
+"key.categories.ntgl",
+"Inspect",
+"NTGL Weapons"
+],
+[
+"key.ntgl.fire_select",
+"key.keyboard.b",
+"NONE",
+"UNIVERSAL",
+"key.categories.ntgl",
+"Fire Select",
+"NTGL Weapons"
+],
+[
+"key.ntgl.ammo_select",
+"key.keyboard.n",
+"NONE",
+"UNIVERSAL",
+"key.categories.ntgl",
+"Ammo Select",
+"NTGL Weapons"
+],
+[
+"key.ntgl.melee",
+"key.keyboard.v",
+"NONE",
+"UNIVERSAL",
+"key.categories.ntgl",
+"Melee Attack",
+"NTGL Weapons"
+],
+[
+"key.ntgl.alt",
+"key.keyboard.left.alt",
+"NONE",
+"UNIVERSAL",
+"key.categories.ntgl",
+"Alternative Attack",
+"NTGL Weapons"
+],
+[
+"key.ntgl.key_tips",
+"key.keyboard.f4",
+"NONE",
+"UNIVERSAL",
+"key.categories.ntgl",
+"Show key tips",
+"NTGL Weapons"
+],
+[
+"key.ntgl.leave",
+"key.keyboard.g",
+"NONE",
+"IN_GAME",
+"key.categories.ntgl.armor",
+"Exit armor",
+"NTGL Armor"
+],
+[
+"gui.xaero_open_map",
+"key.keyboard.m",
+"NONE",
+"UNIVERSAL",
+"Xaero's World Map",
+"Open World Map",
+"Xaero's World Map"
+],
+[
+"gui.xaero_open_settings",
+"key.keyboard.right.bracket",
+"NONE",
+"UNIVERSAL",
+"Xaero's World Map",
+"Open Settings",
+"Xaero's World Map"
+],
+[
+"gui.xaero_world_map_server_settings",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"Xaero's World Map",
+"Open Server Settings",
+"Xaero's World Map"
+],
+[
+"gui.xaero_map_zoom_in",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"Xaero's World Map",
+"Zoom In (alternative)",
+"Xaero's World Map"
+],
+[
+"gui.xaero_map_zoom_out",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"Xaero's World Map",
+"Zoom Out (alternative)",
+"Xaero's World Map"
+],
+[
+"gui.xaero_quick_confirm",
+"key.keyboard.right.shift",
+"NONE",
+"UNIVERSAL",
+"Xaero's World Map",
+"Quick Manual Confirmation",
+"Xaero's World Map"
+],
+[
+"gui.xaero_toggle_dimension",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"Xaero's World Map",
+"Toggle Dimension",
+"Xaero's World Map"
+],
+[
+"placebo.toggleTrails",
+"key.keyboard.keypad.9",
+"NONE",
+"UNIVERSAL",
+"key.categories.placebo",
+"Toggle Supporter Trails",
+"Placebo"
+],
+[
+"placebo.toggleWings",
+"key.keyboard.keypad.8",
+"NONE",
+"UNIVERSAL",
+"key.categories.placebo",
+"Toggle Supporter Wings",
+"Placebo"
+],
+[
+"key.modernfix.config",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.modernfix",
+"Open config screen",
+"ModernFix"
+],
+[
+"iris.keybind.reload",
+"key.keyboard.r",
+"NONE",
+"UNIVERSAL",
+"iris.keybinds",
+"Reload Shaders",
+"Iris"
+],
+[
+"iris.keybind.toggleShaders",
+"key.keyboard.k",
+"NONE",
+"UNIVERSAL",
+"iris.keybinds",
+"Toggle Shaders",
+"Iris"
+],
+[
+"iris.keybind.shaderPackSelection",
+"key.keyboard.o",
+"NONE",
+"UNIVERSAL",
+"iris.keybinds",
+"Shaderpack Selection Screen",
+"Iris"
+],
+[
+"iris.keybind.wireframe",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"iris.keybinds",
+"Wireframe (SP only)",
+"Iris"
+],
+[
+"key.sophisticatedbackpacks.open_backpack",
+"key.keyboard.b",
+"NONE",
+"net.p3pp3rf1y.sophisticatedbackpacks.client.KeybindHandler$BackpackKeyConflictContext@7090623d",
+"key.category.sophisticatedbackpacks.main",
+"Open Backpack",
+"Sophisticated Backpacks"
+],
+[
+"key.sophisticatedbackpacks.inventory_interaction",
+"key.keyboard.c",
+"NONE",
+"IN_GAME",
+"key.category.sophisticatedbackpacks.main",
+"Backpack Block Interaction",
+"Sophisticated Backpacks"
+],
+[
+"key.sophisticatedbackpacks.tool_swap",
+"key.keyboard.unknown",
+"NONE",
+"IN_GAME",
+"key.category.sophisticatedbackpacks.main",
+"Swap tool based on current block/entity",
+"Sophisticated Backpacks"
+],
+[
+"key.sophisticatedbackpacks.toggle_upgrade_5",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.category.sophisticatedbackpacks.main",
+"Switch Upgrade in the 5th Slot On/Off",
+"Sophisticated Backpacks"
+],
+[
+"key.sophisticatedbackpacks.toggle_upgrade_4",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.category.sophisticatedbackpacks.main",
+"Switch Upgrade in the 4th Slot On/Off",
+"Sophisticated Backpacks"
+],
+[
+"key.sophisticatedbackpacks.toggle_upgrade_3",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.category.sophisticatedbackpacks.main",
+"Switch Upgrade in the 3rd Slot On/Off",
+"Sophisticated Backpacks"
+],
+[
+"key.sophisticatedbackpacks.toggle_upgrade_2",
+"key.keyboard.x",
+"ALT",
+"UNIVERSAL",
+"key.category.sophisticatedbackpacks.main",
+"Switch Upgrade in the 2nd Slot On/Off",
+"Sophisticated Backpacks"
+],
+[
+"key.sophisticatedbackpacks.toggle_upgrade_1",
+"key.keyboard.z",
+"ALT",
+"UNIVERSAL",
+"key.category.sophisticatedbackpacks.main",
+"Switch Upgrade in the 1st Slot On/Off",
+"Sophisticated Backpacks"
+],
+[
+"key.carry.desc",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.carry.category",
+"Carry",
+"Carry On"
+],
+[
+"key.papyrus.configs",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.categories.misc",
+"Open mod configs",
+"Miscellaneous"
+],
+[
+"supplementaries.keybind.quiver",
+"key.keyboard.v",
+"NONE",
+"UNIVERSAL",
+"supplementaries.gui.controls",
+"Quiver",
+"Supplementaries"
+],
+[
+"key.corpse.death_history",
+"key.keyboard.u",
+"NONE",
+"UNIVERSAL",
+"key.categories.misc",
+"Open Player Death History",
+"Miscellaneous"
+],
+[
+"key.curios.open.desc",
+"key.keyboard.g",
+"NONE",
+"UNIVERSAL",
+"key.curios.category",
+"Open/Close Curios Inventory",
+"Curios"
+],
+[
+"ftbultimine.shape.ftbultimine.shapeless",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.categories.ftbultimine.shapes",
+"Shapeless",
+"FTB Ultimine Shapes"
+],
+[
+"ftbultimine.shape.ftbultimine.small_tunnel",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.categories.ftbultimine.shapes",
+"Small Tunnel",
+"FTB Ultimine Shapes"
+],
+[
+"ftbultimine.shape.ftbultimine.small_square",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.categories.ftbultimine.shapes",
+"Small Square (3x3)",
+"FTB Ultimine Shapes"
+],
+[
+"ftbultimine.shape.ftbultimine.large_tunnel",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.categories.ftbultimine.shapes",
+"Large Tunnel (3x3)",
+"FTB Ultimine Shapes"
+],
+[
+"ftbultimine.shape.ftbultimine.mining_tunnel",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.categories.ftbultimine.shapes",
+"Mining Tunnel",
+"FTB Ultimine Shapes"
+],
+[
+"ftbultimine.shape.ftbultimine.escape_tunnel",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.categories.ftbultimine.shapes",
+"Escape Tunnel",
+"FTB Ultimine Shapes"
+],
+[
+"key.ftbultimine",
+"key.keyboard.grave.accent",
+"NONE",
+"UNIVERSAL",
+"key.categories.ftbultimine",
+"FTB Ultimine",
+"FTB Ultimine"
+],
+[
+"ftbultimine.change_shape.next",
+"key.keyboard.up",
+"NONE",
+"UNIVERSAL",
+"key.categories.ftbultimine",
+"Cycle to Next Shape",
+"FTB Ultimine"
+],
+[
+"ftbultimine.change_shape.prev",
+"key.keyboard.down",
+"NONE",
+"UNIVERSAL",
+"key.categories.ftbultimine",
+"Cycle to Previous Shape",
+"FTB Ultimine"
+],
+[
+"key.ftbteams.open_gui",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.categories.ftbteams",
+"Open Teams GUI",
+"FTB Teams"
+],
+[
+"key.dynamic_fps.toggle_forced",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.categories.misc",
+"Force Unfocused Mode (Toggle)",
+"Miscellaneous"
+],
+[
+"key.dynamic_fps.toggle_disabled",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.categories.misc",
+"Disable Dynamic FPS (Toggle)",
+"Miscellaneous"
+],
+[
+"key.jetpack.toggle_active.description",
+"key.keyboard.g",
+"NONE",
+"UNIVERSAL",
+"key.categories.movement.jetpack",
+"Toggle Jetpack Engine",
+"Jetpack"
+],
+[
+"key.jetpack.toggle_hover.description",
+"key.keyboard.h",
+"NONE",
+"UNIVERSAL",
+"key.categories.movement.jetpack",
+"Toggle Hover Mode",
+"Jetpack"
+],
+[
+"key.jetpack.activate_elytra.description",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.categories.movement.jetpack",
+"Active Elytra",
+"Jetpack"
+],
+[
+"key.ruminate.cycle_mode",
+"key.keyboard.unknown",
+"NONE",
+"IN_GAME",
+"key.categories.ruminate",
+"Cycle build hints",
+"Ruminate"
+],
+[
+"key.effortlessbuilding.open_radial_menu",
+"key.keyboard.left.alt",
+"NONE",
+"UNIVERSAL",
+"key.categories.effortlessbuilding",
+"Open Radial Menu",
+"Effortless Building"
+],
+[
+"key.effortlessbuilding.open_modifiers_screen",
+"key.keyboard.keypad.add",
+"NONE",
+"UNIVERSAL",
+"key.categories.effortlessbuilding",
+"Open Modifier Settings",
+"Effortless Building"
+],
+[
+"key.effortlessbuilding.undo.desc",
+"key.keyboard.z",
+"NONE",
+"UNIVERSAL",
+"key.categories.effortlessbuilding",
+"Undo",
+"Effortless Building"
+],
+[
+"key.effortlessbuilding.redo.desc",
+"key.keyboard.y",
+"NONE",
+"UNIVERSAL",
+"key.categories.effortlessbuilding",
+"Redo",
+"Effortless Building"
+],
+[
+"key.effortlessbuilding.anchor",
+"key.keyboard.keypad.enter",
+"NONE",
+"UNIVERSAL",
+"key.categories.effortlessbuilding",
+"Anchor Preview",
+"Effortless Building"
+],
+[
+"key.effortlessbuilding.nudge_forward",
+"key.keyboard.up",
+"NONE",
+"UNIVERSAL",
+"key.categories.effortlessbuilding",
+"Move Anchor Forward",
+"Effortless Building"
+],
+[
+"key.effortlessbuilding.nudge_back",
+"key.keyboard.down",
+"NONE",
+"UNIVERSAL",
+"key.categories.effortlessbuilding",
+"Move Anchor Back",
+"Effortless Building"
+],
+[
+"key.effortlessbuilding.nudge_left",
+"key.keyboard.left",
+"NONE",
+"UNIVERSAL",
+"key.categories.effortlessbuilding",
+"Move Anchor Left",
+"Effortless Building"
+],
+[
+"key.effortlessbuilding.nudge_right",
+"key.keyboard.right",
+"NONE",
+"UNIVERSAL",
+"key.categories.effortlessbuilding",
+"Move Anchor Right",
+"Effortless Building"
+],
+[
+"key.effortlessbuilding.nudge_up",
+"key.keyboard.page.up",
+"NONE",
+"UNIVERSAL",
+"key.categories.effortlessbuilding",
+"Move Anchor Up",
+"Effortless Building"
+],
+[
+"key.effortlessbuilding.nudge_down",
+"key.keyboard.page.down",
+"NONE",
+"UNIVERSAL",
+"key.categories.effortlessbuilding",
+"Move Anchor Down",
+"Effortless Building"
+],
+[
+"key.createbigcannons.pitch_mode",
+"key.keyboard.c",
+"NONE",
+"UNIVERSAL",
+"key.createbigcannons.category",
+"Change Carriage Mode",
+"Create Big Cannons"
+],
+[
+"key.createbigcannons.fire_controlled_cannon",
+"key.mouse.left",
+"NONE",
+"UNIVERSAL",
+"key.createbigcannons.category",
+"Fire Controlled Cannon",
+"Create Big Cannons"
+],
+[
+"rechiseled.keys.open_chisel",
+"key.keyboard.n",
+"NONE",
+"UNIVERSAL",
+"rechiseled.keys.category",
+"Open Chisel",
+"Rechiseled"
+],
+[
+"keyinfo.copycats.fill_copycat",
+"key.keyboard.left.alt",
+"NONE",
+"UNIVERSAL",
+"Copycats",
+"Fill Copycat with Material",
+"Copycats"
+],
+[
+"key.jei.toggleOverlay",
+"key.keyboard.o",
+"CONTROL",
+"GUI",
+"jei.key.category.overlays",
+"Show/Hide JEI Overlays",
+"JEI (Overlays)"
+],
+[
+"key.jei.focusSearch",
+"key.keyboard.f",
+"CONTROL",
+"GUI",
+"jei.key.category.overlays",
+"Select Search Bar",
+"JEI (Overlays)"
+],
+[
+"key.jei.previousPage",
+"key.keyboard.unknown",
+"NONE",
+"GUI",
+"jei.key.category.overlays",
+"Previous Page",
+"JEI (Overlays)"
+],
+[
+"key.jei.nextPage",
+"key.keyboard.unknown",
+"NONE",
+"GUI",
+"jei.key.category.overlays",
+"Next Page",
+"JEI (Overlays)"
+],
+[
+"key.jei.toggleBookmarkOverlay",
+"key.keyboard.unknown",
+"NONE",
+"GUI",
+"jei.key.category.overlays",
+"Show/Hide Bookmarked Ingredients",
+"JEI (Overlays)"
+],
+[
+"key.jei.bookmark",
+"key.keyboard.a",
+"NONE",
+"JEI_GUI_HOVER",
+"jei.key.category.mouse.hover",
+"Add/Remove Bookmark",
+"JEI (Hovering With Mouse)"
+],
+[
+"key.jei.showRecipe",
+"key.keyboard.r",
+"NONE",
+"JEI_GUI_HOVER",
+"jei.key.category.mouse.hover",
+"Show Recipe for Hovered Ingredient",
+"JEI (Hovering With Mouse)"
+],
+[
+"key.jei.showRecipe2",
+"key.mouse.left",
+"NONE",
+"JEI_GUI_HOVER",
+"jei.key.category.mouse.hover",
+"Show Recipe for Hovered Ingredient (Alternate)",
+"JEI (Hovering With Mouse)"
+],
+[
+"key.jei.showUses",
+"key.keyboard.u",
+"NONE",
+"JEI_GUI_HOVER",
+"jei.key.category.mouse.hover",
+"Show Uses for Hovered Ingredient",
+"JEI (Hovering With Mouse)"
+],
+[
+"key.jei.showUses2",
+"key.mouse.right",
+"NONE",
+"JEI_GUI_HOVER",
+"jei.key.category.mouse.hover",
+"Show Uses for Hovered Ingredient (Alternate)",
+"JEI (Hovering With Mouse)"
+],
+[
+"key.jei.transferRecipeBookmark",
+"key.mouse.left",
+"SHIFT",
+"JEI_GUI_HOVER_BOOKMARK",
+"jei.key.category.mouse.hover",
+"Craft Bookmarked Recipe (One)",
+"JEI (Hovering With Mouse)"
+],
+[
+"key.jei.maxTransferRecipeBookmark",
+"key.mouse.left",
+"CONTROL",
+"JEI_GUI_HOVER_BOOKMARK",
+"jei.key.category.mouse.hover",
+"Craft Bookmarked Recipe (Many)",
+"JEI (Hovering With Mouse)"
+],
+[
+"key.jei.transferRecipeGui",
+"key.keyboard.unknown",
+"NONE",
+"GUI",
+"jei.key.category.recipe.gui",
+"Craft Hovered Recipe (One)",
+"JEI (Recipes)"
+],
+[
+"key.jei.maxTransferRecipeGui",
+"key.keyboard.unknown",
+"NONE",
+"GUI",
+"jei.key.category.recipe.gui",
+"Craft Hovered Recipe (Many)",
+"JEI (Recipes)"
+],
+[
+"key.jei.quickMove",
+"key.mouse.left",
+"SHIFT",
+"JEI_GUI_HOVER",
+"jei.key.category.mouse.hover",
+"Quick Move Ghost Item",
+"JEI (Hovering With Mouse)"
+],
+[
+"key.jei.shareToChat",
+"key.keyboard.unknown",
+"NONE",
+"JEI_GUI_HOVER",
+"jei.key.category.mouse.hover",
+"Share Item to Chat",
+"JEI (Hovering With Mouse)"
+],
+[
+"key.jei.clearSearchBar",
+"key.mouse.right",
+"NONE",
+"JEI_GUI_HOVER_SEARCH",
+"jei.key.category.search",
+"Clear Search Filter",
+"JEI (Search Filter)"
+],
+[
+"key.jei.previousSearch",
+"key.keyboard.up",
+"ALT",
+"JEI_GUI_FOCUSED_SEARCH",
+"jei.key.category.search",
+"Previous Search",
+"JEI (Search Filter)"
+],
+[
+"key.jei.nextSearch",
+"key.keyboard.down",
+"ALT",
+"JEI_GUI_FOCUSED_SEARCH",
+"jei.key.category.search",
+"Next Search",
+"JEI (Search Filter)"
+],
+[
+"key.jei.toggleCheatMode",
+"key.keyboard.unknown",
+"NONE",
+"GUI",
+"jei.key.category.cheat.mode",
+"Toggle Cheat Mode",
+"JEI (Cheat Mode)"
+],
+[
+"key.jei.cheatOneItem",
+"key.mouse.left",
+"NONE",
+"JEI_GUI_HOVER_CHEAT_MODE",
+"jei.key.category.cheat.mode",
+"Cheat One Item",
+"JEI (Cheat Mode)"
+],
+[
+"key.jei.cheatOneItem2",
+"key.mouse.right",
+"NONE",
+"JEI_GUI_HOVER_CHEAT_MODE",
+"jei.key.category.cheat.mode",
+"Cheat One Item (Alternate)",
+"JEI (Cheat Mode)"
+],
+[
+"key.jei.cheatItemStack",
+"key.mouse.left",
+"SHIFT",
+"JEI_GUI_HOVER_CHEAT_MODE",
+"jei.key.category.cheat.mode",
+"Cheat One Stack",
+"JEI (Cheat Mode)"
+],
+[
+"key.jei.cheatItemStack2",
+"key.mouse.middle",
+"NONE",
+"JEI_GUI_HOVER_CHEAT_MODE",
+"jei.key.category.cheat.mode",
+"Cheat One Stack (Alternate)",
+"JEI (Cheat Mode)"
+],
+[
+"key.jei.cheatOneItemToInventory",
+"key.mouse.right",
+"ALT",
+"JEI_GUI_HOVER_CHEAT_MODE",
+"jei.key.category.cheat.mode",
+"Cheat One Item to Inventory",
+"JEI (Cheat Mode)"
+],
+[
+"key.jei.cheatItemStackToInventory",
+"key.mouse.left",
+"ALT",
+"JEI_GUI_HOVER_CHEAT_MODE",
+"jei.key.category.cheat.mode",
+"Cheat One Stack to Inventory",
+"JEI (Cheat Mode)"
+],
+[
+"key.jei.toggleCheatModeConfigButton",
+"key.mouse.left",
+"CONTROL",
+"JEI_GUI_HOVER_CONFIG_BUTTON",
+"jei.key.category.hover.config.button",
+"Toggle Cheat Mode",
+"JEI (Hovering With Mouse Over Config Button)"
+],
+[
+"key.jei.toggleHideIngredientsWhenNotSearching",
+"key.mouse.right",
+"CONTROL",
+"JEI_GUI_HOVER_CONFIG_BUTTON",
+"jei.key.category.hover.config.button",
+"Toggle Hide Ingredients When Not Searching",
+"JEI (Hovering With Mouse Over Config Button)"
+],
+[
+"key.jei.toggleEditMode",
+"key.keyboard.unknown",
+"NONE",
+"GUI",
+"jei.key.category.edit.mode",
+"Toggle Hide Ingredients Mode",
+"JEI (Edit Mode)"
+],
+[
+"key.jei.toggleHideIngredient",
+"key.mouse.left",
+"CONTROL",
+"JEI_GUI_HOVER_INGREDIENT",
+"jei.key.category.edit.mode",
+"Hide Ingredient",
+"JEI (Edit Mode)"
+],
+[
+"key.jei.toggleWildcardHideIngredient",
+"key.mouse.right",
+"CONTROL",
+"JEI_GUI_HOVER_INGREDIENT",
+"jei.key.category.edit.mode",
+"Hide Ingredient (With Wildcard)",
+"JEI (Edit Mode)"
+],
+[
+"key.jei.recipeBack",
+"key.keyboard.backspace",
+"NONE",
+"GUI",
+"jei.key.category.recipe.gui",
+"Previous Recipe",
+"JEI (Recipes)"
+],
+[
+"key.jei.recipeForward",
+"key.keyboard.unknown",
+"NONE",
+"GUI",
+"jei.key.category.recipe.gui",
+"Next Recipe",
+"JEI (Recipes)"
+],
+[
+"key.jei.previousRecipePage",
+"key.keyboard.page.up",
+"NONE",
+"GUI",
+"jei.key.category.recipe.gui",
+"Previous Recipe Page",
+"JEI (Recipes)"
+],
+[
+"key.jei.nextRecipePage",
+"key.keyboard.page.down",
+"NONE",
+"GUI",
+"jei.key.category.recipe.gui",
+"Next Recipe Page",
+"JEI (Recipes)"
+],
+[
+"key.jei.pauseRecipeCycling",
+"key.keyboard.left.shift",
+"NONE",
+"GUI",
+"jei.key.category.recipe.gui",
+"Pause Recipe Ingredient Cycling",
+"JEI (Recipes)"
+],
+[
+"key.jei.previousCategory",
+"key.keyboard.page.up",
+"SHIFT",
+"GUI",
+"jei.key.category.recipe.gui",
+"Previous Recipe Category",
+"JEI (Recipes)"
+],
+[
+"key.jei.nextCategory",
+"key.keyboard.page.down",
+"SHIFT",
+"GUI",
+"jei.key.category.recipe.gui",
+"Next Recipe Category",
+"JEI (Recipes)"
+],
+[
+"key.jei.closeRecipeGui",
+"key.keyboard.escape",
+"NONE",
+"GUI",
+"jei.key.category.recipe.gui",
+"Close Recipes GUI",
+"JEI (Recipes)"
+],
+[
+"key.jei.copy.recipe.id",
+"key.keyboard.unknown",
+"NONE",
+"GUI",
+"jei.key.category.dev.tools",
+"Copy Recipe ID to Clipboard",
+"JEI (Dev Tools)"
+],
+[
+"key.kubejs.kubedex",
+"key.keyboard.k",
+"NONE",
+"UNIVERSAL",
+"key.categories.kubejs",
+"Kubedex",
+"KubeJS"
+],
+[
+"key.tacz.unload.desc",
+"key.keyboard.r",
+"ALT",
+"IN_GAME",
+"key.category.tacz",
+"Unload Ammo",
+"Timeless & Classics Guns: Zero"
+],
+[
+"key.tacz.aim.desc",
+"key.mouse.right",
+"NONE",
+"IN_GAME",
+"key.category.tacz",
+"Aim",
+"Timeless & Classics Guns: Zero"
+],
+[
+"key.tacz.crawl.desc",
+"key.keyboard.c",
+"NONE",
+"IN_GAME",
+"key.category.tacz",
+"Crawl",
+"Timeless & Classics Guns: Zero"
+],
+[
+"key.tacz.reload.desc",
+"key.keyboard.r",
+"NONE",
+"IN_GAME",
+"key.category.tacz",
+"Reload",
+"Timeless & Classics Guns: Zero"
+],
+[
+"key.tacz.inspect.desc",
+"key.keyboard.h",
+"NONE",
+"IN_GAME",
+"key.category.tacz",
+"Inspect",
+"Timeless & Classics Guns: Zero"
+],
+[
+"key.tacz.fire_select.desc",
+"key.keyboard.g",
+"NONE",
+"IN_GAME",
+"key.category.tacz",
+"Fire Select",
+"Timeless & Classics Guns: Zero"
+],
+[
+"key.tacz.melee.desc",
+"key.keyboard.v",
+"NONE",
+"IN_GAME",
+"key.category.tacz",
+"Melee",
+"Timeless & Classics Guns: Zero"
+],
+[
+"key.tacz.zoom.desc",
+"key.keyboard.v",
+"NONE",
+"IN_GAME",
+"key.category.tacz",
+"Zoom",
+"Timeless & Classics Guns: Zero"
+],
+[
+"key.tacz.interact.desc",
+"key.keyboard.o",
+"NONE",
+"IN_GAME",
+"key.category.tacz",
+"Interact With Gun",
+"Timeless & Classics Guns: Zero"
+],
+[
+"key.tacz.refit.desc",
+"key.keyboard.z",
+"NONE",
+"IN_GAME",
+"key.category.tacz",
+"Refit",
+"Timeless & Classics Guns: Zero"
+],
+[
+"key.tacz.open_config.desc",
+"key.keyboard.t",
+"ALT",
+"IN_GAME",
+"key.category.tacz",
+"Open TAC Config",
+"Timeless & Classics Guns: Zero"
+],
+[
+"key.tacz.shoot.desc",
+"key.mouse.left",
+"NONE",
+"IN_GAME",
+"key.category.tacz",
+"Shoot",
+"Timeless & Classics Guns: Zero"
+],
+[
+"key.mekanism.mode",
+"key.keyboard.n",
+"NONE",
+"IN_GAME",
+"constants.mekanism.mod_name",
+"Item Mode Switch",
+"Mekanism"
+],
+[
+"key.mekanism.head_mode",
+"key.keyboard.v",
+"NONE",
+"IN_GAME",
+"constants.mekanism.mod_name",
+"Head Mode Switch",
+"Mekanism"
+],
+[
+"key.mekanism.chest_mode",
+"key.keyboard.g",
+"NONE",
+"IN_GAME",
+"constants.mekanism.mod_name",
+"Chest Mode Switch",
+"Mekanism"
+],
+[
+"key.mekanism.legs_mode",
+"key.keyboard.j",
+"NONE",
+"IN_GAME",
+"constants.mekanism.mod_name",
+"Legs Mode Switch",
+"Mekanism"
+],
+[
+"key.mekanism.feet_mode",
+"key.keyboard.b",
+"NONE",
+"IN_GAME",
+"constants.mekanism.mod_name",
+"Feet Mode Switch",
+"Mekanism"
+],
+[
+"key.mekanism.details",
+"key.keyboard.left.shift",
+"NONE",
+"GUI",
+"constants.mekanism.mod_name",
+"Show Details",
+"Mekanism"
+],
+[
+"key.mekanism.description",
+"key.keyboard.n",
+"SHIFT",
+"GUI",
+"constants.mekanism.mod_name",
+"Show Description",
+"Mekanism"
+],
+[
+"key.mekanism.module_tweaker",
+"key.keyboard.backslash",
+"NONE",
+"IN_GAME",
+"constants.mekanism.mod_name",
+"Module Tweaker",
+"Mekanism"
+],
+[
+"key.mekanism.key_boost",
+"key.keyboard.left.control",
+"NONE",
+"IN_GAME",
+"constants.mekanism.mod_name",
+"Boost",
+"Mekanism"
+],
+[
+"key.mekanism.key_hud",
+"key.keyboard.h",
+"NONE",
+"IN_GAME",
+"constants.mekanism.mod_name",
+"Show HUD",
+"Mekanism"
+],
+[
+"artifacts.key.helium_flamingo.activate",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"artifacts.key_category",
+"Activate Helium Flamingo",
+"Artifacts"
+],
+[
+"artifacts.key.charm_of_shrinking.toggle",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"artifacts.key_category",
+"Toggle Charm of Shrinking",
+"Artifacts"
+],
+[
+"artifacts.key.charm_of_sinking.toggle",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"artifacts.key_category",
+"Toggle Charm of Sinking",
+"Artifacts"
+],
+[
+"artifacts.key.night_vision_goggles.toggle",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"artifacts.key_category",
+"Toggle Night Vision Goggles",
+"Artifacts"
+],
+[
+"artifacts.key.scarf_of_invisibility.toggle",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"artifacts.key_category",
+"Toggle Scarf of Invisibility",
+"Artifacts"
+],
+[
+"artifacts.key.universal_attractor.toggle",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"artifacts.key_category",
+"Toggle Universal Attractor",
+"Artifacts"
+],
+[
+"key.guideme.guide",
+"key.keyboard.g",
+"NONE",
+"GUI",
+"key.guideme.category",
+"Open Guide for Items",
+"GuideME"
+],
+[
+"tfmg.keyinfo.transmission_shift_up",
+"key.keyboard.v",
+"NONE",
+"UNIVERSAL",
+"Create: The Factory Must Grow",
+"Transmission Shift Up",
+"Create: The Factory Must Grow"
+],
+[
+"tfmg.keyinfo.transmission_shift_down",
+"key.keyboard.c",
+"NONE",
+"UNIVERSAL",
+"Create: The Factory Must Grow",
+"Transmission Shift Down",
+"Create: The Factory Must Grow"
+],
+[
+"tfmg.keyinfo.custom_button",
+"key.keyboard.b",
+"NONE",
+"UNIVERSAL",
+"Create: The Factory Must Grow",
+"Engine Controller Custom Button",
+"Create: The Factory Must Grow"
+],
+[
+"tfmg.keyinfo.engine_start",
+"key.keyboard.i",
+"NONE",
+"UNIVERSAL",
+"Create: The Factory Must Grow",
+"Start Engine",
+"Create: The Factory Must Grow"
+],
+[
+"key.ftbquests.quests",
+"key.keyboard.unknown",
+"NONE",
+"IN_GAME",
+"ftbquests",
+"Open Quests",
+"FTB Quests"
+],
+[
+"key.ftbquests.cycle_pinned_tracker",
+"key.keyboard.unknown",
+"NONE",
+"IN_GAME",
+"ftbquests",
+"Pinned Quest Tracker Visibility",
+"FTB Quests"
+],
+[
+"key.ftbquests.gui.zoom_in",
+"key.keyboard.equal",
+"NONE",
+"GUI",
+"ftbquests.gui",
+"Zoom In",
+"FTB Quests (GUI)"
+],
+[
+"key.ftbquests.gui.zoom_out",
+"key.keyboard.minus",
+"NONE",
+"GUI",
+"ftbquests.gui",
+"Zoom Out",
+"FTB Quests (GUI)"
+],
+[
+"key.ftbquests.gui.zoom_reset",
+"key.keyboard.0",
+"NONE",
+"GUI",
+"ftbquests.gui",
+"Reset Zoom",
+"FTB Quests (GUI)"
+],
+[
+"key.ftbquests.gui.next_chapter",
+"key.keyboard.tab",
+"NONE",
+"GUI",
+"ftbquests.gui",
+"Next Chapter",
+"FTB Quests (GUI)"
+],
+[
+"key.ftbquests.gui.prev_chapter",
+"key.keyboard.tab",
+"SHIFT",
+"GUI",
+"ftbquests.gui",
+"Previous Chapter",
+"FTB Quests (GUI)"
+],
+[
+"key.ftbquests.gui.recenter",
+"key.keyboard.space",
+"NONE",
+"GUI",
+"ftbquests.gui",
+"Recenter GUI",
+"FTB Quests (GUI)"
+],
+[
+"key.ftbquests.gui.search",
+"key.keyboard.f",
+"CONTROL",
+"GUI",
+"ftbquests.gui",
+"Search",
+"FTB Quests (GUI)"
+],
+[
+"key.ftbquests.gui.extended_info",
+"key.keyboard.f1",
+"NONE",
+"GUI",
+"ftbquests.gui",
+"See Extended Quest Info",
+"FTB Quests (GUI)"
+],
+[
+"key.ftbquests.gui.move_up",
+"key.keyboard.up",
+"NONE",
+"GUI",
+"ftbquests.gui",
+"Move Selection / Scroll Up",
+"FTB Quests (GUI)"
+],
+[
+"key.ftbquests.gui.move_down",
+"key.keyboard.down",
+"NONE",
+"GUI",
+"ftbquests.gui",
+"Move Selection / Scroll Down",
+"FTB Quests (GUI)"
+],
+[
+"key.ftbquests.gui.move_left",
+"key.keyboard.left",
+"NONE",
+"GUI",
+"ftbquests.gui",
+"Move Selection / Scroll Left",
+"FTB Quests (GUI)"
+],
+[
+"key.ftbquests.gui.move_right",
+"key.keyboard.right",
+"NONE",
+"GUI",
+"ftbquests.gui",
+"Move Selection / Scroll Right",
+"FTB Quests (GUI)"
+],
+[
+"key.ftbquests.gui.player_prefs",
+"key.keyboard.p",
+"CONTROL",
+"GUI",
+"ftbquests.gui",
+"Player Preferences",
+"FTB Quests (GUI)"
+],
+[
+"key.ftbquests.gui_editor.undo",
+"key.keyboard.z",
+"CONTROL",
+"GUI",
+"ftbquests.gui_editor",
+"Undo",
+"FTB Quests (GUI Editor Mode)"
+],
+[
+"key.ftbquests.gui_editor.redo",
+"key.keyboard.y",
+"CONTROL",
+"GUI",
+"ftbquests.gui_editor",
+"Redo",
+"FTB Quests (GUI Editor Mode)"
+],
+[
+"key.ftbquests.gui_editor.select_all",
+"key.keyboard.a",
+"CONTROL",
+"GUI",
+"ftbquests.gui_editor",
+"Select All",
+"FTB Quests (GUI Editor Mode)"
+],
+[
+"key.ftbquests.gui_editor.select_none",
+"key.keyboard.d",
+"CONTROL",
+"GUI",
+"ftbquests.gui_editor",
+"Select None",
+"FTB Quests (GUI Editor Mode)"
+],
+[
+"key.ftbquests.gui_editor.delete",
+"key.keyboard.delete",
+"NONE",
+"GUI",
+"ftbquests.gui_editor",
+"Delete Hovered / Selected",
+"FTB Quests (GUI Editor Mode)"
+],
+[
+"key.ftbquests.gui_editor.force_delete",
+"key.keyboard.delete",
+"SHIFT",
+"GUI",
+"ftbquests.gui_editor",
+"Force-delete Hovered / Selected",
+"FTB Quests (GUI Editor Mode)"
+],
+[
+"key.ftbquests.gui_editor.toggle_crosshairs",
+"key.keyboard.r",
+"CONTROL",
+"GUI",
+"ftbquests.gui_editor",
+"Toggle Crosshairs",
+"FTB Quests (GUI Editor Mode)"
+],
+[
+"key.ftbquests.gui_editor.copy",
+"key.keyboard.c",
+"CONTROL",
+"GUI",
+"ftbquests.gui_editor",
+"Copy",
+"FTB Quests (GUI Editor Mode)"
+],
+[
+"key.ftbquests.gui_editor.paste",
+"key.keyboard.v",
+"CONTROL",
+"GUI",
+"ftbquests.gui_editor",
+"Paste",
+"FTB Quests (GUI Editor Mode)"
+],
+[
+"key.ftbquests.gui_editor.reward_tables",
+"key.keyboard.t",
+"CONTROL",
+"GUI",
+"ftbquests.gui_editor",
+"Open Reward Table Editor",
+"FTB Quests (GUI Editor Mode)"
+],
+[
+"key.ftbquests.gui_editor.complete_object",
+"key.keyboard.c",
+"ALT",
+"GUI",
+"ftbquests.gui_editor",
+"Force-complete Hovered",
+"FTB Quests (GUI Editor Mode)"
+],
+[
+"key.ftbquests.gui_editor.reset_object",
+"key.keyboard.r",
+"ALT",
+"GUI",
+"ftbquests.gui_editor",
+"Force-reset Hovered",
+"FTB Quests (GUI Editor Mode)"
+],
+[
+"key.ftbquests.gui_editor.save",
+"key.keyboard.s",
+"CONTROL",
+"GUI",
+"ftbquests.gui_editor",
+"Save Quests Now",
+"FTB Quests (GUI Editor Mode)"
+],
+[
+"key.ftbquests.gui_editor.reload_theme",
+"key.keyboard.f5",
+"NONE",
+"GUI",
+"ftbquests.gui_editor",
+"Reload Theme",
+"FTB Quests (GUI Editor Mode)"
+],
+[
+"key.ftbquests.gui_quest_panel.edit_title",
+"key.keyboard.t",
+"NONE",
+"GUI",
+"ftbquests.gui_quest_panel",
+"Edit Title",
+"FTB Quests (Quest View Panel)"
+],
+[
+"key.ftbquests.gui_quest_panel.edit_subtitle",
+"key.keyboard.s",
+"NONE",
+"GUI",
+"ftbquests.gui_quest_panel",
+"Edit Subtitle",
+"FTB Quests (Quest View Panel)"
+],
+[
+"key.ftbquests.gui_quest_panel.edit_desc",
+"key.keyboard.d",
+"NONE",
+"GUI",
+"ftbquests.gui_quest_panel",
+"Edit Description",
+"FTB Quests (Quest View Panel)"
+],
+[
+"key.ftbquests.gui_quest_panel.add_page_break",
+"key.keyboard.p",
+"NONE",
+"GUI",
+"ftbquests.gui_quest_panel",
+"Insert Page Break",
+"FTB Quests (Quest View Panel)"
+],
+[
+"key.ftbquests.gui_quest_panel.add_line",
+"key.keyboard.l",
+"NONE",
+"GUI",
+"ftbquests.gui_quest_panel",
+"Insert Line",
+"FTB Quests (Quest View Panel)"
+],
+[
+"key.ftbquests.gui_quest_panel.add_image",
+"key.keyboard.i",
+"NONE",
+"GUI",
+"ftbquests.gui_quest_panel",
+"Insert Image",
+"FTB Quests (Quest View Panel)"
+],
+[
+"key.ftbquests.gui_quest_panel.edit_quest_props",
+"key.keyboard.q",
+"NONE",
+"GUI",
+"ftbquests.gui_quest_panel",
+"Edit Quest Properties",
+"FTB Quests (Quest View Panel)"
+],
+[
+"key.jade.config",
+"key.keyboard.keypad.0",
+"NONE",
+"IN_GAME",
+"modmenu.nameTranslation.jade",
+"Open Config",
+"Jade"
+],
+[
+"key.jade.show_overlay",
+"key.keyboard.keypad.1",
+"NONE",
+"IN_GAME",
+"modmenu.nameTranslation.jade",
+"Show Overlay",
+"Jade"
+],
+[
+"key.jade.toggle_liquid",
+"key.keyboard.keypad.2",
+"NONE",
+"IN_GAME",
+"modmenu.nameTranslation.jade",
+"Toggle Fluid",
+"Jade"
+],
+[
+"key.jade.show_recipes",
+"key.keyboard.keypad.3",
+"NONE",
+"IN_GAME",
+"modmenu.nameTranslation.jade",
+"Show Recipes",
+"Jade"
+],
+[
+"key.jade.show_uses",
+"key.keyboard.keypad.4",
+"NONE",
+"IN_GAME",
+"modmenu.nameTranslation.jade",
+"Show Uses",
+"Jade"
+],
+[
+"key.jade.narrate",
+"key.keyboard.keypad.5",
+"NONE",
+"IN_GAME",
+"modmenu.nameTranslation.jade",
+"Narrate",
+"Jade"
+],
+[
+"key.jade.show_details",
+"key.keyboard.left.shift",
+"NONE",
+"IN_GAME",
+"modmenu.nameTranslation.jade",
+"Show Details",
+"Jade"
+],
+[
+"key.ae2.mouse_wheel_item_modifier",
+"key.keyboard.left.shift",
+"NONE",
+"IN_GAME",
+"key.ae2.category",
+"Modifier for Mouse-Wheel Items",
+"Applied Energistics 2"
+],
+[
+"key.ae2.part_placement_opposite",
+"key.keyboard.left.control",
+"NONE",
+"IN_GAME",
+"key.ae2.category",
+"Place Parts on Opposite Side",
+"Applied Energistics 2"
+],
+[
+"key.ae2.wireless_pattern_access_terminal",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.ae2.category",
+"Open Wireless Pattern Access Terminal",
+"Applied Energistics 2"
+],
+[
+"key.ae2.ae2wtlib_restock",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.ae2.category",
+"Toggle Restock",
+"Applied Energistics 2"
+],
+[
+"key.ae2.ae2wtlib_magnet",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.ae2.category",
+"Toggle Magnet Card",
+"Applied Energistics 2"
+],
+[
+"key.ae2.portable_item_cell",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.ae2.category",
+"Open Portable Item Cell",
+"Applied Energistics 2"
+],
+[
+"key.ae2.ae2wtlib_stow",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.ae2.category",
+"Stow stack in hand into ME System",
+"Applied Energistics 2"
+],
+[
+"key.ae2.portable_fluid_cell",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.ae2.category",
+"Open Portable Fluid Cell",
+"Applied Energistics 2"
+],
+[
+"key.ae2.wireless_pattern_encoding_terminal",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.ae2.category",
+"Open Wireless Pattern Encoding Terminal",
+"Applied Energistics 2"
+],
+[
+"key.ae2.wireless_terminal",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.ae2.category",
+"Open Wireless Terminal",
+"Applied Energistics 2"
+],
+[
+"key.ponder.ponder",
+"key.keyboard.w",
+"NONE",
+"UNIVERSAL",
+"key.categories.ponder",
+"Ponder",
+"Ponder"
+],
+[
+"create.keyinfo.toolmenu",
+"key.keyboard.left.alt",
+"NONE",
+"UNIVERSAL",
+"Create",
+"Focus Schematic Overlay",
+"Create"
+],
+[
+"create.keyinfo.toolbelt",
+"key.keyboard.left.alt",
+"NONE",
+"UNIVERSAL",
+"Create",
+"Access Nearby Toolboxes",
+"Create"
+],
+[
+"create.keyinfo.rotate_menu",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"Create",
+"Open Block Rotation Menu",
+"Create"
+],
+[
+"create.keyinfo.shift_modifier",
+"key.keyboard.left.shift",
+"NONE",
+"UNIVERSAL",
+"Create",
+"Shift Modifier",
+"Create"
+],
+[
+"create.keyinfo.ctrl_modifier",
+"key.keyboard.left.control",
+"NONE",
+"UNIVERSAL",
+"Create",
+"Ctrl Modifier",
+"Create"
+],
+[
+"create.keyinfo.alt_modifier",
+"key.keyboard.left.alt",
+"NONE",
+"UNIVERSAL",
+"Create",
+"Alt Modifier",
+"Create"
+],
+[
+"railways.keyinfo.bogey_menu",
+"key.keyboard.left.alt",
+"NONE",
+"UNIVERSAL",
+"Steam 'n' Rails",
+"Open Bogey Menu",
+"Steam 'n' Rails"
+],
+[
+"railways.keyinfo.cycle_menu",
+"key.keyboard.left.alt",
+"NONE",
+"UNIVERSAL",
+"Steam 'n' Rails",
+"Open Cycle Menu",
+"Steam 'n' Rails"
+],
+[
+"gui.xaero_minimap_settings",
+"key.keyboard.y",
+"NONE",
+"UNIVERSAL",
+"Xaero's Minimap",
+"Minimap Settings",
+"Xaero's Minimap"
+],
+[
+"gui.xaero_minimap_server_profiles",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"Xaero's Minimap",
+"Minimap Server Settings",
+"Xaero's Minimap"
+],
+[
+"gui.xaero_zoom_in",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"Xaero's Minimap",
+"Zoom In Minimap",
+"Xaero's Minimap"
+],
+[
+"gui.xaero_zoom_out",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"Xaero's Minimap",
+"Zoom Out Minimap",
+"Xaero's Minimap"
+],
+[
+"gui.xaero_new_waypoint",
+"key.keyboard.b",
+"NONE",
+"UNIVERSAL",
+"Xaero's Minimap",
+"New Waypoint",
+"Xaero's Minimap"
+],
+[
+"gui.xaero_waypoints_key",
+"key.keyboard.u",
+"NONE",
+"UNIVERSAL",
+"Xaero's Minimap",
+"Open Waypoint Screen",
+"Xaero's Minimap"
+],
+[
+"gui.xaero_enlarge_map",
+"key.keyboard.z",
+"NONE",
+"UNIVERSAL",
+"Xaero's Minimap",
+"Enlarge Minimap",
+"Xaero's Minimap"
+],
+[
+"gui.xaero_toggle_map",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"Xaero's Minimap",
+"Toggle Minimap",
+"Xaero's Minimap"
+],
+[
+"gui.xaero_toggle_waypoints",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"Xaero's Minimap",
+"Toggle In-World Waypoints",
+"Xaero's Minimap"
+],
+[
+"gui.xaero_toggle_map_waypoints",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"Xaero's Minimap",
+"Toggle On-Map Waypoints",
+"Xaero's Minimap"
+],
+[
+"gui.xaero_toggle_slime",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"Xaero's Minimap",
+"Toggle Slime Chunks",
+"Xaero's Minimap"
+],
+[
+"gui.xaero_toggle_grid",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"Xaero's Minimap",
+"Toggle Chunk Grid",
+"Xaero's Minimap"
+],
+[
+"gui.xaero_instant_waypoint",
+"key.keyboard.keypad.add",
+"NONE",
+"UNIVERSAL",
+"Xaero's Minimap",
+"Quick Waypoint",
+"Xaero's Minimap"
+],
+[
+"gui.xaero_switch_waypoint_set",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"Xaero's Minimap",
+"Switch Waypoint Set",
+"Xaero's Minimap"
+],
+[
+"gui.xaero_display_all_sets",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"Xaero's Minimap",
+"Toggle All WP Sets Render",
+"Xaero's Minimap"
+],
+[
+"gui.xaero_toggle_light_overlay",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"Xaero's Minimap",
+"Toggle Light Overlay",
+"Xaero's Minimap"
+],
+[
+"gui.xaero_toggle_entity_radar",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"Xaero's Minimap",
+"Toggle Entity Radar",
+"Xaero's Minimap"
+],
+[
+"gui.xaero_reverse_entity_radar",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"Xaero's Minimap",
+"Reverse Radar Render Order",
+"Xaero's Minimap"
+],
+[
+"gui.xaero_toggle_manual_cave_mode",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"Xaero's Minimap",
+"Toggle Manual Cave Mode",
+"Xaero's Minimap"
+],
+[
+"gui.xaero_alternative_list_players",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"Xaero's Minimap",
+"\"List Players\" Alternative",
+"Xaero's Minimap"
+],
+[
+"gui.xaero_toggle_tracked_players_on_map",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"Xaero's Minimap",
+"Toggle Tracked Players On Map",
+"Xaero's Minimap"
+],
+[
+"gui.xaero_toggle_tracked_players_in_world",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"Xaero's Minimap",
+"Toggle Tracked Players In World",
+"Xaero's Minimap"
+],
+[
+"gui.xaero_toggle_pac_chunk_claims",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"Xaero's Minimap",
+"Toggle Chunk Claims",
+"Xaero's Minimap"
+],
+[
+"key.ftbfiltersystem.get_or_filter_hotbar",
+"key.keyboard.keypad.add",
+"NONE",
+"GUI",
+"ftbfiltersystem",
+"key.ftbfiltersystem.get_or_filter_hotbar",
+"FTB Filter System"
+],
+[
+"key.ftbfiltersystem.get_or_filter_inv",
+"key.keyboard.keypad.add",
+"SHIFT",
+"GUI",
+"ftbfiltersystem",
+"key.ftbfiltersystem.get_or_filter_inv",
+"FTB Filter System"
+],
+[
+"key.buildinggadgets2.settings_menu",
+"key.keyboard.g",
+"NONE",
+"com.direwolf20.buildinggadgets2.client.KeyBindings$KeyConflictContextGadget@55a8b914",
+"key.buildinggadgets2.category",
+"Settings Menu",
+"Building Gadgets 2"
+],
+[
+"key.buildinggadgets2.undo",
+"key.keyboard.u",
+"NONE",
+"com.direwolf20.buildinggadgets2.client.KeyBindings$KeyConflictContextGadget@55a8b914",
+"key.buildinggadgets2.category",
+"Undo",
+"Building Gadgets 2"
+],
+[
+"key.buildinggadgets2.anchor",
+"key.keyboard.h",
+"NONE",
+"com.direwolf20.buildinggadgets2.client.KeyBindings$KeyConflictContextGadget@55a8b914",
+"key.buildinggadgets2.category",
+"Anchor",
+"Building Gadgets 2"
+],
+[
+"key.buildinggadgets2.range",
+"key.keyboard.r",
+"NONE",
+"com.direwolf20.buildinggadgets2.client.KeyBindings$KeyConflictContextGadget@55a8b914",
+"key.buildinggadgets2.category",
+"Range",
+"Building Gadgets 2"
+],
+[
+"key.constructionstick.change_restriction",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.constructionstick.category",
+"Toggle Restriction",
+"Construction Sticks"
+],
+[
+"key.constructionstick.change_upgrade",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.constructionstick.category",
+"Toggle Upgrade",
+"Construction Sticks"
+],
+[
+"key.constructionstick.change_direction",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.constructionstick.category",
+"Toggle Direction",
+"Construction Sticks"
+],
+[
+"key.constructionstick.toggle_random",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.constructionstick.category",
+"Toggle Random",
+"Construction Sticks"
+],
+[
+"key.constructionstick.open_gui",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.constructionstick.category",
+"Open Stick Options",
+"Construction Sticks"
+],
+[
+"key.constructionstick.undo",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.constructionstick.category",
+"Undo Operation",
+"Construction Sticks"
+],
+[
+"key.constructionstick.show_previous",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"key.constructionstick.category",
+"Show Previous",
+"Construction Sticks"
+],
+[
+"key.entityculling.toggle",
+"key.keyboard.unknown",
+"NONE",
+"UNIVERSAL",
+"text.entityculling.title",
+"Debug toggle culling",
+"EntityCulling"
+]
+]
+}

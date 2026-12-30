@@ -1,0 +1,1977 @@
+{
+	chapter.1251A40AD6B5B793.chapter_subtitle: [
+		"There will be spreadsheets"
+	]
+	chapter.1251A40AD6B5B793.title: "5. Oil and Silicon"
+	chapter.12C338684B6F9344.chapter_subtitle: [
+		"Four kinds of clever"
+	]
+	chapter.12C338684B6F9344.title: "Run It Your Way"
+	chapter.14C141914FC6D09B.chapter_subtitle: [
+		"Air quality and its consequences"
+	]
+	chapter.14C141914FC6D09B.title: "The Night Shift"
+	chapter.1641AE76E1738396.chapter_subtitle: [
+		"More than one way to skin a creeper"
+	]
+	chapter.1641AE76E1738396.title: "Production Routes"
+	chapter.16A50882F5F5CAC6.chapter_subtitle: [
+		"A small Sheffield"
+	]
+	chapter.16A50882F5F5CAC6.title: "4. Heavy Industry"
+	chapter.191B0B20004E1E26.chapter_subtitle: [
+		"It does not have to be a cube"
+	]
+	chapter.191B0B20004E1E26.title: "Architecture"
+	chapter.19EBE8A514E624EA.chapter_subtitle: [
+		"Honest work for dishonest cakes"
+	]
+	chapter.19EBE8A514E624EA.title: "Contracts"
+	chapter.1AB38BEAF28C679D.chapter_subtitle: [
+		"Not great, not terrible"
+	]
+	chapter.1AB38BEAF28C679D.title: "7. Split the Atom"
+	chapter.1B6F916F4FD16348.chapter_subtitle: [
+		"For when it is on fire"
+	]
+	chapter.1B6F916F4FD16348.title: "The Handbook"
+	chapter.1C2CFDD21D0896D1.chapter_subtitle: [
+		"Thirty years away, every year since 1955"
+	]
+	chapter.1C2CFDD21D0896D1.title: "9. A Small Sun"
+	chapter.1CD955940C4CAFD8.chapter_subtitle: [
+		"Wanted: mildly dangerous or alive"
+	]
+	chapter.1CD955940C4CAFD8.title: "Bounty Board"
+	chapter.1DB8CC1AB3E988FB.chapter_subtitle: [
+		"Sign here, here, and initial there"
+	]
+	chapter.1DB8CC1AB3E988FB.title: "Orientation"
+	chapter.1E7F447473F12515.chapter_subtitle: [
+		"It goes round. That is the whole pitch."
+	]
+	chapter.1E7F447473F12515.title: "1. First Gears"
+	chapter.1F9B685F020E5631.chapter_subtitle: [
+		"Strictly for the zombies"
+	]
+	chapter.1F9B685F020E5631.title: "The Armoury"
+	chapter.30C9766296AFC57A.chapter_subtitle: [
+		"The sky was never the limit, just the lid"
+	]
+	chapter.30C9766296AFC57A.title: "Upwards"
+	chapter.31D45CEDE7D78F02.chapter_subtitle: [
+		"You live here too"
+	]
+	chapter.31D45CEDE7D78F02.title: "Creature Comforts"
+	chapter.31FE9851C8CC47AE.chapter_subtitle: [
+		"It is not a cake. Stop asking."
+	]
+	chapter.31FE9851C8CC47AE.title: "6. Yellowcake"
+	chapter.33C7EDAB2D117DBE.chapter_subtitle: [
+		"Every way to make it spin"
+	]
+	chapter.33C7EDAB2D117DBE.title: "Power Routes"
+	chapter.33ED27E73CDCF616.chapter_subtitle: [
+		"Other people's good ideas"
+	]
+	chapter.33ED27E73CDCF616.title: "Lost Patents"
+	chapter.344962F4D8A0CA7C.chapter_subtitle: [
+		"Drawings of how it all joins up"
+	]
+	chapter.344962F4D8A0CA7C.title: "Process Lines"
+	chapter.34BD7AF2BBC99648.chapter_subtitle: [
+		"They delved, but responsibly"
+	]
+	chapter.34BD7AF2BBC99648.title: "3. The Deep Dig"
+	chapter.36E11453BC1D6E24.chapter_subtitle: [
+		"Now it is a different mod"
+	]
+	chapter.36E11453BC1D6E24.title: "8. New Physics"
+	chapter.3AB6630C0E34F089.chapter_subtitle: [
+		"Now with 100% more computer"
+	]
+	chapter.3AB6630C0E34F089.title: "2. Brass and Bytes"
+	chapter.3BC52E9F53572522.chapter_subtitle: [
+		"It is belts all the way down"
+	]
+	chapter.3BC52E9F53572522.title: "Moving Things"
+	chapter_group.1A9336C56FCF6978.title: "&6The Works"
+	chapter_group.3AE68615B6C7B912.title: "&bSide Books"
+	file.0000000000000001.title: "Bottled Sun"
+	quest.1003FA76A3BEE61E.quest_desc: [
+		"{image:bottledsun:textures/gui/lines/ore.png width:300 height:97 align:center}"
+		""
+		"&bAcid leaching&r is new here. Crushed ore, heat and 50 mB of sulfuric acid give nearly twice the metal, plus a trace of something else: nickel from iron, gold from copper, lead from zinc."
+		""
+		"It is worth it the moment you have acid, and it is why your nickel problem quietly goes away."
+	]
+	quest.1003FA76A3BEE61E.quest_subtitle: "Now with acid"
+	quest.1003FA76A3BEE61E.title: "Line: Ore"
+	quest.100D7D4C7C11777B.quest_desc: [
+		"The real thing. Harder than iron, softer than the comments section."
+		""
+		"From here on almost everything wants it, so automate it properly. A stack is a start. A belt is a plan."
+	]
+	quest.100D7D4C7C11777B.quest_subtitle: "Bessemer sends his regards"
+	quest.100D7D4C7C11777B.title: "Steel"
+	quest.1029A21CF26E9819.quest_desc: [
+		"Create Crafts and Additions. Spin it, get electricity. This is how you power AE2 without coal. The &belectric motor&r is the same thing backwards."
+	]
+	quest.1029A21CF26E9819.quest_subtitle: "Tier 2. SU into FE."
+	quest.1029A21CF26E9819.title: "Alternator"
+	quest.10AC109DC7A222FF.quest_desc: [
+		"One ingot. We know a guy."
+	]
+	quest.10AC109DC7A222FF.quest_subtitle: "20 tokens"
+	quest.10AC109DC7A222FF.title: "Shop: Netherite"
+	quest.10BAF32044D8177C.quest_desc: [
+		"Extends whatever you are looking at. Building a 40-block floor now takes about two seconds and most of your cobblestone."
+	]
+	quest.10BAF32044D8177C.quest_subtitle: "Point. Click. Wall."
+	quest.10BAF32044D8177C.title: "Construction Stick"
+	quest.110C148D7198B5B9.quest_desc: [
+		"A cake. A real one. We checked twice."
+	]
+	quest.110C148D7198B5B9.quest_subtitle: "1 token"
+	quest.110C148D7198B5B9.title: "Shop: Morale"
+	quest.1117AB912D5EDC13.quest_desc: [
+		"&bFusion ports&r take fuel in and give power out. Two or three is plenty. Take the configurator from the rewards, then sneak and right-click one port to set it to output."
+		""
+		"One side needs a &blaser focus matrix&r for the starting shot. Aim the amplifier straight at it. Straight. At it."
+	]
+	quest.1117AB912D5EDC13.quest_subtitle: "Plugs and a big red button"
+	quest.1117AB912D5EDC13.title: "Ports and Controller"
+	quest.11244DFCC1716DC1.quest_desc: [
+		"Belt, with deployers and presses above it, one per step, in order. The item keeps its progress, so if the recipe loops, loop the belt."
+		""
+		"Give each deployer its part using a funnel, a chute, or your hands the first time. A &bfilter&r on the exit keeps half-built Cores out of your chest."
+		""
+		"For the Cherenkov Crystal step, just hand the deployer one crystal. It never uses it up."
+	]
+	quest.11244DFCC1716DC1.quest_subtitle: "How Cores get made"
+	quest.11244DFCC1716DC1.title: "Assembly Lines"
+	quest.1127EE5F18B2CFF1.quest_desc: [
+		"Flight, radiation shielding, auto-feeding and a general sense of having won. It costs a fortune and you will wear it to go and get milk."
+	]
+	quest.1127EE5F18B2CFF1.quest_subtitle: "Some assembly required. No snapping."
+	quest.1127EE5F18B2CFF1.title: "MekaSuit"
+	quest.112FE075D78E7FC5.quest_desc: [
+		"{image:bottledsun:textures/gui/lines/circuit.png width:300 height:108 align:center}"
+		""
+		"Give every part its own chest and its own deployer. Mixed belts are how good people turn bad."
+	]
+	quest.112FE075D78E7FC5.quest_subtitle: "The big one"
+	quest.112FE075D78E7FC5.title: "Line: Circuits"
+	quest.113E015CE0BA9D92.quest_desc: [
+		"Compact iron with coal in a heated basin. Heavy, brittle, and responsible for every nice bridge from 1779 onwards."
+		""
+		"You need it for pipes, coke ovens and that faint smell on your hands."
+	]
+	quest.113E015CE0BA9D92.quest_subtitle: "Iron, but it has been to the gym"
+	quest.113E015CE0BA9D92.title: "Cast Iron"
+	quest.114A429E84DF4828.quest_desc: [
+		"Crushed iron, crushed copper, core samples and a few brass sheets. Three or four drills and a pair of crushing wheels will do it without you, as long as their chunks stay loaded (see &bKeep It Running&r). Which is good, because you are going to go and look at some steel."
+		""
+		"Run the drills at &b128 RPM&r, about one steam engine per ore drill, and it takes half an hour. At 32 RPM it takes most of an evening."
+		""
+		"&aPerk:&r &6Long arms&r: reach and build three blocks further."
+	]
+	quest.114A429E84DF4828.quest_subtitle: "Bring the whole vein"
+	quest.114A429E84DF4828.title: "The Deep Order"
+	quest.118AE5440B292939.quest_desc: [
+		"Repeatable orders. Hand over factory goods, get &6Works Tokens&r. The quests named &bShop&r take tokens and give you things."
+		""
+		"Perfect for the moment when a machine works beautifully and you have nothing for it to do."
+	]
+	quest.118AE5440B292939.quest_subtitle: "Somebody out there wants 64 sheets"
+	quest.118AE5440B292939.title: "The Order Book"
+	quest.11A5D5F1E46F4A4C.quest_desc: [
+		"Quartz in the blast furnace makes liquid silicon. AE2's certus route makes the other kind of silicon. They are not the same item, and yes, we also think that is annoying."
+	]
+	quest.11A5D5F1E46F4A4C.quest_subtitle: "Sand with ambition"
+	quest.11A5D5F1E46F4A4C.title: "Silicon"
+	quest.11B0F47FED8F5CA1.quest_desc: [
+		"Put it outside under open sky. It does two jobs you care about: &bwaste into polonium&r and &blithium into tritium&r. You will want several."
+		""
+		"It does not work at night. Neither do we."
+	]
+	quest.11B0F47FED8F5CA1.quest_subtitle: "A magnifying glass for the sun"
+	quest.11B0F47FED8F5CA1.title: "Solar Neutron Activator"
+	quest.11BA52E3C80318ED.quest_desc: [
+		"Hardened planks (creosote on wood, so save that creosote), steel, then a steel sheet on top."
+	]
+	quest.11BA52E3C80318ED.quest_subtitle: "It has gravitas"
+	quest.11BA52E3C80318ED.title: "Heavy Machinery Casing"
+	quest.11E213456D409D4A.quest_desc: [
+		"Raiders drop &6salvage&r. Crush it for nuggets and bits of machine. Old ruins give it too, before you know how to take their machines apart properly."
+		""
+		"A factory that eats its attackers is basically a food chain with belts."
+	]
+	quest.11E213456D409D4A.quest_subtitle: "They dropped something"
+	quest.11E213456D409D4A.title: "Salvage"
+	quest.11E2FD5964BF894F.quest_desc: [
+		"Crush fluorite, wash it with a fan. The centrifuge needs one fluoride for every yellowcake."
+	]
+	quest.11E2FD5964BF894F.quest_subtitle: "Great for teeth"
+	quest.11E2FD5964BF894F.title: "Fluoride"
+	quest.11EF987042B2971C.quest_desc: [
+		"Hold the &b` key&r (under Escape, or next to Z on some Macs) while mining and you will take the whole vein, tree or tunnel at once."
+		""
+		"This pack does not want you to mine for 800 hours. It wants you to mine for about one, feel smug, and then build a robot to do it."
+		""
+		"By chapter 3 you will have drills on endless ore veins and may retire the pickaxe with full honours."
+		""
+		"Changing shape is &bShift and scroll&r while the key is held."
+	]
+	quest.11EF987042B2971C.quest_subtitle: "Hold the grave key"
+	quest.11EF987042B2971C.title: "Mining, But Rude"
+	quest.11FD2A85E8586906.quest_desc: [
+		"Place the &6Bottle Plinth&r on open, flat ground: &b9 wide and 19 tall&r. Every factory order you fill, the Bottle grows by itself. By the end there is something rather bright inside it."
+		""
+		"Break the Plinth and the whole thing folds away, so you can move it. Right-click it to see your current order."
+		""
+		"It is a monument to a jar. The Greeks did worse."
+	]
+	quest.11FD2A85E8586906.quest_subtitle: "Build it somewhere with a view"
+	quest.11FD2A85E8586906.title: "The Bottle"
+	quest.123EA27247156586.quest_desc: [
+		"Crush the hexafluoride into oxide powder, then press it. One pellet is about the size of a fingertip and holds roughly as much energy as a tonne of coal."
+		""
+		"That is a real number, by the way. The universe is showing off."
+	]
+	quest.123EA27247156586.quest_subtitle: "Spicy Tic Tacs"
+	quest.123EA27247156586.title: "Fuel Pellets"
+	quest.124F53733D8D1828.quest_desc: [
+		"Encode a recipe onto a &bblank pattern&r in the pattern terminal. Put the pattern in a &bpattern provider&r. Stand a &bmolecular assembler&r against the provider. Add &bcrafting storage&r, which is your CPU. Now order the item from a terminal and go and make tea."
+		""
+		"Pattern providers can push into Create machines too. That is when it stops being a storage mod and starts being a lifestyle."
+	]
+	quest.124F53733D8D1828.quest_subtitle: "You are now management"
+	quest.124F53733D8D1828.title: "Autocrafting"
+	quest.126A3DE82BC5E27F.quest_desc: [
+		"Acid, transistors, tears. Three times the output for all your suffering. Double that again on Easy."
+	]
+	quest.126A3DE82BC5E27F.quest_subtitle: "Three per run"
+	quest.126A3DE82BC5E27F.title: "Logic Cores A: Circuits"
+	quest.127CACE21CC69760.quest_desc: [
+		"Real pitched roofs, rope bridges and proper staircases. Your base may now have a silhouette."
+	]
+	quest.127CACE21CC69760.quest_subtitle: "Macaw knows a thing or two"
+	quest.127CACE21CC69760.title: "Roofs, Bridges, Stairs"
+	quest.12AFC2D7658D69AC.quest_desc: [
+		"Told you to keep it. Drop &bSplit the Atom nuclear waste&r in a &bchemical oxidizer&r, pipe it to the activator, and combine the polonium with fluorite and water in the reaction chamber."
+		""
+		"&cThe chamber makes spent waste too.&r Pipe that into the &bradioactive waste barrel&r from the rewards. If it backs up, everything stops, and if you break a full pipe, everyone glows."
+		""
+		"You only need one pellet for the Core, but the reactor cage wants about &b44 more&r, so leave it running. Two oxidizers halve the wait."
+	]
+	quest.12AFC2D7658D69AC.quest_subtitle: "Remember that waste?"
+	quest.12AFC2D7658D69AC.title: "Polonium"
+	quest.12B23E0E80725BA0.quest_desc: [
+		"They would like to acquire your factory. The board has declined."
+	]
+	quest.12B23E0E80725BA0.quest_subtitle: "10 pillagers"
+	quest.12B23E0E80725BA0.title: "Hostile Takeover"
+	quest.12BA0827E850609F.quest_desc: [
+		"Charges things. Give it a &bredstone signal&r and it also zaps whatever stands under it, which includes zombies, and you. ElectroBOOM viewers will know exactly how this goes."
+	]
+	quest.12BA0827E850609F.quest_subtitle: "It makes the noise"
+	quest.12BA0827E850609F.title: "Tesla Coil"
+	quest.12DE351779265DE9.quest_desc: [
+		"The &benrichment chamber&r squeezes more out of nearly everything: ore blocks become two dusts, diamonds become enriched diamond. The &bcrusher&r does the opposite job, with enthusiasm."
+		""
+		"Your old plastic works too: &btwo TFMG plastic sheets make one HDPE&r in the enrichment chamber. One less chemistry set to build."
+	]
+	quest.12DE351779265DE9.quest_subtitle: "The two you will use every day"
+	quest.12DE351779265DE9.title: "Enrichment and Crushing"
+	quest.1314BAEE634BE9FC.quest_desc: [
+		"Cannons and autocannons can be aimed by contraption. &bBallistix turrets aim themselves.&r Power a CIWS, laser or railgun turret from below, feed it ammo (the laser needs none), and set Target Mode to Hostile Mobs. No radar needed for anything on legs."
+		""
+		"The perfect defence is one you only find out about in the morning."
+	]
+	quest.1314BAEE634BE9FC.quest_subtitle: "Tower defence, as intended"
+	quest.1314BAEE634BE9FC.title: "Let The Guns Work Nights"
+	quest.1316751470696135.quest_desc: [
+		"Cut zinc ingots in a stonecutter to make them. A copycat takes on the look of any block you click it with. Steel-looking stairs, concrete-looking gears, a door that looks like a regrettable decision."
+	]
+	quest.1316751470696135.quest_subtitle: "A block in a trench coat"
+	quest.1316751470696135.title: "Copycats"
+	quest.13189236423C9AF4.quest_desc: [
+		"{image:bottledsun:textures/gui/lines/polonium.png width:300 height:56 align:center}"
+		""
+		"&bReprocessing&r is the bottom route: four waste and some hot acid give back three waste and, about a third of the time, a yellowcake. Less waste in the drum also means fewer glowing visitors."
+	]
+	quest.13189236423C9AF4.quest_subtitle: "One factory's rubbish"
+	quest.13189236423C9AF4.title: "Line: Waste"
+	quest.1320DA08F1FBEED4.quest_desc: [
+		"One of the few. The seller would not say where he got it. He was glowing slightly."
+	]
+	quest.1320DA08F1FBEED4.quest_subtitle: "60 tokens"
+	quest.1320DA08F1FBEED4.title: "Shop: Sunshard"
+	quest.1321796E4E391C71.quest_desc: [
+		"Gasoline, LPG, diesel or a proper turbine. Modular cylinders, pistons, the works. If you have ever watched a man on the internet rebuild an engine for six hours, this is your moment."
+	]
+	quest.1321796E4E391C71.quest_subtitle: "Tier 5. Pick a fuel."
+	quest.1321796E4E391C71.title: "TFMG Engines"
+	quest.132BA5D415E67F5A.quest_desc: [
+		"One drill facing the spot where lava meets water gives you infinite cobble. This was peak technology in 2011 and it still slaps."
+		""
+		"Create Cobblestone also adds a proper mechanical generator if you would rather not play with lava indoors."
+	]
+	quest.132BA5D415E67F5A.quest_subtitle: "Cobblestone, forever"
+	quest.132BA5D415E67F5A.title: "Mechanical Drill"
+	quest.1335B51276175CFE.quest_desc: [
+		"Demolition requires form 27B/6. None of them have filed one."
+	]
+	quest.1335B51276175CFE.quest_subtitle: "10 creepers"
+	quest.1335B51276175CFE.title: "Unlicensed Demolition"
+	quest.133970BA2064CB8B.quest_desc: [
+		"Your best veins will be far away. A train fixes that and also becomes your entire personality."
+		""
+		"Steam 'n' Rails is included for the extra bogeys, semaphores and headstocks. If you know what a headstock is, we already lost you to this quest. See you in 40 hours."
+	]
+	quest.133970BA2064CB8B.quest_subtitle: "The user has discovered trains"
+	quest.133970BA2064CB8B.title: "Trains"
+	quest.134574CDE579F35E.quest_desc: [
+		"Two stacks. For when you have made brass a thousand times and would like to stop having opinions about it."
+	]
+	quest.134574CDE579F35E.quest_subtitle: "6 tokens"
+	quest.134574CDE579F35E.title: "Shop: Bulk Brass"
+	quest.1358941FDF704DA0.quest_desc: [
+		"Final checks. Control rod touching fuel? Lid closed? Pressuriser spinning on its own power? Three loops, three sets of pumps, none touching? Somewhere to run?"
+		""
+		"Now pump water in through a blue inlet and stand nearby. When it lights up &bblue&r, that is Cherenkov light: particles outrunning light in water. It is the prettiest warning sign in physics."
+		""
+		"If your dosimeter tops out at 3.6, that is not good news. Get a better dosimeter."
+		""
+		"The quest counts if you are within &b48 blocks&r. Behind something thick, please."
+	]
+	quest.1358941FDF704DA0.quest_subtitle: "'Critical' is the good one"
+	quest.1358941FDF704DA0.title: "Going Critical"
+	quest.1361BEDE92E8A760.quest_desc: [
+		"{image:bottledsun:textures/gui/lines/fusion.png width:300 height:86 align:center}"
+		""
+		"Pick one road to tritium and finish it. Three half-built roads is called a motorway upgrade."
+	]
+	quest.1361BEDE92E8A760.quest_subtitle: "Three roads to tritium"
+	quest.1361BEDE92E8A760.title: "Line: Fusion Fuel"
+	quest.139437F3805B9167.quest_desc: [
+		"A &bpackager&r on a chest boxes things up. A &bfrogport&r on a chain conveyor grabs them with its tongue. It is efficient, scalable, and there are frogs. Peak design."
+	]
+	quest.139437F3805B9167.quest_subtitle: "Your factory now has a post office"
+	quest.139437F3805B9167.title: "Parcels"
+	quest.13FCB9034BE75123.quest_desc: [
+		"A pressurised water reactor has &bthree separate water loops&r. Never connect them."
+		""
+		"&61. Primary:&r reactor to steam generator and back, through &bheat pipes&r, under pressure. &62. Feedwater:&r steam generator to turbine to condenser and back. &63. Cooling:&r condenser to cooling tower and back."
+		""
+		"Every liquid only moves if a &bpump&r pushes it. Steam moves by itself."
+		""
+		"&cBuild it 80 blocks or more from your base.&r An open core is deadly out to 48, and accidents have opinions about property lines. Take a backup of your world before first start. The joke is that you will not."
+	]
+	quest.13FCB9034BE75123.quest_subtitle: "No jokes in this one. Well, one."
+	quest.13FCB9034BE75123.title: "Read This One Properly"
+	quest.146252DA1BB8D3B6.quest_desc: [
+		"{image:bottledsun:textures/gui/lines/steel.png width:300 height:86 align:center}"
+		""
+		"Slag is not rubbish. &bCrush it&r for a little limesand, which goes straight back in the top, plus a few iron nuggets and some gravel."
+	]
+	quest.146252DA1BB8D3B6.quest_subtitle: "Sheffield, on paper"
+	quest.146252DA1BB8D3B6.title: "Line: Steel"
+	quest.14673C20CFC9B1E5.quest_desc: [
+		"Basin plus press: a casing, a small cog, a large cog, two copper sheets and two iron sheets. Bonk. &6Two Cores&r on Medium."
+		""
+		"It hums very faintly. Nobody designed it to do that."
+		""
+		"This opens up &bheat&r, and heat opens up brass. It also opens the gates: from now on, smog brings back the old &cnight shift&r, and they are not here to work. Read &6The Night Shift&r before you light many fires."
+	]
+	quest.14673C20CFC9B1E5.quest_subtitle: "Chapter 1 complete"
+	quest.14673C20CFC9B1E5.title: "The Andesite Core"
+	quest.146763CD068FBDD2.quest_desc: [
+		"Pressure Core, plastic, then &beither&r a circuit board and a precision mechanism &bor&r three processors. Seal. Bonk."
+		""
+		"It can do maths now. It mostly uses this to count the days."
+	]
+	quest.146763CD068FBDD2.quest_subtitle: "Chapter 5 complete"
+	quest.146763CD068FBDD2.title: "The Logic Core"
+	quest.1468A58D12EC7A3C.quest_desc: [
+		"Out in the dark there are asteroids full of ore, and one of &6Halden's own stations&r. It has been quiet since revision 8. The lights are still on, which is the worrying part."
+	]
+	quest.1468A58D12EC7A3C.quest_subtitle: "Somebody was here first"
+	quest.1468A58D12EC7A3C.title: "Asteroids And The Old Station"
+	quest.14DA2A95E48BF9E1.quest_desc: [
+		"Smaller, faster, and it eats from an ammo box. Build a barrel, a breech and a mount, then stand behind it. Paint 'WELCOME' under it."
+	]
+	quest.14DA2A95E48BF9E1.quest_subtitle: "Base defence, with feelings"
+	quest.14DA2A95E48BF9E1.title: "Autocannon"
+	quest.14EDFCEB15EBC061.quest_desc: [
+		"&bNo heat:&r fuel is dry, or control rods are all the way in."
+		""
+		"&bHot vessel, no steam:&r the pump is backwards, or the hot and cold heat pipes are touching. It is the pipes."
+		""
+		"&bTurbine stalled:&r the condenser is full or has no cooling water."
+		""
+		"&bPressure dropping:&r the pressuriser slowed down. This is why it has its own power."
+		""
+		"&bEverything is very bright:&r leave."
+	]
+	quest.14EDFCEB15EBC061.quest_subtitle: "A troubleshooting guide"
+	quest.14EDFCEB15EBC061.title: "Why Is My Reactor Doing That"
+	quest.14F30BAAAB130AF5.quest_desc: [
+		"Sophisticated Storage: upgradeable barrels and chests. Good for the hour between 'one chest' and 'AE2', and still great as bulk storage later."
+	]
+	quest.14F30BAAAB130AF5.quest_subtitle: "Barrels that know what is in them"
+	quest.14F30BAAAB130AF5.title: "Sensible Storage"
+	quest.1514EFCFFA66B3E5.quest_desc: [
+		"Strip a log with an axe, then right-click it with andesite alloy. Yes, that is the recipe. No crafting table. You just sort of insist at it."
+		""
+		"Every machine in this chapter is one of these with extra bits glued on."
+	]
+	quest.1514EFCFFA66B3E5.quest_subtitle: "Right-click a log with a rock"
+	quest.1514EFCFFA66B3E5.title: "Andesite Casing"
+	quest.153F73ABCB14DE77.quest_desc: [
+		"Coal in, power out. Alternatively, a &bCreate alternator&r from the Power Routes section runs it off your water wheel."
+	]
+	quest.153F73ABCB14DE77.quest_subtitle: "It burns coal and hums"
+	quest.153F73ABCB14DE77.title: "Power the Network"
+	quest.155AED82B535EEE4.quest_desc: [
+		"Tactical device plus a Critical Core makes a &bnuclear warhead&r. It needs a &btier 3 missile&r on a &btier 3 platform&r. A silo, a radar, a big map on the wall: you have accidentally built the Cold War."
+		""
+		"An old computer once worked out that the best way to win this is to go and play chess. Failing that, aim at the ocean."
+	]
+	quest.155AED82B535EEE4.quest_subtitle: "Keep the general away from the phone"
+	quest.155AED82B535EEE4.title: "The Big Board"
+	quest.1583E763513B9546.quest_desc: [
+		"&bNaphtha&r (or LPG) goes in a &bchemical vat&r with a mixer on top and &bheat level 2&r underneath. Out comes ethylene or propylene, then molten plastic. Pour that in a casting basin."
+		""
+		"A family friend once cornered a graduate by a swimming pool to recommend this exact career. The advice holds up."
+	]
+	quest.1583E763513B9546.quest_subtitle: "The word of the day"
+	quest.1583E763513B9546.title: "Plastic"
+	quest.1586937D1F90E47E.quest_desc: [
+		"Hazmat gear catches fallout dust and filters your air. It does &cnothing&r against radiation shining straight at you from fuel or waste. For that you want iron, concrete and a sense of shame."
+		""
+		"The hood, suit, trousers and boots are mostly leather and dried kelp. This was the lowest bidder."
+	]
+	quest.1586937D1F90E47E.quest_subtitle: "A crowbar would complete the look"
+	quest.1586937D1F90E47E.title: "Dressed for Success"
+	quest.15878F556B8E790F.quest_desc: [
+		"Four ways to make a factory think. Mix them freely. The best factory in the world uses all four, and nobody can explain it."
+	]
+	quest.15878F556B8E790F.quest_subtitle: "There is no wrong answer (there is)"
+	quest.15878F556B8E790F.title: "Pick A Personality"
+	quest.159E2DA7355251F8.quest_desc: [
+		"Client: 'A Mr. Pugh, of Wallsend.'"
+	]
+	quest.159E2DA7355251F8.quest_subtitle: "64 iron sheets"
+	quest.159E2DA7355251F8.title: "Order: Sheet Metal"
+	quest.15A1BC06E78010D1.quest_desc: [
+		"None of these are required. Pick what suits your base and ignore the rest with confidence."
+		""
+		"Rotation is measured in &bSU&r. Electricity is &bFE&r. You can turn either into the other, losing a bit each time, because thermodynamics always takes its cut."
+	]
+	quest.15A1BC06E78010D1.quest_subtitle: "A menu, not a checklist"
+	quest.15A1BC06E78010D1.title: "How To Read This Book"
+	quest.15A9D9E0E47BC7D0.quest_desc: [
+		"Guide vanes, then a stage. Vanes, then a stage. High pressure ones first, then low pressure. Then right-click the line with &bsteel casing&r to wrap it, one per block."
+		""
+		"Steam goes in the top. Exhaust comes out underneath into the &bcondensers&r: about &bten&r, stacked in one solid box so they count as a single unit. The water they make goes back to the steam generator."
+	]
+	quest.15A9D9E0E47BC7D0.quest_subtitle: "It goes whoosh, professionally"
+	quest.15A9D9E0E47BC7D0.title: "The Turbine"
+	quest.15AFE16377E4486F.quest_desc: [
+		"It bobs. It pumps. It bobs again. There is no more hypnotic machine on Earth, and now it is next to your bedroom."
+		""
+		"TFMG's pumpjack and Diesel Generators' pumpjack are both fine. Either finishes this quest."
+		""
+		"It needs a well of &bindustrial pipe&r, no gaps. &bDiesel Generators:&r from a Pumpjack Hole down to bedrock, anywhere in the oil chunk. &bTFMG:&r the pipe must end on the Oil Deposit block at the very bottom. One steel cuts into eight in a stonecutter, so about 16 steel does it."
+	]
+	quest.15AFE16377E4486F.quest_subtitle: "The nodding donkey"
+	quest.15AFE16377E4486F.title: "Pumpjack"
+	quest.15C927AB4854EECB.quest_desc: [
+		"A stack each of crushed iron, copper and zinc. For when you simply cannot face the hole today."
+	]
+	quest.15C927AB4854EECB.quest_subtitle: "12 tokens"
+	quest.15C927AB4854EECB.title: "Shop: Mixed Ore"
+	quest.15CAA7D874E76AA0.quest_desc: [
+		"Every mod in here wanted the G key. We have had words with them. All of this can be changed under Options, Controls."
+		""
+		"&bL&r this book   &bM&r map   &bB&r backpack   &bO&r wireless terminal   &bP&r parcels   &bU&r waypoints"
+		""
+		"&b`&r mine a whole vein (hold, then Shift and scroll for shapes)   &b\\\\&r build menu   &b.&r construction stick   &bCtrl Z&r undo a build"
+		""
+		"&bR&r reload   &bG&r fire mode   &bV&r melee   &bX&r zoom   &bZ&r attachments   &bC&r crawl"
+		""
+		"&bJ&r jetpack   &bK&r hover   &bOption G&r suit flight mode   &bHold W&r over an item to Ponder"
+		""
+		"No number pad needed, because somebody at Apple decided that for you."
+	]
+	quest.15CAA7D874E76AA0.quest_subtitle: "310 keys walked into a bar"
+	quest.15CAA7D874E76AA0.title: "Controls, Sorted"
+	quest.15D6626EE33C21B5.quest_desc: [
+		"Crude goes in, heat goes underneath, and six things come out, heaviest at the bottom: heavy oil, diesel, kerosene, naphtha, gasoline (petrol, to you and me) and LPG."
+		""
+		"TFMG's tower is a tank &b2 wide and 12 tall&r (48 tanks, all in your last reward) with &bsix outputs&r stacked above the controller and an industrial pipe between each. The outputs take 24 more tanks. Set the ones you do not need to &bVoid When Full&r, because one blocked output stops the lot."
+		""
+		"The Diesel Generators tower makes fuel only. &bPlastic needs naphtha&r, and naphtha needs TFMG's."
+		""
+		"&aOn Easy&r a plain heated basin turns crude straight into naphtha and diesel instead."
+	]
+	quest.15D6626EE33C21B5.quest_subtitle: "It is just a very tall kettle"
+	quest.15D6626EE33C21B5.title: "Distillation"
+	quest.15D772594BDE491D.quest_desc: [
+		"Import buses pull in. Export buses push out. Interfaces keep stock. Smart cables show how full a line is, because you will exceed 8 channels and you will be confused about it."
+	]
+	quest.15D772594BDE491D.quest_subtitle: "Plumbing for the cloud"
+	quest.15D772594BDE491D.title: "ME Everywhere"
+	quest.15E164E4C7B13139.quest_desc: [
+		"A wireless crafting terminal means you can check stock levels from anywhere. We both know where. The key is &bO&r."
+	]
+	quest.15E164E4C7B13139.quest_subtitle: "Bathroom mode"
+	quest.15E164E4C7B13139.title: "Your Factory In Your Pocket"
+	quest.160D3B03BA7A9D4D.quest_desc: [
+		"Heavy machinery casing, Deep Core, steel mechanism, steel sheet, seal, bonk. Two per run on Medium."
+		""
+		"Delta P has got you, and then you built a box that got Delta P back."
+	]
+	quest.160D3B03BA7A9D4D.quest_subtitle: "Chapter 4 complete"
+	quest.160D3B03BA7A9D4D.title: "The Pressure Core"
+	quest.1681DAA3260D6809.quest_desc: [
+		"Comparator on the core, computer in the middle, gearshift on the control rods. When the number is bad, the rods go down. Ten lines of code, and it never blinks."
+		""
+		"Test it &nbefore&r you need it. That is the whole lesson of the twentieth century."
+	]
+	quest.1681DAA3260D6809.quest_subtitle: "It never sleeps, so you can"
+	quest.1681DAA3260D6809.title: "The Automatic SCRAM"
+	quest.16A324CD10961041.quest_desc: [
+		"Yellowcake, zirconium and plastic. Everything here comes out of a hole in the ground, so the answer is more holes."
+		""
+		"&aPerk:&r &6Flight&r within 160 blocks of the Bottle. Actual flight. You are about to build a reactor, and you have earned it."
+	]
+	quest.16A324CD10961041.quest_subtitle: "The customer has asked not to be named"
+	quest.16A324CD10961041.title: "The Yellow Order"
+	quest.16A82B7258E0FE9F.quest_desc: [
+		"Create: Escalated. Because stairs are for people without Stress Units."
+	]
+	quest.16A82B7258E0FE9F.quest_subtitle: "Going up"
+	quest.16A82B7258E0FE9F.title: "Escalators"
+	quest.16E2C7DBBED87AD0.quest_desc: [
+		"Monitors join up into one big screen. Write &7monitor.write&r to them, or let Create display links do the talking."
+	]
+	quest.16E2C7DBBED87AD0.quest_subtitle: "Now you look busy"
+	quest.16E2C7DBBED87AD0.title: "Wall Of Screens"
+	quest.1705F8B059903F85.quest_desc: [
+		"Dropped it in lava? Fed it to a cactus? Click here as often as you need. No judgement. A bit of judgement."
+	]
+	quest.1705F8B059903F85.quest_subtitle: "It happens to the best of us"
+	quest.1705F8B059903F85.title: "Lost Your Crystal?"
+	quest.1709C77752080A9F.quest_desc: [
+		"Every window in the valley lights up at once. The smog lifts and does not come back. The night shift puts down its axes, squints, and goes home."
+		""
+		"You started with a loaf, a pickaxe and a blueprint with a crater in its past. You now have a star in a jar. It is a real block, so put it where everyone can see it. Next to the good mug."
+		""
+		"Thank you for playing &6Bottled Sun&r. The factory is yours. It does not have to grow any more."
+		""
+		"(It will, though. And if you miss the company, type &b/encore&r and they will come right back.)"
+	]
+	quest.1709C77752080A9F.quest_subtitle: "Halden Works, reopened"
+	quest.1709C77752080A9F.title: "The Lights Come On"
+	quest.17572DD4AB607BE3.quest_desc: [
+		"Rods last about 30 in-game days and come out much, much angrier than they went in. Move them with contraptions or arms, store them deep under water, and give them half an hour to calm down."
+		""
+		"Minutes next to a hot one can kill you. It will not even be dramatic. You will just feel a bit off."
+	]
+	quest.17572DD4AB607BE3.quest_subtitle: "Do not lick"
+	quest.17572DD4AB607BE3.title: "Spent Fuel"
+	quest.17636E41A657B97C.quest_desc: [
+		"Cuts logs into six planks instead of four. Point it sideways at a tree and it becomes a lumberjack."
+		""
+		"It also hurts if you stand on it. This is not a bug. This is the saw being honest with you."
+	]
+	quest.17636E41A657B97C.quest_subtitle: "OSHA has left the chat"
+	quest.17636E41A657B97C.title: "Mechanical Saw"
+	quest.17B148DBA33D0920.quest_desc: [
+		"The deployer uses items the way a player does: placing, clicking, swinging, and with enough neglect, developing a personality."
+		""
+		"It is the star of &bassembly lines&r, where one item trundles down a belt and gets things stuck to it."
+	]
+	quest.17B148DBA33D0920.quest_subtitle: "A hand. On a box. It does what you do."
+	quest.17B148DBA33D0920.title: "Deployer"
+	quest.17CED1BA2DFF6AEB.quest_desc: [
+		"Platform, control panel, support frame, and a missile on top. Put coordinates in, stand back, and &cdouble-check that they are not your own&r."
+		""
+		"The control panel needs a Logic Core. Start with a conventional warhead. We said START."
+	]
+	quest.17CED1BA2DFF6AEB.quest_subtitle: "Some assembly required, some distance advised"
+	quest.17CED1BA2DFF6AEB.title: "Missile Silo"
+	quest.17D647EE396C479F.quest_desc: [
+		"Each ordinary cable carries &b8&r devices, dense cable carries &b32&r. No controller? The whole network gets 8."
+		""
+		"Put a controller down and run separate cables out of different faces. Think tree, not loop. If it still says no, count again. It is always nine."
+	]
+	quest.17D647EE396C479F.quest_subtitle: "'Device missing channel'"
+	quest.17D647EE396C479F.title: "AE2 Channels"
+	quest.17D7B8F744DC9B90.quest_desc: [
+		"Brass sheets, electron tubes and more andesite alloy. Time for a proper tube line: four mechanical crafters for the rose quartz, a deployer holding sandpaper over a belt, then two crafters for the tube. Sandpaper lasts 8 goes, so keep it fed. Bring about 420 redstone and 140 quartz."
+		""
+		"The Intake says what it is short of on the edge of your screen. Fix that, and it will find something else to be short of. This is called engineering."
+		""
+		"&aPerk:&r The &6Fitting Jig&r: pipes, funnels, chutes and belts by the armful."
+	]
+	quest.17D7B8F744DC9B90.quest_subtitle: "Tubes. So many tubes."
+	quest.17D7B8F744DC9B90.title: "The Brass Order"
+	quest.17FDF124206881FD.quest_desc: [
+		"Stations, signals, schedules. When you find yourself drawing a junction on a napkin at dinner, you should show everyone. They will leave."
+	]
+	quest.17FDF124206881FD.quest_subtitle: "Mind the gap"
+	quest.17FDF124206881FD.title: "Proper Trains"
+	quest.180250CEC4A522E1.quest_desc: [
+		"IndustrialDeco has street lamps and Create Deco has cage lamps in every colour. A factory at night should look like a Factorio loading screen."
+	]
+	quest.180250CEC4A522E1.quest_subtitle: "No more torch rash"
+	quest.180250CEC4A522E1.title: "Lamps, Finally"
+	quest.180AF24B0071F4D6.quest_desc: [
+		"Mekanism wants its own plastic, &bHDPE&r. Enrich two of your TFMG sheets for each one, and carry on with your day."
+		""
+		"The proper route is biofuel through a pressurised reaction chamber, and it is there if you like glassware. You need sheets of HDPE for the solar neutron activator."
+	]
+	quest.180AF24B0071F4D6.quest_subtitle: "But fancier, and mostly the same plastic"
+	quest.180AF24B0071F4D6.title: "Plastic, Again"
+	quest.189495D5EBC32FE3.quest_desc: [
+		"About as rare as a quiet night. Give a &6Sunshard&r to a deployer and it turns each raw ore into &bfour crushed ore&r. It is never used up, so the only question is which line deserves it."
+		""
+		"There is one in the token shop if the ruins are being stingy. Do not hold it up to your eye."
+	]
+	quest.189495D5EBC32FE3.quest_subtitle: "Left over from revision 8"
+	quest.189495D5EBC32FE3.title: "Sunshards"
+	quest.18AAABA04400B7E9.quest_desc: [
+		"With real fuel on tap you can run the big engines. TFMG also has its own: gasoline, LPG, turbine and a properly enormous simple engine."
+		""
+		"You now have at least six ways to make power. The Power Routes section ranks them. Arguing about the ranking is a cherished tradition."
+	]
+	quest.18AAABA04400B7E9.quest_subtitle: "It said 'huge' and it meant it"
+	quest.18AAABA04400B7E9.title: "Huge Diesel Engine"
+	quest.18E4FF402A516245.quest_desc: [
+		"The &blaser amplifier&r stores laser energy and lets it all go at once. You need &b1 GJ&r in one shot to start a star, which is &b400,000,000 FE&r. Charge it, set the minimum so it holds its breath, then let go."
+		""
+		"The next Core eats an amplifier, so make &btwo&r. Do not look into the laser with your remaining eye."
+		""
+		"Two lasers take about 8 minutes to charge it. Four take 4."
+	]
+	quest.18E4FF402A516245.quest_subtitle: "Pew"
+	quest.18E4FF402A516245.title: "Lasers"
+	quest.18EBC432960C880A.quest_desc: [
+		"Every chart in this book reads left to right. Grey is an item, orange a machine, blue a fluid, green what you wanted, and red what you now have to deal with."
+		""
+		"Build backwards. Start from the green box, make sure it has somewhere to go, then add the machine before it. A line with a full output is a very expensive sculpture."
+	]
+	quest.18EBC432960C880A.quest_subtitle: "Boxes, arrows, regret"
+	quest.18EBC432960C880A.title: "How To Read A Line"
+	quest.18F00DB077728607.quest_desc: [
+		"Blow air through &bwater&r to wash items, &bfire&r to smoke, &blava&r to blast and &bsoul fire&r to haunt. One block, four careers."
+		""
+		"Washing crushed ore gives you bonus nuggets. Washing red sand gives you gold. Washing your hands is still recommended."
+	]
+	quest.18F00DB077728607.quest_subtitle: "Washing machine, smoker, exorcist"
+	quest.18F00DB077728607.title: "Encased Fan"
+	quest.1907DAC9B8BBCF06.quest_desc: [
+		"Checklist: fuel piped in, loaded hohlraum in the controller, amplifier charged to 1 GJ and aimed at the focus matrix, injection rate on 2, &cguns loaded&r."
+		""
+		"Fire. It needs &b100 million degrees&r, about six times hotter than the middle of the Sun. The Sun cheats by being enormous."
+		""
+		"A minute later, every shift that ever clocked off comes back at once. Three waves. Keep it burning."
+		""
+		"Take the screen from this quest, right-click it, pick &bBottle It&r, and place it against the output port."
+	]
+	quest.1907DAC9B8BBCF06.quest_subtitle: "Let there be light. Specifically, there."
+	quest.1907DAC9B8BBCF06.title: "Ignition"
+	quest.192C75F7D7BF38A4.quest_desc: [
+		"Park a drill on an iron vein and connect it to your network. You have now automated the thing most people think Minecraft is about."
+		""
+		"Iron, copper, zinc, gold, coal, redstone, lapis and diamond veins all exist. So do certus, tin, osmium, lead, nickel, lithium, bauxite and sulfur."
+	]
+	quest.192C75F7D7BF38A4.quest_subtitle: "And copper. And zinc."
+	quest.192C75F7D7BF38A4.title: "Pumping Iron"
+	quest.193437474292B6FD.quest_desc: [
+		"Client: 'A Danish toy company. Bring your own bricks.'"
+	]
+	quest.193437474292B6FD.quest_subtitle: "64 plastic sheets"
+	quest.193437474292B6FD.title: "Order: Plastic"
+	quest.1935259E7495F34C.quest_desc: [
+		"Two shafts, one belt connector, and you are now a logistics professional. Belts carry items, and also you, and also the occasional surprised chicken."
+		""
+		"No kelp? Compacting leaves in a basin makes dried kelp here. Ask no questions."
+		""
+		"You may feel a sudden urge to say 'the factory must grow'. This is a normal symptom."
+	]
+	quest.1935259E7495F34C.quest_subtitle: "The first one is free"
+	quest.1935259E7495F34C.title: "Belts"
+	quest.195974293D38B4EA.quest_desc: [
+		"Chapters go top to bottom. Each one ends in a &6Core&r, and the next chapter's important machines refuse to exist without it. Between Cores comes a &6factory order&r (the diamonds), which only a real production line can fill. This is the bit that stops you skipping to the reactor on day two. We know what you are like."
+		""
+		"Hexagon quests are the main path. Round ones are optional, and usually where the snacks are."
+		""
+		"Claim rewards by clicking them. Do not hoard them. You are not a dragon, and this is not that kind of modpack."
+	]
+	quest.195974293D38B4EA.quest_subtitle: "RTFM, but friendly"
+	quest.195974293D38B4EA.title: "How This Book Works"
+	quest.195CB54EE03B5EF1.quest_desc: [
+		"Steel, cast iron and tubes, in the sort of numbers that make a crucible cry. If you have been putting off the blast furnace, this is it tapping you on the shoulder."
+		""
+		"&aPerk:&r The &6Heavy Mould&r: heavy plate, steel sheet and pipe in bulk."
+	]
+	quest.195CB54EE03B5EF1.quest_subtitle: "Sheffield called. They are impressed."
+	quest.195CB54EE03B5EF1.title: "The Steel Order"
+	quest.1968106A231EC3C1.quest_desc: [
+		"Applied Energistics usually sends you out to hunt meteorites with a compass. We have cancelled the meteorites."
+		""
+		"&bHeated mixing:&r quartz, amethyst and redstone gives two certus quartz. Make about 32. The network eats most of it as dust."
+		""
+		"Yes, this is early for a storage network. That is on purpose. Nobody has ever looked back on forty unsorted chests with fondness."
+	]
+	quest.1968106A231EC3C1.quest_subtitle: "Astronomers furious"
+	quest.1968106A231EC3C1.title: "Certus Quartz, No Meteor Required"
+	quest.1972C2DDD1619090.quest_desc: [
+		"Before anything else: a &bGeiger counter&r and a &bdosimeter&r. One says how bad it is here. The other says how bad it has already been."
+		""
+		"Slow ticking is fine. If it sounds like a dial-up modem, leave."
+		""
+		"&cThree rules:&r distance, shielding, and do not keep fuel in your bedroom."
+	]
+	quest.1972C2DDD1619090.quest_subtitle: "The friendly sound of doom"
+	quest.1972C2DDD1619090.title: "Tick Tick Tick"
+	quest.19A16CA3D6A9FC57.quest_desc: [
+		"Wind turbines and solar panels. Quiet, clean and utterly outclassed by everything around them. Put them on a hill. They look lovely."
+	]
+	quest.19A16CA3D6A9FC57.quest_subtitle: "The polite option"
+	quest.19A16CA3D6A9FC57.title: "Wind and Sun"
+	quest.19ACF3968D77CA74.quest_desc: [
+		"Create: Mobile Packages. A little bee flies your parcel to you, wherever you are. It is trying its best. Say thank you."
+		""
+		"Give the port an address with a clipboard or its screen, and send parcels to your own player name."
+	]
+	quest.19ACF3968D77CA74.quest_subtitle: "Drone delivery"
+	quest.19ACF3968D77CA74.title: "Robo Bees"
+	quest.19D7F2F812EDFA60.quest_desc: [
+		"Put the &bstorage cell&r in the &bdrive&r, then join drive, &bterminal&r and power with &bfluix cable&r. That is a working network. All your stuff, one search bar."
+		""
+		"Small networks of up to 8 devices do not need a controller. After that they do, or everything politely stops."
+		""
+		"Power it with a &bvibration chamber&r, which burns coal and asks for nothing except more coal."
+		""
+		"The terminal wants a little &bglowstone&r. The Nether ceiling is made of it, and it is only sometimes on fire."
+	]
+	quest.19D7F2F812EDFA60.quest_subtitle: "Your items have moved to the cloud"
+	quest.19D7F2F812EDFA60.title: "Hello, World"
+	quest.19DAFB4FA1D1776C.quest_desc: [
+		"Seeds into oil, crops into ethanol, both into &bbiodiesel&r. A field, a couple of basins, and a diesel engine. Renewable and slightly chip-shop scented."
+	]
+	quest.19DAFB4FA1D1776C.quest_subtitle: "Tier 3. Farm fuel."
+	quest.19DAFB4FA1D1776C.title: "Biodiesel"
+	quest.19FE3CC6301FE960.quest_desc: [
+		"Reinforced tank, superheated burners, low-pressure stages. Good power, no uranium. Superheating it doubles the output."
+	]
+	quest.19FE3CC6301FE960.quest_subtitle: "Tier 4. Baby's first turbine."
+	quest.19FE3CC6301FE960.title: "Burner Turbine"
+	quest.1A358DC24DE6F367.quest_desc: [
+		"Steel casings, engineering processors and a great deal of steel. You own a nuclear reactor. Be rude about electricity. Each processor eats a diamond, so get a &bdiamond drill&r running first."
+		""
+		"&aPerk:&r &6Site radio&r: you move faster, and prospector drones can fly."
+	]
+	quest.1A358DC24DE6F367.quest_subtitle: "Powered by the thing you just turned on"
+	quest.1A358DC24DE6F367.title: "The Casing Order"
+	quest.1A44BFD5DD217392.quest_desc: [
+		"Find a &bDeep Vein&r. They are common. Put a drill on it. It brings up &6core samples&r and nothing else does."
+		""
+		"The Soviets dug the Kola Superdeep Borehole to 12,262 metres and stopped because the rock turned to plastic. You stopped at one block down because the machine is magic."
+	]
+	quest.1A44BFD5DD217392.quest_subtitle: "What is down there?"
+	quest.1A44BFD5DD217392.title: "Core Sample"
+	quest.1A4D0FD9AE039AE0.quest_desc: [
+		"Cheap per ingot, fast, and gives slag as a bonus. Slag makes asphalt, so your steel problem also paves your roads."
+	]
+	quest.1A4D0FD9AE039AE0.quest_subtitle: "Efficient"
+	quest.1A4D0FD9AE039AE0.title: "Steel A: Blast Furnace"
+	quest.1A5885D63DCFCE71.quest_desc: [
+		"Split the Atom's &breinforced tank&r over blaze burners makes pressurised steam, and a low-pressure &bturbine&r turns that into serious power."
+		""
+		"This is a practice run for chapter 7. Same turbine, same pipes, far fewer funerals. Above 15 MPa the tank bursts, so watch the goggles."
+	]
+	quest.1A5885D63DCFCE71.quest_subtitle: "A turbine before the reactor"
+	quest.1A5885D63DCFCE71.title: "Steam, But Angry"
+	quest.1A6EDEEE5F58F17B.quest_desc: [
+		"You need a Blaze, and the Blaze lives in the Nether. No diamond pick? Cast the portal in place with lava and water buckets, or let a &bMechanical Drill&r mine the obsidian. It is slow, but it does not care about pickaxes. The &bExplorer's Compass&r from the last quest finds a fortress. Take a shield, take food, do not take a bed."
+		""
+		"Craft an &bempty blaze burner&r (it needs an Andesite Core) and right-click a Blaze with it. You are putting a living inferno in a small iron cage and making it do your chores. We do not talk about the ethics."
+		""
+		"Any fortress will do. One is enough. Two is nice."
+		""
+		"While you are there, mine about &b200 quartz&r and a few &bglowstone&r. You will need both, and it saves a second trip."
+	]
+	quest.1A6EDEEE5F58F17B.quest_subtitle: "Twenty minutes, tops. Famous last words."
+	quest.1A6EDEEE5F58F17B.title: "A Brief Trip to Hell"
+	quest.1AEF49390877EE0D.quest_desc: [
+		"The last order wants a bit of &beverything&r: iron and brass from chapters 1 and 2, samples from the deep, steel, plastic, yellowcake, casings and circuits. Every line you ever built has one more job to do."
+		""
+		"If you tore something down, this is where you find out. If you never did, you get to stand in the middle and watch the entire works run at once. Take a screenshot. This is the good bit."
+		""
+		"&aPerk:&r Fly anywhere in the Overworld. And the seal for the fusion controller."
+	]
+	quest.1AEF49390877EE0D.quest_subtitle: "Everybody, all at once"
+	quest.1AEF49390877EE0D.title: "First Light"
+	quest.1BC78E8497578332.quest_desc: [
+		"Put it next to flowing water and it turns. &bRPM&r is how fast. &bSU&r (stress units) is how much work it can do before it gives up."
+		""
+		"Faster machines use more SU. If everything stops at once, the network is overstressed. So are you. Add another wheel."
+		""
+		"A &blarge water wheel&r is a cheap upgrade and looks fantastic. It is legally required to build it on the side of a cottage."
+	]
+	quest.1BC78E8497578332.quest_subtitle: "Rated for one (1) river"
+	quest.1BC78E8497578332.title: "Water Wheel"
+	quest.1C092C430FA33B81.quest_desc: [
+		"&cDo this before any water goes in.&r A control rod must touch the fuel, or it runs away and explodes about 45 seconds later."
+		""
+		"Two rods beside a fuel rod shut it off. One halves it. &bFit at least one that never moves.&r Hang the others from a rope pulley, through a &bcontrol rod guide&r in the lid, and raise those for more power. &cNever raise them all.&r"
+		""
+		"In 1942 the first reactor's emergency plan included a man with an axe, standing by the rope. You have redstone. Use the redstone."
+	]
+	quest.1C092C430FA33B81.quest_subtitle: "ALWAYS control rods first"
+	quest.1C092C430FA33B81.title: "Control Rods First"
+	quest.1C4025A05E17349B.quest_desc: [
+		"&aPick one:&r this, or the blast furnace. Superheated mixing: one cast iron, one coal coke, one limesand, one steel."
+		""
+		"It runs on &bblaze cake&r and does about 5 a minute with a fast mixer. Lovely for your first stack, hopeless for the Steel Order. Not available on Impossible, where nobody gets to be lazy."
+	]
+	quest.1C4025A05E17349B.quest_subtitle: "Route B"
+	quest.1C4025A05E17349B.title: "The Lazy Steel Option"
+	quest.1C54D08559102255.quest_desc: [
+		"Fight it underground, or with artillery, or with artillery underground. Drops a nether star, which you will want for science."
+	]
+	quest.1C54D08559102255.quest_subtitle: "Three heads, no thoughts"
+	quest.1C54D08559102255.title: "The Wither"
+	quest.1C89A8E6FE2FBF49.quest_desc: [
+		"Place it on top of a &bbarrel&r of carbon filters. Each one cancels 6 smog a minute, about one blast furnace, and gets through a filter every five minutes."
+		""
+		"Filters are charcoal, paper and string, or a much better recipe with cardboard. Put them on a belt and forget the whole business."
+	]
+	quest.1C89A8E6FE2FBF49.quest_subtitle: "A very large tumble dryer filter"
+	quest.1C89A8E6FE2FBF49.title: "Smog Scrubber"
+	quest.1C966F80C35A366E.quest_desc: [
+		"Four presses, all &bmixed&r in a basin, no heat needed: an iron sheet plus the obvious ingredient (silicon, gold, certus or diamond)."
+		""
+		"For silicon, &bmill&r certus into dust, then smelt the dust. The finished presses go in the inscriber to stamp processors. Or skip it: &bmix&r gold, certus or diamond with silicon and redstone in a heated basin."
+	]
+	quest.1C966F80C35A366E.quest_subtitle: "The world's most stolen cookware"
+	quest.1C966F80C35A366E.title: "Inscriber Presses"
+	quest.1CCF27C098EA902F.quest_desc: [
+		"Taswell, Dreiton, Aria Math, Haunt Muskie, Biome Fest and Blind Spots were trapped in Creative mode for years. Criminal, frankly."
+		""
+		"They now play in survival, along with the old calm classics, and the long silence between songs is down to about two minutes."
+		""
+		"If a lone piano note makes you stare into the middle distance thinking about 2012, you are among friends. Drink some water."
+	]
+	quest.1CCF27C098EA902F.quest_subtitle: "You know the ones"
+	quest.1CCF27C098EA902F.title: "The Good Tracks"
+	quest.1CDABA8C0A42A361.quest_desc: [
+		"Fuel rod, Logic Core, zirconium, steel casing, seal, bonk. &bThree&r per run on Medium, because you are about to need a lot of vat."
+		""
+		"You have placed uranium in a hydraulic press for science. The internet would be proud."
+	]
+	quest.1CDABA8C0A42A361.quest_subtitle: "Chapter 6 complete"
+	quest.1CDABA8C0A42A361.title: "The Fissile Core"
+	quest.1CDD75B7F8D34F53.quest_desc: [
+		"Client: 'A man building a very large clock. He will not say why.'"
+	]
+	quest.1CDD75B7F8D34F53.quest_subtitle: "16 precision mechanisms"
+	quest.1CDD75B7F8D34F53.title: "Order: Mechanisms"
+	quest.1D27E1D1E24B547F.quest_desc: [
+		"Helmet, chestpiece, leggings, boots. Fill the tank with an oxygen filler before you leave, not after."
+	]
+	quest.1D27E1D1E24B547F.quest_subtitle: "No refunds for leaks"
+	quest.1D27E1D1E24B547F.title: "Space Suit"
+	quest.1D4ED7413615D991.quest_desc: [
+		"Nothing up here is required. But the Moon has &bhelium-3&r, a cheeky short cut to tritium, and there is no smog up there. No smog, no night shift."
+		""
+		"You need a Logic Core for the controls, titanium for the hull, and a suit, because of the air. There is none."
+	]
+	quest.1D4ED7413615D991.quest_subtitle: "Because the valley is on fire"
+	quest.1D4ED7413615D991.title: "Why Go To Space?"
+	quest.1D5AF0142391487A.quest_desc: [
+		"This pack ships with a full set of performance mods and gentle default settings: 9 chunks of render distance, 60 FPS cap, no cloud nonsense."
+		""
+		"There is no fan in an Air, so give Minecraft &b6 GB&r of RAM (not all 16) and keep render distance under 12."
+		""
+		"If things chug: fewer items lying loose on belts, fewer animals, and turn down the nuclear mod's particle quality in its config screen."
+	]
+	quest.1D5AF0142391487A.quest_subtitle: "MacBook Air owners, a moment"
+	quest.1D5AF0142391487A.title: "For the Fanless Among Us"
+	quest.1D6704C493FA92BE.quest_desc: [
+		"Type &b/spark tps&r. 20 is perfect. Below that, something is eating the server side: loose items, giant belts, 200 cows."
+		""
+		"If TPS is 20 but the picture stutters, that is graphics: lower render distance, turn off shaders, close the 40 browser tabs that are all wiki pages."
+		""
+		"On a MacBook Air, long sessions heat it up and it slows itself down on purpose. A hard flat surface helps more than you would think."
+	]
+	quest.1D6704C493FA92BE.quest_subtitle: "Before you buy a new laptop"
+	quest.1D6704C493FA92BE.title: "It Is Running Slowly"
+	quest.1D6EFB5BA2818BBA.quest_desc: [
+		"{image:bottledsun:textures/gui/lines/uranium.png width:300 height:86 align:center}"
+		""
+		"Crush, dissolve, cook, spin, and spin again. Keep each grade in its own lane, like a very strict swimming pool."
+	]
+	quest.1D6EFB5BA2818BBA.quest_subtitle: "A brisk walk through a restricted area"
+	quest.1D6EFB5BA2818BBA.title: "Line: Uranium"
+	quest.1D7E501311DA25C1.quest_desc: [
+		"Andesite plus iron or zinc nuggets. This pack makes &b3 per craft&r on Medium instead of 1 (4 on Easy, 1 on Impossible, because you asked for it)."
+		""
+		"No andesite nearby? Three cobblestone and a gravel makes four of it. Geologists hate this."
+		""
+		"You will need a truly silly amount, so make a stack or three."
+	]
+	quest.1D7E501311DA25C1.quest_subtitle: "Grey stuff. The crockery recommends it."
+	quest.1D7E501311DA25C1.title: "Andesite Alloy"
+	quest.1D8A34B95D72AC5B.quest_desc: [
+		"Grinds things into smaller things. Wheat to flour, gravel to flint, bones to more bone meal than a crafting table will ever admit to."
+		""
+		"Power goes in from the side, items go in the top. If you put items in the side and power in the top, you have made modern art."
+	]
+	quest.1D8A34B95D72AC5B.quest_subtitle: "Gravel's natural predator"
+	quest.1D8A34B95D72AC5B.title: "Millstone"
+	quest.1DC74AF5D155D3AE.quest_desc: [
+		"The &bpressuriser&r stands on the hot leg and stops the water boiling. Set it to about &b170 RPM&r and leave it alone."
+		""
+		"Why 170? 155 gives 12 MPa, which is only just enough. 192 gives 15 MPa, and reinforced tanks burst at 15. So 170 is comfy, 200 is a crater."
+		""
+		"Run it off a power source that is &nnot&r the reactor. Think about why for a second. There it is."
+	]
+	quest.1DC74AF5D155D3AE.quest_subtitle: "Pushing down on water"
+	quest.1DC74AF5D155D3AE.title: "Pressure"
+	quest.1DDE20EE6C010749.quest_desc: [
+		"Client: 'An ocarina enthusiast.'"
+	]
+	quest.1DDE20EE6C010749.quest_subtitle: "64 brass ingots"
+	quest.1DDE20EE6C010749.title: "Order: Brass"
+	quest.1DEE55D648E6B13F.quest_desc: [
+		"Uranium, fluorite and zirconium each have ordinary ore underground and an &bendless vein&r. The veins need a &bdiamond drill&r."
+		""
+		"Pro tip: do not store it next to where you sleep. Marie Curie's notebooks are still kept in lead boxes, and she did not even have a mod for this."
+	]
+	quest.1DEE55D648E6B13F.quest_subtitle: "Heavy metal, the original"
+	quest.1DEE55D648E6B13F.title: "Uranium"
+	quest.1E39D6CB3FC5EAE0.quest_desc: [
+		"Six shots. Brass, steel and a mechanical crafter. You will spin it even when there is nothing to shoot."
+	]
+	quest.1E39D6CB3FC5EAE0.quest_subtitle: "Six reasons to be polite"
+	quest.1E39D6CB3FC5EAE0.title: "Revolver"
+	quest.1E5398390E1CAB61.quest_desc: [
+		"A terminal with a crafting grid that pulls from your whole network. Once you have used it, ordinary crafting tables feel like churning butter."
+	]
+	quest.1E5398390E1CAB61.quest_subtitle: "The good one"
+	quest.1E5398390E1CAB61.title: "Crafting Terminal"
+	quest.1E570FC3776F388A.quest_desc: [
+		"Right-click to sniff out &bore veins&r in the chunks around you. The dots get hotter as you get closer. These veins are not the little blobs you mined as a child. They are chunk-sized and &aendless&r."
+		""
+		"The &bVein Atlas&r keeps a record: click it on a drill that has finished a cycle."
+	]
+	quest.1E570FC3776F388A.quest_subtitle: "Dowsing, but peer reviewed"
+	quest.1E570FC3776F388A.title: "Vein Finder"
+	quest.1E68085B5BC75B7C.quest_desc: [
+		"The charger zaps certus into &bcharged certus&r. A hand crank from AE2 powers it early on."
+		""
+		"Charged certus, quartz and redstone in a mixer makes &bfluix&r. The old way was throwing it in a puddle and hoping. You may still do that if you miss it."
+	]
+	quest.1E68085B5BC75B7C.quest_subtitle: "Shocking"
+	quest.1E68085B5BC75B7C.title: "Charger and Fluix"
+	quest.1EA84691C7828679.quest_desc: [
+		"The reactor is a &b5x5x5&r box where &bevery face is a diamond&r: rows of 1, 3, 5, 3 and 1. Frames go around the edge of the diamond. The five spots in the middle can be glass, ports or adapters."
+		""
+		"That comes to 36 frames and 30 middle blocks. &bThe controller replaces the middle block of the top face.&r Everything inside must be empty."
+		""
+		"It will not look like a cube. It looks like a cube that has been to a jeweller."
+		""
+		"The frames use about 44 polonium pellets, which is why that machine has been humming since last chapter. &cBuild it in the Overworld&r, or nobody will see the light."
+	]
+	quest.1EA84691C7828679.quest_subtitle: "36 frames, no scaffolding, good luck"
+	quest.1EA84691C7828679.title: "The Cage"
+	quest.1EB19C109C123B6A.quest_desc: [
+		"&bR&r over an item shows how to make it. &bU&r shows what it is used for. That is JEI, and it knows everything except what you did with your other sock."
+		""
+		"&bHold W&r over most Create things to &dPonder&r them: a tiny animated diorama that explains the machine. Ponder is the best tutorial in all of Minecraft and it is not close."
+		""
+		"If this book and JEI ever disagree, believe JEI. It has never been wrong and it has never written jokes at 2am."
+	]
+	quest.1EB19C109C123B6A.quest_subtitle: "The holy trinity"
+	quest.1EB19C109C123B6A.title: "Press R. Press U. Press W."
+	quest.1EB1E1942F9A91E3.quest_desc: [
+		"Eight diamonds, no questions."
+	]
+	quest.1EB1E1942F9A91E3.quest_subtitle: "5 tokens"
+	quest.1EB1E1942F9A91E3.title: "Shop: Diamonds"
+	quest.1EC07841F9185913.quest_desc: [
+		"A multiblock that sits on a vein and pulls ore out until the sun burns out, or until you build your own."
+		""
+		"Feed it rotation, put a &bdrill&r in it, and collect from the output. It needs &b32 RPM&r, which costs 4,096 SU on most ores and half that on a Deep Vein. Double the speed, double the ore, double the stress, so build the steam engine first. Unlike a certain fortress, there is no hidden fun at the bottom. Probably."
+	]
+	quest.1EC07841F9185913.quest_subtitle: "Dwarf approved"
+	quest.1EC07841F9185913.title: "Drilling Machine"
+	quest.1EE5CE5A2A869A0B.quest_desc: [
+		"A stack of plating, a stack of soot brick and some lamps. Interior design for people with forklifts."
+	]
+	quest.1EE5CE5A2A869A0B.quest_subtitle: "2 tokens"
+	quest.1EE5CE5A2A869A0B.title: "Shop: Works Blocks"
+	quest.1F4B9C5BE92AF27C.quest_desc: [
+		"This is the whole job. Fill the jar."
+		""
+		"Push &625 billion FE&r into the task screen. It drinks as fast as you can pour. Turn injection up to about &b20&r and, with full tanks, it takes &babout six minutes&r. Leave it on 2 and you have time to learn the piano."
+		""
+		"A single water wheel would need about a year and a half with no toilet breaks."
+		""
+		"Put the kettle on. Then get back on the wall."
+	]
+	quest.1F4B9C5BE92AF27C.quest_subtitle: "25,000,000,000 FE"
+	quest.1F4B9C5BE92AF27C.title: "Bottle It"
+	quest.1F4EBF3D4B09D213.quest_desc: [
+		"Most key materials here have an &beasy&r way and an &befficient&r way. Start easy. Switch when the queue gets embarrassing."
+	]
+	quest.1F4EBF3D4B09D213.quest_subtitle: "Choose your own supply chain"
+	quest.1F4EBF3D4B09D213.title: "Same Item, Different Road"
+	quest.1F5A8B0EE715BCF3.quest_desc: [
+		"Coal goes in, &bcoal coke&r comes out, along with creosote and a smell that lowers local house prices."
+		""
+		"&bEvery single block is its own oven&r, about one coke a minute, so build a row. Coke drops out of the front. &bCarbon dioxide&r leaves from the top and needs an &bexhaust&r. &bCreosote&r leaves from any other side and needs a tank. If either fills up, the oven stops and says nothing about it."
+		""
+		"Save the creosote: it hardens planks and fires the blast stoves."
+	]
+	quest.1F5A8B0EE715BCF3.quest_subtitle: "The other kind"
+	quest.1F5A8B0EE715BCF3.title: "Coke Ovens"
+	quest.1F7D9295B154B4D4.quest_desc: [
+		"Mekanism's own fission reactor makes far more waste, far faster, and explodes with real enthusiasm."
+	]
+	quest.1F7D9295B154B4D4.quest_subtitle: "Why not both"
+	quest.1F7D9295B154B4D4.title: "Polonium B: A Second Reactor"
+	quest.1F88E0C3CFC68011.quest_desc: [
+		"Mekanism's top chain turns one &bore block&r into &bfive ingots&r. (Raw ore gets a bit over three, so bring Silk Touch.) It takes about nine machines and several acids."
+		""
+		"Do you need it? No. You have endless veins. Will you build it? You were always going to build it."
+	]
+	quest.1F88E0C3CFC68011.quest_subtitle: "Drake meme, but it is ore doubling"
+	quest.1F88E0C3CFC68011.title: "Five Times The Ore"
+	quest.1FA91D696E7F5B88.quest_desc: [
+		"The recommended strategy is not to. The unrecommended strategy is a cannon."
+	]
+	quest.1FA91D696E7F5B88.quest_subtitle: "Shhh"
+	quest.1FA91D696E7F5B88.title: "The Warden"
+	quest.300DD83667AC0E15.quest_desc: [
+		"No oil yet, but plants burn too. &bPlant oil plus ethanol makes biodiesel&r, so your power source can now be potatoes."
+		""
+		"Somewhere, GLaDOS is very proud of you."
+	]
+	quest.300DD83667AC0E15.quest_subtitle: "Smells like a tractor"
+	quest.300DD83667AC0E15.title: "Diesel Engine"
+	quest.302D1380CE8EF504.quest_desc: [
+		"A real computer, running real Lua. Type &bedit startup&r, write something, and it runs every time the world loads. &bWired modems&r let it read chests, tanks and machines."
+		""
+		"A tiny first program: &7while true do redstone.setOutput('back', not redstone.getOutput('back')) sleep(1) end&r. Congratulations, you have invented the blinking light."
+	]
+	quest.302D1380CE8EF504.quest_subtitle: "The Hacker"
+	quest.302D1380CE8EF504.title: "ComputerCraft"
+	quest.307AFC66454DFE8D.quest_desc: [
+		"The next Core needs a &6Works Seal&r, and seals only come from the &6Works Intake&r. The whole pack works like this."
+		""
+		"Put down a &b3x3 of barrels&r with the Intake on top of the middle one. Belts cannot push into a barrel by themselves, so stick an &bandesite funnel&r on the barrel where the belt ends. Any of the nine will do. Every 10 seconds it eats 3 iron sheets, 2 copper sheets and 4 andesite alloy."
+		""
+		"Two presses and a mixer at 32 RPM keep up nicely, on about three water wheels. Right-click the Intake to see what is left. Finished seals land in the &bmiddle barrel&r."
+		""
+		"You could carry it all by hand. Once. That is the entire educational point."
+		""
+		"&aPerk:&r The &6Stamping Die&r: eight ingots become eight sheets, by hand or by AE2. Hand-pressing is over."
+	]
+	quest.307AFC66454DFE8D.quest_subtitle: "The factory must earn its keep"
+	quest.307AFC66454DFE8D.title: "The First Order"
+	quest.307C16F1BEF40C33.quest_desc: [
+		"Technically the end of the game. In this pack it is a Tuesday. You will want the elytra for the jetpack."
+	]
+	quest.307C16F1BEF40C33.quest_subtitle: "Free the End, somehow, with guns"
+	quest.307C16F1BEF40C33.title: "The Ender Dragon"
+	quest.30CDC3E945C1F2C3.quest_desc: [
+		"A 3x3 tank, nine blaze burners and one very good mechanical arm feeding them. Ordinary fuel runs nine engines, blaze cakes run eighteen. The standard answer to 'how do I get more SU' since the dawn of Create."
+	]
+	quest.30CDC3E945C1F2C3.quest_subtitle: "Tier 3. The classic."
+	quest.30CDC3E945C1F2C3.title: "Full Steam Boiler"
+	quest.30D63519AC2C25D0.quest_desc: [
+		"AE2 processors, mixed in a heated basin. A third of the Cores, a tenth of the plumbing. Not on Impossible."
+	]
+	quest.30D63519AC2C25D0.quest_subtitle: "One per run"
+	quest.30D63519AC2C25D0.title: "Logic Cores B: Processors"
+	quest.30EF9BB44CAE4012.quest_desc: [
+		"Gyrodyne, biplane, airship, quadcopter. The biplane is the fun one. The airship is the comfy one. The quadcopter is the one you crash into your cooling tower."
+	]
+	quest.30EF9BB44CAE4012.quest_subtitle: "Kitty Hawk, 1903"
+	quest.30EF9BB44CAE4012.title: "Immersive Aircraft"
+	quest.30F5DDBE19A4999E.quest_desc: [
+		"We have all built the 9x9 cobblestone cube. We have all said 'I will make it pretty later'. Later is now."
+		""
+		"There are well over a thousand decorative blocks in here. Search JEI for &bchisel&r, &bdecor&r, &bfactory&r, &bcopycat&r and &brechiseled&r."
+	]
+	quest.30F5DDBE19A4999E.quest_subtitle: "An intervention"
+	quest.30F5DDBE19A4999E.title: "Beyond The Cobble Box"
+	quest.310EDB0EEDEC2DEE.quest_desc: [
+		"A tower, 3x3 and 3 to 10 tall. &bFireproof brick&r sides and floor, &bFireproof Brick Reinforcement&r corners, hollow above the floor. Taller is faster."
+		""
+		"One &bhatch in the wall&r lets hot air in. A second hatch in the top hole collects furnace gas. In goes coke, limesand (crushed limestone), and &braw or crushed iron&r. Not ingots. It has standards."
+		""
+		"&bBlast stoves&r, 3 tall, burn creosote first and then that furnace gas. They breathe through &bair intakes&r: a 3x3 of nine at 128 RPM and one stove feed a furnace on crushed iron. Raw iron makes twice the steel, but wants 192 RPM and two stoves. Hold W on the output block to see it all move."
+	]
+	quest.310EDB0EEDEC2DEE.quest_subtitle: "Not the 3x3 crafting recipe one"
+	quest.310EDB0EEDEC2DEE.title: "The Blast Furnace"
+	quest.3112B909B767DE7B.quest_desc: [
+		"Drill, belt, done. The only limit is how many drilling machines you can be bothered to place. Speed comes from RPM. Better drill bits do not go faster, they just reach the tougher veins."
+	]
+	quest.3112B909B767DE7B.quest_subtitle: "Set and forget"
+	quest.3112B909B767DE7B.title: "Ore A: Endless Veins"
+	quest.3125FED2F0F8AE3D.quest_desc: [
+		"For the first spark, mix equal parts deuterium and tritium in a &bchemical infuser&r and fill a &bhohlraum&r, a tiny gold can that is about to have the worst day of any object ever made."
+		""
+		"For the running reactor, &bpipe deuterium and tritium in separately&r. It mixes them itself, and faster than you can."
+		""
+		"'Hohlraum' is German for 'hollow space'. It is also just really fun to say."
+		""
+		"Before you light it, store about &b70,000 mB of each&r. That is roughly 70 lithium ingots, and a bit more than one basic chemical tank each. If either runs dry, the star goes out."
+	]
+	quest.3125FED2F0F8AE3D.quest_subtitle: "Two gases, one very small can"
+	quest.3125FED2F0F8AE3D.title: "D-T Fuel"
+	quest.31677A5918985437.quest_desc: [
+		"Normally this takes five loops and fails when it feels like it. Here it takes &btwo loops and never fails&r on Medium. Hard and Impossible put the misery back."
+		""
+		"Gold sheet in, then small cog, large cog, iron nugget, twice round. Three deployers over a belt that loops back round, or six in a row, makes it automatic. Watching it run is the closest this hobby gets to a spa day."
+	]
+	quest.31677A5918985437.quest_subtitle: "The one everyone complains about"
+	quest.31677A5918985437.title: "Precision Mechanism"
+	quest.31B99C548EA3040F.quest_desc: [
+		"The Works went dark years ago. Officially it was 'restructuring'. Unofficially, someone put a fork in something."
+		""
+		"You found one thing worth keeping: a blueprint titled &6BOTTLED SUN, REV 9&r. The first eight revisions are not discussed. There is a crater."
+		""
+		"Your job is to finish it. You will go from a wooden water wheel to a working fusion reactor, using an amount of conveyor belt that concerns people."
+		""
+		"Tick the box to accept. There is no box for declining. Legal checked."
+	]
+	quest.31B99C548EA3040F.quest_subtitle: "You are the entire staff"
+	quest.31B99C548EA3040F.title: "Welcome to Halden Works"
+	quest.31BBC0708958B23F.quest_desc: [
+		"Mekanism's ethene burner is absurdly good for its size. The secret handshake of people who cannot be bothered with reactors."
+	]
+	quest.31BBC0708958B23F.quest_subtitle: "Tier 8. Ethene goes brrr."
+	quest.31BBC0708958B23F.title: "Gas Burning Generator"
+	quest.31EAEE429415B85D.quest_desc: [
+		"The press turns ingots into &bsheets&r with one confident bonk. Put items on a depot or belt &bone block gap&r below it."
+		""
+		"Ponder it if you are unsure where the gap goes. Everybody gets this wrong exactly once."
+		""
+		"Slow? A large cog driving a small one doubles the speed. Do it twice. The cogs came with your water wheel."
+	]
+	quest.31EAEE429415B85D.quest_subtitle: "Bonk"
+	quest.31EAEE429415B85D.title: "Mechanical Press"
+	quest.32016141F290F496.quest_desc: [
+		"128 sails for full power. Also a great landmark, because you will get lost."
+	]
+	quest.32016141F290F496.quest_subtitle: "Tier 1. Dutch."
+	quest.32016141F290F496.title: "Big Windmill"
+	quest.3251B532927E8F84.quest_desc: [
+		"Open the lid, put in yellowcake and fluoride, close the lid. It needs at least &b32 RPM&r and is happiest at &b256&r."
+		""
+		"Out comes &buranium hexafluoride&r and a pile of &bnuclear waste&r. If either slot is full it stops, so keep both emptied."
+		""
+		"Do not plug a USB stick you found in the car park into it. (Look it up. It is a great story.)"
+	]
+	quest.3251B532927E8F84.quest_subtitle: "Is it still spinning?"
+	quest.3251B532927E8F84.title: "The Centrifuge"
+	quest.328AC69B52C69319.quest_desc: [
+		"Teach the ME network your recipes, then ask for things by name. Pattern providers push into basins, crafters, vats and anything else with a hole in it."
+	]
+	quest.328AC69B52C69319.quest_subtitle: "The Librarian"
+	quest.328AC69B52C69319.title: "Patterns And Providers"
+	quest.32A651CA2DD7106D.quest_desc: [
+		"Fill, swap, copy and paste whole chunks of base. Runs on FE. Effortless Building is also included for lines, walls, floors and mirrors: press &b\\\\&r for its build menu."
+	]
+	quest.32A651CA2DD7106D.quest_subtitle: "Bob would weep"
+	quest.32A651CA2DD7106D.title: "Building Gadgets"
+	quest.32B31BFAEB7522A6.quest_desc: [
+		"Liquid experience, a blaze that enchants, a printer that copies books. Create: Enchantment Industry asks 'what if wizards had a union'."
+	]
+	quest.32B31BFAEB7522A6.quest_subtitle: "The magic is now on a belt"
+	quest.32B31BFAEB7522A6.title: "Enchanting, Industrialised"
+	quest.3305F4A95C6BE3A2.quest_desc: [
+		"Crush the ore, mix it with water into &buranium solution&r, then cook that in a heated mixer until it becomes a bright, cheerful, extremely not edible powder."
+		""
+		"There is an advancement for not eating it. There are consequences for eating it. Fun fact: it also superheats a blaze burner."
+	]
+	quest.3305F4A95C6BE3A2.quest_subtitle: "Do not eat the yellowcake"
+	quest.3305F4A95C6BE3A2.title: "Yellowcake"
+	quest.331725C006CF6E1C.quest_desc: [
+		"Heavy plate in, then small steel cog, nickel sheet, large steel cog, lead sheet, screw, &bscrewdriver&r, twice round. The deployer keeps the screwdriver for 256 uses. It is the same idea as the brass one, but it could bench press it."
+		""
+		"Nickel and lead both have veins. Go visit one."
+	]
+	quest.331725C006CF6E1C.quest_subtitle: "Precision Mechanism's older brother"
+	quest.331725C006CF6E1C.title: "Steel Mechanism"
+	quest.33442A65E0F53AA0.quest_desc: [
+		"Eight ender pearls. Ethically sourced. (They were not.)"
+	]
+	quest.33442A65E0F53AA0.quest_subtitle: "4 tokens"
+	quest.33442A65E0F53AA0.title: "Shop: Pearls"
+	quest.3399561B51E88A8B.quest_desc: [
+		"A core sample goes down the line: Brass Core, obsidian sheet, electron tube, seal, bonk. Two per run on Medium."
+		""
+		"It resonates slightly when you are near bedrock. We have decided this is fine."
+		""
+		"Manual mining is now officially a hobby."
+	]
+	quest.3399561B51E88A8B.quest_subtitle: "Chapter 3 complete"
+	quest.3399561B51E88A8B.title: "The Deep Core"
+	quest.339C172ED34A70B7.quest_desc: [
+		"Put on &bEngineer's Goggles&r and look at any shaft. If the network is overstressed, either add power or remove machines."
+		""
+		"&bSlowing it down helps.&r Stress cost goes up with speed, so half the RPM is half the stress. A &bstressometer&r tells you how close you are."
+		""
+		"If two sources spin opposite ways on one shaft, something breaks and drops as an item. That was a warning shot."
+	]
+	quest.339C172ED34A70B7.quest_subtitle: "Overstressed"
+	quest.339C172ED34A70B7.title: "Everything Stopped"
+	quest.339E2AB0419D813C.quest_desc: [
+		"Create Deco and Design n' Decor: catwalks, railings, industrial lamps, sheet metal. Every catwalk makes your factory 14% more believable. Every pointless pipe, another 6%."
+	]
+	quest.339E2AB0419D813C.quest_subtitle: "The Half-Life aesthetic"
+	quest.339E2AB0419D813C.title: "Catwalks and Girders"
+	quest.33C134464530754C.quest_desc: [
+		"One run gives 1.08% U-235. Reactor fuel wants about &b3%&r. Feed the product of one centrifuge into the next: each pass takes two and returns one, richer."
+		""
+		"Three passes after the first run gives &b3.54%&r, which costs eight yellowcake. Lovely fuel. Only identical grades stack, so keep each stage in its own lane."
+		""
+		"You &ocan&r keep going to 90%. It costs 131,072 yellowcake each. At that point somebody from the IAEA would like a word."
+	]
+	quest.33C134464530754C.quest_subtitle: "Good. Now do it three more times."
+	quest.33C134464530754C.title: "The Cascade"
+	quest.33D58AFFCE86EC2C.quest_desc: [
+		"Drill the vein and oxidise the ingot, or evaporate water into brine into lithium. The tower is prettier. The drill does not need a tower."
+	]
+	quest.33D58AFFCE86EC2C.quest_subtitle: "Salty choice"
+	quest.33D58AFFCE86EC2C.title: "Lithium: Drill or Brine"
+	quest.340989AF69A689A8.quest_desc: [
+		"Welcome to &bMekanism&r. It is loud, it is powerful, and it has been waiting behind a locked door for seven chapters."
+		""
+		"The infuser puts redstone, carbon or diamond &ointo&r metals. Feed it FE. You have some of that now."
+	]
+	quest.340989AF69A689A8.quest_subtitle: "Everything starts here"
+	quest.340989AF69A689A8.title: "Metallurgic Infuser"
+	quest.3418A6F3657EAAB4.quest_desc: [
+		"A cooking pot over a fire, some vegetables, and meals that keep you full for ages. Slice and Dice plus Central Kitchen let Create machines do the cooking."
+	]
+	quest.3418A6F3657EAAB4.quest_subtitle: "Man cannot live on bread"
+	quest.3418A6F3657EAAB4.title: "Real Food"
+	quest.34526FF19FEEB024.quest_desc: [
+		"&bLithium&r into the solar neutron activator. Get lithium by drilling it and oxidising the ingot, or by evaporating brine in a thermal evaporation plant."
+		""
+		"Or skip the activator: &bhelium-3&r from moon sand goes in an oxidizer and comes out as tritium. The brine route looks cooler. The drill route lets you go to bed. The Moon route lets you say 'the Moon route'."
+	]
+	quest.34526FF19FEEB024.quest_subtitle: "Three roads, same glow"
+	quest.34526FF19FEEB024.title: "Tritium"
+	quest.34712F38E6DF0D38.quest_desc: [
+		"Put a &6Dispatch Hatch&r on a barrel. Three orders are always open, they come from people in the valley, and they &bnever expire&r. Right-click to read them, click &7[swap]&r if one is boring (three a day). &b/orders&r works from anywhere."
+		""
+		"Tokens come back in the same barrel. So do the thanks, but those are harder to spend."
+	]
+	quest.34712F38E6DF0D38.quest_subtitle: "The neighbours need things"
+	quest.34712F38E6DF0D38.title: "Town Orders"
+	quest.347B8DAA8353E6F9.quest_desc: [
+		"Factory gauges notice when stock is low, packagers send boxes, frogs deliver them. The logistics chapter of your autobiography."
+	]
+	quest.347B8DAA8353E6F9.quest_subtitle: "The Postmaster"
+	quest.347B8DAA8353E6F9.title: "Gauges And Parcels"
+	quest.3480B0FBDD1BC9F1.quest_desc: [
+		"Mix two clay balls and a sand for four fireclay balls. Smelt each into a brick, then craft four bricks into a block. They line the blast furnace so that the inside stays inside."
+	]
+	quest.3480B0FBDD1BC9F1.quest_subtitle: "Bricks with a thick skin"
+	quest.3480B0FBDD1BC9F1.title: "Fireproof Bricks"
+	quest.348A9B5B1E515A46.quest_desc: [
+		"&bSystem links&r, &breadout screens&r, &bannunciator panels&r. You do not strictly need a control room. You &nneed&r a control room."
+		""
+		"Point a comparator at things that matter and wire them to the control rod gearshift. That is a SCRAM, and one day it will save your sheep."
+	]
+	quest.348A9B5B1E515A46.quest_subtitle: "It is all lies until it has a gauge"
+	quest.348A9B5B1E515A46.title: "Mission Control"
+	quest.348D5262B834D886.quest_desc: [
+		"Cast it, bore it, build it, load it, regret where you aimed it. Start with cast iron. Overcharge a weak cannon and it becomes a grenade with you as the pin."
+	]
+	quest.348D5262B834D886.quest_subtitle: "Please do not aim at the cottage"
+	quest.348D5262B834D886.title: "Big Cannons"
+	quest.348FCB71FD6AE2E8.quest_desc: [
+		"&bCrushing wheels&r then smelt: simple and good. &bCrush then wash&r with a fan: extra nuggets on top. &bBlast furnace&r for steel later. And in chapter 8, Mekanism takes it to x5 and shows off."
+		""
+		"All of them are right. The best ore processing setup is the one you finished building."
+	]
+	quest.348FCB71FD6AE2E8.quest_subtitle: "Pick your poison"
+	quest.348FCB71FD6AE2E8.title: "Ore Doubling, a Buffet"
+	quest.34B38F5AB333547D.quest_desc: [
+		"&bDiesel and gasoline:&r engines. &bNaphtha:&r cracking for plastic. &bLPG:&r cracks into plastic too, or burns. &bKerosene:&r turbine engines and rockets. &bHeavy oil:&r rubber with sulfur, or distil it again. &bCreosote&r (from coke ovens, not oil): hardened planks."
+		""
+		"TFMG and Diesel Generators both make fuels. Look at the tank with goggles if you are unsure whose is whose."
+	]
+	quest.34B38F5AB333547D.quest_subtitle: "What goes where"
+	quest.34B38F5AB333547D.title: "Oil Products Cheat Sheet"
+	quest.34C30C4BA4724616.quest_desc: [
+		"If you are reading this first, close the book. Spoilers."
+	]
+	quest.34C30C4BA4724616.quest_subtitle: "Tier 9. The point."
+	quest.34C30C4BA4724616.title: "Fusion"
+	quest.3501609802849B99.quest_desc: [
+		"Old buildings hold &6Lost Patents&r. Right-click one and three ideas fall out. &bYou keep one.&r The other two go back in the pile, so nothing is gone for good."
+		""
+		"You are only ever offered things you are nearly ready to use. If there is nothing new to read yet, keep it for after the next Core. Ruins, bunkers and the token shop all have them."
+	]
+	quest.3501609802849B99.quest_subtitle: "Finders, filers"
+	quest.3501609802849B99.title: "Paperwork In The Ruins"
+	quest.3541B0FD2D478138.quest_desc: [
+		"Put a block in, get forty versions out. If you remember this from 2013, your back probably hurts now."
+	]
+	quest.3541B0FD2D478138.quest_subtitle: "The legend returns"
+	quest.3541B0FD2D478138.title: "Chisel"
+	quest.3564CBAA5069A119.quest_desc: [
+		"Picks things up, puts things down. Set inputs and outputs by right-clicking blocks while holding the arm, then place it."
+		""
+		"You are going to name it. Everybody names it."
+	]
+	quest.3564CBAA5069A119.quest_subtitle: "Please do not name it"
+	quest.3564CBAA5069A119.title: "Mechanical Arm"
+	quest.358A5F2E55E144F2.quest_desc: [
+		"Yes, there are now three things called Steel Casing. This is the grey one with the attitude. One Core makes &beight&r."
+	]
+	quest.358A5F2E55E144F2.quest_subtitle: "Three mods, three steel casings"
+	quest.358A5F2E55E144F2.title: "Steel Casing"
+	quest.35B92C471C9C365F.quest_desc: [
+		"No power, no screens. Brass funnels, filters, stockpile switches and the quiet belief that everything went downhill after 1897."
+	]
+	quest.35B92C471C9C365F.quest_subtitle: "The Purist"
+	quest.35B92C471C9C365F.title: "Belts And Filters"
+	quest.36148A976923DA8B.quest_desc: [
+		"Nuclear waste goes in a &bwaste drum&r. One drum holds 2,048. Bury it behind concrete, away from anything you love."
+		""
+		"Do not throw it away! Chapter 8 turns this exact rubbish into the most expensive stuff in the pack. Your future self is going to feel like a genius."
+	]
+	quest.36148A976923DA8B.quest_subtitle: "There is no 'away'"
+	quest.36148A976923DA8B.title: "Waste Not"
+	quest.36668A2B7F5A7970.quest_desc: [
+		"Upgrade it with metal and stuff it with upgrades: magnet, feeding, crafting, even a jukebox. Leather is easy here: smelt rotten flesh. Zombies finally contributing."
+	]
+	quest.36668A2B7F5A7970.quest_subtitle: "Pockets, but serious"
+	quest.36668A2B7F5A7970.title: "Backpack"
+	quest.368400A09F5348AA.quest_desc: [
+		"Each block of 3% fuel is worth very roughly 250,000 SU through a turbine. For scale, that is about a thousand water wheels, and only one of them glows."
+	]
+	quest.368400A09F5348AA.quest_subtitle: "Tier 7. Glows."
+	quest.368400A09F5348AA.title: "Fission"
+	quest.36CF630FC7A58F7A.quest_desc: [
+		"Crush obsidian to powder, pour lava on it with a spout, press it twice. This is a &bsturdy sheet&r and yes, it counts as an obsidian plate."
+		""
+		"Trains need these too, if you hear the call of the rail."
+	]
+	quest.36CF630FC7A58F7A.quest_subtitle: "Crunchy"
+	quest.36CF630FC7A58F7A.title: "Obsidian Sheets"
+	quest.36D2A412D2D23818.quest_desc: [
+		"They have excellent aim and terrible manners."
+	]
+	quest.36D2A412D2D23818.quest_subtitle: "15 skeletons"
+	quest.36D2A412D2D23818.title: "Bone To Pick"
+	quest.36D3CDC938993368.quest_desc: [
+		"Heat pipes from a &cred&r outlet to a &breinforced tank&r (this is your steam generator), and heat pipes back to a &9blue&r inlet on a &bdifferent side&r of the vessel. One pump, pointing along the loop."
+		""
+		"Keep the hot and cold legs from touching anywhere except the tank. If they touch, they short-circuit and carry no heat at all, and you will spend an hour blaming the pump."
+		""
+		"The tank also needs &bfeedwater&r pumped in, or it has nothing to boil. Use &breinforced pipes&r for all of it. Ordinary pipes burst, loudly."
+	]
+	quest.36D3CDC938993368.quest_subtitle: "Round and round"
+	quest.36D3CDC938993368.title: "The Primary Loop"
+	quest.3700F7F33A874530.quest_desc: [
+		"Links every packager together and lets you order from one keeper. Put a mob in a seat beside it to run the desk. Unpaid internship simulator."
+	]
+	quest.3700F7F33A874530.quest_subtitle: "Amazon, but you are also the warehouse"
+	quest.3700F7F33A874530.title: "Stock Ticker"
+	quest.37144837BCC3FF9E.quest_desc: [
+		"Large cog driving a small cog: &bdouble speed&r. Small driving large: half. Chain them for more. The limit is 256 RPM."
+		""
+		"The &brotation speed controller&r does any speed you like once you have precision mechanisms."
+	]
+	quest.37144837BCC3FF9E.quest_subtitle: "Cogs 101"
+	quest.37144837BCC3FF9E.title: "Speed Up, Speed Down"
+	quest.3723F1C1A294E61F.quest_desc: [
+		"Once you have been somewhere, a drone can go for you. &6Drone Pad&r on a barrel, a &bdrone&r and &b4 firework rockets&r inside. Six minutes later the cargo lands in the same barrel. Feed it rockets and it keeps going forever."
+		""
+		"Needs the site radio from the Casing Order. Right-click the pad to pick a destination."
+	]
+	quest.3723F1C1A294E61F.quest_subtitle: "They always come back"
+	quest.3723F1C1A294E61F.title: "Prospector Drones"
+	quest.375467EBE270CF72.quest_desc: [
+		"Transistors, capacitors, resistors, an etched board and a sulfuric acid bath. This is the longest line in the first half of the pack."
+		""
+		"&aPick one:&r this route or Processors next door, not both. Circuits make &bthree Cores a run&r on Medium. Processors make one."
+		""
+		"Build it once, properly, with filters, and it runs forever. Veterans experiencing flashbacks may proceed to the next quest."
+	]
+	quest.375467EBE270CF72.quest_subtitle: "Your first GregTech moment"
+	quest.375467EBE270CF72.title: "Circuit Boards"
+	quest.3770EE82366DDFEC.quest_desc: [
+		"Critical Core, ultimate circuit, atomic alloy, polonium pellet, laser amplifier, seal, bonk. One per run, and you only need &bone&r."
+		""
+		"It is slightly warm on one side. We are not sure which side. It changes."
+	]
+	quest.3770EE82366DDFEC.quest_subtitle: "Chapter 8 complete"
+	quest.3770EE82366DDFEC.title: "The Plasma Core"
+	quest.378166FE96638913.quest_desc: [
+		"When it gets really bad, going outside without a mask makes you weak. Any diving helmet, gas mask, hazmat hood or space helmet works."
+	]
+	quest.378166FE96638913.quest_subtitle: "Fashion for the end times"
+	quest.378166FE96638913.title: "Breathe Through This"
+	quest.37D223F16DCDD11F.quest_desc: [
+		"Two stacks, slightly warm."
+	]
+	quest.37D223F16DCDD11F.quest_subtitle: "16 tokens"
+	quest.37D223F16DCDD11F.title: "Shop: Bulk Steel"
+	quest.382D629A0FCE63C5.quest_desc: [
+		"Mechanical crafting is for the next chapter, but the moment you have &bcrushing wheels&r, raw ore goes in and more than one ingot comes out."
+		""
+		"Until then, a pick with Fortune does nicely. Ultimine respects enchantments."
+	]
+	quest.382D629A0FCE63C5.quest_subtitle: "Crush first, smelt second"
+	quest.382D629A0FCE63C5.title: "Double Trouble"
+	quest.386DCFB55B96860D.quest_desc: [
+		"Rose quartz, polished with sandpaper, on an iron sheet. By hand, rose quartz takes &b3 redstone&r here instead of 8. You are welcome."
+		""
+		"Out of Nether quartz? Sand and amethyst in a mixer makes more."
+		""
+		"Sandpaper in one hand, rose quartz in the other, hold right-click."
+	]
+	quest.386DCFB55B96860D.quest_subtitle: "It is 1947 in here"
+	quest.386DCFB55B96860D.title: "Electron Tubes"
+	quest.3892D9392EAA279F.quest_desc: [
+		"You can finish the whole pack with a sword and good footwork. But you own a factory, and it would be a shame not to make something loud."
+		""
+		"Guns want &bpaper cartridges&r to begin with. Gunpowder comes from creepers or, later, from sulfur and nitrates."
+	]
+	quest.3892D9392EAA279F.quest_subtitle: "All of this is optional"
+	quest.3892D9392EAA279F.title: "A Well Regulated Workshop"
+	quest.3898AF6A0678E9E7.quest_desc: [
+		"Split the Atom's tactical device, made entirely from your own fuel chain. There is a siren. Use the siren. There is a stand. Use the stand. There is a &btimed fuse&r. Please, please use the timed fuse."
+		""
+		"&cBack up your world.&r Then have a plane or jetpack ready, get &b500 blocks&r away, face the other way, and wait for the light. The fallout is real and it travels downwind."
+		""
+		"It will not stop the raids. It will give you a much better view of them coming."
+	]
+	quest.3898AF6A0678E9E7.quest_subtitle: "Death, destroyer of chunks"
+	quest.3898AF6A0678E9E7.title: "Now I Am Become Block"
+	quest.389A1FB31A5718C6.quest_desc: [
+		"{image:bottledsun:textures/gui/lines/core.png width:300 height:65 align:center}"
+		""
+		"The brass funnel at the end is set to the finished Core, so half-built ones go round again."
+	]
+	quest.389A1FB31A5718C6.quest_subtitle: "Learn this one, reuse it seven times"
+	quest.389A1FB31A5718C6.title: "Line: Cores"
+	quest.389AB0B66676C7E8.quest_desc: [
+		"Attackers come in one bunch, from one direction, after a &b30 second horn&r. A wall buys time. A gap in the wall buys even more, because they all queue for it."
+		""
+		"Crushed zombies are automation too. Drills, saws and crushing wheels in that gap work on people who did not read the sign."
+	]
+	quest.389AB0B66676C7E8.quest_subtitle: "Hadrian had the right idea"
+	quest.389AB0B66676C7E8.title: "Build A Wall"
+	quest.38B5C6902017EDD2.quest_desc: [
+		"Fissile Core, a Cherenkov Crystal (the deployer &bdoes not&r use it up), an accumulator, a generator, seal, bonk. Two per run on Medium."
+		""
+		"You have split the atom. There is only one thing left to do with atoms, and it is the exact opposite."
+	]
+	quest.38B5C6902017EDD2.quest_subtitle: "Chapter 7 complete"
+	quest.38B5C6902017EDD2.title: "The Critical Core"
+	quest.38DA8D899CBDF623.quest_desc: [
+		"Runs on compressed air from a backtank. Uses an elytra, so somebody has to go and have a word with a dragon first."
+	]
+	quest.38DA8D899CBDF623.quest_subtitle: "Rocketeer cosplay"
+	quest.38DA8D899CBDF623.title: "Jetpack"
+	quest.38E800F1028AA01B.quest_desc: [
+		"For when the zombie is near and you would like it to be far."
+	]
+	quest.38E800F1028AA01B.quest_subtitle: "Knock knock"
+	quest.38E800F1028AA01B.title: "Shotgun"
+	quest.3927B5C0763988DC.quest_desc: [
+		"&eOne-Pass Mechanism:&r a gold sheet, one hit, a precision mechanism two times in three."
+		""
+		"&eDirect Reduction:&r cast iron into steel, one time in two. No coke, no furnace, no smoke."
+		""
+		"&eKelp Plastic:&r plastic from seaweed. The oil industry hates this one weird trick."
+		""
+		"&ePrinted Circuits:&r an engineering processor becomes a circuit board, half the time."
+		""
+		"&eCast Vessel:&r two reactor blocks from one casing."
+		""
+		"&ePolonium Seeding:&r your waste, but profitable."
+	]
+	quest.3927B5C0763988DC.quest_subtitle: "Which ones are worth rebuilding for"
+	quest.3927B5C0763988DC.title: "A Reading List"
+	quest.394B6EE9A0DBF86D.quest_desc: [
+		"Client: 'Isambard. Just Isambard.'"
+	]
+	quest.394B6EE9A0DBF86D.quest_subtitle: "64 steel ingots"
+	quest.394B6EE9A0DBF86D.title: "Order: Steel"
+	quest.394B7C7E0BA82B1D.quest_desc: [
+		"Technically a tool. Runs on compressed air. Quake players may shed a single tear."
+	]
+	quest.394B7C7E0BA82B1D.quest_subtitle: "OSHA has returned and is furious"
+	quest.394B7C7E0BA82B1D.title: "Nailgun"
+	quest.396C339ACB7702A0.quest_desc: [
+		"Short guides to the things that catch everybody. Nothing in this book needs doing. It is for reading at 1am while whispering 'why'."
+	]
+	quest.396C339ACB7702A0.quest_subtitle: "Deep breaths"
+	quest.396C339ACB7702A0.title: "Start Here If Lost"
+	quest.39836EFBA3BBE5C7.quest_desc: [
+		"{image:bottledsun:textures/gui/lines/reactor.png width:300 height:86 align:center}"
+		""
+		"Print this one out and stick it on the wall. Then stick the wall further away."
+	]
+	quest.39836EFBA3BBE5C7.quest_subtitle: "Three loops, printed large"
+	quest.39836EFBA3BBE5C7.title: "Line: The Reactor"
+	quest.39C9CD12C906878B.quest_desc: [
+		"&bTime:&r be quick. &bDistance:&r be far. &bShielding:&r iron, steel and copper are best, then concrete and obsidian, then stone. Each block cuts what is left by the same share again."
+		""
+		"Feeling sick? Use a blood test kit on yourself and it tells you what to take. Dusty? Soap, while standing in water."
+		""
+		"Chests do not block anything. Your bedside chest of uranium is, and we say this with love, a bad idea."
+	]
+	quest.39C9CD12C906878B.quest_subtitle: "Time, distance, shielding"
+	quest.39C9CD12C906878B.title: "Radiation For Beginners"
+	quest.39D8EA6DECE43491.quest_desc: [
+		"Reinforced alloy with diamond, atomic alloy with refined obsidian. Refined obsidian comes from the &binfuser&r: obsidian dust plus diamond. &bEnrich&r the diamond first and it goes eight times as far."
+		""
+		"It takes a while the first time. The second time takes one click. This is called progress."
+	]
+	quest.39D8EA6DECE43491.quest_subtitle: "The shiny purple one"
+	quest.39D8EA6DECE43491.title: "Ultimate Circuit"
+	quest.3A0906C9AF32A65D.quest_desc: [
+		"A patent goes in a &bdeployer's hand&r, over a belt. Whatever passes underneath gets the clever treatment, and the patent is never used up. JEI shows each one."
+		""
+		"Some save a step, some skip a whole machine, and a few make no smog at all, which is a polite way of saying fewer visitors."
+		""
+		"Lost it in lava? &b/patent copy&r. Three tokens. The clerk will sigh."
+	]
+	quest.3A0906C9AF32A65D.quest_subtitle: "The deployer has read it"
+	quest.3A0906C9AF32A65D.title: "Putting One To Work"
+	quest.3A2CCBBF2A578546.quest_desc: [
+		"Real diesel, real power. Chain them up and stick a turbocharger on. Wear ear defenders."
+	]
+	quest.3A2CCBBF2A578546.quest_subtitle: "Tier 5. Brum."
+	quest.3A2CCBBF2A578546.title: "Huge Diesel"
+	quest.3A626EE9B52BCFF3.quest_desc: [
+		"A turtle is a computer that can dig, build and get stuck in a tree. &7turtle.dig()&r, &7turtle.forward()&r, repeat until rich."
+	]
+	quest.3A626EE9B52BCFF3.quest_subtitle: "Small, square, loyal"
+	quest.3A626EE9B52BCFF3.title: "Turtles"
+	quest.3A93871CA6C5B968.quest_desc: [
+		"Every world gives you something for home. Build it, then use it on the &6Bottle Plinth&r."
+		""
+		"&bMoon:&r scrubbers work twice as hard. &bMars:&r 90 seconds of warning and smaller attacks. &bVenus:&r the Intake runs twice as fast. &bMercury:&r drones bring double."
+		""
+		"Go in any order. Mars first is the cautious choice. Venus first is the greedy one."
+	]
+	quest.3A93871CA6C5B968.quest_subtitle: "One from each world"
+	quest.3A93871CA6C5B968.title: "Souvenirs"
+	quest.3A9DEDC51F7984F9.quest_desc: [
+		"It changes real things: how much alloy and how many Cores you get, how fussy assembly lines are, how fast drills run, how big attacks are, and how quickly smog builds."
+		""
+		"On &bHard&r, raiders dig through wood, stone, brick and even Soot Brick, but &bdeepslate bricks hold&r. On &bImpossible&r, build in obsidian, and you do not heal by yourself. They never break machines or anything holding items. We are cruel, not evil."
+		""
+		"Change it between sessions whenever you like. Nobody is keeping score. (This book is keeping score.)"
+	]
+	quest.3A9DEDC51F7984F9.quest_subtitle: "The switch is on the title screen"
+	quest.3A9DEDC51F7984F9.title: "Easy, Medium, Hard, Impossible"
+	quest.3A9DFFE2D35DB58F.quest_desc: [
+		"Your blaze has been talking to its friends about working conditions."
+	]
+	quest.3A9DFFE2D35DB58F.quest_subtitle: "10 blazes"
+	quest.3A9DFFE2D35DB58F.title: "Industrial Espionage"
+	quest.3AB80B82A17D312E.quest_desc: [
+		"Your first real assembly line: brass sheet, then precision mechanism, electron tube, Andesite Core, a &bWorks Seal&r, then a bonk. Two Cores per run on Medium, more on Easy, fewer when you are showing off."
+		""
+		"The Deep Dig next. Bring a torch. Actually, bring a factory."
+		""
+		"Four deployers and a press in a row, in that order. Or one deployer over a depot, and you swap its item by hand like an intern."
+	]
+	quest.3AB80B82A17D312E.quest_subtitle: "Chapter 2 complete"
+	quest.3AB80B82A17D312E.title: "The Brass Core"
+	quest.3ACBDAF616ABE4FD.quest_desc: [
+		"Split the Atom waste, oxidizer, neutron activator, reaction chamber. Uses rubbish you already have."
+	]
+	quest.3ACBDAF616ABE4FD.quest_subtitle: "Recycling!"
+	quest.3ACBDAF616ABE4FD.title: "Polonium A: Your Waste"
+	quest.3AF104915BBB35A8.quest_desc: [
+		"Crush &bmoon sand&r for a small chance of helium-3. Bring a drill, bring a belt, and leave a base behind. Look up: that blue thing is where all your problems are."
+	]
+	quest.3AF104915BBB35A8.quest_subtitle: "It is not cheese. We crushed it to be sure."
+	quest.3AF104915BBB35A8.title: "The Moon"
+	quest.3B13810BF3E2F776.quest_desc: [
+		"Each one has its own rule. &bMars&r has dust storms, so stay near a roof. &bVenus&r eats armour in the open. &bMercury&r burns by day and is quick and rich at night. You need an interplanetary navigator to reach any of them."
+		""
+		"Martian steel is worth the trip. Venus is worth avoiding, so naturally you will go there twice."
+	]
+	quest.3B13810BF3E2F776.quest_subtitle: "The commute is terrible"
+	quest.3B13810BF3E2F776.title: "Mars, Venus, Mercury"
+	quest.3B1F33BC33D68ADD.quest_desc: [
+		"Right-click one and you can return to it. Villages often have one already."
+	]
+	quest.3B1F33BC33D68ADD.quest_subtitle: "Fast travel unlocked"
+	quest.3B1F33BC33D68ADD.title: "Waystones"
+	quest.3B28A2ACCAA5E4BC.quest_desc: [
+		"Tell a gauge to keep 64 of something and it will nag your factory until it is so. Autocrafting without a computer. The analogue purists are weeping with joy."
+	]
+	quest.3B28A2ACCAA5E4BC.quest_subtitle: "Set it to 64 and walk away"
+	quest.3B28A2ACCAA5E4BC.title: "Factory Gauges"
+	quest.3B4D9809B4A0E91B.quest_desc: [
+		"Cement, sand, gravel, water. TFMG makes liquid concrete you can pour. You can also just use the blocks like a normal person."
+		""
+		"See the Architecture section for the other 1,000 ways to stop your factory looking like a shoebox."
+	]
+	quest.3B4D9809B4A0E91B.quest_subtitle: "Factories deserve floors"
+	quest.3B4D9809B4A0E91B.title: "Pour Decisions"
+	quest.3B6EA7B5F400A17B.quest_desc: [
+		"Bounties pay in &6Works Tokens&r. Spend them in the Contracts book. The ones with a loop icon repeat, in case you develop a taste for it."
+	]
+	quest.3B6EA7B5F400A17B.quest_subtitle: "The valley has a pest problem"
+	quest.3B6EA7B5F400A17B.title: "Notice Board"
+	quest.3B7229178A2A4B21.quest_desc: [
+		"&aPick one:&r this, or Circuit Boards. Hate acid? Use one each of AE2's &blogic, calculation and engineering processors&r on the Core instead."
+		""
+		"It is much simpler, but you get &bone Core per run instead of three&r. Impossible has no processor route, because of course it does not."
+	]
+	quest.3B7229178A2A4B21.quest_subtitle: "Route B"
+	quest.3B7229178A2A4B21.title: "The Other Way: Processors"
+	quest.3BC4A8324BC55EB9.quest_desc: [
+		"For recipes too big for a 3x3 grid and too important for you. Click the arrows with a wrench so they all flow to one exit."
+		""
+		"Your first job for them is &bcrushing wheels&r, which use a round pattern &b21 crafters&r big. The rewards cover the rest."
+	]
+	quest.3BC4A8324BC55EB9.quest_subtitle: "Crafting table, but a wall"
+	quest.3BC4A8324BC55EB9.title: "Mechanical Crafters"
+	quest.3C29E9135950BA5B.quest_desc: [
+		"{image:bottledsun:textures/gui/lines/oil.png width:300 height:86 align:center}"
+		""
+		"Every output needs a home, even the ones you do not want. A big tank counts. So does a flare stack, if you enjoy the light."
+	]
+	quest.3C29E9135950BA5B.quest_subtitle: "A very tall kettle, explained"
+	quest.3C29E9135950BA5B.title: "Line: Oil and Plastic"
+	quest.3C384AD6CA11C08A.quest_desc: [
+		"It will appear on your screen, uninvited, like a software update."
+	]
+	quest.3C384AD6CA11C08A.quest_subtitle: "Give it the jumpscare it deserves"
+	quest.3C384AD6CA11C08A.title: "Elder Guardian"
+	quest.3C4108DAD0C7CA70.quest_desc: [
+		"Single shot, slow reload, enormous smoke cloud. Historically accurate, tactically hilarious."
+	]
+	quest.3C4108DAD0C7CA70.quest_subtitle: "One shot, then a long apology"
+	quest.3C4108DAD0C7CA70.title: "Flintlock"
+	quest.3C510DA103E64006.quest_desc: [
+		"{image:bottledsun:textures/gui/lines/acid.png width:300 height:78 align:center}"
+		""
+		"Sulfur, nitrate and water go in the vat. What comes out will etch a circuit board, your ore and, if you are careless, the floor."
+	]
+	quest.3C510DA103E64006.quest_subtitle: "Goes with everything"
+	quest.3C510DA103E64006.title: "Line: Acid"
+	quest.3CA257D228A1725B.quest_desc: [
+		"Bottled experience, slightly used."
+	]
+	quest.3CA257D228A1725B.quest_subtitle: "3 tokens"
+	quest.3CA257D228A1725B.title: "Shop: Wisdom"
+	quest.3CCD1B9173A3EDAE.quest_desc: [
+		"Ballistix. Spots incoming missiles. In single player there are none, so this is really about the spinning dish. The dish is excellent."
+	]
+	quest.3CCD1B9173A3EDAE.quest_subtitle: "It sees all. It mostly sees birds."
+	quest.3CCD1B9173A3EDAE.title: "Radar"
+	quest.3CD4745B6DDDF1A3.quest_desc: [
+		"Machines stop when nobody is near. Is the drill drilling when you are not looking? No. It is a chunk loading issue, not a quantum one."
+		""
+		"Craft an empty chunk loader (one Brass Core), then right-click a &bGhast&r with it. Yes, there is a Ghast in there. It keeps the chunks awake by being upset. It needs rotation to run."
+	]
+	quest.3CD4745B6DDDF1A3.quest_subtitle: "Schrödinger's quarry"
+	quest.3CD4745B6DDDF1A3.title: "Keep It Running"
+	quest.3CE89E4E85B4251E.quest_desc: [
+		"Start small: four fluid tanks, water pumped in, heat underneath, a steam engine on the side and a shaft on the engine. Goggles show the boiler level."
+		""
+		"Each level runs one more engine and wants more water, tank and heat. Lava only gives a trickle. Fed blaze burners give &b16,384 SU per engine&r. Level 18 is a 3x3 tank 8 tall, with nine burners on blaze cakes. Ordinary fuel stops at 9. The choo is free."
+	]
+	quest.3CE89E4E85B4251E.quest_subtitle: "Choo, and I cannot stress this enough, choo"
+	quest.3CE89E4E85B4251E.title: "Steam Engine"
+	quest.3CF91B87B62782D1.quest_desc: [
+		"Burn things and you make &bsmog&r. Smog gets you noticed. Getting noticed gets you visitors, and they bring pickaxes."
+		""
+		"The word in the corner is your air. The bar under it is how close the next attack is, with a rough guess in minutes. Type &b/smog&r for the full report."
+		""
+		"Water, wind and solar are clean. So is a steam engine, but the blaze burners under it are not. Nor are coke ovens, blast furnaces and diesel. Every power choice is now also a defence choice. Sorry. (Not sorry.)"
+		""
+		"The gold line above your air tells you what to do next. &b/goal&r hides it."
+	]
+	quest.3CF91B87B62782D1.quest_subtitle: "How everything here connects"
+	quest.3CF91B87B62782D1.title: "The Valley Is Watching"
+	quest.3D04554922269828.quest_desc: [
+		"Create can save anything you build and print it again. Make an &bempty schematic&r into a &bschematic and quill&r, mark two corners, and the &bschematicannon&r fires the whole thing into place. Both are cheap here."
+		""
+		"Do this with a working machine &nbefore&r you need the fourth one. Future you sends regards."
+	]
+	quest.3D04554922269828.quest_subtitle: "Copy. Paste. Cottage."
+	quest.3D04554922269828.title: "Blueprints"
+	quest.3D17B189EA9EDF4A.quest_desc: [
+		"An &belectric pump&r with a &bfilter upgrade&r pulls heavy water out of ordinary water. An electrolytic separator splits it into &bdeuterium&r."
+		""
+		"About one in every 6,400 hydrogen atoms in the sea is already deuterium. You are just picking out the good ones."
+	]
+	quest.3D17B189EA9EDF4A.quest_subtitle: "Water, but heavier"
+	quest.3D17B189EA9EDF4A.title: "Deuterium"
+	quest.3D19297338CE852D.quest_desc: [
+		"Three sulfur dust, one &bnitrate&r and a bucket of water in a vat with a mixer. Sulfur has a vein. Nitrate comes from crushing dirt, which feels like cheating and is not."
+		""
+		"It etches circuits, it leaches ore into nearly &btwice the metal&r, and later it digs good fuel back out of nuclear waste. Get this line running and it pays rent forever. The &bProcess Lines&r section has a drawing."
+		""
+		"One batch makes half a bucket, so run it twice. Nitrate is a small chance per dirt: allow about 40 dirt."
+	]
+	quest.3D19297338CE852D.quest_subtitle: "Wear the goggles"
+	quest.3D19297338CE852D.title: "Sulfuric Acid"
+	quest.3D28A81DDC6DFB30.quest_desc: [
+		"Osmium plus redstone makes a basic circuit. Copper plus redstone makes infused alloy. Then diamond, then refined obsidian, and you are at the top."
+		""
+		"You already have autocrafting. This is the exact moment it pays for itself."
+	]
+	quest.3D28A81DDC6DFB30.quest_subtitle: "Basic, Advanced, Elite, Ultimate, Show-off"
+	quest.3D28A81DDC6DFB30.title: "Circuits and Alloys"
+	quest.3D2C1C730BA44157.quest_desc: [
+		"Steel vats make a floor, walls and lid: a square with its corners cut off, around a diamond-shaped inside of &bradius 1 to 5&r. Walls stand 4 to 32 tall. The smallest useful one takes about &b96 blocks&r, and glass counts. One Core makes &b16&r vats, so it is not a slog."
+		""
+		"Place a vat on top of a wall to lay a whole ring at once. When it is complete, red and blue nozzles appear on each flat side."
+		""
+		"Swap in &breactor glass&r anywhere to watch. You will want to watch."
+	]
+	quest.3D2C1C730BA44157.quest_subtitle: "A bucket with a PhD"
+	quest.3D2C1C730BA44157.title: "The Vessel"
+	quest.3D30AA34C282360F.quest_desc: [
+		"It is a cow. It has been going through some things."
+	]
+	quest.3D30AA34C282360F.quest_subtitle: "1 very large cow"
+	quest.3D30AA34C282360F.title: "Ravager"
+	quest.3D5A2BE1C11A85B4.quest_desc: [
+		"{image:bottledsun:textures/gui/lines/loop.png width:300 height:86 align:center}"
+		""
+		"One barrel per part keeps a flood of one thing from blocking the others. When an order is done, the Intake goes on making spare seals from the same parts until you tell it to stop."
+	]
+	quest.3D5A2BE1C11A85B4.quest_subtitle: "Start here"
+	quest.3D5A2BE1C11A85B4.title: "Line: The Whole Works"
+	quest.3D87F5D474807808.quest_desc: [
+		"Plastic, steel and precision mechanisms. Autocrafting is open now, so let the network do the fiddly one."
+		""
+		"&aPerk:&r &6Site boots&r: walk up full blocks, and falling stops being a problem."
+	]
+	quest.3D87F5D474807808.quest_subtitle: "It goes in the ocean later"
+	quest.3D87F5D474807808.title: "The Plastics Order"
+	quest.3DA2451BDF8A240E.quest_desc: [
+		"Place the bearing and build at least 8 sails or wool on its front. Sails stick together; wool needs superglue. Right-click the bearing to start it. More sails, more power, up to 128."
+		""
+		"It needs no river, no fuel and no maintenance. Its one weakness is that you will spend three hours making it look like a proper Dutch one."
+	]
+	quest.3DA2451BDF8A240E.quest_subtitle: "Free energy (terms apply)"
+	quest.3DA2451BDF8A240E.title: "Windmill"
+	quest.3DC2B7D79D333967.quest_desc: [
+		"Crush cobble to gravel to sand and wash each step. Gravel gives flint and iron nuggets, sand gives clay. Crushed diorite gives some quartz. Crushing Create's coloured stones (asurine, crimsite, veridium, ochrum) gives zinc, iron, copper and gold."
+		""
+		"It is slow per block and endless per cobblestone generator. People who grew up on one tree and a square of dirt will feel at home."
+	]
+	quest.3DC2B7D79D333967.quest_subtitle: "Alchemy, sort of"
+	quest.3DC2B7D79D333967.title: "Ore B: Rocks Into Ore"
+	quest.3DD5F72D99F1A463.quest_desc: [
+		"Pellets down the middle, zirconium either side. Fresh rods are only mildly radioactive, so you can carry them. Used rods are a very different conversation."
+		""
+		"Zirconium is used because it barely notices neutrons. It is the most unbothered metal."
+		""
+		"The Core takes any grade of rod. Save the good ones for the reactor."
+	]
+	quest.3DD5F72D99F1A463.quest_subtitle: "Handle with tongs"
+	quest.3DD5F72D99F1A463.title: "Fuel Rod"
+	quest.3DD5FF3EBE879247.quest_desc: [
+		"Free forever, needs a stream. Chain a few together on one shaft and you can run most of chapter 1 without a second thought."
+	]
+	quest.3DD5FF3EBE879247.quest_subtitle: "Tier 1. Humble. Handsome."
+	quest.3DD5FF3EBE879247.title: "Large Water Wheel"
+	quest.3E23A7988F91AB35.quest_desc: [
+		"Superheated basin: cast iron, coke, limesand. No multiblock, but slow, and it eats blaze cakes like a teenager eats cereal. Not on Impossible."
+	]
+	quest.3E23A7988F91AB35.quest_subtitle: "Lazy"
+	quest.3E23A7988F91AB35.title: "Steel B: Crucible"
+	quest.3E26478ABE71BD72.quest_desc: [
+		"The &bgun smith table&r builds modern guns from real factory parts: steel, mechanisms, plastic and whatever the last raid dropped. The better the factory, the better the gun."
+		""
+		"Three are our own. &6The Rivet&r is a pistol that thinks it is a power tool. &6Overtime&r is what happens at 3am. &6Small Sun&r is exactly as reasonable as it sounds."
+	]
+	quest.3E26478ABE71BD72.quest_subtitle: "For discerning customers"
+	quest.3E26478ABE71BD72.title: "The Modern Workshop"
+	quest.3E3849FBC2B303CD.quest_desc: [
+		"They keep clocking in without a badge."
+	]
+	quest.3E3849FBC2B303CD.quest_subtitle: "20 zombies"
+	quest.3E3849FBC2B303CD.title: "Night Shift"
+	quest.3E7C4D9D3B5FD5C8.quest_desc: [
+		"From ore blocks: enrich for x2, purify for x3, inject for x4, dissolve for x5. Each step adds one more machine and one more reason to avoid sunlight."
+	]
+	quest.3E7C4D9D3B5FD5C8.quest_subtitle: "Times five"
+	quest.3E7C4D9D3B5FD5C8.title: "Ore C: Mekanism"
+	quest.3F102D0A4F87A17B.quest_desc: [
+		"Put a &6Surplus Bin&r on a barrel and send your overflow there. It pays a token per 100 points: a steel ingot is 3, a mechanism 12, a circuit board 40. After 40 tokens in a day it pays half, because the valley only has so many cakes."
+		""
+		"The best use is at the &bend of a full line&r, so nothing upstream ever jams."
+	]
+	quest.3F102D0A4F87A17B.quest_subtitle: "Nothing is wasted, some of it is just early"
+	quest.3F102D0A4F87A17B.title: "Surplus Bin"
+	quest.3F270C5710FEF774.quest_desc: [
+		"Put the burner under a basin, feed it coal or logs, and mix copper and zinc. Two brass per go."
+		""
+		"If the burner is only smouldering, it is hungry. If it is glowing, it is happy. If it is blue, someone gave it cake."
+		""
+		"The amethyst in the rewards is for the quartz quest next door. When it runs out, look for &bgeodes&r: smooth, round, purple inside, usually underground near the coast of nowhere."
+	]
+	quest.3F270C5710FEF774.quest_subtitle: "Copper plus zinc plus captive demon"
+	quest.3F270C5710FEF774.title: "Brass"
+	quest.3F577E2AD718E232.quest_desc: [
+		"Every second of this costs somebody a week of brass. Automate the ammo first or you will be very sad, very fast."
+	]
+	quest.3F577E2AD718E232.quest_subtitle: "Budget: yes"
+	quest.3F577E2AD718E232.title: "Gatling Gun"
+	quest.3F67649A8B3E577C.quest_desc: [
+		"Bauxite has its own endless vein. Crush it, then follow JEI from there: the last step takes a lot of electricity, because aluminium has always been electricity you can stub your toe on."
+		""
+		"Circuit boards need it. So does anything that flies."
+		""
+		"The last step is four powder in a &bsteel vat&r (not cast iron) with two copper electrodes and heat level 2."
+	]
+	quest.3F67649A8B3E577C.quest_subtitle: "Or aluminum. We are not doing this today."
+	quest.3F67649A8B3E577C.title: "Aluminium"
+	quest.3F75A4070996E727.quest_desc: [
+		"Two ways to find crude: &bTFMG&r deposits, or the &bDiesel Generators&r oil scanner. Both count, and both sorts of crude end up in the same tanks."
+		""
+		"Deserts and oceans tend to be generous. If a scan says 'low', keep walking. If it says 'high', build an empire and alienate your family."
+	]
+	quest.3F75A4070996E727.quest_subtitle: "Bring a long straw"
+	quest.3F75A4070996E727.title: "Finding Oil"
+	quest.3F8907C6844E74E0.quest_desc: [
+		"It is a real &bcontraption&r. Any shape you like, held together with glue, with thrusters underneath and controls you can reach. Fuel comes from your refinery."
+		""
+		"Check the seals. Check the fuel. Check that you did not glue it to the house."
+	]
+	quest.3F8907C6844E74E0.quest_subtitle: "Not a furnace with a seat this time"
+	quest.3F8907C6844E74E0.title: "A Rocket, Built By You"
+	quest.3F9654A4084B908F.quest_desc: [
+		"Stored nuclear waste draws attention, and some of what turns up will be &aIrradiated&r: stronger, healing, and unfortunately visible at night."
+		""
+		"They sometimes drop waste, which you can turn into polonium. The circle of life, but worse."
+		""
+		"Reprocess it, use it, or bury it a long way off."
+	]
+	quest.3F9654A4084B908F.quest_subtitle: "About that waste"
+	quest.3F9654A4084B908F.title: "They Glow Now"
+	quest.3FA5E4AEC98DEDDD.quest_desc: [
+		"Set them two apart, spinning &btowards&r each other. Feed from the top."
+		""
+		"Raw ore comes out as roughly &b1.75&r crushed ore each. They also make sand from gravel, and will absolutely accept a cow. Please do not send us photos."
+	]
+	quest.3FA5E4AEC98DEDDD.quest_subtitle: "Two enter. Gravel leaves."
+	quest.3FA5E4AEC98DEDDD.title: "Crushing Wheels"
+	quest.3FB0F0464EEEF5A1.quest_desc: [
+		"Basins on the floor, sprays above, one over each. Build a tall shell around it with an open top. That is not smoke, it is a cloud. Please tell your relatives."
+		""
+		"Or just pump cold water from a lake and pretend you planned a scenic location."
+	]
+	quest.3FB0F0464EEEF5A1.quest_subtitle: "The Simpsons intro"
+	quest.3FB0F0464EEEF5A1.title: "Cooling Tower"
+	quest.3FBCDDA9960A2CB2.quest_desc: [
+		"A mechanical mixer over a basin combines things. It works faster at higher RPM and it makes andesite alloy so you can stop doing it by hand."
+		""
+		"It needs at least &b30 RPM&r and a water wheel gives 8. A large cogwheel driving a small one doubles the speed, so do that &btwice&r: 8, 16, 32. Faster costs more stress, which is why there is a second wheel in the rewards."
+	]
+	quest.3FBCDDA9960A2CB2.quest_subtitle: "Stirred, not shaken"
+	quest.3FBCDDA9960A2CB2.title: "Basin and Mixer"
+	quest.3FE21927FB5A1D92.quest_desc: [
+		"Not lost any more, technically."
+	]
+	quest.3FE21927FB5A1D92.quest_subtitle: "12 tokens"
+	quest.3FE21927FB5A1D92.title: "Shop: Lost Patent"
+	quest.3FEA3F5D4F4B282F.quest_desc: [
+		"The generator turns rotation into &bFE&r, 0.125 per SU per tick, and bigger blocks waste less. &bAccumulators&r hold 2 million FE per block."
+		""
+		"Live cables hurt. Insulate them with kelp. This is not a joke, that is really the recipe."
+		""
+		"Test it now, before the reactor. Build a second, short turbine with &blow pressure&r vanes and stages only, and run it from a reinforced tank over blaze burners. High pressure stages will not turn on burner steam unless the burners get blaze cakes."
+	]
+	quest.3FEA3F5D4F4B282F.quest_subtitle: "Turning turning into electricity"
+	quest.3FEA3F5D4F4B282F.title: "Generators and Cables"
+	quest.3FFE550D1E37C46B.quest_desc: [
+		"Iron sheets and copper sheets. You need both for the first Core and for roughly everything else until the heat death of the universe."
+	]
+	quest.3FFE550D1E37C46B.quest_subtitle: "We apologise for the title"
+	quest.3FFE550D1E37C46B.title: "Sheet Happens"
+	task.1115A1116118E970.title: "The end (it is never the end)"
+	task.11168DCC8E45A9CF.title: "I have chosen my own suffering"
+	task.1217F994E902C15E.title: "Any one of these"
+	task.12A251E78B037A61.title: "My fingers are ready"
+	task.12D26967C6E797F4.title: "It was the pipes"
+	task.133FBBCA0B48BAC5.title: "Noted, will crush"
+	task.14FD588E9DCC7A94.title: "Lead on"
+	task.1605FFCF1A7F7776.title: "Any one of these"
+	task.16CB48BF76379E8C.title: "Henry Ford voice: I see"
+	task.171106E6A9903877.title: "Any one of these"
+	task.17AAD0598EDB8A8B.title: "Have a fusion reactor burning nearby"
+	task.1913560ABADD017F.title: "Any one of these"
+	task.198FDDA311FCE123.title: "It was the mixers"
+	task.1997BB86A30A01C5.title: "I closed the tabs"
+	task.1A80DA7DFFBCC7D9.title: "Any one of these"
+	task.1BCC40497F280DAF.title: "One small click"
+	task.1C453DDF57D23861.title: "It was nine"
+	task.1C59B4F7C2DF8904.title: "Any Steel Ingot"
+	task.1C99E40772B93EC8.title: "Pin it up"
+	task.1CEF50C44B77B5A8.title: "Any one of these"
+	task.1D23E4B445A98876.title: "Any Steel Ingot"
+	task.1D366A6286F3DE57.title: "Any one of these"
+	task.1E0F3CF795B17DDF.title: "Left to right, got it"
+	task.1ED63BED60207C1F.title: "Any Steel Ingot"
+	task.1EF916FBB9F25740.title: "I am careless"
+	task.1F0CB1B2EEDBE358.title: "Any one of these"
+	task.1F10C4977C57158C.title: "Any Cast Iron Ingot"
+	task.1F7864AAAB9F9D35.title: "Any one of these"
+	task.3013881523303F83.title: "I shall browse"
+	task.312B7D5D067673A7.title: "Any one of these"
+	task.32D81CE999A09534.title: "I have a favourite"
+	task.3411E059D02CAAF4.title: "Any Log"
+	task.34A49D5316BD2A57.title: "Any one of these"
+	task.34C2FE90845590FD.title: "Any one of these"
+	task.350502185E92BFE0.title: "Any one of these"
+	task.35A92DDC08515243.title: "Any one of these"
+	task.35AB07522E532AF6.title: "Any one of these"
+	task.35F4F7D2DD8D93A1.title: "Understood"
+	task.366468D5325DBC99.title: "Any Concrete"
+	task.367186FF5FA4A344.title: "Any one of these"
+	task.376A7B0AFCDC5DB3.title: "I am not crying, it is the furnace"
+	task.376F10A6469C1DFC.title: "I will not drink it"
+	task.37E57C38032B1684.title: "Open for business"
+	task.3801C709EEDA782D.title: "For science"
+	task.3831EABDBDD2A823.title: "Okay"
+	task.386B4C3E15830DEA.title: "I accept responsibility for the weather"
+	task.388238D873A0F051.title: "I am ready to change"
+	task.38C1B1EA5DF5BC8B.title: "I will Ponder before I wander"
+	task.394E550581CED552.title: "My lap is ready"
+	task.397DCF280C76C2CD.title: "I have moved the chest"
+	task.3B367046ED0C3BD5.title: "I have built one nice roof"
+	task.3B846179A65D6848.title: "Raw Iron"
+	task.3CAE9C13FC3A74FF.title: "All of the above"
+	task.3DCD11741D74777A.title: "I have read the safety manual (I have not)"
+	task.3E4698B28DFD3E89.title: "I have backed up my world"
+	task.3E6D90F68ED7E586.title: "Be nearby when a reactor first lights up"
+	task.3ECDA84071F4381C.title: "Filed under 'smelly'"
+	task.3FCC424BC6295145.title: "Big to small, got it"
+}

@@ -1,0 +1,320 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "22_space"
+	group: "3AE68615B6C7B912"
+	icon: {
+		count: 1
+		id: "northstar:rocket_controls"
+	}
+	id: "30C9766296AFC57A"
+	order_index: 22
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1D4ED7413615D991"
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"146763CD068FBDD2"
+			]
+			optional: true
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1BCC40497F280DAF"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3C1CBB10683346B7"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "1D27E1D1E24B547F"
+			x: 2.4d
+			y: -0.95d
+			dependencies: [
+				"1D4ED7413615D991"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "12BF4C8E18DEB792"
+					type: "item"
+					item: {
+						count: 1
+						id: "northstar:iron_space_suit_helmet"
+					}
+				}
+				{
+					id: "12C4FC1AF4B4503C"
+					type: "item"
+					item: {
+						count: 1
+						id: "northstar:iron_space_suit_chestpiece"
+					}
+				}
+				{
+					id: "1E1082EAF05697D7"
+					type: "item"
+					item: {
+						count: 1
+						id: "northstar:iron_space_suit_leggings"
+					}
+				}
+				{
+					id: "3A13DD6D9A52DAA0"
+					type: "item"
+					item: {
+						count: 1
+						id: "northstar:iron_space_suit_boots"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "34C3FED78A85E4DF"
+					type: "item"
+					item: {
+						count: 1
+						id: "northstar:oxygen_filler"
+					}
+				}
+			]
+		}
+		{
+			id: "3F8907C6844E74E0"
+			x: 2.4d
+			y: 0.95d
+			dependencies: [
+				"1D4ED7413615D991"
+			]
+			optional: true
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1003B79983747ACE"
+					type: "item"
+					item: {
+						count: 1
+						id: "northstar:rocket_controls"
+					}
+				}
+				{
+					id: "3BAD12F8A3700713"
+					type: "item"
+					item: {
+						count: 1
+						id: "northstar:rocket_thruster"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1F07AD343D804BE5"
+					type: "item"
+					item: {
+						count: 1
+						id: "northstar:rocket_station"
+					}
+				}
+			]
+		}
+		{
+			id: "3AF104915BBB35A8"
+			x: 4.8d
+			y: 0.0d
+			dependencies: [
+				"1D27E1D1E24B547F"
+				"3F8907C6844E74E0"
+			]
+			optional: true
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "126E1E7849F718BB"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:helium3"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3C1F363F06ACC288"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "1468A58D12EC7A3C"
+			x: 7.199999999999999d
+			y: -1.9d
+			dependencies: [
+				"3AF104915BBB35A8"
+			]
+			optional: true
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "12BA96E1410344E5"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:helium3"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "36C537021C50255A"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_plating"
+					}
+					count: 8
+				}
+				{
+					id: "36C3E60F21890686"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3B13810BF3E2F776"
+			x: 9.6d
+			y: -1.9d
+			dependencies: [
+				"1468A58D12EC7A3C"
+			]
+			optional: true
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "1B8D440BFFB8B036"
+					type: "item"
+					item: {
+						count: 1
+						id: "northstar:martian_steel_space_suit_helmet"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "30F7068E4AD1B9AD"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 16
+				}
+				{
+					id: "38F2A1CF628E6EE4"
+					type: "xp"
+					xp: 1000
+				}
+			]
+		}
+		{
+			id: "3723F1C1A294E61F"
+			x: 7.199999999999999d
+			y: 0.0d
+			dependencies: [
+				"3AF104915BBB35A8"
+				"1A358DC24DE6F367"
+			]
+			optional: true
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "33A60B933CD8FDD5"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:drone_pad"
+					}
+				}
+				{
+					id: "3EC411193C2FC621"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:prospector_drone"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3ED8D6DEF0FDF571"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					count: 32
+				}
+			]
+		}
+		{
+			id: "3A93871CA6C5B968"
+			x: 7.199999999999999d
+			y: 1.9d
+			dependencies: [
+				"3AF104915BBB35A8"
+			]
+			optional: true
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1D366A6286F3DE57"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(bottledsun:upgrade_moon)item(bottledsun:upgrade_mars)item(bottledsun:upgrade_venus)item(bottledsun:upgrade_mercury))"
+						}
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3D8F64C046E1742E"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 8
+				}
+			]
+		}
+	]
+}

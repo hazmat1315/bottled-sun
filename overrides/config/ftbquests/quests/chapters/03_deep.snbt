@@ -1,0 +1,470 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "03_deep"
+	group: "1A9336C56FCF6978"
+	icon: {
+		count: 1
+		id: "createoreexcavation:drilling_machine"
+	}
+	id: "34BD7AF2BBC99648"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1E570FC3776F388A"
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"3AB80B82A17D312E"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1CC05EEEB8D283A2"
+					type: "item"
+					item: {
+						count: 1
+						id: "createoreexcavation:vein_finder"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1115FC5BBB9F71FF"
+					type: "item"
+					item: {
+						count: 1
+						id: "createoreexcavation:vein_atlas"
+					}
+				}
+			]
+		}
+		{
+			id: "1EC07841F9185913"
+			x: 2.4d
+			y: -0.95d
+			dependencies: [
+				"1E570FC3776F388A"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "39EB46924822BEA3"
+					type: "item"
+					item: {
+						count: 1
+						id: "createoreexcavation:drilling_machine"
+					}
+				}
+				{
+					id: "17B4B7FA601E3EA7"
+					type: "item"
+					item: {
+						count: 1
+						id: "createoreexcavation:drill"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1313D954AB2FB3B5"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:raw_iron"
+					}
+					count: 32
+				}
+				{
+					id: "1F7B37AE2357C465"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:raw_gold"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "192C75F7D7BF38A4"
+			x: 4.8d
+			y: -3.33d
+			dependencies: [
+				"1EC07841F9185913"
+			]
+			tasks: [
+				{
+					id: "3B846179A65D6848"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:raw_materials/iron)"
+						}
+					}
+					count: 64L
+				}
+			]
+			rewards: [
+				{
+					id: "3F9E2A84495EDD40"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3CE89E4E85B4251E"
+			x: 2.4d
+			y: 0.95d
+			dependencies: [
+				"1E570FC3776F388A"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1E5201FA85B954D2"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:steam_engine"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "38F5FD12BAF2F0D1"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:fluid_tank"
+					}
+					count: 8
+				}
+				{
+					id: "163C463395B1D323"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:mechanical_pump"
+					}
+				}
+				{
+					id: "187E8CC95B7A3F73"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:blaze_burner"
+					}
+				}
+			]
+		}
+		{
+			id: "300DD83667AC0E15"
+			x: 4.8d
+			y: 2.38d
+			dependencies: [
+				"3CE89E4E85B4251E"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "1E0AAC27105A9BEA"
+					type: "item"
+					item: {
+						count: 1
+						id: "createdieselgenerators:diesel_engine"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "12E85656E7BD9E1A"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:potato"
+					}
+					count: 16
+				}
+				{
+					id: "19FA10EC79E4E9F8"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:wheat_seeds"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "1A44BFD5DD217392"
+			x: 4.8d
+			y: -1.43d
+			dependencies: [
+				"1EC07841F9185913"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "323531E489FABBDC"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:core_sample"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "1CF785F57C1E64DE"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:obsidian"
+					}
+					count: 8
+				}
+				{
+					id: "3CB3F5512CCAA9E9"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:sealed_patent"
+					}
+				}
+			]
+		}
+		{
+			id: "36CF630FC7A58F7A"
+			x: 4.8d
+			y: 0.47d
+			dependencies: [
+				"1EC07841F9185913"
+			]
+			tasks: [
+				{
+					id: "3946B802C1500DAA"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:sturdy_sheet"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "1B23F567C5AF4290"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:sturdy_sheet"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "348FCB71FD6AE2E8"
+			x: 7.199999999999999d
+			y: -4.52d
+			dependencies: [
+				"192C75F7D7BF38A4"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "170E021B840F04AC"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:crushed_raw_iron"
+					}
+					count: 32L
+				}
+			]
+			rewards: [
+				{
+					id: "31DA6F4AD60FC7A5"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:experience_nugget"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "133970BA2064CB8B"
+			x: 7.199999999999999d
+			y: 1.18d
+			dependencies: [
+				"36CF630FC7A58F7A"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "3D43C8CC7F4D159B"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:railway_casing"
+					}
+				}
+				{
+					id: "3ED2FBFC3A52F0CD"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:track"
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "32AFB1957F33F762"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:track"
+					}
+					count: 64
+				}
+				{
+					id: "1A4EBFA1ECC67CFE"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:schedule"
+					}
+				}
+			]
+		}
+		{
+			id: "3CD4745B6DDDF1A3"
+			x: 7.199999999999999d
+			y: -2.62d
+			dependencies: [
+				"192C75F7D7BF38A4"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "39806B6F6FF50041"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_power_loader:andesite_chunk_loader"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1B440EE533B0D05E"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3399561B51E88A8B"
+			x: 7.199999999999999d
+			y: -0.72d
+			dependencies: [
+				"1A44BFD5DD217392"
+				"36CF630FC7A58F7A"
+				"17D7B8F744DC9B90"
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "1292A4B9E4A8E114"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:deep_core"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1BD41EED3DD69481"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:deep_core"
+					}
+					count: 4
+				}
+				{
+					id: "1C6812F598365135"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "114A429E84DF4828"
+			x: 9.6d
+			y: -0.72d
+			dependencies: [
+				"3399561B51E88A8B"
+			]
+			shape: "diamond"
+			size: 1.75d
+			icon: {
+				count: 1
+				id: "bottledsun:seal_3"
+			}
+			tasks: [
+				{
+					id: "140758BBFEDAB90A"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:seal_3"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3684369356C0E010"
+					type: "item"
+					item: {
+						count: 1
+						id: "createoreexcavation:drilling_machine"
+					}
+					count: 2
+				}
+				{
+					id: "3462F2279EBA7A74"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,653 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "02_brass"
+	group: "1A9336C56FCF6978"
+	icon: {
+		count: 1
+		id: "create:brass_ingot"
+	}
+	id: "3AB6630C0E34F089"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1A6EDEEE5F58F17B"
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"14673C20CFC9B1E5"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "33DA7DC0025BD26C"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:blaze_burner"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1A6845FBF0ADA5BC"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:quartz"
+					}
+					count: 16
+				}
+				{
+					id: "1AAEBD897670A9E2"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:blaze_powder"
+					}
+					count: 8
+				}
+				{
+					id: "36252ED925F64753"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_porkchop"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "3F270C5710FEF774"
+			x: 2.4d
+			y: 0.0d
+			dependencies: [
+				"1A6EDEEE5F58F17B"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1AE32ABE7953AFAA"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "19F527913C39B802"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					count: 16
+				}
+				{
+					id: "39F93CD169477B83"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "386DCFB55B96860D"
+			x: 4.8d
+			y: -0.95d
+			dependencies: [
+				"3F270C5710FEF774"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1417BB89042B0AAB"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "1937A23D49418C20"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:polished_rose_quartz"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "17B148DBA33D0920"
+			x: 7.199999999999999d
+			y: -2.22d
+			dependencies: [
+				"386DCFB55B96860D"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "35B7DFBA52A586F1"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:deployer"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "3BFB0FF91FA0D118"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:deployer"
+					}
+				}
+			]
+		}
+		{
+			id: "31677A5918985437"
+			x: 9.6d
+			y: -2.22d
+			dependencies: [
+				"17B148DBA33D0920"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "101FF68BF4FDAB15"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "3D337D4C73277497"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					count: 2
+				}
+				{
+					id: "1F1345072FD2EC23"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_sheet"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3BC4A8324BC55EB9"
+			x: 7.199999999999999d
+			y: -0.32d
+			dependencies: [
+				"386DCFB55B96860D"
+			]
+			tasks: [
+				{
+					id: "159B42924D698201"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:mechanical_crafter"
+					}
+					count: 9L
+				}
+			]
+			rewards: [
+				{
+					id: "39A6AED04194D3CD"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:mechanical_crafter"
+					}
+					count: 12
+				}
+				{
+					id: "1A9D7B02ADC973E4"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_casing"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "3FA5E4AEC98DEDDD"
+			x: 9.6d
+			y: -0.32d
+			dependencies: [
+				"3BC4A8324BC55EB9"
+			]
+			tasks: [
+				{
+					id: "1E71A99A17B21364"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:crushing_wheel"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "1F79ECF19C3A29A0"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:crushed_raw_iron"
+					}
+					count: 16
+				}
+				{
+					id: "330BC7E7D322E518"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:crushed_raw_gold"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "3564CBAA5069A119"
+			x: 12.0d
+			y: -2.22d
+			dependencies: [
+				"31677A5918985437"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "393842ACF0ED3BFE"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:mechanical_arm"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "392373A8A4501130"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_funnel"
+					}
+				}
+				{
+					id: "1803BFE67CEDD5D3"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_tunnel"
+					}
+				}
+			]
+		}
+		{
+			id: "1968106A231EC3C1"
+			x: 4.8d
+			y: 0.95d
+			dependencies: [
+				"3F270C5710FEF774"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "189474D640F01145"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:certus_quartz_crystal"
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "35EE07796648E7C4"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:crank"
+					}
+				}
+				{
+					id: "3F12915C9E51A78B"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1E68085B5BC75B7C"
+			x: 7.199999999999999d
+			y: 1.58d
+			dependencies: [
+				"1968106A231EC3C1"
+			]
+			tasks: [
+				{
+					id: "342F0B945733371D"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:charger"
+					}
+				}
+				{
+					id: "367F4F03EBD7B58D"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:fluix_crystal"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "1A139219E62EC57B"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:certus_quartz_crystal"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "1C966F80C35A366E"
+			x: 9.6d
+			y: 1.58d
+			dependencies: [
+				"1E68085B5BC75B7C"
+			]
+			tasks: [
+				{
+					id: "16FAAD115601938A"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:silicon_press"
+					}
+				}
+				{
+					id: "173711782D276041"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:logic_processor_press"
+					}
+				}
+				{
+					id: "330DE6208D2944F9"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:calculation_processor_press"
+					}
+				}
+				{
+					id: "18ABD6056C819BDE"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:engineering_processor_press"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "164E96AEB8646D82"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:silicon"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "19D7F2F812EDFA60"
+			x: 12.0d
+			y: 1.58d
+			dependencies: [
+				"1C966F80C35A366E"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1B86A0BB54F104E5"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:drive"
+					}
+				}
+				{
+					id: "3102CC0A3C99A4D1"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:terminal"
+					}
+				}
+				{
+					id: "1FA9E4BF38F85D4F"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:item_storage_cell_1k"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3A6DE07B1E82A50E"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:item_storage_cell_1k"
+					}
+					count: 2
+				}
+				{
+					id: "3B88A0ECF0FDFF7D"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:fluix_glass_cable"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "153F73ABCB14DE77"
+			x: 14.399999999999999d
+			y: 2.85d
+			dependencies: [
+				"19D7F2F812EDFA60"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "16478C3D7DBD20B4"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:vibration_chamber"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "19F8B62A16780B52"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					count: 32
+				}
+			]
+		}
+		{
+			id: "1E5398390E1CAB61"
+			x: 14.399999999999999d
+			y: 0.95d
+			dependencies: [
+				"19D7F2F812EDFA60"
+			]
+			tasks: [
+				{
+					id: "162B2BB584633849"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:crafting_terminal"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3692ACE7CD17D5EB"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:item_storage_cell_4k"
+					}
+				}
+			]
+		}
+		{
+			id: "3AB80B82A17D312E"
+			x: 14.399999999999999d
+			y: -0.95d
+			dependencies: [
+				"31677A5918985437"
+				"19D7F2F812EDFA60"
+				"307AFC66454DFE8D"
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "108AC47977A88EA2"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:brass_core"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "38A0F777A6ABE67A"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:brass_core"
+					}
+					count: 4
+				}
+				{
+					id: "3918A432649642E9"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			id: "17D7B8F744DC9B90"
+			x: 16.8d
+			y: -0.95d
+			dependencies: [
+				"3AB80B82A17D312E"
+			]
+			shape: "diamond"
+			size: 1.75d
+			icon: {
+				count: 1
+				id: "bottledsun:seal_2"
+			}
+			tasks: [
+				{
+					id: "3765440276A3DDA2"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:seal_2"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "32655F5D2BD580B4"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					count: 32
+				}
+				{
+					id: "11D53CCF45DBA7B6"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					count: 64
+				}
+				{
+					id: "1BC08BFDD8786899"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+	]
+}

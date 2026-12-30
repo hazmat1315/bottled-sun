@@ -1,0 +1,661 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "17_contract"
+	group: "3AE68615B6C7B912"
+	icon: {
+		count: 1
+		id: "bottledsun:works_token"
+	}
+	id: "19EBE8A514E624EA"
+	order_index: 17
+	quest_links: [ ]
+	quests: [
+		{
+			id: "118AE5440B292939"
+			x: 0.0d
+			y: 0.0d
+			optional: true
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "37E57C38032B1684"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "39F09F4D3A77F68C"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "159E2DA7355251F8"
+			x: 2.4d
+			y: -6.65d
+			dependencies: [
+				"118AE5440B292939"
+			]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "31C1BD671CD5B0C2"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:iron_sheet"
+					}
+					count: 64L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "1A37C94F26D8DCD9"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "1DDE20EE6C010749"
+			x: 2.4d
+			y: -4.75d
+			dependencies: [
+				"118AE5440B292939"
+			]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "1CB2FE54C535503E"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					count: 64L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "1BE2FC105FEE40EE"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "1CDD75B7F8D34F53"
+			x: 4.8d
+			y: -7.6d
+			dependencies: [
+				"1DDE20EE6C010749"
+			]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "1A46C08B00290C81"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					count: 16L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "3BE0859FE43F9007"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 6
+				}
+			]
+		}
+		{
+			id: "394B6EE9A0DBF86D"
+			x: 4.8d
+			y: -5.7d
+			dependencies: [
+				"1DDE20EE6C010749"
+			]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "1ED63BED60207C1F"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:ingots/steel)"
+						}
+					}
+					count: 64L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "398FB3C59FC45CD3"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 6
+				}
+			]
+		}
+		{
+			id: "193437474292B6FD"
+			x: 7.199999999999999d
+			y: -5.7d
+			dependencies: [
+				"394B6EE9A0DBF86D"
+			]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "3491A29EEC74B4CF"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:plastic_sheet"
+					}
+					count: 64L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "3C5AB35AF35B636F"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 10
+				}
+			]
+		}
+		{
+			id: "1EB1E1942F9A91E3"
+			x: 2.4d
+			y: -2.85d
+			dependencies: [
+				"118AE5440B292939"
+			]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "12869775FA5E2CDF"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 5L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "1382ADD459D43378"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "33442A65E0F53AA0"
+			x: 2.4d
+			y: -0.95d
+			dependencies: [
+				"118AE5440B292939"
+			]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "1D8F91D91850A1D0"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 4L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "3C7D913F01F35506"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3CA257D228A1725B"
+			x: 2.4d
+			y: 0.95d
+			dependencies: [
+				"118AE5440B292939"
+			]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "38DBF60A1BE9EEA5"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 3L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "34DE1B3A2B916D53"
+					type: "xp"
+					xp: 500
+				}
+			]
+		}
+		{
+			id: "15C927AB4854EECB"
+			x: 2.4d
+			y: 2.85d
+			dependencies: [
+				"118AE5440B292939"
+			]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "1B0922EB517228D3"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 12L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "169830A05A121D4A"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:crushed_raw_iron"
+					}
+					count: 64
+				}
+				{
+					id: "11D04B2CDD0273BC"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:crushed_raw_copper"
+					}
+					count: 64
+				}
+				{
+					id: "1C9F590DB718221F"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:crushed_raw_zinc"
+					}
+					count: 64
+				}
+			]
+		}
+		{
+			id: "10AC109DC7A222FF"
+			x: 4.8d
+			y: -3.8d
+			dependencies: [
+				"1EB1E1942F9A91E3"
+				"1A6EDEEE5F58F17B"
+			]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "10DCDD8DACF3EF14"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 20L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "1D1489FCCA6F1CC2"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+				}
+			]
+		}
+		{
+			id: "110C148D7198B5B9"
+			x: 2.4d
+			y: 4.75d
+			dependencies: [
+				"118AE5440B292939"
+			]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "3799744A48E14DA4"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "15521F6D278B0BCB"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cake"
+					}
+				}
+			]
+		}
+		{
+			id: "34712F38E6DF0D38"
+			x: 2.4d
+			y: 6.65d
+			dependencies: [
+				"118AE5440B292939"
+			]
+			optional: true
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3AC40AC511585B1B"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:dispatch_hatch"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "33BC76FD187BB3E2"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "3F102D0A4F87A17B"
+			x: 4.8d
+			y: 3.8d
+			dependencies: [
+				"34712F38E6DF0D38"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "3BD37669EDBB7842"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:surplus_bin"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1C5CBBCBA4A1C092"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "3FE21927FB5A1D92"
+			x: 4.8d
+			y: 5.7d
+			dependencies: [
+				"34712F38E6DF0D38"
+			]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "3F39DA61C753EEB6"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 12L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "1F1D1DBD25F7B105"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:sealed_patent"
+					}
+				}
+			]
+		}
+		{
+			id: "1320DA08F1FBEED4"
+			x: 7.199999999999999d
+			y: 5.7d
+			dependencies: [
+				"3FE21927FB5A1D92"
+			]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "197DD8E4DA1E3831"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 60L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "310B5A8DECD8A784"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:sunshard"
+					}
+				}
+			]
+		}
+		{
+			id: "134574CDE579F35E"
+			x: 4.8d
+			y: 7.6d
+			dependencies: [
+				"34712F38E6DF0D38"
+				"17D7B8F744DC9B90"
+			]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "362778E09ACFC0FE"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 6L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "3EA271EE0B32A41D"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					count: 128
+				}
+			]
+		}
+		{
+			id: "37D223F16DCDD11F"
+			x: 4.8d
+			y: 9.5d
+			dependencies: [
+				"34712F38E6DF0D38"
+				"195CB54EE03B5EF1"
+			]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "3D4DD47065F9F84B"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 16L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "3BB7DF3256D2429F"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:ingot_steel"
+					}
+					count: 128
+				}
+			]
+		}
+		{
+			id: "1EE5CE5A2A869A0B"
+			x: 4.8d
+			y: 11.4d
+			dependencies: [
+				"34712F38E6DF0D38"
+			]
+			optional: true
+			can_repeat: true
+			tasks: [
+				{
+					id: "1B3995D346D6D1E2"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 2L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "1B8A6410E1A15F19"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_plating"
+					}
+					count: 64
+				}
+				{
+					id: "3E352F27B15B87AA"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_brick"
+					}
+					count: 64
+				}
+				{
+					id: "316BDCCE34914D4D"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_lamp"
+					}
+					count: 16
+				}
+			]
+		}
+	]
+}

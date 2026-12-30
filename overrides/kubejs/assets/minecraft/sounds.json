@@ -1,0 +1,1807 @@
+{
+ "music.game": {
+  "sounds": [
+   {
+    "name": "music/game/creative/taswell",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/dreiton",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/aria_math",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/haunt_muskie",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/biome_fest",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/blind_spots",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/sweden",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/minecraft",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/mice_on_venus",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/wet_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/dry_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/subwoofer_lullaby",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/living_mice",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/haggstrom",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/clark",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/danny",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/key",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/oxygene",
+    "stream": true,
+    "weight": 2
+   }
+  ]
+ },
+ "music.overworld.badlands": {
+  "sounds": [
+   {
+    "name": "music/game/creative/taswell",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/dreiton",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/aria_math",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/haunt_muskie",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/biome_fest",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/blind_spots",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/sweden",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/minecraft",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/mice_on_venus",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/wet_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/dry_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/subwoofer_lullaby",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/living_mice",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/haggstrom",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/clark",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/danny",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/key",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/oxygene",
+    "stream": true,
+    "weight": 2
+   }
+  ]
+ },
+ "music.overworld.bamboo_jungle": {
+  "sounds": [
+   {
+    "name": "music/game/creative/taswell",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/dreiton",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/aria_math",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/haunt_muskie",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/biome_fest",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/blind_spots",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/sweden",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/minecraft",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/mice_on_venus",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/wet_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/dry_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/subwoofer_lullaby",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/living_mice",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/haggstrom",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/clark",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/danny",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/key",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/oxygene",
+    "stream": true,
+    "weight": 2
+   }
+  ]
+ },
+ "music.overworld.cherry_grove": {
+  "sounds": [
+   {
+    "name": "music/game/creative/taswell",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/dreiton",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/aria_math",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/haunt_muskie",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/biome_fest",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/blind_spots",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/sweden",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/minecraft",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/mice_on_venus",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/wet_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/dry_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/subwoofer_lullaby",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/living_mice",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/haggstrom",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/clark",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/danny",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/key",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/oxygene",
+    "stream": true,
+    "weight": 2
+   }
+  ]
+ },
+ "music.overworld.desert": {
+  "sounds": [
+   {
+    "name": "music/game/creative/taswell",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/dreiton",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/aria_math",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/haunt_muskie",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/biome_fest",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/blind_spots",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/sweden",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/minecraft",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/mice_on_venus",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/wet_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/dry_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/subwoofer_lullaby",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/living_mice",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/haggstrom",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/clark",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/danny",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/key",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/oxygene",
+    "stream": true,
+    "weight": 2
+   }
+  ]
+ },
+ "music.overworld.dripstone_caves": {
+  "sounds": [
+   {
+    "name": "music/game/creative/taswell",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/dreiton",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/aria_math",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/haunt_muskie",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/biome_fest",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/blind_spots",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/sweden",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/minecraft",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/mice_on_venus",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/wet_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/dry_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/subwoofer_lullaby",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/living_mice",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/haggstrom",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/clark",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/danny",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/key",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/oxygene",
+    "stream": true,
+    "weight": 2
+   }
+  ]
+ },
+ "music.overworld.flower_forest": {
+  "sounds": [
+   {
+    "name": "music/game/creative/taswell",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/dreiton",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/aria_math",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/haunt_muskie",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/biome_fest",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/blind_spots",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/sweden",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/minecraft",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/mice_on_venus",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/wet_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/dry_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/subwoofer_lullaby",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/living_mice",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/haggstrom",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/clark",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/danny",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/key",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/oxygene",
+    "stream": true,
+    "weight": 2
+   }
+  ]
+ },
+ "music.overworld.forest": {
+  "sounds": [
+   {
+    "name": "music/game/creative/taswell",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/dreiton",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/aria_math",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/haunt_muskie",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/biome_fest",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/blind_spots",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/sweden",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/minecraft",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/mice_on_venus",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/wet_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/dry_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/subwoofer_lullaby",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/living_mice",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/haggstrom",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/clark",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/danny",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/key",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/oxygene",
+    "stream": true,
+    "weight": 2
+   }
+  ]
+ },
+ "music.overworld.frozen_peaks": {
+  "sounds": [
+   {
+    "name": "music/game/creative/taswell",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/dreiton",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/aria_math",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/haunt_muskie",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/biome_fest",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/blind_spots",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/sweden",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/minecraft",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/mice_on_venus",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/wet_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/dry_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/subwoofer_lullaby",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/living_mice",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/haggstrom",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/clark",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/danny",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/key",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/oxygene",
+    "stream": true,
+    "weight": 2
+   }
+  ]
+ },
+ "music.overworld.grove": {
+  "sounds": [
+   {
+    "name": "music/game/creative/taswell",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/dreiton",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/aria_math",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/haunt_muskie",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/biome_fest",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/blind_spots",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/sweden",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/minecraft",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/mice_on_venus",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/wet_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/dry_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/subwoofer_lullaby",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/living_mice",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/haggstrom",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/clark",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/danny",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/key",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/oxygene",
+    "stream": true,
+    "weight": 2
+   }
+  ]
+ },
+ "music.overworld.jagged_peaks": {
+  "sounds": [
+   {
+    "name": "music/game/creative/taswell",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/dreiton",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/aria_math",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/haunt_muskie",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/biome_fest",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/blind_spots",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/sweden",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/minecraft",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/mice_on_venus",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/wet_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/dry_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/subwoofer_lullaby",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/living_mice",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/haggstrom",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/clark",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/danny",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/key",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/oxygene",
+    "stream": true,
+    "weight": 2
+   }
+  ]
+ },
+ "music.overworld.jungle": {
+  "sounds": [
+   {
+    "name": "music/game/creative/taswell",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/dreiton",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/aria_math",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/haunt_muskie",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/biome_fest",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/blind_spots",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/sweden",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/minecraft",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/mice_on_venus",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/wet_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/dry_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/subwoofer_lullaby",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/living_mice",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/haggstrom",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/clark",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/danny",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/key",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/oxygene",
+    "stream": true,
+    "weight": 2
+   }
+  ]
+ },
+ "music.overworld.lush_caves": {
+  "sounds": [
+   {
+    "name": "music/game/creative/taswell",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/dreiton",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/aria_math",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/haunt_muskie",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/biome_fest",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/blind_spots",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/sweden",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/minecraft",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/mice_on_venus",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/wet_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/dry_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/subwoofer_lullaby",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/living_mice",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/haggstrom",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/clark",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/danny",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/key",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/oxygene",
+    "stream": true,
+    "weight": 2
+   }
+  ]
+ },
+ "music.overworld.meadow": {
+  "sounds": [
+   {
+    "name": "music/game/creative/taswell",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/dreiton",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/aria_math",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/haunt_muskie",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/biome_fest",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/blind_spots",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/sweden",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/minecraft",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/mice_on_venus",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/wet_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/dry_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/subwoofer_lullaby",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/living_mice",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/haggstrom",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/clark",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/danny",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/key",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/oxygene",
+    "stream": true,
+    "weight": 2
+   }
+  ]
+ },
+ "music.overworld.old_growth_taiga": {
+  "sounds": [
+   {
+    "name": "music/game/creative/taswell",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/dreiton",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/aria_math",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/haunt_muskie",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/biome_fest",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/blind_spots",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/sweden",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/minecraft",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/mice_on_venus",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/wet_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/dry_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/subwoofer_lullaby",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/living_mice",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/haggstrom",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/clark",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/danny",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/key",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/oxygene",
+    "stream": true,
+    "weight": 2
+   }
+  ]
+ },
+ "music.overworld.snowy_slopes": {
+  "sounds": [
+   {
+    "name": "music/game/creative/taswell",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/dreiton",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/aria_math",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/haunt_muskie",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/biome_fest",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/blind_spots",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/sweden",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/minecraft",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/mice_on_venus",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/wet_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/dry_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/subwoofer_lullaby",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/living_mice",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/haggstrom",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/clark",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/danny",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/key",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/oxygene",
+    "stream": true,
+    "weight": 2
+   }
+  ]
+ },
+ "music.overworld.sparse_jungle": {
+  "sounds": [
+   {
+    "name": "music/game/creative/taswell",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/dreiton",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/aria_math",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/haunt_muskie",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/biome_fest",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/blind_spots",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/sweden",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/minecraft",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/mice_on_venus",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/wet_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/dry_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/subwoofer_lullaby",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/living_mice",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/haggstrom",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/clark",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/danny",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/key",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/oxygene",
+    "stream": true,
+    "weight": 2
+   }
+  ]
+ },
+ "music.overworld.stony_peaks": {
+  "sounds": [
+   {
+    "name": "music/game/creative/taswell",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/dreiton",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/aria_math",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/haunt_muskie",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/biome_fest",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/blind_spots",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/sweden",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/minecraft",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/mice_on_venus",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/wet_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/dry_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/subwoofer_lullaby",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/living_mice",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/haggstrom",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/clark",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/danny",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/key",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/oxygene",
+    "stream": true,
+    "weight": 2
+   }
+  ]
+ },
+ "music.overworld.swamp": {
+  "sounds": [
+   {
+    "name": "music/game/creative/taswell",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/dreiton",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/aria_math",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/haunt_muskie",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/biome_fest",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/creative/blind_spots",
+    "stream": true,
+    "weight": 4
+   },
+   {
+    "name": "music/game/sweden",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/minecraft",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/mice_on_venus",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/wet_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/dry_hands",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/subwoofer_lullaby",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/living_mice",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/haggstrom",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/clark",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/danny",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/key",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/oxygene",
+    "stream": true,
+    "weight": 2
+   }
+  ]
+ },
+ "music.menu": {
+  "sounds": [
+   {
+    "name": "music/game/creative/taswell",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/creative/aria_math",
+    "stream": true,
+    "weight": 2
+   },
+   {
+    "name": "music/game/creative/dreiton",
+    "stream": true,
+    "weight": 2
+   }
+  ]
+ }
+}

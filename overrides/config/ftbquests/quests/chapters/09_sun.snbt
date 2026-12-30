@@ -1,0 +1,358 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "09_sun"
+	group: "1A9336C56FCF6978"
+	icon: {
+		count: 1
+		id: "mekanismgenerators:fusion_reactor_controller"
+	}
+	id: "1C2CFDD21D0896D1"
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3D17B189EA9EDF4A"
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"3770EE82366DDFEC"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "19D7F9977BCA92E7"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:electric_pump"
+					}
+				}
+				{
+					id: "1B16FC8E5807B1A2"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_filter"
+					}
+				}
+				{
+					id: "33F585AF58145B46"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:electrolytic_separator"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1E800B2DCD0B7FBE"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_speed"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "34526FF19FEEB024"
+			x: 2.4d
+			y: -0.95d
+			dependencies: [
+				"3D17B189EA9EDF4A"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "19D8F6FB462788A4"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:chemical_oxidizer"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1E4277C5F1DD11DB"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:lithium_ingot"
+					}
+					count: 64
+				}
+			]
+		}
+		{
+			id: "3125FED2F0F8AE3D"
+			x: 4.8d
+			y: -0.95d
+			dependencies: [
+				"34526FF19FEEB024"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "314DE08F6575594D"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:chemical_infuser"
+					}
+				}
+				{
+					id: "3E97E999CFFEB314"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:hohlraum"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "19EE4E9F2ECE4B77"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:hohlraum"
+					}
+					count: 3
+				}
+			]
+		}
+		{
+			id: "1EA84691C7828679"
+			x: 2.4d
+			y: 0.95d
+			dependencies: [
+				"3D17B189EA9EDF4A"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "375E6F96656BD614"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fusion_reactor_frame"
+					}
+					count: 36L
+				}
+				{
+					id: "1611D45F77833E6C"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:reactor_glass"
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "1B26FB6F737E8EF8"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:reactor_glass"
+					}
+					count: 16
+				}
+				{
+					id: "333B8EC28DEAEE4C"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:sealed_patent"
+					}
+				}
+			]
+		}
+		{
+			id: "1117AB912D5EDC13"
+			x: 4.8d
+			y: 0.95d
+			dependencies: [
+				"1EA84691C7828679"
+				"1AEF49390877EE0D"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "346B8771F676BD06"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fusion_reactor_controller"
+					}
+				}
+				{
+					id: "3E045B048A61676B"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fusion_reactor_port"
+					}
+					count: 2L
+				}
+				{
+					id: "1A2BFDB31D751FEC"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:laser_focus_matrix"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "38625973A9A21C0F"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:configurator"
+					}
+				}
+			]
+		}
+		{
+			id: "1907DAC9B8BBCF06"
+			x: 7.199999999999999d
+			y: 0.0d
+			dependencies: [
+				"1117AB912D5EDC13"
+				"3125FED2F0F8AE3D"
+			]
+			shape: "gear"
+			size: 2.0d
+			icon: {
+				count: 1
+				id: "mekanism:laser_amplifier"
+			}
+			tasks: [
+				{
+					id: "17AAD0598EDB8A8B"
+					type: "advancement"
+					advancement: "bottledsun:small_sun"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "35970868147C67B3"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbquests:screen_1"
+						components: {
+							"ftbquests:task_screen_saved": {
+								taskId: 1823722800453439013L
+							}
+						}
+					}
+				}
+				{
+					id: "3BCAF744836C0E3B"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbquests:task_screen_configurator"
+					}
+				}
+				{
+					id: "134DE1BD0EE3FA0B"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					count: 64
+				}
+			]
+		}
+		{
+			id: "1F4B9C5BE92AF27C"
+			x: 9.6d
+			y: 0.0d
+			dependencies: [
+				"1907DAC9B8BBCF06"
+			]
+			shape: "gear"
+			size: 3.0d
+			icon: {
+				count: 1
+				id: "bottledsun:bottled_sun"
+			}
+			tasks: [
+				{
+					id: "194F2A3979CECE25"
+					type: "forge_energy"
+					value: 25000000000L
+					max_input: 2000000000L
+				}
+			]
+			rewards: [
+				{
+					id: "3F0FDB984FB89BCA"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:bottled_sun"
+					}
+				}
+				{
+					id: "13234FE02C23FE70"
+					type: "xp"
+					xp: 5000
+				}
+			]
+		}
+		{
+			id: "1709C77752080A9F"
+			x: 12.0d
+			y: 0.0d
+			dependencies: [
+				"1F4B9C5BE92AF27C"
+			]
+			shape: "hexagon"
+			size: 2.0d
+			icon: {
+				count: 1
+				id: "minecraft:cake"
+			}
+			tasks: [
+				{
+					id: "1115A1116118E970"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3E820695CF5E81FA"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cake"
+					}
+					count: 64
+				}
+				{
+					id: "38653BC21EF6095D"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					count: 64
+				}
+			]
+		}
+	]
+}

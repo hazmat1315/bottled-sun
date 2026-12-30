@@ -1,0 +1,497 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "06_yellow"
+	group: "1A9336C56FCF6978"
+	icon: {
+		count: 1
+		id: "sta:yellowcake"
+	}
+	id: "31FE9851C8CC47AE"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1972C2DDD1619090"
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"146763CD068FBDD2"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "15B719879635C9F4"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:geiger_counter"
+					}
+				}
+				{
+					id: "1788B2A9477F9398"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:dosimeter"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "31B567700EB1C8D9"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:decontamination_soap"
+					}
+				}
+				{
+					id: "3D03E875F4B17B8F"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:potassium_iodide"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "1586937D1F90E47E"
+			x: 2.4d
+			y: -0.95d
+			dependencies: [
+				"1972C2DDD1619090"
+			]
+			tasks: [
+				{
+					id: "1A163F14ED45240C"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:hazmat_hood"
+					}
+				}
+				{
+					id: "1F302C559A5A78AC"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:hazmat_suit"
+					}
+				}
+				{
+					id: "1C799CBECDFCC516"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:hazmat_trousers"
+					}
+				}
+				{
+					id: "138A668A33A4AA15"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:hazmat_boots"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1CBC2F4D99B5B00F"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:prussian_blue"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1DEE55D648E6B13F"
+			x: 2.4d
+			y: 0.95d
+			dependencies: [
+				"1972C2DDD1619090"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3E3D45DC7B9E3DA5"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:raw_uranium"
+					}
+					count: 16L
+				}
+				{
+					id: "1F137978E2919D23"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:raw_fluorite"
+					}
+					count: 16L
+				}
+				{
+					id: "308974CDEBA0D013"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:raw_zirconium"
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "1586A9BF665C5435"
+					type: "item"
+					item: {
+						count: 1
+						id: "createoreexcavation:diamond_drill"
+					}
+				}
+				{
+					id: "10E063C8505B30C7"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:sealed_patent"
+					}
+				}
+			]
+		}
+		{
+			id: "3305F4A95C6BE3A2"
+			x: 4.8d
+			y: 0.0d
+			dependencies: [
+				"1DEE55D648E6B13F"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "379C24B1CBF08891"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:yellowcake"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "1E2C0FF26B04962F"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:yellowcake"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "11E2FD5964BF894F"
+			x: 4.8d
+			y: 1.9d
+			dependencies: [
+				"1DEE55D648E6B13F"
+			]
+			tasks: [
+				{
+					id: "313E2841D21880AC"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:fluoride"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "14B734508F4DC4CB"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:fluoride"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3251B532927E8F84"
+			x: 7.199999999999999d
+			y: 0.95d
+			dependencies: [
+				"3305F4A95C6BE3A2"
+				"11E2FD5964BF894F"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3A2C4D77FA7ED89B"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:basic_centrifuge"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "35018317DA413710"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:yellowcake"
+					}
+					count: 8
+				}
+				{
+					id: "13EEF75E6D4BE753"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:fluoride"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "33C134464530754C"
+			x: 9.6d
+			y: 0.0d
+			dependencies: [
+				"3251B532927E8F84"
+			]
+			tasks: [
+				{
+					id: "39BC5D8F0F8EAE99"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:basic_centrifuge"
+					}
+					count: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "3011B14FB2ECA7D9"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:yellowcake"
+					}
+					count: 8
+				}
+				{
+					id: "1CA7AE1989D7E07C"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:fluoride"
+					}
+					count: 8
+				}
+				{
+					id: "3A72634D2613626A"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:sealed_patent"
+					}
+				}
+			]
+		}
+		{
+			id: "36148A976923DA8B"
+			x: 9.6d
+			y: 1.9d
+			dependencies: [
+				"3251B532927E8F84"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1FE3397C3C24ED60"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:nuclear_waste_drum"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1A6BF448AE0B5349"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:nuclear_waste_drum"
+					}
+				}
+			]
+		}
+		{
+			id: "123EA27247156586"
+			x: 12.0d
+			y: 0.0d
+			dependencies: [
+				"33C134464530754C"
+			]
+			tasks: [
+				{
+					id: "114AC6EC565DB2A4"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:fuel_pellet"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "3284BCAEE0B81B5B"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:zirconium_ingot"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "3DD5F72D99F1A463"
+			x: 14.399999999999999d
+			y: 0.0d
+			dependencies: [
+				"123EA27247156586"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "100CD29FF0263AD3"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:fuel_rod"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "357862E22679764F"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:fuel_rod"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "1CDABA8C0A42A361"
+			x: 16.8d
+			y: 0.95d
+			dependencies: [
+				"3DD5F72D99F1A463"
+				"36148A976923DA8B"
+				"3D87F5D474807808"
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "3BE49655E87A2523"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:fissile_core"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3F6F6EF056A8170A"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:fissile_core"
+					}
+					count: 6
+				}
+				{
+					id: "197720AD70782D37"
+					type: "xp"
+					xp: 800
+				}
+				{
+					id: "1660EF5F3211FEFB"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:sealed_patent"
+					}
+				}
+			]
+		}
+		{
+			id: "16A324CD10961041"
+			x: 19.2d
+			y: 0.95d
+			dependencies: [
+				"1CDABA8C0A42A361"
+			]
+			shape: "diamond"
+			size: 1.75d
+			icon: {
+				count: 1
+				id: "bottledsun:seal_6"
+			}
+			tasks: [
+				{
+					id: "30848E964FB6B460"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:seal_6"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1CE82B677D2C8B24"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:yellowcake"
+					}
+					count: 32
+				}
+				{
+					id: "1C06739DB065B91C"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+	]
+}

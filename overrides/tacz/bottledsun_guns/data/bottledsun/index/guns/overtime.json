@@ -1,0 +1,9 @@
+{
+ "name": "bottledsun.gun.overtime.name",
+ "display": "tacz:scar_h_display",
+ "data": "bottledsun:overtime_data",
+ "tooltip": "bottledsun.gun.overtime.desc",
+ "type": "rifle",
+ "item_type": "modern_kinetic",
+ "sort": 100
+}

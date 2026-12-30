@@ -1,0 +1,1 @@
+{"display":{"icon":{"id":"bottledsun:bottled_sun"},"title":"A Small Sun","description":"Stand near a fusion reactor that is actually burning","frame":"challenge","show_toast":true,"announce_to_chat":true},"criteria":{"lit":{"trigger":"minecraft:impossible"}}}

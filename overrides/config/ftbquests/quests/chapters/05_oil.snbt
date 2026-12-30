@@ -1,0 +1,538 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "05_oil"
+	group: "1A9336C56FCF6978"
+	icon: {
+		count: 1
+		id: "tfmg:circuit_board"
+	}
+	id: "1251A40AD6B5B793"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3F75A4070996E727"
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"160D3B03BA7A9D4D"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "171106E6A9903877"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(createdieselgenerators:oil_scanner)item(tfmg:surface_scanner))"
+						}
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "110446A5B01DDF3F"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:fluid_tank"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "15AFE16377E4486F"
+			x: 2.4d
+			y: 0.0d
+			dependencies: [
+				"3F75A4070996E727"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1913560ABADD017F"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(tfmg:pumpjack_base)item(createdieselgenerators:pumpjack_bearing))"
+						}
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3C274407EC971138"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:steel_fluid_tank"
+					}
+					count: 48
+				}
+				{
+					id: "3B917B598D5BD272"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					count: 16
+				}
+				{
+					id: "12ADF78BAA85B855"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:mechanical_pump"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "15D6626EE33C21B5"
+			x: 4.8d
+			y: 0.0d
+			dependencies: [
+				"15AFE16377E4486F"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "314D615FF7FA2AC5"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:naphtha_bucket"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3A0A73995198A2E4"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:steel_fluid_tank"
+					}
+					count: 24
+				}
+				{
+					id: "17BE184360A56BCD"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "18AAABA04400B7E9"
+			x: 7.199999999999999d
+			y: 3.8d
+			dependencies: [
+				"15D6626EE33C21B5"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "310FE9FDE4D8FE39"
+					type: "item"
+					item: {
+						count: 1
+						id: "createdieselgenerators:huge_diesel_engine"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "367FBB7FCC272915"
+					type: "item"
+					item: {
+						count: 1
+						id: "createdieselgenerators:engine_turbocharger"
+					}
+				}
+			]
+		}
+		{
+			id: "1583E763513B9546"
+			x: 7.199999999999999d
+			y: -3.8d
+			dependencies: [
+				"15D6626EE33C21B5"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3D8362AFA07B3BE5"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:plastic_sheet"
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "38F658A3CD8A8C97"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:plastic_sheet"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "11A5D5F1E46F4A4C"
+			x: 7.199999999999999d
+			y: -1.9d
+			dependencies: [
+				"15D6626EE33C21B5"
+			]
+			tasks: [
+				{
+					id: "32967784C9DCBCC1"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:silicon_ingot"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "3D452CEC3130E120"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:silicon_ingot"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "375467EBE270CF72"
+			x: 9.6d
+			y: -0.95d
+			dependencies: [
+				"1583E763513B9546"
+				"11A5D5F1E46F4A4C"
+				"3F67649A8B3E577C"
+				"3D19297338CE852D"
+			]
+			optional: true
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "36F4F9D36319B496"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:circuit_board"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "32E37F89C98E2B26"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:circuit_board"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "3B7229178A2A4B21"
+			x: 9.6d
+			y: -2.85d
+			dependencies: [
+				"1583E763513B9546"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "1333CF254734CD8B"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:logic_processor"
+					}
+					count: 4L
+				}
+				{
+					id: "1D05E6339E8B829C"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:calculation_processor"
+					}
+					count: 4L
+				}
+				{
+					id: "181A3EAD9CBD565D"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:engineering_processor"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "13B51C4E35B0DD02"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:engineering_processor"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "146763CD068FBDD2"
+			x: 9.6d
+			y: -4.75d
+			dependencies: [
+				"1583E763513B9546"
+				"195CB54EE03B5EF1"
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "354C6ED2273229EA"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:logic_core"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "378F6026CEC9F9FC"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:logic_core"
+					}
+					count: 4
+				}
+				{
+					id: "39CD750F4E8BFFA8"
+					type: "xp"
+					xp: 600
+				}
+			]
+		}
+		{
+			id: "124F53733D8D1828"
+			x: 12.0d
+			y: -5.7d
+			dependencies: [
+				"146763CD068FBDD2"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "33832F873910372C"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:pattern_encoding_terminal"
+					}
+				}
+				{
+					id: "1839EF2177B14321"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:molecular_assembler"
+					}
+				}
+				{
+					id: "339B2C5EF4126B50"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:1k_crafting_storage"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1BF4BFE97D7C08C5"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:pattern_provider"
+					}
+					count: 4
+				}
+				{
+					id: "1C73A6A3D9C3F46B"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:blank_pattern"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "15E164E4C7B13139"
+			x: 14.399999999999999d
+			y: -5.7d
+			dependencies: [
+				"124F53733D8D1828"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "18265C5CBDF1B07B"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:wireless_crafting_terminal"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "166A38C2335D88C9"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:wireless_access_point"
+					}
+				}
+			]
+		}
+		{
+			id: "3F67649A8B3E577C"
+			x: 7.199999999999999d
+			y: 0.0d
+			dependencies: [
+				"15D6626EE33C21B5"
+			]
+			tasks: [
+				{
+					id: "3B860D9E02B6DD57"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:aluminum_ingot"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "386E90D8ED7C45FE"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:aluminum_ingot"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3D19297338CE852D"
+			x: 7.199999999999999d
+			y: 1.9d
+			dependencies: [
+				"15D6626EE33C21B5"
+			]
+			tasks: [
+				{
+					id: "302D7A1602748796"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:sulfuric_acid_bucket"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3B83B01D1DD60E5B"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:dust_sulfur"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "3D87F5D474807808"
+			x: 12.0d
+			y: -3.8d
+			dependencies: [
+				"146763CD068FBDD2"
+			]
+			shape: "diamond"
+			size: 1.75d
+			icon: {
+				count: 1
+				id: "bottledsun:seal_5"
+			}
+			tasks: [
+				{
+					id: "18629A7967A434F7"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:seal_5"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "113683191A98420A"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:pattern_provider"
+					}
+					count: 2
+				}
+				{
+					id: "3355F7611C8EB69C"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,592 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "07_atom"
+	group: "1A9336C56FCF6978"
+	icon: {
+		count: 1
+		id: "sta:control_rod"
+	}
+	id: "1AB38BEAF28C679D"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "13FCB9034BE75123"
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"1CDABA8C0A42A361"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3E4698B28DFD3E89"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "118D0971FB82DD7F"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:music_disc_geiger"
+					}
+				}
+			]
+		}
+		{
+			id: "3D2C1C730BA44157"
+			x: 7.199999999999999d
+			y: 0.24d
+			dependencies: [
+				"13FCB9034BE75123"
+				"3FEA3F5D4F4B282F"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "35B66AF376F7E462"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:steel_vat"
+					}
+					count: 90L
+				}
+			]
+			rewards: [
+				{
+					id: "397E7D3DF8A3BE94"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:steel_vat"
+					}
+					count: 16
+				}
+				{
+					id: "1B04053A1D03DE98"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:reactor_glass_casing"
+					}
+					count: 8
+				}
+				{
+					id: "323577FB604B2D2C"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:sealed_patent"
+					}
+				}
+			]
+		}
+		{
+			id: "1C092C430FA33B81"
+			x: 9.6d
+			y: -0.71d
+			dependencies: [
+				"3D2C1C730BA44157"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "35CB2C0BB4498E00"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:control_rod"
+					}
+					count: 4L
+				}
+				{
+					id: "339BA53302789D43"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:control_rod_guide"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1AE1E77159D663CB"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:rope_pulley"
+					}
+				}
+				{
+					id: "38C7D8CC219F84C7"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:gearshift"
+					}
+				}
+			]
+		}
+		{
+			id: "1DC74AF5D155D3AE"
+			x: 9.6d
+			y: 1.19d
+			dependencies: [
+				"3D2C1C730BA44157"
+			]
+			tasks: [
+				{
+					id: "390A9C3D1AB160C0"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:pressuriser"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1A4A2565D520D931"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:rotation_speed_controller"
+					}
+				}
+			]
+		}
+		{
+			id: "36D3CDC938993368"
+			x: 12.0d
+			y: 1.19d
+			dependencies: [
+				"1DC74AF5D155D3AE"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "38AA3961CFBEB1AE"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:reactor_heat_pipe"
+					}
+					count: 16L
+				}
+				{
+					id: "18C6873E324AE8B0"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:reinforced_tank"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "3EDCCAF7AA71FA92"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:reactor_heat_pipe"
+					}
+					count: 16
+				}
+				{
+					id: "338EE7433024E774"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:reinforced_fluid_pipe"
+					}
+					count: 16
+				}
+				{
+					id: "3269C2B59C09748B"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:sealed_patent"
+					}
+				}
+			]
+		}
+		{
+			id: "15A9D9E0E47BC7D0"
+			x: 2.4d
+			y: 0.0d
+			dependencies: [
+				"13FCB9034BE75123"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "303B9588572B5119"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:turbine_hp_stage"
+					}
+					count: 2L
+				}
+				{
+					id: "3C3E0F943384C1E2"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:turbine_lp_stage"
+					}
+					count: 2L
+				}
+				{
+					id: "3031A78E752B65EF"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:condenser"
+					}
+					count: 10L
+				}
+			]
+			rewards: [
+				{
+					id: "19148CC9F1A037AA"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:turbine_hp_vanes"
+					}
+					count: 4
+				}
+				{
+					id: "307742C4F2591DEB"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:turbine_lp_vanes"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "3FB0F0464EEEF5A1"
+			x: 4.8d
+			y: 0.95d
+			dependencies: [
+				"15A9D9E0E47BC7D0"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "3AC500AA1358A258"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:cooling_tower_basin"
+					}
+					count: 16L
+				}
+				{
+					id: "1743CF6D127E17FE"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:cooling_tower_spray"
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "343E1D5585DB89C3"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:light_gray_concrete"
+					}
+					count: 64
+				}
+			]
+		}
+		{
+			id: "3FEA3F5D4F4B282F"
+			x: 4.8d
+			y: -0.95d
+			dependencies: [
+				"15A9D9E0E47BC7D0"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "34096795A1E5384B"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:electric_generator"
+					}
+				}
+				{
+					id: "3728F424B0ECC5C6"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:accumulator"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "37A9433FC56147A8"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:insulated_cable"
+					}
+					count: 8
+				}
+				{
+					id: "1C8FBD0DE8582E37"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:cable_connector"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "348A9B5B1E515A46"
+			x: 7.199999999999999d
+			y: -1.66d
+			dependencies: [
+				"3FEA3F5D4F4B282F"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "3EF5CCBB1F4FA475"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:system_link"
+					}
+				}
+				{
+					id: "3642175A96F424B7"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:readout_screen"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "30CE3028EFA3FBCD"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:annunciator_panel"
+					}
+					count: 2
+				}
+				{
+					id: "1DC27408D9656253"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:civil_defense_siren"
+					}
+				}
+			]
+		}
+		{
+			id: "1358941FDF704DA0"
+			x: 14.399999999999999d
+			y: -0.16d
+			dependencies: [
+				"1C092C430FA33B81"
+				"36D3CDC938993368"
+				"3FEA3F5D4F4B282F"
+			]
+			shape: "gear"
+			size: 2.0d
+			icon: {
+				count: 1
+				id: "sta:fuel_rod"
+			}
+			tasks: [
+				{
+					id: "3E6D90F68ED7E586"
+					type: "advancement"
+					advancement: "sta:reactor/doctor_manhattan"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3B51B7C1D95408FD"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:cherenkov_crystal"
+					}
+					count: 4
+				}
+				{
+					id: "198455211446FBF6"
+					type: "xp"
+					xp: 1000
+				}
+			]
+		}
+		{
+			id: "1705F8B059903F85"
+			x: 16.8d
+			y: -0.16d
+			dependencies: [
+				"1358941FDF704DA0"
+			]
+			optional: true
+			shape: "circle"
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "bottledsun:cherenkov_crystal"
+			}
+			tasks: [
+				{
+					id: "1EF916FBB9F25740"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3F5DBA484D60CF50"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:cherenkov_crystal"
+					}
+				}
+			]
+		}
+		{
+			id: "17572DD4AB607BE3"
+			x: 16.8d
+			y: 1.74d
+			dependencies: [
+				"1358941FDF704DA0"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "399B46EFE57C648B"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:fuel_grapple"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1D840B57FDDAA12F"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:nuclear_waste_drum"
+					}
+				}
+			]
+		}
+		{
+			id: "38B5C6902017EDD2"
+			x: 16.8d
+			y: -2.06d
+			dependencies: [
+				"1358941FDF704DA0"
+				"16A324CD10961041"
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "37657DD684E126E5"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:critical_core"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3129951B09DDE6A9"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:critical_core"
+					}
+					count: 4
+				}
+				{
+					id: "133BAD3E75987E50"
+					type: "xp"
+					xp: 1000
+				}
+			]
+		}
+		{
+			id: "1A358DC24DE6F367"
+			x: 19.2d
+			y: -2.06d
+			dependencies: [
+				"38B5C6902017EDD2"
+			]
+			shape: "diamond"
+			size: 1.75d
+			icon: {
+				count: 1
+				id: "bottledsun:seal_7"
+			}
+			tasks: [
+				{
+					id: "34DE073567E1FA32"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:seal_7"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "301B4A7BB6DA4EB1"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_speed"
+					}
+					count: 8
+				}
+				{
+					id: "35968D58630E8D8D"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,1 @@
+{"parent": "minecraft:block/cube_bottom_top", "textures": {"top": "bottledsun:block/surplus_bin_top", "side": "bottledsun:block/surplus_bin_side", "bottom": "bottledsun:block/works_plating"}}

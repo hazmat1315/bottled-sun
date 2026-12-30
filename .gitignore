@@ -1,0 +1,11 @@
+mods/
+overrides/mods/
+server/
+client/
+dumps/
+dist/
+__pycache__/
+*.pyc
+.DS_Store
+/*.png
+cfcache.json

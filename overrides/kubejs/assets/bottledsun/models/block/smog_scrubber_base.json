@@ -1,0 +1,1 @@
+{"parent": "minecraft:block/cube_bottom_top", "textures": {"side": "bottledsun:block/smog_scrubber_side", "top": "bottledsun:block/smog_scrubber_top", "bottom": "bottledsun:block/works_plating", "particle": "bottledsun:block/smog_scrubber_side"}}

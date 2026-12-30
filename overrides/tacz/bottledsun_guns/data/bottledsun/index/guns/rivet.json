@@ -1,0 +1,9 @@
+{
+ "name": "bottledsun.gun.rivet.name",
+ "display": "tacz:ump45_display",
+ "data": "bottledsun:rivet_data",
+ "tooltip": "bottledsun.gun.rivet.desc",
+ "type": "smg",
+ "item_type": "modern_kinetic",
+ "sort": 100
+}

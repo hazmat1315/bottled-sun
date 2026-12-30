@@ -1,0 +1,9 @@
+{
+ "name": "bottledsun.gun.small_sun.name",
+ "display": "tacz:mrad_display",
+ "data": "bottledsun:small_sun_data",
+ "tooltip": "bottledsun.gun.small_sun.desc",
+ "type": "sniper",
+ "item_type": "modern_kinetic",
+ "sort": 100
+}

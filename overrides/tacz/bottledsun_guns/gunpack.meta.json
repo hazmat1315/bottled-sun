@@ -1,0 +1,4 @@
+{
+ "namespace": "bottledsun",
+ "dependencies": { "tacz": "[1.0.0,)", "minecraft": "[1.21.1]" }
+}

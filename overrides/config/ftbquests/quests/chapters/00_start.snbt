@@ -1,0 +1,254 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "00_start"
+	group: "1A9336C56FCF6978"
+	icon: {
+		count: 1
+		id: "ftbquests:book"
+	}
+	id: "1DB8CC1AB3E988FB"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "31B99C548EA3040F"
+			x: 0.0d
+			y: 0.0d
+			shape: "gear"
+			size: 2.0d
+			icon: {
+				count: 1
+				id: "bottledsun:bottled_sun"
+			}
+			tasks: [
+				{
+					id: "3DCD11741D74777A"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "35A2E687AECD7B91"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					count: 16
+				}
+				{
+					id: "1FEEE5840DE30538"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:iron_pickaxe"
+					}
+				}
+				{
+					id: "11140D0D3CD3770D"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:iron_axe"
+					}
+				}
+				{
+					id: "333115302603B06D"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:iron_shovel"
+					}
+				}
+				{
+					id: "3F9877258980EC67"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:iron_sword"
+					}
+				}
+				{
+					id: "1CB394EDC62CD250"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "195974293D38B4EA"
+			x: 2.4d
+			y: 0.0d
+			dependencies: [
+				"31B99C548EA3040F"
+			]
+			tasks: [
+				{
+					id: "35F4F7D2DD8D93A1"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3F24985A0831F91C"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:goggles"
+					}
+				}
+			]
+		}
+		{
+			id: "1EB19C109C123B6A"
+			x: 4.8d
+			y: -2.85d
+			dependencies: [
+				"195974293D38B4EA"
+			]
+			tasks: [
+				{
+					id: "38C1B1EA5DF5BC8B"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1A48C498DE937565"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "11EF987042B2971C"
+			x: 7.199999999999999d
+			y: -2.85d
+			dependencies: [
+				"1EB19C109C123B6A"
+			]
+			tasks: [
+				{
+					id: "3411E059D02CAAF4"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "item_tag(minecraft:logs)"
+						}
+					}
+					count: 32L
+				}
+			]
+			rewards: [
+				{
+					id: "1E3A2307B9007E04"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					count: 16
+				}
+				{
+					id: "3ABA5F9C7105DAA6"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:wrench"
+					}
+				}
+			]
+		}
+		{
+			id: "1D5AF0142391487A"
+			x: 4.8d
+			y: -0.95d
+			dependencies: [
+				"195974293D38B4EA"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "394E550581CED552"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "38EF4CF13F6ECCB6"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:snow_block"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "1CCF27C098EA902F"
+			x: 4.8d
+			y: 0.95d
+			dependencies: [
+				"195974293D38B4EA"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "376A7B0AFCDC5DB3"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "11316125541867C6"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:jukebox"
+					}
+				}
+			]
+		}
+		{
+			id: "15CAA7D874E76AA0"
+			x: 4.8d
+			y: 2.85d
+			dependencies: [
+				"195974293D38B4EA"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "12A251E78B037A61"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3C2C0F643919467D"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					count: 8
+				}
+			]
+		}
+	]
+}
