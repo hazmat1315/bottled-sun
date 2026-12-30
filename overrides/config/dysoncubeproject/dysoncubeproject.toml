@@ -15,6 +15,6 @@
 	#The power that the ray receiver buffer has
 	RAY_RECEIVER_POWER_BUFFER = 100000000
 	#The power that the em railejector buffer has
-	RAIL_EJECTOR_POWER_BUFFER = 140000
+	RAIL_EJECTOR_POWER_BUFFER = 260000
 	#The power that the em railejector consumes each tick per sent item
 	RAIL_EJECTOR_CONSUME = 4000

@@ -1,20 +1,23 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "30_war"
+	filename: "28_war"
 	group: "3AE68615B6C7B912"
 	icon: {
 		count: 1
 		id: "ballistix:missiletier1"
 	}
 	id: "18D604D58742503C"
-	order_index: 30
+	order_index: 28
 	quest_links: [ ]
 	quests: [
 		{
 			id: "1CE4C83976EED438"
 			x: 0.0d
 			y: 0.0d
+			dependencies: [
+				"3AB80B82A17D312E"
+			]
 			optional: true
 			shape: "gear"
 			size: 1.5d
@@ -138,6 +141,15 @@
 			rewards: [
 				{
 					id: "372A2EF63457AAAE"
+					type: "item"
+					item: {
+						count: 1
+						id: "ballistix:missiletier1"
+					}
+					count: 2
+				}
+				{
+					id: "1D7EF028FC60585B"
 					type: "item"
 					item: {
 						count: 1

@@ -91,7 +91,7 @@ Got more than a recipe needs? It runs faster, and the rare results are less rare
   TASKS [('adv','haldencollider:energy_100','Reach 100 TeV')]   REWARDS ['8 haldencollider:accelerator_cavity']
 
 co_anti | The Back Door | No polonium was harmed | needs co_big
-There are two ways to make antimatter. The Phase Shifter eats fifty pellets of polonium for one. This eats four osmium, two helium-3 and a lot of floor space.
+There are two ways to make antimatter. The Phase Shifter eats fifty pellets of polonium for one on Medium. This needs 100 TeV on Medium (120 on Hard, 140 on Impossible) and eats four osmium, two helium-3 and a lot of floor space.
 Out of helium-3? Lithium dust makes it. In here. The ring feeds the ring.
   TASKS [('adv','haldencollider:energy_100','Reach 100 TeV'), '4 mekanism:pellet_antimatter']   REWARDS ['bottledsun:sealed_patent', '12 bottledsun:works_token']
 

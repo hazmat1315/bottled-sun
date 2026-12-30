@@ -1,20 +1,23 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "20_bounty"
+	filename: "19_bounty"
 	group: "3AE68615B6C7B912"
 	icon: {
 		count: 1
 		id: "minecraft:target"
 	}
 	id: "1CD955940C4CAFD8"
-	order_index: 20
+	order_index: 19
 	quest_links: [ ]
 	quests: [
 		{
 			id: "3B6EA7B5F400A17B"
 			x: 0.0d
 			y: 0.0d
+			dependencies: [
+				"14673C20CFC9B1E5"
+			]
 			optional: true
 			shape: "hexagon"
 			tasks: [

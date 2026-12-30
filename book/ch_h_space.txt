@@ -152,7 +152,7 @@ When a dust storm on Mars blows over, look for a glitter. Crates turn up. Nobody
   TASKS [('adv','bottledsun:space/crate','Open a buried crate')]   REWARDS ['2 bottledsun:black_box']
 
 h_ship | Somewhere To Sit | Two seats and a laser | needs h_start
-A Shuttle flies in any direction as long as the gravity is weak. On a heavy planet it only hovers a few blocks up.
+A Shuttle flies in any direction in orbit and on every planet. At home it only hovers a few blocks up, so do not dive out of the bottom of orbit. You land at home and your rocket does not.
 Right-click it with fuel in your hand. Helium-3 is best by a long way, then Cinder and Coal Coke blocks. Hold left click to fire the laser, which mines ore and rock up to 24 blocks away and puts it straight in the hold.
 Mend the hull with metal plates.
   TASKS ['haldensub:shuttle']   REWARDS ['16 bottledsun:helium3']

@@ -1,20 +1,23 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "32_long"
+	filename: "30_long"
 	group: "3AE68615B6C7B912"
 	icon: {
 		count: 1
 		id: "bottledsun:abyssal_nodule"
 	}
 	id: "32560BEE22E1550B"
-	order_index: 32
+	order_index: 30
 	quest_links: [ ]
 	quests: [
 		{
 			id: "1F27773A7477AB8C"
 			x: 0.0d
 			y: 0.0d
+			dependencies: [
+				"160D3B03BA7A9D4D"
+			]
 			optional: true
 			shape: "gear"
 			size: 1.6d

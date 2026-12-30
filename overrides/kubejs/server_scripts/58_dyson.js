@@ -46,7 +46,13 @@ const byRead = server => {
     let data = byJ.S.get(server.getLevel('minecraft:overworld')), best = null, subs = data.getSubscribedPlayers()
     data.getSpheres().values().forEach(s => { if (!best || s.getSolarPanels() > best.getSolarPanels() || s.getSolarPanels() === best.getSolarPanels() && s.getBeams() > best.getBeams()) best = s })
     // the mod only hands out its own advancements to players on this list, and only its GUI button ever adds anyone
-    server.players.forEach(p => { let u = String(p.uuid); if (!subs.containsKey(u)) { subs.put(u, u); data.setDirty() } })
+    // one swarm for the whole world: everybody feeds, and gets credit for, the same one
+    let own = '', D0 = bsData(server), top = -1
+    data.getSpheres().keySet().forEach(k => { let n = data.getSpheres().get(k).getSolarPanels(); if (n > top) { top = n; own = String(k) } })
+    if (!own) own = String(D0.getString('dysonOwner') || '')
+    if (!own && server.players.size()) own = String(server.players[0].uuid)
+    if (own && String(D0.getString('dysonOwner')) !== own) D0.putString('dysonOwner', own)
+    if (own) server.players.forEach(p => { let u = String(p.uuid); if (String(subs.get(u)) !== own) { subs.put(u, own); data.setDirty() } })
     if (best) {
       r.max = byJ.C.MAX_SOLAR_PANELS; r.maxBeams = best.getMaxBeams()
       // loose sails can leave a gap smaller than one package. The last few find their own way

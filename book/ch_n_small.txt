@@ -63,7 +63,7 @@ B. DRAFT QUESTS
 Tasks written ('adv', id, text) use silent advancements that 62_small.js grants, so they tick themselves off.
 
 n_start | The Reducer | Mind your head on the way back up | needs l_f_bench
-Build a Reducer, empty six inventory slots and right-click it. It makes you about four microns tall and puts you on a silicon chip, where the wiring is up to you.
+Build a Reducer, empty eight inventory slots and right-click it. It makes you about four microns tall and puts you on a silicon chip, where the wiring is up to you.
 To come home, click the machine at the left end of the desk, or type /small home. You arrive exactly where you left.
   TASKS ['bottledsun:reducer', ('adv','bottledsun:small/there','Visit the Small')]   REWARDS ['8 bottledsun:doped_wafer']
 
@@ -72,7 +72,7 @@ Join Pad A to the Amp with Trace, then join the Amp to Pad Q. Right-click the ai
 You can fly here, and the job is much easier from above.
   TASKS [('adv','bottledsun:small/doorbell','Get the Doorbell working')]   REWARDS ['6 bottledsun:works_token']
 
-n_mask | Print It | | needs n_bell
+n_print | Print It | | needs n_bell
 A working chip gives you a Chip Mask. Put it in the barrel under your Clean Bench, next to the Doped Wafers, and leave it there. It never wears out, and some of the chips will now come out Grade S.
 Whenever you beat your own design you get a better mask. Swap it for the old one.
   TASKS ['bottledsun:mask', 'bottledsun:chip_s']   REWARDS ['16 bottledsun:doped_wafer']
@@ -98,7 +98,7 @@ Get six stars on the Sorter, or on anything harder. The board behind the die tel
   TASKS [('adv','bottledsun:small/six','Get six stars on one design')]   REWARDS ['8 bottledsun:works_token']
 
 n_mem | Memory | It holds two things. Your phone holds more. | needs n_sort
-Five gates and nine connections. Place the two Cells between the Driver and the Amp first, then run the Clock round the outside. The slowest trip glows red after each test, so shorten that one and leave the rest alone.
+Five gates and ten connections. Place the two Cells between the Driver and the Amp first, then run the Clock round the outside. The slowest trip glows red after each test, so shorten that one and leave the rest alone.
   TASKS [('adv','bottledsun:small/memory','Get the Memory working')]   REWARDS ['bottledsun:sealed_patent']
 
 n_mind | Mind | Revision Four, second attempt | needs n_mem | big, gear shape

@@ -1,14 +1,14 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "33_small"
+	filename: "31_small"
 	group: "3AE68615B6C7B912"
 	icon: {
 		count: 1
 		id: "bottledsun:reducer"
 	}
 	id: "39E39B3B0AD63B23"
-	order_index: 33
+	order_index: 31
 	quest_links: [ ]
 	quests: [
 		{
@@ -51,7 +51,7 @@
 		{
 			id: "337E85A2958A96F7"
 			x: 2.4d
-			y: 0.0d
+			y: -0.95d
 			dependencies: [
 				"3E1542743F590BA9"
 			]
@@ -74,6 +74,45 @@
 						id: "bottledsun:works_token"
 					}
 					count: 6
+				}
+			]
+		}
+		{
+			id: "38FB2E31BEA0F4F9"
+			x: 4.8d
+			y: -2.85d
+			dependencies: [
+				"337E85A2958A96F7"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "11FCAE1CAC72D4F6"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:mask"
+					}
+				}
+				{
+					id: "1CDB1AE6C131F43F"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:chip_s"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3198EE2D2C912925"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:doped_wafer"
+					}
+					count: 16
 				}
 			]
 		}
@@ -257,6 +296,35 @@
 						id: "bottledsun:works_token"
 					}
 					count: 16
+				}
+			]
+		}
+		{
+			id: "3A89F312B37D577D"
+			x: 2.4d
+			y: 0.95d
+			dependencies: [
+				"3E1542743F590BA9"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "325D158989301D45"
+					type: "advancement"
+					advancement: "bottledsun:small/notes"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1C6A3C911BEC1A55"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:chip_s"
+					}
+					count: 4
 				}
 			]
 		}

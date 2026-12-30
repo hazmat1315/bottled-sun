@@ -42,8 +42,6 @@ ServerEvents.recipes(event => {
   // the main tower recipe itself is in 10_gates.js
   const F = (f, a) => ({ type: 'neoforge:single', fluid: f, amount: a })
   event.custom({ type: 'tfmg:vat_machine_recipe', machines: ['tfmg:mixing'], allowed_vat_types: ['tfmg:cast_iron_vat', 'tfmg:steel_vat', 'tfmg:firebrick_lined_vat'], ingredients: [F('tfmg:lpg', 500)], results: [{ id: 'tfmg:propylene', amount: 350 }], min_size: 1, heat_level: 2 }).id(RID('lpg_cracking'))
-  // Easy: one basin instead of a tower
-  if (BSD.n === 0) event.custom({ type: 'create:mixing', heat_requirement: 'heated', ingredients: [{ type: 'neoforge:tag', tag: 'c:crude_oil', amount: 250 }], results: [{ id: 'tfmg:naphtha', amount: 100 }, { id: 'tfmg:diesel', amount: 100 }] }).id(RID('easy_oil'))
   // steel: the furnace should beat the basin, and nobody gets to cast three ingots from two
   event.remove({ id: 'tfmg:industrial_blasting/steel_from_raw_iron' }); event.remove({ id: 'tfmg:industrial_blasting/steel' }); event.remove({ id: 'createbigcannons:compacting/forge_steel_ingot' })
   const blast = (id, input, steel, time, air) => event.custom({ type: 'tfmg:industrial_blasting', ingredients: [input, T('tfmg:flux')], results: [{ id: 'tfmg:molten_steel', amount: steel }, { id: 'tfmg:molten_slag', amount: steel }, { id: 'tfmg:furnace_gas', amount: 200 }], processing_time: time, hot_air_usage: air }).id(RID(id))

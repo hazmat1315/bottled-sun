@@ -1,20 +1,23 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "23_smog"
+	filename: "22_smog"
 	group: "3AE68615B6C7B912"
 	icon: {
 		count: 1
 		id: "bottledsun:smog_scrubber"
 	}
 	id: "14C141914FC6D09B"
-	order_index: 23
+	order_index: 22
 	quest_links: [ ]
 	quests: [
 		{
 			id: "3CF91B87B62782D1"
 			x: 0.0d
 			y: 0.0d
+			dependencies: [
+				"14673C20CFC9B1E5"
+			]
 			optional: true
 			shape: "hexagon"
 			size: 1.5d

@@ -1,20 +1,23 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "24_lines"
+	filename: "23_lines"
 	group: "3AE68615B6C7B912"
 	icon: {
 		count: 1
 		id: "create:schedule"
 	}
 	id: "344962F4D8A0CA7C"
-	order_index: 24
+	order_index: 23
 	quest_links: [ ]
 	quests: [
 		{
 			id: "18EBC432960C880A"
 			x: 0.0d
 			y: 0.0d
+			dependencies: [
+				"307AFC66454DFE8D"
+			]
 			optional: true
 			shape: "hexagon"
 			tasks: [
@@ -128,7 +131,7 @@
 		{
 			id: "3C510DA103E64006"
 			x: 7.199999999999999d
-			y: -0.95d
+			y: -0.63d
 			dependencies: [
 				"146252DA1BB8D3B6"
 			]
@@ -158,7 +161,7 @@
 		{
 			id: "3C29E9135950BA5B"
 			x: 7.199999999999999d
-			y: 0.95d
+			y: 1.27d
 			dependencies: [
 				"146252DA1BB8D3B6"
 			]
@@ -189,7 +192,7 @@
 		{
 			id: "112FE075D78E7FC5"
 			x: 9.6d
-			y: 0.47d
+			y: 0.8d
 			dependencies: [
 				"3C510DA103E64006"
 				"3C29E9135950BA5B"
@@ -221,7 +224,7 @@
 		{
 			id: "1D6EFB5BA2818BBA"
 			x: 9.6d
-			y: -1.42d
+			y: -1.1d
 			dependencies: [
 				"3C510DA103E64006"
 			]
@@ -251,7 +254,7 @@
 		{
 			id: "39836EFBA3BBE5C7"
 			x: 12.0d
-			y: -1.42d
+			y: -1.1d
 			dependencies: [
 				"1D6EFB5BA2818BBA"
 			]
@@ -282,7 +285,7 @@
 		{
 			id: "13189236423C9AF4"
 			x: 14.399999999999999d
-			y: -1.42d
+			y: -1.1d
 			dependencies: [
 				"39836EFBA3BBE5C7"
 			]
@@ -312,7 +315,7 @@
 		{
 			id: "1361BEDE92E8A760"
 			x: 16.8d
-			y: -1.42d
+			y: -2.05d
 			dependencies: [
 				"13189236423C9AF4"
 			]
@@ -369,6 +372,70 @@
 						id: "create:andesite_funnel"
 					}
 					count: 4
+				}
+			]
+		}
+		{
+			id: "3DC2B7D79D333967"
+			x: 7.199999999999999d
+			y: -2.53d
+			dependencies: [
+				"1003FA76A3BEE61E"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "1F7864AAAB9F9D35"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(create:crimsite)item(create:asurine)item(create:veridium)item(create:ochrum))"
+						}
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "3192E6A2AFA1A8BC"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:gravel"
+					}
+					count: 32
+				}
+			]
+		}
+		{
+			id: "1F7D9295B154B4D4"
+			x: 16.8d
+			y: -0.15d
+			dependencies: [
+				"13189236423C9AF4"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "3178C07D126F1112"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fission_reactor_casing"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "144899BA47EBAE74"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fission_reactor_casing"
+					}
+					count: 8
 				}
 			]
 		}

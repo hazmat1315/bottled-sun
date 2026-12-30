@@ -1,6 +1,6 @@
 import sys,os,json,hashlib,re,random
 HERE=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,HERE); os.chdir(os.path.dirname(HERE))
-import dsl,ch_a,ch_b,ch_c,ch_d,ch_e,ch_f,ch_k,ch_m
+import dsl,ch_a,ch_b,ch_c,ch_d,ch_e,ch_f,ch_k,ch_m,ch_z
 CH=dsl.CH
 main=[c for c in CH if c["group"]=="main"]; side=[c for c in CH if c["group"]!="main"]
 CH[:]=main+side; OUT="overrides/config/ftbquests/quests/"
@@ -144,3 +144,7 @@ if __name__=="__main__":
     open(OUT+"lang/en_us.snbt","w").write(snb(dict(sorted(lang.items())))+"\n")
     os.makedirs("overrides/kubejs/config",exist_ok=True); json.dump({"quests":[hid("q/"+q["key"]) for c in CH for q in c["q"] if any(isinstance(t,tuple) and t[0]=="kill" for t in q["tasks"])]},open("overrides/kubejs/config/bottledsun_kills.json","w"),indent=1)
     print("quests",sum(len(c["q"]) for c in CH)); print("ERRORS",len(err)); [print("  ",e) for e in err]; print("TIER WARNINGS",len(soft)); [print("  ",e) for e in soft]
+with open("reviews/book.txt","w") as f:
+    for c in CH:
+        f.write(f"\n=================== [{c['key']}] {c['title']} ({c['group']}, tier {c['tier']})\n")
+        for q in c["q"]: f.write(f"\n--- {q['key']} | {q['title']} | {q['sub']} | needs {q['deps']}{' (optional)' if q.get('opt') else ''}\n"+"\n".join(q["desc"])+f"\n  TASKS {q['tasks']}\n  REWARDS {q['rewards']}\n")

@@ -34,10 +34,10 @@ const BI = {
   need: [80, 100, 130, 160], ease: [0.3, 0.45, 0.6, 0.8],   // thoughts for one solution. The first four are easier
   grow: [6, 9, 12, 15], birth: 4,                           // rounds of 10 seconds in the nursery, and what it eats
   most: 12, full: 100,                                      // tanks that count in one brain, and thoughts a minute that run a home job at full strength
-  chips: [['bottledsun:chip_c', 1], ['bottledsun:chip_b', 2], ['bottledsun:chip_a', 4], ['bottledsun:chip_s', 10]], points: [8, 10, 12, 16], crunch: 12,
+  chips: [['bottledsun:chip_c', 1], ['bottledsun:chip_b', 2], ['bottledsun:chip_a', 4], ['bottledsun:chip_s', 10]], points: [12, 24, 32, 40], crunch: 12,
   jobs: {
     print: ['Print solutions', 'Worked Solutions land in the barrel.'],
-    foreman: ['Run the Intake', 'The Works Intake gets up to twice as fast.'],
+    foreman: ['Run the Works', 'The Works Intake, and later the dead suns, get up to twice as fast.'],
     dispatch: ['Fly the drones', 'Prospector Drones get home in down to half the time.'],
     lookout: ['Watch the sky', 'Meteor showers, flares, storms and distress calls turn up to twice as often, with three minutes of warning. Raids take longer to build up.']
   },
@@ -54,7 +54,8 @@ const biGet = server => {
   return biRec
 }
 const biSave = server => { if (biRec) server.persistentData.putString('bsbio', JSON.stringify(biRec)) }
-ServerEvents.loaded(e => { biRec = null; biAsk = {}; biLast = {}; biEnvs = {}; biSaid = {}; biLive = {} })
+let biFore = 0, biForeAt = -9999   // how hard the brain is running the Works, and when it last did
+ServerEvents.loaded(e => { biFore = 0; biForeAt = -9999; biRec = null; biAsk = {}; biLast = {}; biEnvs = {}; biSaid = {}; biLive = {} })
 const biAdv = (server, k) => server.players.forEach(p => { try { p.unlockAdvancement('bottledsun:bio/' + k) } catch (x) { console.warn('advancement ' + k + ': ' + x) } })
 
 // ------------------------------------------------------------------ cultures. One is a plain list: [kind, speed, memory, hardiness, appetite, temper, generation, name, parents]
@@ -214,6 +215,13 @@ const biWork = (server, level, R) => {
   if (B.n === n) bsSay(server, 'Your brain has worked something out. The solution is in the barrel.', 'gold')
   biAdv(server, 'solution')
 }
+// a record breaker takes over the tank of the weakest neighbour of its own kind
+const biSwap = (level, B, k, c) => {
+  let at = null
+  BI_SIDES.forEach(s => { let x = biStep(k, s), r = B.m[x]; if (r && r.t === 'T' && r.c && r.c[0] === c[0] && biScore(r.c) < biScore(c) && (!at || biScore(r.c) < biScore(B.m[at].c))) at = x })
+  if (!at) return false
+  B.m[at].c = c; B.m[at].l = -1; biLook(level, at, B.m[at]); return true
+}
 // a nursery: two awake neighbours, a little food, and patience
 const biRaise = (server, level, k, have, bite) => {
   let B = biGet(server), r = B.m[k], near = biNear(B, k)
@@ -225,6 +233,8 @@ const biRaise = (server, level, k, have, bite) => {
   let c = biBreed(near[i], near[j]), keep = r.k !== 'best' || biBest(B, c)
   r.g = 0; biNote(server, c); biAdv(server, 'young')
   if (!keep) { biFx(server, k, 'minecraft:bubble_pop', null); return }   // let go in the canal, where they do very well
+  // better than a parent of its own kind? Then it moves straight in. The Seed Bank still remembers the parent
+  if (r.k === 'best' && biSwap(level, B, k, c)) { biFx(server, k, 'minecraft:heart', 'minecraft:entity.frog.lay_spawn', 1.3); return }
   r.c = c; biFx(server, k, 'minecraft:heart', 'minecraft:entity.frog.lay_spawn', 1.3)
   biShelve(server, level, k)
 }
@@ -237,7 +247,7 @@ const biShelve = (server, level, k) => {
 
 // ------------------------------------------------------------------ jobs at home. s is how well it is done, 0 to 1
 const biHome = (server, job, s) => {
-  if (job === 'foreman') { let F = bfGet(server); F.allow = (F.allow || 0) + s }
+  if (job === 'foreman') { let F = bfGet(server); F.allow = (F.allow || 0) + s; biFore = s; biForeAt = server.tickCount }
   if (job === 'dispatch') { let F = bfGet(server); for (let k in F.pads) if (F.pads[k].back) F.pads[k].back -= Math.round(200 * s) }
   if (job === 'lookout') {
     let d = bsData(server), over = server.getLevel('minecraft:overworld')
@@ -351,7 +361,7 @@ BlockEvents.rightClicked(BI.nurs, e => {
     else { let c = r.c; e.item.shrink(1); biHand(p, biJar(c)); r.c = null; biLook(e.level, k, r); biSave(s); biFx(s, k, 'minecraft:splash', 'minecraft:item.bottle.fill'); biCard(p, c); biTell(p, 'Child of ' + c[8] + '.') }
   } else if (p.isShiftKeyDown()) {
     r.k = r.k === 'best' ? 'all' : 'best'; biSave(s)
-    biTell(p, r.k === 'best' ? 'It now keeps only record breakers: new kinds, and anything better than your best of its kind. The rest are let go in the canal, where they do very well.' : 'It now keeps every young one.', 'gold')
+    biTell(p, r.k === 'best' ? 'It now keeps only record breakers: new kinds, and anything better than your best of its kind. If a parent of the same kind lives next door, the young one moves straight into its tank. The rest are let go in the canal, where they do very well.' : 'It now keeps every young one.', 'gold')
   } else {
     if (r.c) { biCard(p, r.c); biTell(p, 'Child of ' + r.c[8] + '. Collect it with a Specimen Jar.', 'aqua') }
     else if (near.length < 2) biTell(p, 'It needs to touch two Culture Tanks that are awake. It has ' + near.length + '.', 'yellow')

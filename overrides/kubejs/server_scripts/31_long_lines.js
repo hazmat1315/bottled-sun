@@ -154,6 +154,7 @@ ServerEvents.recipes(event => {
   press('mirror_film_osmium', [I(B + 'quasicrystal')].concat(rep(T('c:nuggets/osmium'), 6), [I('tfmg:plastic_sheet'), I('tfmg:plastic_sheet')]), [{ id: B + 'mirror_film', count: by(20, 15, 12, 8) }], 'heated')
   // a better sail: the plain recipe makes 8 from glass and plastic
   event.shaped('16x dysoncubeproject:solar_sail', [' F ', 'FAF', ' F '], { F: B + 'mirror_film', A: '#c:plates/aluminum' }).id(RID('film_sail'))
+  event.shapeless(B + 'sunshard', rep(B + 'exotic_matter', 8).concat([B + 'quasicrystal'])).id(RID('sunshard'))
   go('exotic_matter', { type: 'mekanism:nucleosynthesizing', item_input: { item: B + 'quasicrystal', count: 1 }, chemical_input: { chemical: 'mekanism:antimatter', amount: by(5, 10, 15, 20) }, output: { id: B + 'exotic_matter', count: 1 }, duration: 400, per_tick_usage: false })
   mix('hot_fines', rep(I(B + 'hot_fines'), 4).concat([F(ACID, 100)]), [{ id: 'sta:nuclear_waste' }, ch(B + 'rare_mud', 1, 0.5), L(SPENT, 50)], 'heated')
 

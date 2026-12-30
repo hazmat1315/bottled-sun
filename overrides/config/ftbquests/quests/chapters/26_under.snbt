@@ -1,20 +1,23 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "28_under"
+	filename: "26_under"
 	group: "3AE68615B6C7B912"
 	icon: {
 		count: 1
 		id: "bottledsun:pit_cage"
 	}
 	id: "3AB3C6D585111D08"
-	order_index: 28
+	order_index: 26
 	quest_links: [ ]
 	quests: [
 		{
 			id: "1995115728954A45"
 			x: 0.0d
 			y: 0.0d
+			dependencies: [
+				"3399561B51E88A8B"
+			]
 			optional: true
 			shape: "gear"
 			size: 1.5d

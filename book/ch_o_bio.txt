@@ -11,7 +11,7 @@ WHAT IT IS FOR
 - 2 books and paper also make a Lost Patent.
 
 THE DULL WAY: NUMBER CRUNCHER
-- Sits on a barrel. One solution every 2 minutes for 8 / 10 / 12 / 16 points of chips. Grade C is 1 point, B is 2, A is 4, S is 10. It eats the worst ones first.
+- Sits on a barrel. One solution every 2 minutes for 12 / 24 / 32 / 40 points of chips. Grade C is 1 point, B is 2, A is 4, S is 10. It eats the worst ones first.
 - On Medium that is 30 solutions an hour from about 75 grade A chips. You can build several.
 
 THE CLEVER WAY: CULTURES
@@ -56,13 +56,17 @@ B. DRAFT QUESTS
 Tasks written ('adv', id, text) use silent advancements that 63_bio.js grants. All work with combat off.
 
 o_start | Answers Wanted | Two ways to get them | needs the first ending
-From here on, the big machines ask for a Book of Answers. A book is a stack of Worked Solutions pressed with a sheet of paper, and there are two ways to get solutions.
+From here on, the big machines ask for a Book of Answers. Put 8 Worked Solutions and a sheet of paper in a basin under a Mechanical Press to make one. It takes 4 on Easy, 12 on Hard and 16 on Impossible. There are two ways to get solutions.
 The Number Cruncher eats chips. It is slow, it is simple, and you could build one today. The other way is alive, and gets far more out of far less.
   TASKS [('check','Read this')]   REWARDS ['8 bottledsun:culture_jar']
 
 o_crunch | The Number Cruncher | It counts so that you do not have to | needs o_start | optional
 Put it on a barrel and send chips into the barrel. Every two minutes it prints a solution into the same one. Better chips are worth more points, but it eats the worst ones first, so this is a good home for your grade C.
   TASKS ['bottledsun:number_cruncher']   REWARDS ['32 bottledsun:chip_c']
+
+o_book | Book of Answers | It does not say what the questions were | needs o_start
+Press your Worked Solutions with a sheet of paper in a basin. The railguns, the Ray Receiver, the Star Gate, its docks and the Star Uplink take fifteen books between them, so start early.
+  TASKS ['bottledsun:answer_book']   REWARDS ['8 bottledsun:works_token']
 
 o_jar | Something Behind The Kettle | Halden's canteen was never cleaned | needs o_start
 Right-click a composter or a brown mushroom with a Specimen Jar. You will get a Canteen Mould, which is not a genius, but it is willing.

@@ -1,14 +1,14 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "22_hand"
+	filename: "21_hand"
 	group: "3AE68615B6C7B912"
 	icon: {
 		count: 1
 		id: "minecraft:writable_book"
 	}
 	id: "1B6F916F4FD16348"
-	order_index: 22
+	order_index: 21
 	quest_links: [ ]
 	quests: [
 		{

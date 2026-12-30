@@ -7,14 +7,14 @@ H=os.path.dirname(os.path.abspath(__file__))+"/"
 def draft(name,pre,tier):
     """read `key | title | sub | needs a, b` blocks from a facts file into the chapter on top"""
     t=open(H+name).read(); n=0
-    for m in re.finditer(r"^((?:"+pre+r")_\w+) \| (.*?) \| (.*?) \| needs ([^|\n]*)(\|.*)?\n((?:.+\n)+?)  TASKS (\[.*?\])   REWARDS (\[.*?\])$",t,re.M):
+    for m in re.finditer(r"^((?:"+pre+r")_\w+) \| (.*?) \| (.*?) ?\| needs ([^|\n]*)(\|.*)?\n((?:.+\n)+?)  TASKS (\[.*?\])   REWARDS (\[.*?\])$",t,re.M):
         k,ti,su,need,ex,desc,ta,re_=m.groups(); n+=1; big=bool(ex and "gear" in ex); need=[{"the first ending":"bottle"}.get(x.strip(),x.strip()) for x in need.split(",") if x.strip() not in("","none")]
         Q(k,ti,su,[x.strip() for x in desc.strip().split("\n")],ast.literal_eval(ta),ast.literal_eval(re_),need,opt=True,tier=tier,shape="gear" if big or not need else "hexagon" if ex and "hex" in ex else None,size=1.6 if big or not need else None)
     assert n,name; return n
 SP=[c for c in dsl.CH if c["key"]=="space"][0]
 dsl.CH.append(dict(key="_t4",title="",sub="",icon="",group="side",tier=9,q=[]))
 t=open(H+"ch_h_space.txt").read().split("B. DRAFT QUESTS")[1]
-for m in re.finditer(r"^(h_\w+) \| (.*?) \| (.*?) \| needs ([^|\n]*)(\|.*)?\n((?:.+\n)+?)  TASKS (\[.*?\])   REWARDS (\[.*?\])$",t,re.M):
+for m in re.finditer(r"^(h_\w+) \| (.*?) \| (.*?) ?\| needs ([^|\n]*)(\|.*)?\n((?:.+\n)+?)  TASKS (\[.*?\])   REWARDS (\[.*?\])$",t,re.M):
     k,ti,su,need,ex,desc,ta,re_=m.groups()
     big=bool(ex and "gear" in ex)
     Q(k,ti,su,[x.strip() for x in desc.strip().split("\n")],ast.literal_eval(ta),ast.literal_eval(re_),[x.strip() for x in need.split(",")],opt=True,tier=9,shape="gear" if big else "hexagon" if ", Finished" in ti else None,size=1.8 if big else None)

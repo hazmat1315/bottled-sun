@@ -1,14 +1,14 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "31_coll"
+	filename: "29_coll"
 	group: "3AE68615B6C7B912"
 	icon: {
 		count: 1
 		id: "haldencollider:collider_controller"
 	}
 	id: "35DD7D4E99BE4595"
-	order_index: 31
+	order_index: 29
 	quest_links: [ ]
 	quests: [
 		{
@@ -224,12 +224,6 @@
 			tasks: [
 				{
 					id: "1B803A0C41491936"
-					type: "advancement"
-					advancement: "haldencollider:energy_100"
-					criterion: ""
-				}
-				{
-					id: "1B8CFA649A2688B1"
 					type: "item"
 					item: {
 						count: 1

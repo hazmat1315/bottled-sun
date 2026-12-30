@@ -15,6 +15,9 @@
 			id: "15A1BC06E78010D1"
 			x: 0.0d
 			y: 0.0d
+			dependencies: [
+				"14673C20CFC9B1E5"
+			]
 			optional: true
 			shape: "hexagon"
 			tasks: [
@@ -302,84 +305,6 @@
 			]
 		}
 		{
-			id: "19FE3CC6301FE960"
-			x: 7.199999999999999d
-			y: -1.9d
-			dependencies: [
-				"30CDC3E945C1F2C3"
-			]
-			optional: true
-			tasks: [
-				{
-					id: "39A481DB6381B120"
-					type: "item"
-					item: {
-						count: 1
-						id: "sta:turbine_lp_stage"
-					}
-					count: 2L
-				}
-				{
-					id: "15E830342D9270F1"
-					type: "item"
-					item: {
-						count: 1
-						id: "sta:turbine_lp_vanes"
-					}
-					count: 2L
-				}
-			]
-			rewards: [
-				{
-					id: "1CD29F56E6597C3C"
-					type: "item"
-					item: {
-						count: 1
-						id: "sta:steel_casing"
-					}
-					count: 4
-				}
-			]
-		}
-		{
-			id: "368400A09F5348AA"
-			x: 9.6d
-			y: -1.9d
-			dependencies: [
-				"19FE3CC6301FE960"
-			]
-			optional: true
-			tasks: [
-				{
-					id: "38EA68AF9CAB5B85"
-					type: "item"
-					item: {
-						count: 1
-						id: "sta:fuel_rod"
-					}
-				}
-				{
-					id: "3F9F016FD748A80D"
-					type: "item"
-					item: {
-						count: 1
-						id: "sta:turbine_hp_stage"
-					}
-				}
-			]
-			rewards: [
-				{
-					id: "31F5794799FA1C60"
-					type: "item"
-					item: {
-						count: 1
-						id: "sta:fuel_rod"
-					}
-					count: 2
-				}
-			]
-		}
-		{
 			id: "31BBC0708958B23F"
 			x: 12.0d
 			y: 0.0d
@@ -404,35 +329,6 @@
 					item: {
 						count: 1
 						id: "mekanism:upgrade_speed"
-					}
-				}
-			]
-		}
-		{
-			id: "34C30C4BA4724616"
-			x: 12.0d
-			y: -1.9d
-			dependencies: [
-				"368400A09F5348AA"
-			]
-			optional: true
-			tasks: [
-				{
-					id: "159B549781884D4B"
-					type: "item"
-					item: {
-						count: 1
-						id: "mekanismgenerators:fusion_reactor_controller"
-					}
-				}
-			]
-			rewards: [
-				{
-					id: "3243043C2CAE2215"
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:cake"
 					}
 				}
 			]

@@ -2,7 +2,7 @@
 StartupEvents.registry('item', e => {
   const it = (id, name, tip, rarity) => { let b = e.create('bottledsun:' + id).displayName(name); if (tip) b.tooltip(Text.gray(tip)); if (rarity) b.rarity(rarity); return b }
   it('swarm_heart', 'Swarm Heart', 'A full swarm, humming in one key. Crafting never uses it up.', 'epic').maxStackSize(1).glow(true)
-  it('star_jar', 'Empty Star Jar', 'Put it under a Tesla Coil. Allow 12 million FE and a cup of tea.', 'rare').maxStackSize(16)
+  it('star_jar', 'Empty Star Jar', 'Put it under a Tesla Coil. Allow several minutes and a cup of tea.', 'rare').maxStackSize(16)
   it('bottled_star', 'Bottled Star', 'Warm, and heavier than it looks. Use it by hand on the dock of a sun that is full.', 'epic').maxStackSize(16).glow(true)
   // one keepsake for each sun. The stamped words read in order
   const keep = (n, name, tip, perk, word) => e.create('bottledsun:keep_' + n).displayName(name).maxStackSize(1).rarity('epic').texture('bottledsun:item/keep_' + n).tooltip(Text.gray(tip)).tooltip(Text.aqua(perk)).tooltip(Text.gold('Stamped on the back: ' + word))

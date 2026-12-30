@@ -1,20 +1,23 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "29_abyss"
+	filename: "27_abyss"
 	group: "3AE68615B6C7B912"
 	icon: {
 		count: 1
 		id: "bottledsun:dive_bell"
 	}
 	id: "164FF74018F1D318"
-	order_index: 29
+	order_index: 27
 	quest_links: [ ]
 	quests: [
 		{
 			id: "34F1CA1D2B0C833B"
 			x: 0.0d
 			y: 0.0d
+			dependencies: [
+				"160D3B03BA7A9D4D"
+			]
 			optional: true
 			shape: "gear"
 			size: 1.5d
@@ -111,7 +114,7 @@
 		{
 			id: "3F62541D6A2D714C"
 			x: 4.8d
-			y: -1.9d
+			y: -2.85d
 			dependencies: [
 				"19EE8BD12D9EBE82"
 			]
@@ -142,7 +145,7 @@
 		{
 			id: "1011D6760DDCC283"
 			x: 4.8d
-			y: 0.0d
+			y: -0.95d
 			dependencies: [
 				"19EE8BD12D9EBE82"
 			]
@@ -180,10 +183,10 @@
 		}
 		{
 			id: "1AA0B6151049EA16"
-			x: 7.199999999999999d
-			y: -3.48d
+			x: 4.8d
+			y: 0.95d
 			dependencies: [
-				"3F62541D6A2D714C"
+				"19EE8BD12D9EBE82"
 			]
 			optional: true
 			tasks: [
@@ -215,8 +218,8 @@
 		}
 		{
 			id: "3080F83FDAA32B99"
-			x: 9.6d
-			y: -3.48d
+			x: 7.199999999999999d
+			y: 0.63d
 			dependencies: [
 				"1AA0B6151049EA16"
 			]
@@ -246,7 +249,7 @@
 		{
 			id: "39161A5AD2FB0B46"
 			x: 7.199999999999999d
-			y: -1.58d
+			y: -3.17d
 			dependencies: [
 				"3F62541D6A2D714C"
 			]
@@ -268,6 +271,15 @@
 					type: "item"
 					item: {
 						count: 1
+						id: "bottledsun:benthium_ingot"
+					}
+					count: 4
+				}
+				{
+					id: "3767B08B558461BA"
+					type: "item"
+					item: {
+						count: 1
 						id: "bottledsun:works_token"
 					}
 					count: 6
@@ -277,7 +289,7 @@
 		{
 			id: "39F93AA53D9D7B6A"
 			x: 9.6d
-			y: -1.58d
+			y: -3.17d
 			dependencies: [
 				"39161A5AD2FB0B46"
 			]
@@ -307,8 +319,8 @@
 		}
 		{
 			id: "3BA32F701D1E223C"
-			x: 12.0d
-			y: -2.53d
+			x: 9.6d
+			y: -1.27d
 			dependencies: [
 				"3080F83FDAA32B99"
 				"39161A5AD2FB0B46"
@@ -339,7 +351,7 @@
 		{
 			id: "17E5169564AFE396"
 			x: 7.199999999999999d
-			y: 0.32d
+			y: -1.27d
 			dependencies: [
 				"1011D6760DDCC283"
 				"3F62541D6A2D714C"

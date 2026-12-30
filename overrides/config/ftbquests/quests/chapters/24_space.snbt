@@ -1,14 +1,14 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "26_space"
+	filename: "24_space"
 	group: "3AE68615B6C7B912"
 	icon: {
 		count: 1
 		id: "northstar:rocket_controls"
 	}
 	id: "30C9766296AFC57A"
-	order_index: 26
+	order_index: 24
 	quest_links: [ ]
 	quests: [
 		{

@@ -1,14 +1,14 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "18_arch"
+	filename: "17_arch"
 	group: "3AE68615B6C7B912"
 	icon: {
 		count: 1
 		id: "create:framed_glass"
 	}
 	id: "191B0B20004E1E26"
-	order_index: 18
+	order_index: 17
 	quest_links: [ ]
 	quests: [
 		{

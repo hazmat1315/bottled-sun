@@ -26,6 +26,8 @@ ServerEvents.recipes(event => {
 
   // ---------------------------------------------------------------- the book is what other recipes ask for. Its size is the only thing that changes with difficulty
   basin('compacting', 'answer_book', rep(I(B + 'solution'), by(4, 8, 12, 16)).concat([I('minecraft:paper')]), [{ id: B + 'answer_book' }])
+  // a book works out a much better way to cut foil
+  event.shaped('16x dysoncubeproject:solar_sail_package', ['APA', 'PWP', 'APA'], { A: '#c:plates/aluminum', P: 'tfmg:plastic_sheet', W: B + 'answer_book' }).id(RID('sails'))
   // spare answers: work out what a lost page must have said
   event.shapeless(B + 'sealed_patent', [B + 'answer_book', B + 'answer_book', 'minecraft:paper']).id(RID('patent'))
 })

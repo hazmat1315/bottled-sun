@@ -400,7 +400,8 @@ const bkRound = server => {
       if (n === 2) { if (s.shut > 0) { s.shut--; if (!s.shut) bkTell(server, 'The Slick has calmed down and is hungry again.', D.col) } s.press = Math.max(0, (s.press || 0) - 8) }
       if (n === 3) { let burn = Math.min(s.hot || 0, 20, 100 - Math.max(0, (s.heat || 0) - 8)); s.hot = (s.hot || 0) - burn; s.heat = Math.max(0, (s.heat || 0) - 8) + burn }
       if (n === 4 && s.crash && ++s.crash > 30) { s.crash = 0; s.fast = 0; bkLamps(server); bkTell(server, 'The Clerk restarted by itself. It is not speaking to you.', D.col) }
-      let pace = bkPace(server, S, n, near), made = bkEat(server, n, pace)
+      let pace = bkPace(server, S, n, near); if (pace && n !== 2 && server.tickCount - biForeAt < 400 && Math.random() < biFore) pace *= 2   // a brain with nothing better to do
+      let made = bkEat(server, n, pace)
       if (n === 7 && !pace) bkMiss[7] = 'company'
       if (made && near) bkFed(server, n)
       if (s.visit && near) { s.visit = 0; bkVisit(server, n) }

@@ -73,7 +73,7 @@
 						count: 1
 						id: "bottledsun:works_token"
 					}
-					count: 16
+					count: 40
 				}
 				{
 					id: "36E2E7A7C85684F7"
@@ -106,9 +106,9 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "bottledsun:works_token"
+						id: "dysoncubeproject:beam_package"
 					}
-					count: 4
+					count: 8
 				}
 			]
 		}
@@ -136,9 +136,9 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "bottledsun:works_token"
+						id: "dysoncubeproject:solar_sail_package"
 					}
-					count: 4
+					count: 8
 				}
 			]
 		}
@@ -150,6 +150,8 @@
 				"3BF59563E66430EC"
 				"33577A3165427537"
 				"109C5D451205AEC1"
+				"349B766236A70163"
+				"31C1AA5B0B73E6E3"
 			]
 			shape: "diamond"
 			size: 1.4d
@@ -169,11 +171,19 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "bottledsun:sunshard"
+						id: "bottledsun:answer_book"
 					}
 				}
 				{
 					id: "3CF4616D6CDFDF5F"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:pellet_antimatter"
+					}
+				}
+				{
+					id: "104681D632BF1A8D"
 					type: "xp"
 					xp: 500
 				}

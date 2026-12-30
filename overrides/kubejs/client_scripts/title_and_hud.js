@@ -35,7 +35,12 @@ NetworkEvents.dataReceived('bottledsun_hud', e => { bsHud = { smog: e.data.getIn
 NetworkEvents.dataReceived('bottledsun_meter', e => { let t = String(e.data.getString('t')); bsMeter = t ? { t: t, v: e.data.getInt('v'), c: e.data.getInt('c') } : null; bsMeterAt = Date.now() })
 const BSN = ['Clear skies', 'Hazy', 'Smoggy', 'Choking', 'Pea Souper'], BSL = [0x7CE38B, 0xE8E27A, 0xFFB84D, 0xFF6B4A, 0xC23B3B]
 // always a Component and always whole numbers, so there is only one drawString it could mean
-const bsText = (g, f, t, x, y, c) => g.drawString(f, BSComp.literal(String(t)), Math.floor(x), Math.floor(y), c | 0)
+// long lines shrink until they fit beside the hearts
+const bsText = (g, f, t, x, y, c) => {
+  let m = BSComp.literal(String(t)), w = f.width(m), room = g.guiWidth() / 2 - 98 - x, k = Math.max(0.55, Math.min(1, room / Math.max(1, w)))
+  if (k > 0.99) { g.drawString(f, m, Math.floor(x), Math.floor(y), c | 0); return }
+  let q = g.pose(); q.pushPose(); q.translate(x, y + (1 - k) * 4, 0); q.scale(k, k, 1); g.drawString(f, m, 0, 0, c | 0); q.popPose()
+}
 let bsHudBad = 0
 NativeEvents.onEvent('net.neoforged.neoforge.client.event.RenderGuiEvent$Post', ev => {
   if (bsHudBad > 5) return   // a broken line of text is not worth a crash

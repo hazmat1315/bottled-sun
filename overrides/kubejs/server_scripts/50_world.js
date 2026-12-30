@@ -80,6 +80,7 @@ ServerEvents.tick(ev => {
 })
 
 // how fast the next attack builds. Before the first ending it is your smoke; after it, they can see the light
+const BS_FASTEST = 3   // threat a minute. A raid needs 30, so there are always ten minutes to build something
 const bsGain = (server, d, lvl, w) => {
   let st = d.getInt('stage'), g = d.getInt('sun') > 0 ? 1 + 0.2 * Math.max(0, st - 9) + Math.min(1, w * 0.02) : [0, 1, 1.7, 2.6, 3.8][lvl] + Math.min(1.5, w * 0.03)
   if (typeof bcRaidFactor !== 'undefined') { try { g *= bcRaidFactor(server) } catch (x) { } }
@@ -117,7 +118,7 @@ const bsMinute = (server, over, t, dt) => {
   let lvl = bsLevel(smog)
   if (lvl !== before) bsSay(server, lvl > before ? ['', 'The air has a taste now. That is probably you.', 'Your factory has weather. People in the hills are starting to notice.', 'You cannot see the hills. The hills can see you.', 'Visibility: no. Every angry thing for miles knows exactly where you live.'][lvl] : 'The air is clearing: ' + BSW.names[lvl] + '.', BSW.colours[lvl])
   // who is watching
-  let stage0 = d.getInt('stage'), gain0 = stage0 < 1 || bsPeace(over) || (!sun && d.getBoolean('siege')) || (sun && !d.getBoolean('siege')) ? 0 : bsGain(server, d, lvl, w) * BSD.raid, goal = bfGoal(server)
+  let stage0 = d.getInt('stage'), gain0 = stage0 < 1 || bsPeace(over) || (!sun && d.getBoolean('siege')) || (sun && !d.getBoolean('siege')) ? 0 : Math.min(BS_FASTEST, bsGain(server, d, lvl, w) * BSD.raid), goal = bfGoal(server)
   let eta = gain0 > 0 ? Math.ceil((30 - d.getDouble('threat')) / gain0) : -1
   server.players.forEach(p => {
     let tag = { goal: p.persistentData.getBoolean('bsNoGoal') ? '' : goal, eta: eta, smog: lvl, waste: Math.round(w), threat: Math.round(Math.min(100, d.getDouble('threat') * 100 / 30)), raid: bsRaiders.length, sun: sun, calm: bsPeace(over) || sun && !d.getBoolean('siege'), diff: BSD.name }
@@ -138,7 +139,7 @@ const bsMinute = (server, over, t, dt) => {
   if (stage < 1 || server.players.size() === 0) return
   let gain = bsGain(server, d, lvl, w)
   if (gain <= 0 || bsRaiders.length > 0) return
-  let threat = d.getDouble('threat') + gain * BSD.raid * dt
+  let threat = d.getDouble('threat') + Math.min(BS_FASTEST, gain * BSD.raid) * dt
   let p0 = server.players[0]
   if (threat >= 30) {
     threat = 30
@@ -223,6 +224,8 @@ const bsWave = (server, over, p, scale) => {
       if (id === 'minecraft:skeleton' || id === 'minecraft:stray') m.setMainHandItem(Item.of('minecraft:bow'))
     }
     if (id === 'minecraft:vindicator') m.setMainHandItem(Item.of('minecraft:iron_axe'))
+    if (id === 'minecraft:illusioner') m.setMainHandItem(Item.of('minecraft:bow'))
+    if (id === 'minecraft:wither_skeleton') { m.setMainHandItem(Item.of('minecraft:stone_sword')); m.setDropChance('mainhand', 0) }
     if (Math.random() < hot) {   // your waste made these
       m.persistentData.putBoolean('bsHot', true); m.setCustomName(Text.of('Irradiated').green())
       m.potionEffects.add('minecraft:glowing', 999999, 0, false, false); m.potionEffects.add('minecraft:strength', 999999, 0, false, false); m.potionEffects.add('minecraft:regeneration', 999999, 0, false, false)
@@ -281,6 +284,13 @@ EntityEvents.death(e => {
   m.block.popItem(Item.of('bottledsun:salvage', 1 + Math.floor(Math.random() * 3)))
   if (m.persistentData.getBoolean('bsHot') && Math.random() < 0.4) m.block.popItem(Item.of('sta:nuclear_waste', 1 + Math.floor(Math.random() * 3)))
 })
+// raid creepers hurt people, not machines. Hard and above may still open a wall
+LevelEvents.afterExplosion(e => {
+  let m = e.exploder
+  if (!m || !m.persistentData || !m.persistentData.getBoolean('bsRaid')) return
+  if (BSD.breakHard <= 0) { e.removeAllAffectedBlocks(); return }
+  e.getAffectedBlocks().forEach(b => { let h = e.level.getBlockState(b.pos).getDestroySpeed(e.level, b.pos); if (e.level.getBlockEntity(b.pos) || h > BSD.breakHard) e.removeAffectedBlock(b) })
+})
 
 // ------------------------------------------------------------------ breathing it in
 const bsBreathe = (server, over) => {
@@ -300,7 +310,8 @@ const bsStage = (server, n) => {
   let d = bsData(server)
   if (n > d.getInt('stage')) {
     d.putInt('stage', n)
-    if (n > 1) bsSay(server, 'The valley noticed your progress. Expect better dressed visitors.', 'gold')
+    if (!BSD.combat) bsCalmQuests(server)
+    if (n > 1) bsSay(server, BSD.combat ? 'The valley noticed your progress. Expect better dressed visitors.' : 'The valley noticed your progress. Somebody clapped.', 'gold')
   }
 }
 PlayerEvents.inventoryChanged('bottledsun:seal_9', e => { if (e.player.server && bsData(e.player.server).getInt('sun') > 0) { let s = e.player.server; bsStage(s, 10); let d = bsData(s); if (d.getInt('sun') === 1 && !d.getBoolean('noencore') && !bsPeace(s.getLevel('minecraft:overworld'))) { d.putInt('sun', 2); d.putBoolean('siege', true); d.putDouble('threat', 0); bsSay(s, 'The night shift has unionised, retrained and bought better boots. They are back. (/encore sends them home.)', 'red') } } })
@@ -308,12 +319,26 @@ PlayerEvents.inventoryChanged('bottledsun:rev10_plan', e => { if (e.player.serve
 BSW.cores.forEach((c, i) => PlayerEvents.inventoryChanged('bottledsun:' + c, e => { if (e.player.server) bsStage(e.player.server, i + 1) }))
 
 // combat off: every quest that asks for a kill is handed over, signed by HR
-const bsCalmQuests = s => { let L = []; try { let j = JsonIO.read('kubejs/config/bottledsun_kills.json'); if (j) j.quests.forEach(q => L.push(String(q))) } catch (x) { } s.scheduleInTicks(60, () => s.players.forEach(p => { if (!p.persistentData.getBoolean('bsCalmQ')) { p.persistentData.putBoolean('bsCalmQ', true); L.forEach(q => s.runCommandSilent('ftbquests change_progress ' + p.username + ' complete ' + q)) } })) }
+// each at about the stage where you could have done it, same order as the file
+const BS_HR = [1, 1, 1, 3, 4, 2, 5, 6, 7, 6]
+const bsCalmQuests = s => {
+  let L = []; try { let j = JsonIO.read('kubejs/config/bottledsun_kills.json'); if (j) j.quests.forEach(q => L.push(String(q))) } catch (x) { }
+  s.scheduleInTicks(60, () => {
+    let st = bsData(s).getInt('stage')
+    s.players.forEach(p => L.forEach((q, i) => {
+      if (st < (BS_HR[i] || 1) || p.persistentData.getBoolean('bsHR' + i)) return
+      p.persistentData.putBoolean('bsHR' + i, true); s.runCommandSilent('ftbquests change_progress ' + p.username + ' complete ' + q)
+    }))
+  })
+}
 PlayerEvents.loggedIn(e => {
   let s = e.server, d = bsData(s)
   s.runCommandSilent('gamerule naturalRegeneration ' + BSD.regen)
   if (!BSD.combat) { s.runCommandSilent('difficulty peaceful'); d.putBoolean('calm', true); bsCalmQuests(s) }
-  else if (d.getBoolean('calm') || !bsPeace(s.getLevel('minecraft:overworld'))) { s.runCommandSilent('difficulty ' + ['easy', 'normal', 'hard', 'hard'][BSD.n]); d.putBoolean('calm', false) }
+  else if (d.getBoolean('calm') || !bsPeace(s.getLevel('minecraft:overworld'))) { s.runCommandSilent('difficulty ' + ['easy', 'normal', 'hard', 'hard'][BSD.n])
+    if (d.getBoolean('calm') && d.getInt('stage') >= 10 && d.getInt('sun') === 1 && !d.getBoolean('noencore')) { d.putInt('sun', 2); d.putBoolean('siege', true); d.putDouble('threat', 0); bsSay(s, 'Combat is back on, and so is the night shift. (/encore sends them home.)', 'red') }
+    d.putBoolean('calm', false)
+  }
   if (!e.player.persistentData.getBoolean('bsMet')) {
     e.player.persistentData.putBoolean('bsMet', true)
     e.player.give('ftbquests:book')
@@ -328,8 +353,8 @@ ServerEvents.basicPublicCommand('smog', e => {
   e.respond(Text.of('Factory output: ' + em.toFixed(1) + ' per minute. Stored waste: ' + Math.round(d.getDouble('waste')) + ' drums or worse.').gray())
   let by = {}; for (let k in bsChunks) for (let i in bsChunks[k].by) by[i] = (by[i] || 0) + bsChunks[k].by[i]
   let top = Object.keys(by).sort((a, b) => by[b] - by[a]).slice(0, 3); if (top.length) e.respond(Text.of('Worst offenders: ' + top.map(i => Block.getBlock(i).getName().getString() + ' ' + by[i].toFixed(1)).join(', ') + '.').gray())
-  let g = d.getInt('stage') < 1 || bsPeace(e.server.getLevel('minecraft:overworld')) || d.getInt('sun') === 1 ? 0 : bsGain(e.server, d, l, d.getDouble('waste')) * BSD.raid
-  if (g > 0) e.respond(Text.of('At this rate they arrive in about ' + Math.ceil((30 - d.getDouble('threat')) / g) + ' minutes, roughly ' + Math.min(36, Math.round((3 + d.getInt('stage') * 1.6 + l * 1.2) * BSD.count * (bfGet(e.server).up.mars ? 0.75 : 1))) + ' of them.').gray())
+  let g = d.getInt('stage') < 1 || bsPeace(e.server.getLevel('minecraft:overworld')) || d.getInt('sun') === 1 ? 0 : Math.min(BS_FASTEST, bsGain(e.server, d, l, d.getDouble('waste')) * BSD.raid)
+  if (g > 0) e.respond(Text.of('At this rate they arrive in about ' + Math.ceil((30 - d.getDouble('threat')) / g) + ' minutes, roughly ' + Math.min(40, Math.round((3 + Math.min(d.getInt('stage'), 9) * 1.6 + l * 1.2) * BSD.count * (bfGet(e.server).up.mars ? 0.75 : 1) * (typeof bcCountFactor !== 'undefined' ? bcCountFactor(e.server) : 1))) + ' of them.').gray())
   if (g > 0) e.respond(Text.of('Next attack: ' + Math.round(Math.min(100, d.getDouble('threat') * 100 / 30)) + '% ready. Attacks so far: ' + d.getInt('raids') + '. Stage ' + d.getInt('stage') + '.').gray())
 })
 

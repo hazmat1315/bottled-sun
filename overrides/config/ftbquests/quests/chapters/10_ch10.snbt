@@ -106,9 +106,18 @@
 					type: "item"
 					item: {
 						count: 1
+						id: "mekanism:pellet_polonium"
+					}
+					count: 6
+				}
+				{
+					id: "39CC0B3F0578952D"
+					type: "item"
+					item: {
+						count: 1
 						id: "bottledsun:works_token"
 					}
-					count: 4
+					count: 10
 				}
 			]
 		}
@@ -156,7 +165,9 @@
 			y: 0.95d
 			dependencies: [
 				"1B8AD1C2E79EB749"
+				"17067C778D6BF912"
 			]
+			dependency_requirement: "one_completed"
 			shape: "diamond"
 			size: 1.4d
 			tasks: [

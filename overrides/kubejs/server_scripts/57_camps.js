@@ -57,7 +57,7 @@ const bcGet = server => {
   if (bcS) return bcS
   let s = String(bsData(server).getString('bscamps') || ''), o = {}
   try { if (s) o = JSON.parse(s) } catch (e) { console.error('camps: could not read saved camps: ' + e) }
-  let def = { n: 1, list: [], due: [], wr: [], fall: 0, calm: 0, kills: 0, radio: 0 }
+  let def = { n: 1, list: [], due: [], wr: [], fall: 0, calm: 0, kills: 0, radio: 0, hold: [] }
   for (let k in def) if (o[k] === undefined || o[k] === null) o[k] = def[k]
   bcS = o
   return bcS
@@ -65,6 +65,7 @@ const bcGet = server => {
 const bcSave = server => { bcDirty = false; if (bcS) bsData(server).putString('bscamps', JSON.stringify(bcS)) }
 ServerEvents.loaded(e => { bcS = null; bcQ = null; bcHits = []; bcLand = {}; bcMobs = []; bcGet(e.server) })
 
+const bcHold = (server, x, z, on) => server.runCommandSilent('execute in minecraft:overworld run forceload ' + (on ? 'add ' : 'remove ') + (x - 32) + ' ' + (z - 32) + ' ' + (x + 32) + ' ' + (z + 32))
 const bcNow = over => Number(over.getLevelData().getGameTime())
 const bcQuiet = over => BSD.combat === false || bsPeace(over)
 const bcOff = over => bcQuiet(over) && !BC.quietSites
@@ -411,6 +412,7 @@ const bcDown = (server, over, c, kind, who) => {
   let S = bcGet(server); if (S.list.indexOf(c) < 0) return
   let T = BC.types[c.t], quiet = bcQuiet(over), d = bsData(server)
   S.list = S.list.filter(x => x !== c); if (bcQ && bcQ.i === c.i) bcQ = null
+  if (c.fl) S.hold.push([c.fx, c.fz, bcNow(over) + 500])   // chunks held for a missile are let go a little later
   S.kills++; S.calm = bcNow(over) + 24000; S.due.push(bcNow(over) + Math.round(BC.back[BSD.n] * 1200 * (0.85 + Math.random() * 0.3)))
   d.putInt('camps', S.kills)
   bcHits = bcHits.filter(h => h.c !== c.i); c.ml.forEach(id => { if (BCX) bcMissiles().forEach(m => { if (m.id === id) BCX.M.removeMissile(BCX.W, m.u) }) })
@@ -453,7 +455,7 @@ BlockEvents.broken('bottledsun:camp_shield', e => {
   let p = bcReal(s, e.player)
   if (!p) e.cancel()              // blasts slide off
   let lv = e.level
-  s.scheduleInTicks(1, () => { let n = 0; if (c.sh) c.sh.forEach(v => { if (bcId(lv, new BPos(c.x + v[0], c.y + v[1], c.z + v[2])) === BC.shield) n++ }); p.setStatusMessage(Text.of(n ? n + ' shield' + (n === 1 ? '' : 's') + ' to go.' : 'The shield is down. Go for the heart.').aqua()); if (!n) { c.sh = 0; bcDirty = true } })
+  s.scheduleInTicks(1, () => { let n = 0; if (c.sh) c.sh.forEach(v => { if (bcId(lv, new BPos(c.x + v[0], c.y + v[1], c.z + v[2])) === BC.shield) n++ }); if (p) p.setStatusMessage(Text.of(n ? n + ' shield' + (n === 1 ? '' : 's') + ' to go.' : 'The shield is down. Go for the heart.').aqua()); if (!n) { c.sh = 0; bcDirty = true } })
 })
 
 // ------------------------------------------------------------------ the locals
@@ -474,6 +476,8 @@ const bcGuards = (server, over, c, p) => {
       if (/skeleton$|stray$/.test(id) && id.indexOf('wither') < 0 && id.indexOf('mutant') < 0) m.setMainHandItem(Item.of('minecraft:bow'))
       if (id === 'minecraft:pillager') m.setMainHandItem(Item.of('minecraft:crossbow'))
       if (id === 'minecraft:vindicator') m.setMainHandItem(Item.of('minecraft:iron_axe'))
+      if (id === 'minecraft:illusioner') m.setMainHandItem(Item.of('minecraft:bow'))
+      if (id === 'minecraft:wither_skeleton') { m.setMainHandItem(Item.of('minecraft:stone_sword')); m.setDropChance('mainhand', 0) }
     } catch (x2) { }
     m.spawn(); bcMobs.push(m); try { m.setTarget(p) } catch (x2) { }
   }
@@ -539,6 +543,7 @@ const bcRound = (server, over) => {
   let S = bcGet(server), stage = bsData(server).getInt('stage'), t = server.tickCount, now = bcNow(over), quiet = bcQuiet(over)
   if (S.fall > 0) { S.fall = Math.max(0, S.fall - 1 / 120); if (t % 1200 < 20) bcDirty = true }
   if (stage < 2 || !server.players.size() || bcOff(over)) return
+  if (S.hold.length) S.hold = S.hold.filter(h => { if (now < h[2]) return true; bcHold(server, h[0], h[1], false); bcDirty = true; return false })
   let ps = []; server.players.forEach(p => { if (p.level === over && !p.isSpectator()) ps.push(p) })
   let all = bcMissiles()
   // judge explosions once the dust settles
@@ -560,8 +565,8 @@ const bcRound = (server, over) => {
     all.forEach(m => { if (Math.hypot(m.tx - c.x, m.tz - c.z) < 90 && c.ml.indexOf(m.id) < 0) inbound = true })
     if (quiet && !c.kt) { c.k = 1; c.kt = 1; bcDirty = true }
     // a missile on its way opens the map there, so the crater is real when you go to look
-    if (inbound) { if (!c.fl) server.runCommandSilent('execute in minecraft:overworld run forceload add ' + (c.x - 32) + ' ' + (c.z - 32) + ' ' + (c.x + 32) + ' ' + (c.z + 32)); if (!c.fl || now - c.fl > 100) { c.fl = now; bcDirty = true } }
-    else if (c.fl && now - c.fl > 500) { server.runCommandSilent('execute in minecraft:overworld run forceload remove ' + (c.x - 32) + ' ' + (c.z - 32) + ' ' + (c.x + 32) + ' ' + (c.z + 32)); c.fl = 0; bcDirty = true }
+    if (inbound) { if (!c.fl) { c.fx = c.x; c.fz = c.z; bcHold(server, c.fx, c.fz, true) } if (!c.fl || now - c.fl > 100) { c.fl = now; bcDirty = true } }
+    else if (c.fl && now - c.fl > 500) { bcHold(server, c.fx, c.fz, false); c.fl = 0; bcDirty = true }
     if (c.b !== 2) { if ((nd < 240 || inbound) && !bcQ && !bcHits.length) bcStart(server, over, c, inbound) }
     else if (over.hasChunk(c.x >> 4, c.z >> 4)) {
       let busy = false; bcHits.forEach(h => { if (h.c === c.i) busy = true })

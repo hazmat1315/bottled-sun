@@ -11,7 +11,7 @@ StartupEvents.registry('block', e => {
   const own = id => m => m.parent('bottledsun:block/' + id + '_base')
   // ---- at home
   e.create('bottledsun:reducer').displayName('Reducer').soundType('metal').hardness(3).resistance(1200).requiresTool(true).tagBlock('minecraft:mineable/pickaxe').lightLevel(0.5).notSolid().renderType('cutout')
-    .item(i => i.tooltip(Text.gray('Right-click to be made very small. Take six empty slots with you.')).tooltip(Text.gray('It puts you back where you were standing.'))).modelGenerator(own('reducer'))
+    .item(i => i.tooltip(Text.gray('Right-click to be made very small. Take eight empty slots with you.')).tooltip(Text.gray('It puts you back where you were standing.'))).modelGenerator(own('reducer'))
   // ---- parts for the die. They break at a touch, cost nothing and drop nothing
   const part = (id, name, tip, h) => { let b = e.create('bottledsun:' + id).displayName(name).soundType('copper').hardness(0).resistance(1200).noDrops().notSolid().renderType('cutout').box(0, 0, 0, 16, h, 16, true); b.item(i => i.tooltip(Text.gray(tip))); return b.modelGenerator(own(id)) }
   part('sm_trace', 'Trace', 'Carries a signal. Wires join anything they touch. Sneak to draw a straight line from the last one.', 2).noCollision()

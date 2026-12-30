@@ -248,13 +248,13 @@ const smReady = server => { let S = smGet(server); return S.ver === SM.ver || S.
 const smShrink = (server, p) => {
   let S = smGet(server), level = smLevel(server), who = p.username, id = String(p.uuid)
   if (!level) { p.tell(Text.of('It hums and nothing happens. The Small is missing from this world. Restart the game once and try again.').red()); return }
-  if (smRoom(p) < 6) { p.tell(Text.of('Empty six slots first. The parts need somewhere to go.').red()); return }
+  if (smRoom(p) < 8) { p.tell(Text.of('Empty eight slots first. The parts need somewhere to go.').red()); return }
   if (smIn[id] === 'going') return
   smIn[id] = 'going'; S.homes[id] = [String(p.level.dimension), p.x, p.y, p.z]; smSave(server); smBuild(server)
   ;[-0.25, -0.5, -0.7, -0.83, -0.9].forEach((k, i) => server.scheduleInTicks(1 + i * 5, () => { smSize(server, p, k); server.runCommandSilent('execute at ' + who + ' run playsound minecraft:block.beacon.power_select master @a[distance=..16] ~ ~ ~ 0.6 ' + (0.8 + i * 0.28)); server.runCommandSilent('execute at ' + who + ' run particle minecraft:reverse_portal ~ ~0.6 ~ 0.4 0.5 0.4 0.05 20') }))
   const go = n => {
     let q = server.getPlayerList().getPlayerByName(who); if (!q) { delete smIn[id]; return }
-    if (!smReady(server)) { if (n > 60) { smSize(server, q, 0); delete smIn[id]; q.tell(Text.of('The Reducer gives up and puts you back to full size. Try again in a minute.').red()); return } if (n === 6) q.setStatusMessage(Text.of('Building the Small. The first trip takes a few seconds.').light_purple()); server.scheduleInTicks(10, () => go(n + 1)); return }
+    if (!smReady(server)) { if (n > 60) { smSize(server, q, 0); delete smIn[id]; q.tell(Text.of('The Reducer gives up and puts you back to full size. Try again in a minute.').red()); return } if (n === 6) q.setStatusMessage(Text.of('Building the Small. The first trip takes a few seconds.').lightPurple()); server.scheduleInTicks(10, () => go(n + 1)); return }
     if (String(smLevel(server).getBlock(new BPos(0, SM.y - 1, 0)).id) !== 'bottledsun:sm_die') { smGet(server).ver = 0; smGet(server).tiles = []; smSize(server, q, 0); delete smIn[id]; q.tell(Text.of('The die did not build properly. Try again, and look in the log if it keeps happening.').red()); return }
     q.stopRiding(); smCmd(server, 'tp ' + who + ' 0.5 ' + SM.y + ' 17.5 180 10'); smArrive(server, q)
   }
@@ -267,7 +267,7 @@ const smArrive = (server, p) => {
   S.seen[id] = 1; smSave(server)
   server.scheduleInTicks(20, () => {
     server.runCommandSilent('title ' + p.username + ' subtitle {"text":"' + SM.hello[1] + '","color":"gray"}'); server.runCommandSilent('title ' + p.username + ' title {"text":"' + SM.hello[0] + '","color":"light_purple","bold":true}')
-    SM.hello[2].forEach(s => p.tell(Text.of(s).light_purple()))
+    SM.hello[2].forEach(s => p.tell(Text.of(s).lightPurple()))
   })
 }
 const smTidy = (server, p) => { smStrip(p); smFly(server, p, false); p.sendData('bottledsun_meter', { t: '', v: 0, c: 0 }) }
@@ -295,16 +295,16 @@ const smBoard = server => {
   if (!smAll(server).length) return
   let S = smGet(server), B = SMG.briefs[S.brief], m = S.best[S.brief], lim = smLim(S.brief), done = {}
   if (smCheck && smCheck.links) smCheck.links.forEach(l => { done[l.from + l.to] = l.done })
-  let left = [{ text: 'BRIEF ' + S.brief + ': ' + B.name.toUpperCase() + '\n', color: 'light_purple', bold: true }, { text: SM.say[S.brief] + '\n\n', color: 'gray', bold: false }]
+  let left = [{ text: 'BRIEF ' + S.brief + ': ' + B.name.toUpperCase() + '\n', color: 'light_purple', bold: true }, { text: SM.say[S.brief] + '\n\n', color: 'white', bold: false }]
   B.wires.forEach(w => { left.push({ text: SMG.name(w[0]) + ' > ', color: 'white', bold: false }); w[1].split('').forEach((c, i) => left.push({ text: (i ? ', ' : '') + SMG.name(c), color: done[w[0] + c] ? 'green' : 'yellow', bold: false })); left.push({ text: '\n', color: 'white' }) })
   let R = smCheck, right = []
-  const row = (name, v, i, unit) => { let n = R.stars[i]; right.push({ text: name + ' ', color: 'gray', bold: false }, { text: v + '  ', color: 'white', bold: false }, { text: smStars(n, 3) + '\n', color: 'gold', bold: false }, { text: n < 3 ? '   next star at ' + lim[i][n - 1] + ' ' + unit + '\n' : '   Halden got ' + SM.par[S.brief][i][2] + ' ' + unit + '\n', color: 'dark_gray', bold: false }) }
+  const row = (name, v, i, unit) => { let n = R.stars[i]; right.push({ text: name + ' ', color: 'white', bold: false }, { text: v + '  ', color: 'white', bold: false }, { text: smStars(n, 3) + '\n', color: 'gold', bold: false }, { text: n < 3 ? '   next star at ' + lim[i][n - 1] + ' ' + unit + '\n' : '   Halden got ' + SM.par[S.brief][i][2] + ' ' + unit + '\n', color: 'gray', bold: false }) }
   if (R && R.ok) { right.push({ text: 'IT WORKS\n', color: 'green', bold: true }); row('Speed', smGHz(R.steps) + ', ' + R.steps + ' steps', 0, 'steps'); row('Heat', R.heat + ' degrees', 1, 'degrees'); row('Area', R.w + ' by ' + R.h + ', ' + R.area + ' cells', 2, 'cells') }
-  else right.push({ text: R ? 'NOT YET\n' : 'NOT TESTED\n', color: 'red', bold: true }, { text: R ? 'Green wires on the list are done.\nYellow ones are not.\n' : 'Right-click the air with the Probe,\nor press Test.\n', color: 'gray', bold: false })
+  else right.push({ text: R ? 'NOT YET\n' : 'NOT TESTED\n', color: 'red', bold: true }, { text: R ? 'Green wires on the list are done.\nYellow ones are not.\n' : 'Right-click the air with the Probe,\nor press Test.\n', color: 'white', bold: false })
   right.push({ text: '\n' + (m ? 'Best so far: ' + smStars(smSum(m.m), m.m[4] ? 10 : 9) : 'No working design yet'), color: 'yellow', bold: false })
   smCmd(server, 'kill @e[type=minecraft:text_display,tag=bssm]')
-  const put = (x, a) => smCmd(server, 'summon minecraft:text_display ' + x + ' ' + (SM.y + 2.2) + ' -16.8 {Tags:["bssm"],alignment:"left",line_width:210,background:0,brightness:{sky:15,block:15},view_range:2f,transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[2.2f,2.2f,2.2f]},text:\'' + JSON.stringify([''].concat(a)).split('\\').join('\\\\').split("'").join("\\'") + '\'}')
-  put(-7, left); put(7.5, right)
+  const put = (x, a) => smCmd(server, 'summon minecraft:text_display ' + x + ' ' + (SM.y + 2.2) + ' -16.8 {Tags:["bssm"],alignment:"left",line_width:154,background:0,brightness:{sky:15,block:15},view_range:2f,transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[3.2f,3.2f,3.2f]},text:\'' + JSON.stringify([''].concat(a)).split('\\').join('\\\\').split("'").join("\\'") + '\'}')
+  put(-7.2, left); put(7.2, right)
 }
 
 // ------------------------------------------------------------------ the test: read a row a tick, judge it once, then send the signals down the wires
@@ -360,11 +360,11 @@ const smDone = (server, r) => {
   const line = (t, i, n) => smTell(server, Text.of('  ' + t + '  ').white().append(Text.of(smStars(R.stars[i], 3)).gold()).append(Text.of(R.stars[i] < 3 ? '  next star at ' + lim[i][R.stars[i] - 1] + n : V[i] < low[i] && low[i] < 999 ? '  your best yet' : '').gray()))
   smTell(server, Text.of(B.name + ' works. ' + Math.min(9, sum) + ' of 9 stars.').green())
   line('Speed: ' + smGHz(R.steps) + '. The slowest trip is ' + smWay(R.trip) + ', ' + R.steps + ' steps', 0, ' steps'); line('Heat: ' + R.heat + ' degrees at ' + SMG.name(R.hot), 1, ''); line('Area: ' + R.w + ' by ' + R.h + ', ' + R.area + ' cells', 2, ' cells')
-  if (m[4]) smTell(server, Text.of('  That beats all three of Halden\'s own numbers. Ten stars.').light_purple())
+  if (m[4]) smTell(server, Text.of('  That beats all three of Halden\'s own numbers. Ten stars.').lightPurple())
   smSound(server, sum >= 9 ? 'ui.toast.challenge_complete' : 'entity.player.levelup', 0.8, 1); let hot = R.pos[R.hot]; smCmd(server, 'particle minecraft:large_smoke ' + (SM.x + hot[0] + 0.5) + ' ' + (SM.y + 0.8) + ' ' + (SM.z + hot[1] + 0.5) + ' 0.1 0.3 0.1 0.01 12')
-  let ps = smAll(server); ps.forEach(p => { smAdv(p, B.name.toLowerCase()); if (sum >= 6) smAdv(p, 'six'); if (sum >= 9) smAdv(p, 'nine'); if (m[4]) smAdv(p, 'halden') })
+  let ps = smAll(server); ps.forEach(p => { smAdv(p, B.name.toLowerCase()); if (sum >= 6 && b >= 3) smAdv(p, 'six'); if (sum >= 9) smAdv(p, 'nine'); if (m[4]) smAdv(p, 'halden') })
   if (!old && b < 5) { S.open = Math.max(S.open, b + 1); smTell(server, Text.of('Next brief: ' + SMG.briefs[b + 1].name + '. Press Briefs when you want it.').aqua().clickRunCommand('/small brief ' + (b + 1))) }
-  if (!old && b === 5) smTell(server, Text.of('It asks what the light is for. Somebody should have told the last one.').light_purple())
+  if (!old && b === 5) smTell(server, Text.of('It asks what the light is for. Somebody should have told the last one.').lightPurple())
   if (better) { S.best[b] = { m: m, v: V, g: SMG.pack(r.g) }; ps.forEach(p => { if (gain > 0) p.give(Item.of('bottledsun:works_token', gain)) }); let q = server.getPlayerList().getPlayerByName(r.who); if (q) { smOld(q, b); smMask(server, q, b) } smTell(server, Text.of('Saved as your best ' + B.name + '.' + (gain > 0 ? ' ' + gain + ' token' + (gain > 1 ? 's' : '') + ', one for each new star.' : '')).yellow()) }
   smDraft(server); smSave(server); smBoard(server); ps.forEach(p => smMeter(server, p))
 }
@@ -373,7 +373,7 @@ const smDone = (server, r) => {
 const smMask = (server, p, b) => {
   let S = smGet(server), m = S.best[b]; if (!m) { p.tell(Text.of('Nothing to print yet. Get the ' + SMG.briefs[b].name + ' working first.').red()); return }
   let y = smYield(m.m, 5), L = [[SMG.briefs[b].name + ', ' + smStars(smSum(m.m), m.m[4] ? 10 : 9), 'gold'], ['Clean Bench: ' + y.per + ' chips a wafer, up to ' + y.s + '% of them Grade S', 'aqua']]
-  server.runCommandSilent('give ' + p.username + ' bottledsun:mask[custom_data={sm:"' + m.m.join('-') + '"},lore=[' + L.map(x => "'" + JSON.stringify({ text: x[0], color: x[1], italic: false }) + "'").join(',') + ']] 1'); p.tell(Text.of('One ' + SMG.briefs[b].name + ' mask. It goes in the barrel under a Clean Bench.').light_purple())
+  server.runCommandSilent('give ' + p.username + ' bottledsun:mask[custom_data={sm:"' + m.m.join('-') + '"},lore=[' + L.map(x => "'" + JSON.stringify({ text: x[0], color: x[1], italic: false }) + "'").join(',') + ']] 1'); p.tell(Text.of('One ' + SMG.briefs[b].name + ' mask. It goes in the barrel under a Clean Bench.').lightPurple())
 }
 // a new best takes the old mask of the same brief out of your pockets
 const smOld = (p, b) => { let v = p.inventory; for (let i = 0; i < v.getContainerSize(); i++) { let q = v.getItem(i); if (!q.isEmpty() && String(q.id) === 'bottledsun:mask') { let d = q.get(SM_CD.CUSTOM_DATA); if (d && String(d.copyTag().getString('sm')).indexOf(b + '-') === 0) v.removeItem(i, 1) } } }
@@ -409,7 +409,7 @@ BlockEvents.placed(e => {
   if (t === '-') {
     let q = smLast[who]; smLast[who] = i
     if (p.isShiftKeyDown() && q !== undefined && q !== i && smGrid[q] === '-' && (q % 24 === i % 24 || Math.floor(q / 24) === Math.floor(i / 24))) { let d = q % 24 === i % 24 ? 24 : 1, a = Math.min(q, i); for (let j = a + d; j < Math.max(q, i); j += d) if (smGrid[j] === '.') { smGrid[j] = '-'; smFix(level, j, true) } }
-  } else if (SMG.isPart(t)) p.setStatusMessage(Text.of(smWants(smGet(s).brief, t)).light_purple())
+  } else if (SMG.isPart(t)) p.setStatusMessage(Text.of(smWants(smGet(s).brief, t)).lightPurple())
   if (!p.isCreative()) smFill(s, p)
 })
 // what one part has to be joined to, in words
@@ -448,7 +448,7 @@ const smProbe = (server, p, i) => {
   if (c === '*') { p.setStatusMessage(Text.of('Heat sink. It cools every gate it touches, corners too.').aqua()); return }
   if (SMG.isPart(c)) {
     let R = SMG.run(g, S.brief), L = R.links.filter(l => l.from === c || l.to === c)
-    p.tell(Text.of(smWants(S.brief, c) + '.').light_purple()); L.forEach(l => p.tell(Text.of('  ' + SMG.name(l.from) + ' > ' + SMG.name(l.to) + (l.done ? ': joined, ' + l.steps + ' steps' : ': not joined')).color(l.done ? 'green' : 'yellow')))
+    p.tell(Text.of(smWants(S.brief, c) + '.').lightPurple()); L.forEach(l => p.tell(Text.of('  ' + SMG.name(l.from) + ' > ' + SMG.name(l.to) + (l.done ? ': joined, ' + l.steps + ' steps' : ': not joined')).color(l.done ? 'green' : 'yellow')))
     if (SMG.parts[c][2] && R.pos[c]) p.tell(Text.of('  Runs at ' + SMG.heat(g, R.pos, S.brief)[c] + ' degrees here.').gray()); return
   }
   let n = SMG.nets(g).filter(q => q.cells.indexOf(i) >= 0)[0]; if (!n) return
@@ -462,24 +462,24 @@ const smOpen = (server, p, b) => {
   let S = smGet(server); if (!(b >= 1 && b <= 5)) return; if (b > S.open) { p.tell(Text.of('Get the ' + SMG.briefs[S.open].name + ' working first.').red()); return } if (b === S.brief) { p.tell(Text.of('That brief is already on the die.').gray()); return }
   smRead(smLevel(server)); smDraft(server); S.brief = b; smSave(server)
   smAll(server).forEach(q => { smStrip(q); smKit(q); smMeter(server, q) }); smLay(server, S.draft[b] ? SMG.unpack(S.draft[b]) : SMG.start(b), () => smBoard(server))
-  smTell(server, Text.of('Brief ' + b + ': ' + SMG.briefs[b].name + '. ').light_purple().append(Text.of(SM.say[b]).gray()))
+  smTell(server, Text.of('Brief ' + b + ': ' + SMG.briefs[b].name + '. ').lightPurple().append(Text.of(SM.say[b]).gray()))
 }
 const smLoad = (server, p, g, b) => { let S = smGet(server); smKeep(server); if (b !== S.brief) { smDraft(server); S.brief = b; smAll(server).forEach(q => { smStrip(q); smKit(q); smMeter(server, q) }) } smSave(server); smLay(server, SMG.unpack(g), () => smBoard(server)); p.tell(Text.of('Done. /small undo puts the last one back.').aqua()) }
 const smMenu = (server, p) => {
   let S = smGet(server), b = S.brief, link = (t, c) => Text.of('[' + t + '] ').aqua().clickRunCommand('/small ' + c)
-  p.tell(Text.of(SMG.briefs[b].name + ' designs').light_purple())
+  p.tell(Text.of(SMG.briefs[b].name + ' designs').lightPurple())
   ;[1, 2, 3].forEach(n => p.tell(Text.of('  Slot ' + n + ': ').white().append(link('save', 'save ' + n)).append(S.slot[b + ':' + n] ? link('load', 'load ' + n) : Text.of('empty').gray())))
   let l = Text.of('  ').white(); if (S.best[b]) l = l.append(link('load your best', 'best')); if (S.undo) l = l.append(link('undo', 'undo')); p.tell(l)
 }
 const smList = (server, p) => {
-  let S = smGet(server); p.tell(Text.of('Briefs').light_purple())
+  let S = smGet(server); p.tell(Text.of('Briefs').lightPurple())
   for (let b = 1; b <= 5; b++) { let m = S.best[b], t = Text.of('  ' + b + ' ' + SMG.briefs[b].name + '  ').color(b > S.open ? 'dark_gray' : b === S.brief ? 'white' : 'yellow').append(Text.of(m ? smStars(smSum(m.m), m.m[4] ? 10 : 9) : b > S.open ? 'locked' : 'not done').color(m ? 'gold' : 'gray')); if (b <= S.open && b !== S.brief) t = t.append(Text.of('  [open]').aqua()).clickRunCommand('/small brief ' + b); p.tell(t) }
 }
 const smWipe = (server, all) => { smKeep(server); let S = smGet(server), g = all ? SMG.start(S.brief) : smRead(smLevel(server)).map(c => SMG.isPart(c) ? c : '.'); smSave(server); if (all) smAll(server).forEach(q => { smStrip(q); smKit(q) }); smLay(server, g, () => smBoard(server)) }
 const smDesk = (server, p, act, b) => {
   if (act === 'exit') { smLeave(server, p); return }
   if (act === 'note') {
-    let S = smGet(server), k = 0, bd = 1e9; SM.notes.forEach((n, i) => { let d = Math.abs(n[0] - b.x) + Math.abs(n[2] - b.z); if (d < bd) { bd = d; k = i } }); p.tell(Text.of(SM.notes[k][3]).light_purple()); if (S.notes.indexOf(k) >= 0) return
+    let S = smGet(server), k = 0, bd = 1e9; SM.notes.forEach((n, i) => { let d = Math.abs(n[0] - b.x) + Math.abs(n[2] - b.z); if (d < bd) { bd = d; k = i } }); p.tell(Text.of(SM.notes[k][3]).lightPurple()); if (S.notes.indexOf(k) >= 0) return
     S.notes.push(k); smSave(server); let all = S.notes.length === SM.notes.length; p.give(Item.of('bottledsun:works_token', 2)); if (all) { p.give('bottledsun:sunshard'); smAll(server).forEach(q => smAdv(q, 'notes')) }
     p.tell(Text.of('Engraving ' + S.notes.length + ' of ' + SM.notes.length + '. 2 tokens' + (all ? ' and a Sunshard.' : '.')).gold()); return
   }
@@ -537,5 +537,5 @@ BlockEvents.rightClicked('bottledsun:clean_bench', e => {
   if (String(e.hand) !== 'MAIN_HAND' || !e.server) return
   let q = e.block.pos.below(), box = String(BIR.BLOCK.getKey(e.level.getBlockState(q).getBlock())) === 'minecraft:barrel' ? e.level.getBlockEntity(q) : null, m = box ? smMaskIn(box) : null; if (!m) return
   let room = llRoom(e.level, e.block.pos, bfCount([box])), y = smYield(m, llScore(room) + (room[3][0] ? 0 : 1)), p = e.player
-  e.server.scheduleInTicks(1, () => p.tell(Text.of('  Mask: ' + SMG.briefs[m[0]].name + '. ' + y.per + ' chips a wafer, ' + y.s + '% of them Grade S, and ' + (y.duds < 1 ? Math.round(100 - y.duds * 100) + '% fewer duds.' : 'the usual number of duds.')).light_purple()))
+  e.server.scheduleInTicks(1, () => p.tell(Text.of('  Mask: ' + SMG.briefs[m[0]].name + '. ' + y.per + ' chips a wafer, ' + y.s + '% of them Grade S, and ' + (y.duds < 1 ? Math.round(100 - y.duds * 100) + '% fewer duds.' : 'the usual number of duds.')).lightPurple()))
 })

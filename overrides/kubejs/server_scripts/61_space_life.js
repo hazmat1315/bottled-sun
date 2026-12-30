@@ -56,10 +56,10 @@ const BL = {
   // samples to bring FROM a planet
   samples: {
     orbit: [['mekanism:raw_osmium', 'Raw Osmium from an asteroid', 32], ['minecraft:blue_ice', 'Blue Ice from an asteroid', 8], ['bottledsun:helium3', 'Helium-3', 4]],
-    moon: [['northstar:lunar_sapphire_shard', 'Lunar Sapphire Shards', 12], ['northstar:moon_sand', 'Moon Sand', 96], ['bottledsun:meteor_ore', 'Meteorite', 10]],
-    mars: [['northstar:raw_martian_iron_ore', 'Raw Martian Iron', 40], ['northstar:mars_sand', 'Mars Sand', 96], ['northstar:mars_gravel', 'Mars Gravel', 48]],
-    venus: [['northstar:volcanic_ash_item', 'Volcanic Ash', 40], ['northstar:venus_stone', 'Venus Stone', 96], ['northstar:raw_glowstone_ore', 'Raw Glowstone', 16]],
-    mercury: [['northstar:raw_tungsten_ore', 'Raw Tungsten', 24], ['northstar:mercury_stone', 'Mercury Stone', 96], ['bottledsun:flare_flask_full', 'Bottled Flares', 2]]
+    moon: [['northstar:lunar_sapphire_shard', 'Lunar Sapphire Shards (crush the blue blocks from a Moon geode)', 12], ['northstar:titanium_ingot', 'Titanium, smelted from Moon ore', 40], ['bottledsun:meteor_ore', 'Meteorite', 10]],
+    mars: [['northstar:raw_martian_iron_ore', 'Raw Martian Iron', 40], ['northstar:martian_steel_ingot', 'Martian Steel', 24]],
+    venus: [['northstar:volcanic_ash_item', 'Volcanic Ash', 40], ['northstar:raw_glowstone_ore', 'Raw Glowstone', 16]],
+    mercury: [['northstar:raw_tungsten_ore', 'Raw Tungsten', 24], ['northstar:tungsten_ingot', 'Tungsten', 24], ['bottledsun:flare_flask_full', 'Bottled Flares', 2]]
   },
   miles: { 4: 'long_ear', 9: 'meteor_net', 15: 'flare_sail' },   // jobs done: fitting earned
   upSay: { long_ear: 'Distress calls now come twice as often, and pods pay more.', meteor_net: 'Meteorites are now twice the size. Stand well back. Then stand well forward.', flare_sail: 'Masts now catch double, and every flare gives the Intake a free boost.' }
@@ -75,6 +75,8 @@ const blGet = server => {
   try { if (s) o = JSON.parse(s) } catch (x) { console.error('space: could not read the save: ' + x) }
   const def = { cd: {}, calls: {}, jobs: [], done: 0, crew: [], sites: {}, claim: {}, chart: {}, all: false, masts: [], crates: [], up: {}, boost: 0, box: 0, id: 1, track: null, day: -1, swaps: 0, met: {}, suns: 0 }
   for (let k in def) if (o[k] === undefined) o[k] = def[k]
+  if (!o.track || o.track.d) o.track = {}
+  for (let k in o.calls) if (o.calls[k].built === 1) o.calls[k].built = 0
   blS = o
   return blS
 }
@@ -102,7 +104,7 @@ const blTitle = (server, dim, a, b, c) => blIn(server, dim, p => {
 const blSound = (server, dim, s, pitch) => blIn(server, dim, p => server.runCommandSilent('execute as ' + p.username + ' at @s run playsound ' + s + ' master @s ~ ~ ~ 0.8 ' + pitch))
 const blFx = (server, dim, what, x, y, z, spread, n) => server.runCommandSilent('execute in ' + dim + ' run particle ' + what + ' ' + x + ' ' + y + ' ' + z + ' ' + spread + ' 0.02 ' + n + ' force')
 const blHurt = (server, p, n) => { if (!p.isCreative() && p.getHealth() > 6) server.runCommandSilent('damage ' + p.username + ' ' + n + ' minecraft:generic') }
-const blOpen = p => p.level.canSeeSky(p.blockPosition().above())
+const blOpen = p => !bfIndoors(p) && p.level.canSeeSky(p.blockPosition().above())
 const blWay = (dx, dz) => ['east', 'south east', 'south', 'south west', 'west', 'north west', 'north', 'north east'][((Math.round(Math.atan2(dz, dx) / (Math.PI / 4)) % 8) + 8) % 8]
 const blHave = (p, id) => { let v = p.inventory, n = 0; for (let i = 0; i < v.getContainerSize(); i++) { let q = v.getItem(i); if (!q.isEmpty() && bfId(q) === id) n += q.getCount() } return n }
 const blGive = (server, p, id, n) => { let q = p || server.players[0]; while (n > 0 && q) { let k = Math.min(n, Item.of(id).getMaxStackSize()); q.give(Item.of(id, k)); n -= k } }
@@ -274,7 +276,7 @@ const blCallStep = (server, dim, c, near, nd, t) => {
   }
   if (c.built !== 2) return
   if (t % 40 < 20) blFx(server, dim, 'minecraft:end_rod', c.px + 0.5, c.py + 14, c.pz + 0.5, '0.1 7 0.1', 14)
-  if (nd < 14 && c.tidy) { let green = Math.floor(t / 20) % 3 === 0; blFx(server, dim, green ? 'minecraft:happy_villager' : 'minecraft:lava', c.px + 0.5, c.py + 0.6, c.pz + 0.5, '0.5 0.5 0.5', green ? 8 : 2) }
+  if (nd < 14 && c.tidy) { let green = (t + 53) % 60 === 0, fx = (w, n) => blFx(server, dim, w, c.px + 0.5, c.py + 0.6, c.pz + 0.5, '0.5 0.5 0.5', n); if (green) for (let i = 0; i < 4; i++) server.scheduleInTicks(1 + i * 5, () => fx('minecraft:composter', 12)); else fx('minecraft:lava', 2) }
   if (nd < 22 && !c.met) {
     c.met = 1; blDirty = true
     let n = Math.random() < 0.6 ? blJump(server, level, near, { x: c.px, y: c.py, z: c.pz }, 'CLAIM JUMPERS', 0) : 0
@@ -288,7 +290,7 @@ BlockEvents.rightClicked('bottledsun:survival_pod', e => {
   if (!c) { if (BL.dims[dim] && !p.isCreative()) { e.block.set('bottledsun:works_grille'); p.tell(Text.of('Empty. They left a note: "Gone with the other ship. It had snacks."').gray()) } return }
   if (c.tidy && c.lock < 3) {
     if (String(e.item.id) === 'bottledsun:flare_flask_full') { blUsed = e.server.tickCount; e.item.shrink(1); blGive(e.server, p, 'bottledsun:flare_flask', 1); c.lock = 3; p.tell(Text.of('You point a small sunrise at the hinges. The hatch reconsiders.').gold()) }
-    else if (Math.floor(e.server.tickCount / 20) % 3 === 0) { c.lock++; e.server.runCommandSilent('execute as ' + p.username + ' at @s run playsound minecraft:block.note_block.bell master @s ~ ~ ~ 1 ' + (0.8 + c.lock * 0.3)); p.setStatusMessage(Text.of('Clunk. ' + c.lock + ' of 3.').green()) }
+    else if ((e.server.tickCount + 53) % 60 < 24) { c.lock++; e.server.runCommandSilent('execute as ' + p.username + ' at @s run playsound minecraft:block.note_block.bell master @s ~ ~ ~ 1 ' + (0.8 + c.lock * 0.3)); p.setStatusMessage(Text.of('Clunk. ' + c.lock + ' of 3.').green()) }
     else { c.lock = 0; e.server.runCommandSilent('execute as ' + p.username + ' at @s run playsound minecraft:block.note_block.bass master @s ~ ~ ~ 1 0.5'); p.setStatusMessage(Text.of('Wrong moment. The lock starts again. Wait for green.').red()) }
     blDirty = true
     if (c.lock < 3) return
@@ -376,9 +378,9 @@ const blSiteAt = (server, level, pos) => {
   man.getAllStructuresAt(pos).forEach((o, refs) => {
     if (hit) return
     if (!reg) reg = server.registryAccess().registryOrThrow(BL_REG.STRUCTURE)
-    let id = String(reg.getKey(o)), s = BL.sites.filter(x => x[1] === id && x[2] === dim)[0]; if (!s) return
+    let id = String(reg.getKey(o)), s = BL.sites.filter(x => x[1] === id && x[2] === (/_orbit$/.test(dim) ? 'northstar:earth_orbit' : dim))[0]; if (!s) return
     let st = man.getStructureAt(pos, o)
-    if (st && st.isValid()) { let c = st.getChunkPos(); hit = { s: s, key: s[0] + '@' + c.x + ',' + c.z } }
+    if (st && st.isValid()) { let c = st.getChunkPos(); hit = { s: s, key: s[0] + '@' + c.x + ',' + c.z + (dim === s[2] ? '' : '/' + dim) } }
   })
   return hit
 }
@@ -389,7 +391,7 @@ const blLook = (server, p) => {
   blLast[u] = key; if (!f) return
   let S = blS, n = p.username, claimed = S.claim[f.key]
   server.runCommandSilent('title ' + n + ' times 10 50 20'); server.runCommandSilent('title ' + n + ' subtitle ' + JSON.stringify({ text: f.s[4], color: 'gray' })); server.runCommandSilent('title ' + n + ' title ' + JSON.stringify({ text: f.s[3], color: 'gold' }))
-  if (S.track && S.track.s === f.s[0]) { S.track = null; blDirty = true }
+  let T0 = S.track[u]; if (T0 && T0.s === f.s[0]) { delete S.track[u]; blDirty = true }
   if (claimed) return
   p.setStatusMessage(Text.of('Not surveyed yet. Plant a Survey Beacon anywhere inside.').aqua())
   if (claimed === undefined) { S.claim[f.key] = 0; blDirty = true; if (Math.random() < 0.45) blJump(server, p.level, p, { x: p.x, y: p.y, z: p.z }, 'STOWAWAYS', 0) }
@@ -397,7 +399,7 @@ const blLook = (server, p) => {
 BlockEvents.placed('bottledsun:survey_beacon', e => {
   let p = e.entity; if (!e.server || !p || !p.isPlayer()) return
   let S = blGet(e.server), f = null; try { f = blSiteAt(e.server, e.level, e.block.pos) } catch (x) { console.warn('survey plant: ' + x) }
-  if (!f) { p.tell(Text.of(BL.dims[String(e.level.dimension)] ? 'Nothing here worth surveying. It makes a nice lamp, though.' : 'This is a tool for space. Down here everybody already knows where they are.').gray()); return }
+  if (!f) { p.tell(Text.of(/^northstar:/.test(String(e.level.dimension)) ? 'Nothing here worth surveying. It makes a nice lamp, though.' : 'This is a tool for space. Down here everybody already knows where they are.').gray()); return }
   if (S.claim[f.key]) { p.tell(Text.of('You have already surveyed this place.').gray()); return }
   let first = !S.sites[f.s[0]], tok = first ? 6 + BL.dims[f.s[2]].extra : 3
   blAdv(p, 'survey'); S.claim[f.key] = 1; S.sites[f.s[0]] = (S.sites[f.s[0]] || 0) + 1
@@ -406,7 +408,7 @@ BlockEvents.placed('bottledsun:survey_beacon', e => {
   p.tell(Text.of('Surveyed: ' + f.s[3] + '. ' + tok + ' tokens. (' + Object.keys(S.sites).length + ' of ' + BL.sites.length + ' kinds of place)').green())
   if (first && f.s[0] === 'orbital_station') { try { if (Item.exists('bottledsun:notes_7')) { p.give('bottledsun:notes_7'); p.tell(Text.of('Wedged under a console: the notes for Revision 7. Slightly toasted.').gold()) } } catch (x) { } }
   S.jobs.forEach(j => { if (j.t === 'survey' && j.d === f.s[2]) blDone(e.server, j, p, null) })
-  if (S.track && S.track.d === f.s[2] && S.track.s) S.track = null
+  for (let k in S.track) if (S.track[k].s === f.s[0]) delete S.track[k]
   blChart(e.server, p); blFill(e.server); blSave(e.server)
 })
 const blLeft = (S, dim) => BL.sites.filter(s => (!dim || s[2] === dim) && !S.sites[s[0]])
@@ -432,14 +434,14 @@ const blFind = (server, p, key, fresh) => {
   try { q = level.findNearestMapStructure(tag, p.blockPosition(), 14, !!fresh) } catch (x) { console.warn('survey chart: ' + x) }
   if (!q) return null
   let s = BL.sites.filter(x => x[0] === key)[0]
-  blS.track = { d: blDim(p), x: q.getX() + 8, z: q.getZ() + 8, y: null, l: s[3], s: key }; blDirty = true
+  blS.track[String(p.uuid)] = { d: blDim(p), x: q.getX() + 8, z: q.getZ() + 8, y: null, l: s[3], s: key }; blDirty = true
   p.tell(Text.of('Marked: ' + s[3] + ', near ' + (q.getX() + 8) + ', ' + (q.getZ() + 8) + '. Follow the arrow.' + (blDim(p) === 'northstar:earth_orbit' ? ' Look between height 60 and 150.' : '')).gold())
-  return blS.track
+  return blS.track[String(p.uuid)]
 }
 ServerEvents.basicPublicCommand('survey', e => {
   let p = e.player; if (!p) return
   let S = blGet(e.server), a = String(e.input || '').trim().split(/\s+/)
-  if (a[0] === 'stop') { S.track = null; blSave(e.server); p.tell(Text.of('Arrow off.').gray()); return }
+  if (a[0] === 'stop') { delete S.track[String(p.uuid)]; blSave(e.server); p.tell(Text.of('Arrow off.').gray()); return }
   if (a[0] === 'chart') {
     let s = BL.sites.filter(x => x[0] === a[1])[0]; if (!s) { p.tell(Text.of('No such place. Try /survey.').red()); return }
     if (s[2] !== blDim(p)) { p.tell(Text.of('You have to be ' + BL.dims[s[2]].at + ' to look for that.').red()); return }
@@ -478,7 +480,7 @@ const blFill = server => {
     if (t === 'deliver') { let l = BL.bring[k].filter(x => x[3] <= st); it = blOne(l) } else if (t === 'sample') it = blOne(BL.samples[k])
     if (S.jobs.some(j => j.d === d && j.t === t && (!it || j.i === it[0])) || S.jobs.filter(j => j.t === t).length > 1) continue
     let n = it ? it[2] : 1; if (n > 4) n = Math.max(1, Math.round(n * (1 + Math.max(0, st - 5) * 0.12)))
-    let j = { id: S.id++, t: t, d: d, n: n, h: 0, w: blOne(BL.who), tok: { deliver: 5, sample: 5, survey: 7, relay: 6, rescue: 7, clear: 8 }[t] + BL.dims[d].extra + Math.floor(st / 3) }
+    let j = { id: S.id++, t: t, d: d, n: n, h: 0, w: blOne(BL.who), tok: (it && /ingot$/.test(it[0]) ? 4 : 0) + { deliver: 5, sample: 5, survey: 7, relay: 6, rescue: 7, clear: 8 }[t] + BL.dims[d].extra + Math.floor(st / 3) }
     if (it) { j.i = it[0]; j.m = it[1] }
     let r = Math.random(); if (r < 0.14) j.b = ['bottledsun:sealed_patent', 1, 'a Lost Patent']; else if (r < 0.3) j.b = ['bottledsun:helium3', 6, '6 helium-3']; else if (r < 0.4) j.b = ['bottledsun:flare_flask', 2, '2 flasks']; else if (r < 0.44 && S.done >= 10 && S.suns < 2) { j.b = ['bottledsun:sunshard', 1, 'a Sunshard']; S.suns++ }   // two in a lifetime
     S.jobs.push(j)
@@ -499,7 +501,7 @@ const blWhat = j => {
 const blDone = (server, j, p, B) => {
   let S = blS; if (S.jobs.indexOf(j) < 0) return
   S.jobs = S.jobs.filter(x => x !== j); S.done++; blDirty = true
-  if (S.track && S.track.j === j.id) S.track = null
+  for (let k in S.track) if (S.track[k].j === j.id) delete S.track[k]
   let pay = (id, n) => { if (B) bfPut(B.level, B.box, B.pos, id, n); else blGive(server, p, id, n) }
   pay('bottledsun:works_token', blWage(j)); if (j.b) pay(j.b[0], j.b[1])
   bsSay(server, 'Job done for ' + j.w + ': ' + blWage(j) + ' tokens' + (j.b ? ' and ' + j.b[2] : '') + (B ? ', in the barrel under the mast.' : '.') + ' (' + S.done + ' jobs)', 'green')
@@ -539,15 +541,15 @@ ServerEvents.basicPublicCommand('jobs', e => {
     let day = Math.floor(blOver(e.server).getLevelData().getDayTime() / 24000); if (S.day !== day) { S.day = day; S.swaps = 0 }
     if (j.h > 0) p.tell(Text.of('You have already handed in part of that one.').red())
     else if (S.swaps >= 3) p.tell(Text.of('Three swaps a day. The clerk has a system. It is the same clerk.').red())
-    else { S.swaps++; if (S.track && S.track.j === j.id) S.track = null; if (j.b && j.b[0] === 'bottledsun:sunshard') S.suns--; S.jobs.splice(n - 1, 1); blFill(e.server) }
+    else { S.swaps++; for (let k in S.track) if (S.track[k].j === j.id) delete S.track[k]; if (j.b && j.b[0] === 'bottledsun:sunshard') S.suns--; S.jobs.splice(n - 1, 1); blFill(e.server) }
   } else if (a[0] === 'track' && j) {
     if (j.t === 'sample' || j.t === 'deliver' && dim === j.d) { p.tell(Text.of('Right-click a Relay Mast with the goods on you, or put them in the barrel under it.').aqua()); return }
     if (dim !== j.d) { p.tell(Text.of('That one is ' + BL.dims[j.d].at + '. Track it again when you get there.').aqua()); return }
     if (j.t === 'survey') { let l = blLeft(S, dim), s = l.length ? blOne(l) : blOne(BL.sites.filter(x => x[2] === dim)); if (!blFind(e.server, p, s[0], !l.length)) p.tell(Text.of('Nothing found nearby. Move on a few hundred blocks and track it again.').gray()) }
-    else if (j.t === 'rescue') { if (S.calls[dim]) { S.track = null; p.tell(Text.of('The arrow already points at the call.').aqua()) } else { S.cd['call:' + dim] = Math.min(S.cd['call:' + dim] || 60, 60); p.tell(Text.of('Nobody is in trouble right now. Give it a minute.').aqua()) } }
+    else if (j.t === 'rescue') { if (S.calls[dim]) { delete S.track[String(p.uuid)]; p.tell(Text.of('The arrow already points at the call.').aqua()) } else { S.cd['call:' + dim] = Math.min(S.cd['call:' + dim] || 60, 60); p.tell(Text.of('Nobody is in trouble right now. Give it a minute.').aqua()) } }
     else {
       if (j.x === undefined) { let g = Math.random() * Math.PI * 2, r = 160 + Math.random() * 160; j.x = Math.floor(p.x + Math.cos(g) * r); j.z = Math.floor(p.z + Math.sin(g) * r); if (!BL.dims[dim].soil) j.y = Math.max(40, Math.min(180, Math.floor(p.y) + blRnd(-20, 20))) }
-      S.track = { d: dim, x: j.x, z: j.z, y: j.y === undefined ? null : j.y, l: j.t === 'relay' ? 'Relay spot' : 'Claim jumpers', j: j.id }
+      S.track[String(p.uuid)] = { d: dim, x: j.x, z: j.z, y: j.y === undefined ? null : j.y, l: j.t === 'relay' ? 'Relay spot' : 'Claim jumpers', j: j.id }
       p.tell(Text.of(j.t === 'relay' ? 'Marked. Put a Relay Mast within 12 blocks of it.' + (BL.dims[dim].soil ? '' : ' Bring something to stand it on.') : 'Marked. Bring a friend, or something louder.').aqua())
     }
     blSave(e.server); return
@@ -612,7 +614,7 @@ const blCount = (key, first) => { let S = blS; if (S.cd[key] === undefined) S.cd
 const blSecond = (server, t) => {
   let S = blGet(server), who = {}, any = false
   server.players.forEach(p => {
-    let d = blDim(p), D = BL.dims[d]; if (t % 40 === 7) blFlyCheck(server, p, !!D)
+    let d = blDim(p), D = BL.dims[d]; if (t % 40 === 7) blFlyCheck(server, p, /^northstar:/.test(d))
     if (!D || p.isSpectator()) return
     any = true; (who[d] || (who[d] = [])).push(p)
     if (!S.met[String(p.uuid)]) {
@@ -633,8 +635,8 @@ const blSecond = (server, t) => {
       else if (blCount('call:' + dim, 240) <= 0) { S.cd['call:' + dim] = Math.round(blRnd(840, 1380) * (S.up.long_ear ? 0.5 : 1)); blCall(server, dim, blOne(ps)) }
       // the arrow: a marked place first, then the call
       if (t % 40 === 7) ps.forEach(p => {
-        let T = S.track && S.track.d === dim ? S.track : null
-        if (T) { let d = blArrow(p, T, T.l); if (d < 12 && !T.j) { S.track = null; blDirty = true } }
+        let T = S.track[String(p.uuid)]; if (T && T.d !== dim) T = null
+        if (T) { let d = blArrow(p, T, T.l); if (d < 12 && !T.j) { delete S.track[String(p.uuid)]; blDirty = true } }
         else if (S.calls[dim]) blArrow(p, S.calls[dim], 'Distress call')
       })
       // claim jumpers from the board

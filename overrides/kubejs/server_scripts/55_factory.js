@@ -350,15 +350,16 @@ BlockEvents.rightClicked('bottledsun:drone_pad', e => {
 
 // ------------------------------------------------------------------ every world has a rule
 const BF_RULE = { 'northstar:earth_orbit': 'Orbit. There is no smog here, and no floor. Look for ore in the drifting rocks.', 'northstar:moon': 'The Moon. Everything weighs less, so you dig faster here.', 'northstar:mars': 'Mars. Dust storms roll in every few minutes. Get under a roof when the sky goes.', 'northstar:venus': 'Venus. The air eats armour. Do not stand around in the open.', 'northstar:mercury': 'Mercury. Deadly in daylight, quick and rich at night.' }
+const bfIndoors = p => { let v = p.vehicle; return !!v && /^haldensub:(shuttle|hauler)$/.test(String(v.type)) }
 const bfWorlds = (server, t) => server.players.forEach(p => {
   let d = String(p.level.dimension); if (!BF_RULE[d] || p.isSpectator()) return
   let F = bfGet(server)
   if (!F.seen[d]) { F.seen[d] = true; bfSave(server); server.runCommandSilent('title ' + p.username + ' title {"text":"' + BSF.drones[d][0].toUpperCase() + '","color":"aqua","bold":true}') ; p.tell(Text.of(BF_RULE[d]).aqua()); p.tell(Text.of('Prospector drones can fly here from now on.').gray()) }
   if (p.isCreative()) return
-  let open = p.level.canSeeSky(p.blockPosition().above()), fx = (id, s, a) => p.potionEffects.add(id, s * 20, a || 0, true, false)
+  let open = !bfIndoors(p) && p.level.canSeeSky(p.blockPosition().above()), fx = (id, s, a) => p.potionEffects.add(id, s * 20, a || 0, true, false)
   if (d === 'northstar:moon') fx('minecraft:haste', 12, 1)
   if (d === 'northstar:mars' && open && t % 7200 < 1200) { fx('minecraft:blindness', 3); fx('minecraft:slowness', 6); if (t % 7200 < 100) p.setStatusMessage(Text.of('Dust storm. Get under cover.').gold()) }
-  if (d === 'northstar:venus' && open) server.runCommandSilent('damage ' + p.username + ' 1 minecraft:generic'), ['head', 'chest', 'legs', 'feet'].forEach(s => { let a = p.getItemBySlot(s); if (a && !a.isEmpty() && a.isDamageableItem()) a.setDamageValue(Math.min(a.getMaxDamage() - 1, a.getDamageValue() + 2)) })
+  if (d === 'northstar:venus' && open && !blCharted(server, d)) server.runCommandSilent('damage ' + p.username + ' 1 minecraft:generic'), ['head', 'chest', 'legs', 'feet'].forEach(s => { let a = p.getItemBySlot(s); if (a && !a.isEmpty() && a.isDamageableItem()) a.setDamageValue(Math.min(a.getMaxDamage() - 1, a.getDamageValue() + 2)) })
   if (d === 'northstar:mercury') { if (p.level.isDay()) { if (open && !/space_suit|mekasuit/.test(String(p.headArmorItem.id))) p.setRemainingFireTicks(80) } else { fx('minecraft:haste', 12, 1); fx('minecraft:speed', 12, 0) } }
 })
 

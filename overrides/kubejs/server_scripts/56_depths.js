@@ -7,7 +7,7 @@ const BD = {
   // how deep a suit is rated, best match wins
   suits: [[/mekasuit_helmet/, 320], [/martian_steel_space_suit_helmet/, 240], [/netherite_diving_helmet/, 190], [/scuba_mask|iron_space_suit_helmet/, 130], [/diving_helmet/, 80]],
   cool: { 'bottledsun:coolant_cell': 18, 'minecraft:blue_ice': 30, 'minecraft:packed_ice': 12, 'minecraft:ice': 3, 'minecraft:snow_block': 2 },   // rounds of 10 seconds
-  plate: { 'create:iron_sheet': 1, 'mekanism:plate_steel': 3, 'tfmg:heavy_plate': 4, 'createbigcannons:steel_sheet': 3, 'bottledsun:pressure_alloy': 12 },
+  plate: { 'create:iron_sheet': 1, 'sta:steel_sheet': 3, 'cgs:steel_sheet': 3, 'tfmg:heavy_plate': 4, 'bottledsun:pressure_alloy': 12 },
   hello: {
     'bottledsun:deep': ['THE DEEP', 'Revision Five was built down here, where the sea could cool it.', ['Pressure crushes you past your suit\'s rating. Watch the depth line in the corner.', 'Stay near the bell to breathe. A Habitat Core makes a dry place of your own.', 'The good ore is further down.']],
     'bottledsun:underworks': ['THE UNDERWORKS', 'Halden sealed these levels. Revision Three is still warm.', ['The heat builds up. Water, Coolant Cells and Coolant Posts bring it down.', 'The lower you go, the faster it climbs, and the better the ore.', 'Lost Machines come apart into useful bits.']],
@@ -81,7 +81,7 @@ for (let k in BD.gate) {
       if (!bdRate(p)) { p.tell(Text.of('You are dressed for lunch. Wear a diving helmet or any sealed suit first.').red()); return }
     }
     if (dim === BD.under && b.y > 0) { p.tell(Text.of('The cable is not that long. Put the cage below Y 0.').red()); return }
-    D.homes[p.uuid] = [b.x, b.y, b.z]; bdSave(s)
+    D.homes[p.uuid] = [Math.floor(p.x), Math.floor(p.y), Math.floor(p.z) - 1]; bdSave(s)
     let q = bdPad(s, dim, b.x, b.z); bdGo(s, p, dim, q[0], q[1], q[2]); bdArrive(s, p, dim); e.cancel()
   })
   BlockEvents.broken(id, e => { if (String(e.level.dimension) !== BD.home && !(e.player && e.player.isCreative())) { if (e.player) e.player.setStatusMessage(Text.of('Bolted down. It is your way home, so that is probably for the best.').gold()); e.cancel() } })
@@ -139,7 +139,7 @@ const BD_IN = (() => { let o = []; for (let y = 6; y >= -2; y--) for (let x = -6
 const bdLamp = (level, m) => [[4, -3, 4], [-4, -3, 4], [4, -3, -4], [-4, -3, -4]].forEach(o => bdSet(level, m.x + o[0], m.y + 1 + o[1], m.z + o[2], 'bottledsun:hull_light'))
 const bdHabitat = (server, level, m) => {
   let pos = new BPos(m.x, m.y, m.z), box = level.getBlockEntity(pos); if (!box || !box.getContainerSize) return
-  let have = bfCount([box]), depth = Math.max(0, BD.sea - m.y), oy = m.y + 1, eat = n => { for (let id in BD.plate) while (n > 0 && have[id] > 0) { bfTake([box], id, 1); have[id]--; n -= BD.plate[id] } return n <= 0 }
+  let have = bfCount([box]), depth = Math.max(0, BD.sea - m.y), oy = m.y + 1, spare = 0, sum = () => { let s = 0; for (let id in BD.plate) s += (have[id] || 0) * BD.plate[id]; return s }, eat = n => { if (sum() < n) return false; for (let id in BD.plate) while (n > 0 && have[id] > 0) { bfTake([box], id, 1); have[id]--; n -= BD.plate[id] } spare = -n; return true }
   if (!m.built) {
     let pts = 0; for (let id in BD.plate) pts += (have[id] || 0) * BD.plate[id]
     if (pts < 96) { m.wait = 96 - pts; return }
@@ -149,10 +149,10 @@ const bdHabitat = (server, level, m) => {
     return
   }
   // upkeep: deeper water leans harder
+  if (m.hp <= 0) { if (eat(24)) { m.hp = 10; m.store = 1 + spare } else m.store = 0 }
   m.store = (m.store || 0) - (1 + depth / 80) / 6
-  if (m.store <= 0) { if (eat(1)) m.store += 1; else m.store = 0 }
+  if (m.store <= 0) { if (m.hp > 0 && eat(1)) m.store = 1 + spare; else m.store = 0 }
   if (m.store > 0) {
-    if (m.hp <= 0) { if (!eat(24)) return; m.hp = 10 }
     m.hp = Math.min(100, m.hp + 12); let fixed = 0
     for (let i = 0; i < BD_SHELL.length && fixed < 24; i++) { let c = BD_SHELL[i]; if (/^minecraft:(water|air|bubble_column)$/.test(bdBlk(level, m.x + c[0], oy + c[1], m.z + c[2]))) { bdShellAt(level, m, oy, c); fixed++ } }
     if (fixed) bdDoor(server, m, oy)
@@ -229,15 +229,20 @@ ServerEvents.basicPublicCommand('notes', e => {
   ;[[3, 'the Underworks, in the boiler room'], [5, 'the Deep, in the big laboratory'], [7, 'the orbital station'], [8, 'the Crater, beside Revision Eight']].forEach(x => { let have = D.notes.indexOf(x[0]) >= 0; p.tell(Text.of('  Revision ' + x[0] + ': ' + (have ? 'on file [copy, 2 tokens]' : 'missing. Last seen in ' + x[1] + '.')).color(have ? 'green' : 'gray').clickRunCommand('/notes ' + x[0])) })
 })
 // Revision Eight wakes up when you touch it. Stay alive (or just stay calm) through three pulses
-BlockEvents.rightClicked('bottledsun:revision_core', e => {
-  if (String(e.hand) !== 'MAIN_HAND' || !e.server) return
-  let s = e.server, p = e.player, D = bdGet(s), miss = [3, 5, 7, 8].filter(n => D.notes.indexOf(n) < 0)
+// the core hangs in a cage of glass, so touching the glass next to it counts too
+BlockEvents.rightClicked('bottledsun:crater_glass', e => {
+  if (String(e.hand) !== 'MAIN_HAND' || !e.server || String(e.level.dimension) !== BD.crater) return
+  let b = e.block; for (let x = -2; x <= 2; x++) for (let y = -2; y <= 3; y++) for (let z = -2; z <= 2; z++) if (bdBlk(e.level, b.x + x, b.y + y, b.z + z) === 'bottledsun:revision_core') { bdTouch(e.server, e.player, { x: b.x + x, y: b.y + y, z: b.z + z }); e.cancel() }
+})
+BlockEvents.rightClicked('bottledsun:revision_core', e => { if (String(e.hand) === 'MAIN_HAND' && e.server) bdTouch(e.server, e.player, e.block) })
+const bdTouch = (s, p, at) => {
+  let D = bdGet(s), miss = [3, 5, 7, 8].filter(n => D.notes.indexOf(n) < 0)
   if (D.plan) { p.tell(Text.of('It is quiet now. It got what it wanted: somebody read it properly.').lightPurple()); if (p.inventory.count('bottledsun:rev10_plan') < 1) p.give('bottledsun:rev10_plan'); return }
   if (miss.length) { p.tell(Text.of('It is still running, just. You cannot tell what went wrong without the notes from Revision ' + miss.join(', ') + '. (/notes)').lightPurple()); return }
   if (bdFight) { p.tell(Text.of('It is already awake.').lightPurple()); return }
-  bdFight = { x: e.block.x, y: e.block.y, z: e.block.z, wave: 0, next: s.tickCount + 60, m: [], calm: bsPeace(s.getLevel(BD.home)) }
+  bdFight = { x: at.x, y: at.y, z: at.z, wave: 0, next: s.tickCount + 60, m: [], calm: bsPeace(s.getLevel(BD.home)) }
   bsTitle(s, 'REVISION EIGHT', bdFight.calm ? 'Stay close. Let it finish its sentence.' : 'It remembers the staff.', 'light_purple')
-})
+}
 const BD_ECHO = ['Echo of the Foreman', 'Echo of Payroll', 'Echo of Dave, Again', 'Echo of the Safety Officer', 'Echo of Whoever Had the Fork', 'Echo of an Apprentice', 'Echo of the Night Watch', 'Echo of Somebody Important']
 const bdCore = (server, t) => {
   let f = bdFight; if (!f || t < f.next) return
@@ -277,5 +282,5 @@ const bdGoal = server => {
   if (st < 9 || D.plan) return ''
   let miss = [3, 5, 7].filter(n => D.notes.indexOf(n) < 0)
   if (st < 10) return ''
-  return miss.length ? 'Find the notes: Revision ' + miss.join(', ') : 'Build the Crater Gate'
+  return miss.length ? 'Find the notes: Revision ' + miss.join(', ') : !Object.keys(D.seen).some(k => k.indexOf(BD.crater) === 0) ? 'Build the Crater Gate' : D.notes.indexOf(8) < 0 ? 'Crater: find the notes beside Revision Eight' : 'Crater: touch Revision Eight'
 }

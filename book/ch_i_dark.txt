@@ -63,7 +63,7 @@ ld_heart | Something Fell Off | It is humming | bottledsun:swarm_heart | 16 bott
 
 ld_gate | A Hole in the Sky | Mind the step | bottledsun:star_gate | 8 minecraft:golden_carrot, 4 ae2:fluix_pearl | ld_heart
   Eight revisions made a light. Eight lights went out. They all went to the same place, and now you have enough power to hold the door open.
-  Put it down somewhere clear, 9 wide and 9 tall, and walk through. Bring lunch.
+  Put it down somewhere clear, 9 wide and 9 tall, and walk through. Bring lunch. The gate takes two Books of Answers and a Plasma Core.
 
 ld_arrive | The Long Dark | Your eyes will adjust. Your nerves are your own business | dimension bottledsun:long_dark | 8 bottledsun:works_token | ld_gate
   Eight dead suns, one for each revision. The Sling Pads round the edge will throw you at them. This is the approved method.
@@ -71,10 +71,10 @@ ld_arrive | The Long Dark | Your eyes will adjust. Your nerves are your own busi
 
 ld_dock | Jump Leads | Red to red, black to void | bottledsun:ignition_dock | 2 sta:steel_casing, xp 200 | ld_arrive
   Right-click a Broken Dock with one of these. The sun will notice you, and tell you what it wants.
-  You will need nine of these in the end.
+  You will need nine of these in the end, and each one takes a Book of Answers.
 
 ld_uplink | Post Room | Your parcel has been left with a neighbour, 900 light years away | bottledsun:star_uplink | 9 minecraft:barrel, 8 create:andesite_funnel | ld_dock
-  Works like the Intake: put it on a 3x3 of barrels and run your belts in. It also needs a serious power cable.
+  Works like the Intake: put it on a 3x3 of barrels and run your belts in. It also needs a serious power cable, and a Book of Answers to build.
   Whatever you feed it turns up at the suns at once, whether or not you are there, so you can stop carrying things.
 
 ld_star | A Star, To Go | Lid on. Always lid on | bottledsun:bottled_star | 2 mekanismgenerators:hohlraum | ld_dock
