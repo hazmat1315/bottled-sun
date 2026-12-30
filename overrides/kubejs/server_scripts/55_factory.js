@@ -10,17 +10,19 @@ const BSF = {
     { units: 110, parts: [['tfmg:plastic_sheet', 2, 'Plastic'], ['mekanism:ingot_steel|tfmg:steel_ingot|sta:steel_ingot', 3, 'Steel'], ['create:precision_mechanism', 1, 'Precision Mechanisms'], ['create:brass_sheet', 2, 'Brass Sheets']] },
     { units: 120, parts: [['sta:yellowcake', 2, 'Yellowcake'], ['sta:zirconium_ingot', 2, 'Zirconium'], ['tfmg:plastic_sheet', 2, 'Plastic'], ['mekanism:ingot_steel|tfmg:steel_ingot|sta:steel_ingot', 2, 'Steel']] },
     { units: 120, parts: [['sta:steel_casing', 2, 'Steel Casings'], ['ae2:engineering_processor', 1, 'Engineering Processors'], ['mekanism:ingot_steel|tfmg:steel_ingot|sta:steel_ingot', 4, 'Steel'], ['tfmg:plastic_sheet', 1, 'Plastic']] },
-    { units: 120, parts: [['create:iron_sheet', 8, 'Iron Sheets'], ['create:brass_sheet', 4, 'Brass Sheets'], ['bottledsun:core_sample', 1, 'Core Samples'], ['mekanism:ingot_steel|tfmg:steel_ingot|sta:steel_ingot', 6, 'Steel'], ['tfmg:plastic_sheet', 3, 'Plastic'], ['sta:yellowcake', 2, 'Yellowcake'], ['sta:steel_casing', 2, 'Steel Casings'], ['mekanism:basic_control_circuit', 1, 'Basic Circuits']] }
+    { units: 120, parts: [['create:iron_sheet', 8, 'Iron Sheets'], ['create:brass_sheet', 4, 'Brass Sheets'], ['bottledsun:core_sample', 1, 'Core Samples'], ['mekanism:ingot_steel|tfmg:steel_ingot|sta:steel_ingot', 6, 'Steel'], ['tfmg:plastic_sheet', 3, 'Plastic'], ['sta:yellowcake', 2, 'Yellowcake'], ['sta:steel_casing', 2, 'Steel Casings'], ['mekanism:basic_control_circuit', 1, 'Basic Circuits']] },
+    { units: 130, parts: [['mekanism:hdpe_sheet', 1, 'HDPE'], ['mekanism:alloy_atomic', 1, 'Atomic Alloy'], ['mekanism:ingot_steel|tfmg:steel_ingot|sta:steel_ingot', 6, 'Steel'], ['create:precision_mechanism', 2, 'Precision Mechanisms'], ['sta:zirconium_ingot', 3, 'Zirconium'], ['create:electron_tube', 2, 'Electron Tubes']] },
+    { units: 140, parts: [['tfmg:aluminum_sheet', 6, 'Aluminium Sheets'], ['ae2:silicon|tfmg:silicon_ingot', 6, 'Silicon'], ['northstar:titanium_ingot', 2, 'Titanium'], ['tfmg:plastic_sheet', 3, 'Plastic'], ['mekanism:ingot_steel|tfmg:steel_ingot|sta:steel_ingot', 8, 'Steel'], ['mekanism:advanced_control_circuit', 1, 'Advanced Circuits']] }
   ],
   mult: [0.5, 1, 1.25, 1.5], free: [4, 2, 2, 2],
-  names: ['The First Order', 'The Brass Order', 'The Deep Order', 'The Steel Order', 'The Plastics Order', 'The Yellow Order', 'The Casing Order', 'First Light'],
-  coreNames: ['Andesite Core', 'Brass Core', 'Deep Core', 'Pressure Core', 'Logic Core', 'Fissile Core', 'Critical Core', 'Plasma Core'],
-  perks: ['The Stamping Die: 8 ingots become 8 sheets by hand. Hand-pressing is over.', 'The Fitting Jig: pipes, funnels and belts by the armful.', 'Long arms: you can build and reach 3 blocks further.', 'The Heavy Mould: heavy plate, steel sheet and pipe in bulk.', 'Site boots: you step up full blocks and falling no longer hurts much.', 'Flight: you can fly freely within 160 blocks of the Bottle.', 'Site radio: you run faster, and prospector drones can fly.', 'First Light: you can fly anywhere in the Overworld, and the fusion controller can be built.'],
-  gifts: ['bottledsun:stamping_die', 'bottledsun:pipe_jig', null, 'bottledsun:casting_mould', null, null, null, null],
+  names: ['The First Order', 'The Brass Order', 'The Deep Order', 'The Steel Order', 'The Plastics Order', 'The Yellow Order', 'The Casing Order', 'First Light', 'The Quiet Order', 'The Sky Order'],
+  coreNames: ['Andesite Core', 'Brass Core', 'Deep Core', 'Pressure Core', 'Logic Core', 'Fissile Core', 'Critical Core', 'Plasma Core', 'Bottled Sun', 'Revision 10'],
+  perks: ['The Stamping Die: 8 ingots become 8 sheets by hand. Hand-pressing is over.', 'The Fitting Jig: pipes, funnels and belts by the armful.', 'Long arms: you can build and reach 3 blocks further.', 'The Heavy Mould: heavy plate, steel sheet and pipe in bulk.', 'Site boots: you step up full blocks and falling no longer hurts much.', 'Flight: you can fly freely within 160 blocks of the Bottle.', 'Site radio: you run faster, and prospector drones can fly.', 'First Light: you can fly anywhere in the Overworld, and the fusion controller can be built.', 'Quiet Hands: everything breaks half again as fast.', 'Sky Legs: you jump over full blocks and a bit. Seal X builds railguns.'],
+  gifts: ['bottledsun:stamping_die', 'bottledsun:pipe_jig', null, 'bottledsun:casting_mould', null, null, null, null, null, null],
   // surplus: points per item. 100 points make a token
   worth: { 'create:andesite_alloy': 0.2, 'create:iron_sheet': 1.5, 'create:copper_sheet': 1.5, 'create:golden_sheet': 2, 'minecraft:iron_ingot': 1, 'minecraft:copper_ingot': 1, 'minecraft:gold_ingot': 1.5, 'create:zinc_ingot': 1, 'create:brass_ingot': 2, 'create:brass_sheet': 2, 'create:electron_tube': 5, 'create:precision_mechanism': 12, 'create:crushed_raw_iron': 0.8, 'create:crushed_raw_copper': 0.8, 'create:crushed_raw_zinc': 0.8, 'create:crushed_raw_gold': 1, 'mekanism:ingot_steel': 3, 'tfmg:steel_ingot': 3, 'sta:steel_ingot': 3, 'tfmg:cast_iron_ingot': 1.5, 'tfmg:coal_coke': 1.5, 'tfmg:slag': 0.5, 'tfmg:plastic_sheet': 6, 'tfmg:circuit_board': 40, 'tfmg:steel_mechanism': 15, 'sta:yellowcake': 5, 'sta:zirconium_ingot': 3, 'sta:steel_casing': 4, 'ae2:engineering_processor': 6, 'ae2:logic_processor': 5, 'ae2:calculation_processor': 5, 'mekanism:basic_control_circuit': 8, 'mekanism:hdpe_sheet': 10, 'bottledsun:salvage': 6, 'mekanism:ingot_osmium': 1.5, 'mekanism:ingot_tin': 1, 'mekanism:ingot_lead': 1, 'tfmg:nickel_ingot': 1.5, 'minecraft:quartz': 0.8, 'minecraft:redstone': 0.3, 'minecraft:lapis_lazuli': 0.2 },
   // town orders: [needs stage, item, name, amount, tokens]
-  town: [[0, 'create:andesite_alloy', 'Andesite Alloy', 64, 2], [0, 'create:iron_sheet', 'Iron Sheets', 96, 3], [0, 'create:copper_sheet', 'Copper Sheets', 96, 3], [0, 'minecraft:bread', 'Bread', 64, 2], [0, 'create:shaft', 'Shafts', 128, 2], [0, 'create:cogwheel', 'Cogwheels', 128, 3], [1, 'create:brass_ingot', 'Brass', 128, 4], [1, 'create:electron_tube', 'Electron Tubes', 48, 5], [1, 'create:precision_mechanism', 'Precision Mechanisms', 24, 6], [1, 'create:brass_casing', 'Brass Casings', 96, 4], [2, 'create:crushed_raw_iron', 'Crushed Iron', 384, 5], [2, 'minecraft:redstone', 'Redstone', 256, 4], [2, 'create:sturdy_sheet', 'Sturdy Sheets', 24, 5], [3, 'mekanism:ingot_steel', 'Steel Ingots', 256, 8], [3, 'tfmg:coal_coke', 'Coal Coke', 256, 6], [3, 'tfmg:steel_mechanism', 'Steel Mechanisms', 16, 8], [4, 'tfmg:plastic_sheet', 'Plastic', 192, 10], [4, 'ae2:engineering_processor', 'Engineering Processors', 64, 8], [4, 'tfmg:circuit_board', 'Circuit Boards', 16, 12], [5, 'sta:yellowcake', 'Yellowcake (they say it is for a school)', 96, 10], [5, 'sta:zirconium_ingot', 'Zirconium', 96, 8], [6, 'sta:steel_casing', 'Steel Casings', 96, 12], [7, 'mekanism:basic_control_circuit', 'Basic Circuits', 96, 12], [7, 'mekanism:hdpe_sheet', 'HDPE', 64, 14]],
+  town: [[4, 'bottledsun:abyssal_nodule', 'Abyssal Nodules', 128, 8], [3, 'bottledsun:cinder', 'Cinder', 64, 7], [9, 'mekanism:hdpe_sheet', 'HDPE', 96, 14], [9, 'tfmg:aluminum_sheet', 'Aluminium Sheets', 512, 12], [10, 'bottledsun:pressure_alloy', 'Pressure Alloy', 24, 16], [0, 'create:andesite_alloy', 'Andesite Alloy', 64, 2], [0, 'create:iron_sheet', 'Iron Sheets', 96, 3], [0, 'create:copper_sheet', 'Copper Sheets', 96, 3], [0, 'minecraft:bread', 'Bread', 64, 2], [0, 'create:shaft', 'Shafts', 128, 2], [0, 'create:cogwheel', 'Cogwheels', 128, 3], [1, 'create:brass_ingot', 'Brass', 128, 4], [1, 'create:electron_tube', 'Electron Tubes', 48, 5], [1, 'create:precision_mechanism', 'Precision Mechanisms', 24, 6], [1, 'create:brass_casing', 'Brass Casings', 96, 4], [2, 'create:crushed_raw_iron', 'Crushed Iron', 384, 5], [2, 'minecraft:redstone', 'Redstone', 256, 4], [2, 'create:sturdy_sheet', 'Sturdy Sheets', 24, 5], [3, 'mekanism:ingot_steel', 'Steel Ingots', 256, 8], [3, 'tfmg:coal_coke', 'Coal Coke', 256, 6], [3, 'tfmg:steel_mechanism', 'Steel Mechanisms', 16, 8], [4, 'tfmg:plastic_sheet', 'Plastic', 192, 10], [4, 'ae2:engineering_processor', 'Engineering Processors', 64, 8], [4, 'tfmg:circuit_board', 'Circuit Boards', 16, 12], [5, 'sta:yellowcake', 'Yellowcake (they say it is for a school)', 96, 10], [5, 'sta:zirconium_ingot', 'Zirconium', 96, 8], [6, 'sta:steel_casing', 'Steel Casings', 96, 12], [7, 'mekanism:basic_control_circuit', 'Basic Circuits', 96, 12], [7, 'mekanism:hdpe_sheet', 'HDPE', 64, 14]],
   who: ['Lower Halden Parish Council', 'The Greasy Sprocket (est. 1911)', 'A Mr. Pugh, of Wallsend', 'Upper Cinder Bowls Club', 'The Museum of Almost', 'Nether Wick Post Office', 'Widow Harrow and her nine sons', 'Coldpress Cricket Club', 'The Ministry (which one? yes)', 'Crater Lane Residents Association', 'St. Gasket\'s Primary School', 'A man called Terry'],
   // patents: [id, name, needs stage, what it does]
   patents: [['cold_alloy', 'Cold Alloy', 0, 'Andesite straight into andesite alloy. No iron.'], ['tube', 'Tube Stamping', 1, 'One polished rose quartz makes two electron tubes.'], ['one_pass', 'One-Pass Mechanism', 1, 'One gold sheet, one hit, a precision mechanism two times in three.'], ['assay', 'Deep Assay', 2, 'Core samples crack open into gold, some nickel and the odd diamond.'], ['direct_steel', 'Direct Reduction', 3, 'Cast iron into steel, one time in two. No coke, no smog.'], ['dry_coke', 'Dry Coking', 3, 'Coal into coke on a belt. No ovens, no creosote, no smog.'], ['bioplastic', 'Kelp Plastic', 4, 'Dried kelp blocks into plastic. No oil at all.'], ['printed', 'Printed Circuits', 4, 'An engineering processor becomes a circuit board, half the time.'], ['rich_ore', 'Rich Leach', 5, 'Crushed uranium straight into yellowcake, one and a bit each.'], ['fluor', 'Fluoride Bloom', 5, 'Raw fluorite into three fluoride.'], ['cast_vessel', 'Cast Vessel', 6, 'One steel casing makes two reactor vat blocks.'], ['cold_infuse', 'Cold Infusion', 7, 'Copper into infused alloy without redstone or an infuser.'], ['seeding', 'Polonium Seeding', 7, 'Nuclear waste becomes a polonium pellet, one time in eight.']],
@@ -41,6 +43,8 @@ const bfGet = server => {
 const bfSave = server => server.persistentData.putString('bsfactory', JSON.stringify(bsFac))
 ServerEvents.loaded(e => { bsFac = null; bsMach = {}; bfGet(e.server) })
 
+// how many orders are open at this stage: one per Core, the ninth after the first ending, the tenth with the plans for Revision 10
+const bfCap = stage => Math.min(BSF.orders.length, stage < 9 ? Math.min(8, stage) : stage < 11 ? 9 : 10)
 const bfUnits = g => Math.max(1, Math.round(BSF.orders[g - 1].units * BSF.mult[BSD.n]))
 const bfId = st => String(BIR.ITEM.getKey(st.getItem()))
 const bfBoxes = (over, pos, wide) => {
@@ -72,7 +76,7 @@ const bfFx = (server, pos, what, snd) => {
 // ------------------------------------------------------------------ factory orders
 const bfIntake = (server, over, pos, dt) => {
   let F = bfGet(server), stage = bsData(server).getInt('stage')
-  let g = F.done < Math.min(8, stage) ? F.done + 1 : 0, stand = false
+  let g = F.done < bfCap(stage) ? F.done + 1 : 0, stand = false
   if (!g) { if (!F.stand || F.stand > F.done) return; g = F.stand; stand = true }
   let boxes = bfBoxes(over, pos, true), have = bfCount(boxes), parts = BSF.orders[g - 1].parts
   let made = 0, miss = null
@@ -100,13 +104,13 @@ const bfIntake = (server, over, pos, dt) => {
 }
 const bfDone = (server, over, pos, box, g) => {
   let F = bfGet(server); F.done = g; F.prog = 0; F.stand = g; F.standProg = 0
-  let free = g === 8 ? 1 : BSF.free[BSD.n]
+  let free = g === 8 ? 1 : g === 9 ? 2 : BSF.free[BSD.n]
   bfPut(over, box, pos, 'bottledsun:seal_' + g, free)
   let mins = Math.max(1, Math.round((over.getLevelData().getGameTime() - F.t0) / 1200)), last = F.times.length ? F.times[F.times.length - 1] : 0
   F.times.push(mins)
   bsTitle(server, 'ORDER FILLED', BSF.names[g - 1] + '. The Bottle grows.', 'gold')
   server.runCommandSilent('execute as @a at @s run playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 0.8 1')
-  bsSay(server, free + (free === 1 ? ' Works Seal is' : ' Works Seals are') + ' in the middle barrel. ' + (g < 8 ? 'The ' + BSF.coreNames[g] + ' needs one per run.' : 'The fusion controller needs one.'), 'gold')
+  bsSay(server, free + (free === 1 ? ' Works Seal is' : ' Works Seals are') + ' in the middle barrel. ' + (g < 8 ? 'The ' + BSF.coreNames[g] + ' needs one per run.' : ['The fusion controller needs one.', 'The Crater Gate needs one.', 'Every railgun needs one.'][g - 8]), 'gold')
   bsSay(server, 'New perk. ' + BSF.perks[g - 1], 'aqua')
   bsSay(server, 'Run time ' + mins + ' min' + (last ? ' (last order: ' + last + ')' : '') + '. Air: ' + BSW.names[bsLevel(bsData(server).getDouble('smog'))] + '. The Intake now makes extra seals, one per 5 units. Right-click it to choose which, or stop it.', 'gray')
   if (BSF.gifts[g - 1]) server.players.forEach(p => p.give(BSF.gifts[g - 1]))
@@ -116,11 +120,13 @@ const bfDone = (server, over, pos, box, g) => {
 
 // ------------------------------------------------------------------ the Bottle: one stage per order, laid layer by layer so it never stutters
 const BF_RAD = [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 2, 2, 2, 2, 2]
-const BF_LAYERS = [[0, 1], [2, 3], [4, 5], [6, 7], [8, 9], [10, 11, 12], [13, 14, 15, 16], [17]]
+const BF_LAYERS = [[0, 1], [2, 3], [4, 5], [6, 7], [8, 9], [10, 11, 12], [13, 14, 15, 16], [17], [18], [19]]
 const bfRing = (r, fill) => { let o = []; for (let x = -r; x <= r; x++) for (let z = -r; z <= r; z++) { let d = Math.sqrt(x * x + z * z); if (d < r + 0.5 && (fill || d >= r - 0.5)) o.push([x, z]) } return o }
 const bfLayer = y => {
   let r = BF_RAD[y], o = []
   if (y === 0) { bfRing(r, true).forEach(c => { if (c[0] || c[1]) o.push([c[0], -1, c[1], 'bottle_frame']) }); bfRing(r, false).forEach(c => { if (!(c[1] === r && Math.abs(c[0]) <= 1)) o.push([c[0], 0, c[1], 'bottle_frame']) }); return o }
+  if (y === 18) { bfRing(7, false).forEach(c => o.push([c[0], 8, c[1], 'bottle_frame'])); return o }   // after the first ending the Bottle gets rings
+  if (y === 19) { bfRing(9, false).forEach((c, i) => o.push([c[0], 12, c[1], i % 3 ? 'bottle_frame' : 'bottle_light_gold'])); return o }
   if (y === 17) { bfRing(r, true).forEach(c => o.push([c[0], y, c[1], 'bottle_frame'])); return o }
   let shelf = y > 0 && BF_RAD[y - 1] > r
   bfRing(shelf ? BF_RAD[y - 1] : r, shelf).forEach(c => {
@@ -146,11 +152,11 @@ const bfLay = (server, over, list, delay) => {
 const bfGrow = (server, over) => {
   let F = bfGet(server); if (!F.plinth) return
   let t = 5
-  for (let s = 0; s < F.done; s++) if (s >= F.built) BF_LAYERS[s].forEach(y => { bfLay(server, over, bfLayer(y), t); t += 12 })
+  for (let s = 0; s < Math.min(F.done, BF_LAYERS.length); s++) if (s >= F.built) BF_LAYERS[s].forEach(y => { bfLay(server, over, bfLayer(y), t); t += 12 })
   F.built = Math.max(F.built, F.done)
   if (bsData(server).getInt('sun') > 0 && !F.sunIn) { F.sunIn = true; bfLay(server, over, bfSun(), t + 20) }
 }
-const bfFold = (level, P) => { let all = bfSun(); for (let y = 0; y < 18; y++) all = all.concat(bfLayer(y)); all.forEach(b => { let q = level.getBlock(new BPos(P.x + b[0], P.y + b[1], P.z + b[2])); if (/^bottledsun:bottle_(frame|glass|light)$/.test(String(q.id))) q.set(b[1] === -1 ? 'minecraft:dirt' : 'minecraft:air') }) }
+const bfFold = (level, P) => { let all = bfSun(); for (let y = 0; y < 20; y++) all = all.concat(bfLayer(y)); all.forEach(b => { let q = level.getBlock(new BPos(P.x + b[0], P.y + b[1], P.z + b[2])); if (/^bottledsun:bottle_(frame|glass|light|light_gold)$/.test(String(q.id))) q.set(b[1] === -1 ? 'minecraft:dirt' : 'minecraft:air') }) }
 BlockEvents.placed('bottledsun:bottle_plinth', e => {
   if (!e.server || String(e.level.dimension) !== 'minecraft:overworld') return
   let F = bfGet(e.server), O = F.plinth
@@ -172,7 +178,7 @@ BlockEvents.rightClicked('bottledsun:bottle_plinth', e => {
   if (!F.plinth && String(e.level.dimension) === 'minecraft:overworld') F.plinth = { x: e.block.x, y: e.block.y, z: e.block.z }
   if (id.startsWith('bottledsun:upgrade_')) {
     let k = id.substring(19)
-    if (F.up[k]) { e.player.tell(Text.of('Already fitted. The Bottle appreciates the thought.').gray()); return }
+    if (F.up[k]) { e.player.tell(Text.of('That one is already fitted. A second does nothing.').gray()); return }
     F.up[k] = true; e.item.shrink(1); bfSave(e.server); bfFx(e.server, e.block.pos.below(), 'minecraft:end_rod', 'minecraft:block.beacon.activate')
     e.player.tell(Text.of('Fitted. ' + { moon: 'Scrubbers now cancel twice as much smog.', mars: 'You get 90 seconds of warning, and attacks are smaller.', venus: 'The Intake runs twice as fast.', mercury: 'Drones bring back double.' }[k]).aqua()); return
   }
@@ -181,19 +187,19 @@ BlockEvents.rightClicked('bottledsun:bottle_plinth', e => {
 })
 const bfTell = (server, p) => {
   let F = bfGet(server), stage = bsData(server).getInt('stage'), t = s => p.tell(s)
-  t(Text.of('The Bottle: ' + F.done + ' of 8 orders filled.').gold())
-  if (F.done < 8) {
-    let o = BSF.orders[F.done], n = bfUnits(F.done + 1)
-    t(Text.of(BSF.names[F.done] + (F.done < stage ? ': ' + Math.floor(F.prog * 100 / n) + '%' + (bsWait ? ', waiting on ' + bsWait : '') : ': opens when you make the ' + BSF.coreNames[F.done])).yellow())
-    o.parts.forEach(x => t(Text.of('  ' + x[2] + ': ' + (x[1] * (n - (F.done < stage ? F.prog : 0))) + ' to go (' + (x[1] * 6 * (F.up.venus ? 2 : 1)) + ' a minute at full speed)').gray()))
+  t(Text.of('The Bottle: ' + F.done + ' of ' + (stage < 9 ? 8 : 10) + ' orders filled.').gold())
+  if (F.done < (stage < 9 ? 8 : 10)) {
+    let open = F.done < bfCap(stage), o = BSF.orders[F.done], n = bfUnits(F.done + 1)
+    t(Text.of(BSF.names[F.done] + (open ? ': ' + Math.floor(F.prog * 100 / n) + '%' + (bsWait ? ', waiting on ' + bsWait : '') : ': opens when you have the ' + BSF.coreNames[F.done])).yellow())
+    o.parts.forEach(x => t(Text.of('  ' + x[2] + ': ' + (x[1] * (n - (open ? F.prog : 0))) + ' to go (' + (x[1] * 6 * (F.up.venus ? 2 : 1)) + ' a minute at full speed)').gray()))
   }
 }
 BlockEvents.rightClicked('bottledsun:intake', e => {
   if (String(e.hand) !== 'MAIN_HAND' || !e.server) return
   let F = bfGet(e.server), stage = bsData(e.server).getInt('stage')
-  if (F.done < Math.min(8, stage) || F.done === 0) { bfTell(e.server, e.player); return }
+  if (F.done < bfCap(stage) || F.done === 0) { bfTell(e.server, e.player); return }
   F.stand = F.stand >= F.done ? 0 : F.stand + 1; F.standProg = 0; bfSave(e.server)
-  if (F.stand) { e.player.tell(Text.of('Extra seals: Works Seal ' + ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'][F.stand - 1] + '. One per 5 units of:').gold()); BSF.orders[F.stand - 1].parts.forEach(x => e.player.tell(Text.of('  ' + x[1] + ' ' + x[2]).gray())) }
+  if (F.stand) { e.player.tell(Text.of('Extra seals: Works Seal ' + ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'][F.stand - 1] + '. One per 5 units of:').gold()); BSF.orders[F.stand - 1].parts.forEach(x => e.player.tell(Text.of('  ' + x[1] + ' ' + x[2]).gray())) }
   else e.player.tell(Text.of('Extra seals: off. The Intake is having a sit down.').gold())
 })
 
@@ -204,8 +210,11 @@ const bfPerks = (p, F) => {
   at('minecraft:generic.step_height', F.done >= 5 ? 1.1 : 0.6)
   at('minecraft:generic.safe_fall_distance', F.done >= 5 ? 24 : 3)
   at('minecraft:generic.movement_speed', F.done >= 7 ? 0.115 : 0.1)
+  at('minecraft:player.block_break_speed', F.done >= 9 ? 1.5 : 1)
+  at('minecraft:generic.jump_strength', F.done >= 10 ? 0.55 : 0.42)
 }
 const bfFly = (p, F) => {
+  if (typeof byFlies !== 'undefined' && byFlies(p)) return
   let near = String(p.level.dimension) === 'minecraft:overworld' && (F.done >= 8 || F.done >= 6 && F.plinth && Math.hypot(p.x - F.plinth.x, p.z - F.plinth.z) < 160)
   if (near === !!p.persistentData.getBoolean('bsFly')) return
   p.persistentData.putBoolean('bsFly', near); p.server.runCommandSilent('attribute ' + p.username + ' neoforge:creative_flight base set ' + (near ? 1 : 0))
@@ -264,7 +273,7 @@ ServerEvents.basicPublicCommand('orders', e => {
   let F = bfGet(e.server), n = parseInt(String(e.input || '').trim())
   if (n >= 1 && n <= F.towns.length) {
     let day = Math.floor(e.level.getLevelData().getDayTime() / 24000); if (F.swapDay !== day) { F.swapDay = day; F.swaps = 0 }
-    if (F.towns[n - 1].h > 0) e.player.tell(Text.of('You have already shipped part of that one. They are counting on you.').red())
+    if (F.towns[n - 1].h > 0) e.player.tell(Text.of('You have already shipped part of that one, so it has to be finished.').red())
     else if (F.swaps >= 3) e.player.tell(Text.of('Three swaps a day. The clerk has a system.').red())
     else { F.swaps++; let old = F.towns.splice(n - 1, 1)[0].i; bfTowns(e.server, old); bfSave(e.server) }
   }
@@ -340,7 +349,7 @@ BlockEvents.rightClicked('bottledsun:drone_pad', e => {
 })
 
 // ------------------------------------------------------------------ every world has a rule
-const BF_RULE = { 'northstar:earth_orbit': 'Orbit. No smog, no night shift, no floor. Ore drifts past in rocks.', 'northstar:moon': 'The Moon. Everything weighs less, so you dig faster here.', 'northstar:mars': 'Mars. Dust storms roll in every few minutes. Get under a roof when the sky goes.', 'northstar:venus': 'Venus. The air eats armour. Do not stand around in the open.', 'northstar:mercury': 'Mercury. Deadly in daylight, quick and rich at night.' }
+const BF_RULE = { 'northstar:earth_orbit': 'Orbit. There is no smog here, and no floor. Look for ore in the drifting rocks.', 'northstar:moon': 'The Moon. Everything weighs less, so you dig faster here.', 'northstar:mars': 'Mars. Dust storms roll in every few minutes. Get under a roof when the sky goes.', 'northstar:venus': 'Venus. The air eats armour. Do not stand around in the open.', 'northstar:mercury': 'Mercury. Deadly in daylight, quick and rich at night.' }
 const bfWorlds = (server, t) => server.players.forEach(p => {
   let d = String(p.level.dimension); if (!BF_RULE[d] || p.isSpectator()) return
   let F = bfGet(server)
@@ -373,9 +382,14 @@ const bfRound = (server, over, dt) => {
 // the one line on screen that says what to do next
 const bfGoal = server => {
   let F = bfGet(server), stage = bsData(server).getInt('stage')
-  if (bsData(server).getInt('sun') > 0) return ''
+  if (bsData(server).getInt('sun') > 0) {
+    let L = [() => bdGoal(server), () => typeof byGoal === 'undefined' ? '' : byGoal(server), () => typeof bkGoal === 'undefined' ? '' : bkGoal(server)]
+    if (F.done < bfCap(stage)) return BSF.names[F.done] + ' ' + Math.floor(F.prog * 100 / bfUnits(F.done + 1)) + '%' + (bsWait ? ': needs ' + bsWait : '')
+    for (let i = 0; i < L.length; i++) { let r = ''; try { r = L[i]() } catch (x) { } if (r) return r }
+    return ''
+  }
   if (bsData(server).getBoolean('siege')) return 'Fill the jar!'
-  if (F.done < Math.min(8, stage)) return BSF.names[F.done] + ' ' + Math.floor(F.prog * 100 / bfUnits(F.done + 1)) + '%' + (bsWait ? ': needs ' + bsWait : F.prog ? '' : ': build a Works Intake')
+  if (F.done < bfCap(stage)) return BSF.names[F.done] + ' ' + Math.floor(F.prog * 100 / bfUnits(F.done + 1)) + '%' + (bsWait ? ': needs ' + bsWait : F.prog ? '' : ': build a Works Intake')
   if (stage < 8) return 'Next: ' + BSF.coreNames[stage]
   return 'Next: light the reactor'
 }

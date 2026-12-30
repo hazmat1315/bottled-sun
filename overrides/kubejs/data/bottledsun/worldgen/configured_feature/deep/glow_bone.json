@@ -1,0 +1,31 @@
+{
+ "type": "minecraft:huge_fungus",
+ "config": {
+  "valid_base_block": {
+   "Name": "minecraft:warped_nylium"
+  },
+  "stem_state": {
+   "Name": "minecraft:bone_block",
+   "Properties": {
+    "axis": "y"
+   }
+  },
+  "hat_state": {
+   "Name": "minecraft:dark_prismarine"
+  },
+  "decor_state": {
+   "Name": "minecraft:sea_lantern"
+  },
+  "replaceable_blocks": {
+   "type": "minecraft:matching_blocks",
+   "blocks": [
+    "minecraft:water",
+    "minecraft:kelp",
+    "minecraft:kelp_plant",
+    "minecraft:seagrass",
+    "minecraft:tall_seagrass"
+   ]
+  },
+  "planted": false
+ }
+}

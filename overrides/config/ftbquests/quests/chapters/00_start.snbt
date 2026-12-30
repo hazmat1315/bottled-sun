@@ -107,7 +107,7 @@
 		{
 			id: "1EB19C109C123B6A"
 			x: 4.8d
-			y: -2.85d
+			y: -3.8d
 			dependencies: [
 				"195974293D38B4EA"
 			]
@@ -132,7 +132,7 @@
 		{
 			id: "11EF987042B2971C"
 			x: 7.199999999999999d
-			y: -2.85d
+			y: -3.8d
 			dependencies: [
 				"1EB19C109C123B6A"
 			]
@@ -173,7 +173,7 @@
 		{
 			id: "1D5AF0142391487A"
 			x: 4.8d
-			y: -0.95d
+			y: -1.9d
 			dependencies: [
 				"195974293D38B4EA"
 			]
@@ -200,7 +200,7 @@
 		{
 			id: "1CCF27C098EA902F"
 			x: 4.8d
-			y: 0.95d
+			y: 0.0d
 			dependencies: [
 				"195974293D38B4EA"
 			]
@@ -226,7 +226,7 @@
 		{
 			id: "15CAA7D874E76AA0"
 			x: 4.8d
-			y: 2.85d
+			y: 1.9d
 			dependencies: [
 				"195974293D38B4EA"
 			]
@@ -241,6 +241,33 @@
 			rewards: [
 				{
 					id: "3C2C0F643919467D"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "159D07F854399A8E"
+			x: 4.8d
+			y: 3.8d
+			dependencies: [
+				"195974293D38B4EA"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "1F825A80982CD17A"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3C9350A32672F229"
 					type: "item"
 					item: {
 						count: 1

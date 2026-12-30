@@ -1,0 +1,487 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "18_arch"
+	group: "3AE68615B6C7B912"
+	icon: {
+		count: 1
+		id: "create:framed_glass"
+	}
+	id: "191B0B20004E1E26"
+	order_index: 18
+	quest_links: [ ]
+	quests: [
+		{
+			id: "30F5DDBE19A4999E"
+			x: 0.0d
+			y: 0.0d
+			optional: true
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "388238D873A0F051"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3585A1B3C07C6C86"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:stone_bricks"
+					}
+					count: 64
+				}
+				{
+					id: "362CE94DED35CC48"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:light_gray_concrete"
+					}
+					count: 64
+				}
+			]
+		}
+		{
+			id: "3541B0FD2D478138"
+			x: 2.4d
+			y: -6.65d
+			dependencies: [
+				"30F5DDBE19A4999E"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "320623E16B2223CE"
+					type: "item"
+					item: {
+						count: 1
+						id: "rechiseled:chisel"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3144AF3A24CA2331"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:iron_bars"
+					}
+					count: 64
+				}
+			]
+		}
+		{
+			id: "10BAF32044D8177C"
+			x: 2.4d
+			y: -4.75d
+			dependencies: [
+				"30F5DDBE19A4999E"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "3D7000A805F8F1D5"
+					type: "item"
+					item: {
+						count: 1
+						id: "constructionstick:iron_stick"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1884BEB987053DF1"
+					type: "item"
+					item: {
+						count: 1
+						id: "constructionstick:template_angel"
+					}
+				}
+			]
+		}
+		{
+			id: "32A651CA2DD7106D"
+			x: 4.8d
+			y: -6.65d
+			dependencies: [
+				"10BAF32044D8177C"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "3F46D27E051F839F"
+					type: "item"
+					item: {
+						count: 1
+						id: "buildinggadgets2:gadget_building"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "38842F2982C56D00"
+					type: "item"
+					item: {
+						count: 1
+						id: "buildinggadgets2:gadget_exchanging"
+					}
+				}
+			]
+		}
+		{
+			id: "339E2AB0419D813C"
+			x: 2.4d
+			y: -2.85d
+			dependencies: [
+				"30F5DDBE19A4999E"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "35AB07522E532AF6"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(createdeco:industrial_iron_catwalk)item(createdeco:iron_catwalk)item(createdeco:brass_catwalk)item(createdeco:andesite_catwalk))"
+						}
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "36B35E5A8BB41BDD"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:metal_girder"
+					}
+					count: 32
+				}
+			]
+		}
+		{
+			id: "1316751470696135"
+			x: 4.8d
+			y: -2.85d
+			dependencies: [
+				"339E2AB0419D813C"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "3221D6AAC8A83031"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:zinc_ingot"
+					}
+					count: 16L
+				}
+				{
+					id: "312B7D5D067673A7"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(copycats:copycat_block)item(copycats:copycat_beam)item(copycats:copycat_slab)item(create:copycat_panel))"
+						}
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "3B3E3A3EFBC49F51"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:copycat_panel"
+					}
+					count: 32
+				}
+			]
+		}
+		{
+			id: "127CACE21CC69760"
+			x: 2.4d
+			y: -0.95d
+			dependencies: [
+				"30F5DDBE19A4999E"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "3B367046ED0C3BD5"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "13E9BD6E82387101"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:lantern"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "180250CEC4A522E1"
+			x: 4.8d
+			y: -0.95d
+			dependencies: [
+				"339E2AB0419D813C"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "367186FF5FA4A344"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(createdeco:yellow_iron_lamp)item(createdeco:yellow_brass_lamp)item(createdeco:yellow_zinc_lamp)item(createdeco:yellow_copper_lamp)item(minecraft:redstone_lamp))"
+						}
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "139C015DAB70F1E1"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:glowstone"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "3D04554922269828"
+			x: 4.8d
+			y: -4.75d
+			dependencies: [
+				"10BAF32044D8177C"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "1E4AC6897D310AE7"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:schematicannon"
+					}
+				}
+				{
+					id: "18D1B70D5371A918"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:schematic_table"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "334C6EE9AECE8C3B"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:empty_schematic"
+					}
+					count: 4
+				}
+				{
+					id: "3109736712413AED"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:gunpowder"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "30531F58992DAF91"
+			x: 2.4d
+			y: 0.95d
+			dependencies: [
+				"30F5DDBE19A4999E"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "1C98F38E2ED61273"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(mcwwindows:oak_window)item(mcwwindows:spruce_window)item(mcwwindows:birch_window))"
+						}
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "316AD2EDCA854FFF"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "1D7751DDE0B10B52"
+			x: 4.8d
+			y: 0.95d
+			dependencies: [
+				"30531F58992DAF91"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "3068A8CC858D3F6A"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(mcwdoors:garage_black_door)item(mcwdoors:metal_door)item(mcwdoors:oak_barn_door)item(mcwdoors:garage_gray_door))"
+						}
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3D3605FEC7D2DB2E"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "14536F985E5A2A4B"
+			x: 2.4d
+			y: 2.85d
+			dependencies: [
+				"30F5DDBE19A4999E"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "326AC0C060F13C55"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(pretty_in_pink:pink_steel_block)item(pretty_in_pink:red_steel_block)item(pretty_in_pink:blue_steel_block)item(pretty_in_pink:green_steel_block)item(pretty_in_pink:lime_steel_block)item(pretty_in_pink:cyan_steel_block))"
+						}
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "3D233119D482040B"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "126C5C08B9B5B462"
+			x: 2.4d
+			y: 4.75d
+			dependencies: [
+				"30F5DDBE19A4999E"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "15628C41735633A4"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_hypertube:hypertube_entrance"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "3250BC1BBC10B001"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_hypertube:hypertube"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "34B3624BE64822F9"
+			x: 2.4d
+			y: 6.65d
+			dependencies: [
+				"30F5DDBE19A4999E"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "1139A7E5BD917B70"
+					type: "item"
+					item: {
+						count: 1
+						id: "exposure:camera"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3D76FE03CD6D5F6F"
+					type: "item"
+					item: {
+						count: 1
+						id: "exposure:black_and_white_film"
+					}
+					count: 2
+				}
+			]
+		}
+	]
+}

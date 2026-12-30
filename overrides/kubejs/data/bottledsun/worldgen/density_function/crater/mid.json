@@ -1,0 +1,93 @@
+{
+ "type": "minecraft:flat_cache",
+ "argument": {
+  "type": "minecraft:cache_2d",
+  "argument": {
+   "type": "minecraft:add",
+   "argument1": {
+    "type": "minecraft:spline",
+    "spline": {
+     "coordinate": "bottledsun:crater/radius",
+     "points": [
+      {
+       "location": -0.83594,
+       "value": 112,
+       "derivative": 0.0
+      },
+      {
+       "location": -0.70312,
+       "value": 142,
+       "derivative": 0.0
+      },
+      {
+       "location": -0.57031,
+       "value": 134,
+       "derivative": -67.94313
+      },
+      {
+       "location": -0.39062,
+       "value": 120,
+       "derivative": -83.34884
+      },
+      {
+       "location": -0.23438,
+       "value": 106,
+       "derivative": -91.3121
+      },
+      {
+       "location": -0.0625,
+       "value": 90,
+       "derivative": -94.52308
+      },
+      {
+       "location": 0.09375,
+       "value": 75,
+       "derivative": -70.30986
+      },
+      {
+       "location": 0.32812,
+       "value": 62,
+       "derivative": -26.10196
+      },
+      {
+       "location": 0.5625,
+       "value": 58,
+       "derivative": 0.0
+      }
+     ]
+    }
+   },
+   "argument2": {
+    "type": "minecraft:mul",
+    "argument1": {
+     "type": "minecraft:mul",
+     "argument1": {
+      "type": "minecraft:noise",
+      "noise": "bottledsun:crater_swell",
+      "xz_scale": 1.0,
+      "y_scale": 0.0
+     },
+     "argument2": {
+      "type": "minecraft:spline",
+      "spline": {
+       "coordinate": "bottledsun:crater/radius",
+       "points": [
+        {
+         "location": -0.83594,
+         "value": 1.0,
+         "derivative": 0.0
+        },
+        {
+         "location": 0.01562,
+         "value": 0.0,
+         "derivative": 0.0
+        }
+       ]
+      }
+     }
+    },
+    "argument2": 38.0
+   }
+  }
+ }
+}

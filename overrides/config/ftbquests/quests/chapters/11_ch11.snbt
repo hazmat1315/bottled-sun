@@ -1,0 +1,276 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "11_ch11"
+	group: "1A9336C56FCF6978"
+	icon: {
+		count: 1
+		id: "bottledsun:crater_gate"
+	}
+	id: "1AE3DD3E729A0DC3"
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			id: "117DB44F3052B1DD"
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"311721A07CAA03F5"
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{
+					id: "1758733156E8805E"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:crater_gate"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "148D902E1BF595B8"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 4
+				}
+				{
+					id: "1FECE369565543F2"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "342F830D6F74AFDA"
+			x: 2.4d
+			y: -0.95d
+			dependencies: [
+				"117DB44F3052B1DD"
+			]
+			tasks: [
+				{
+					id: "336CF1ECA2B844AC"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(sta:hazmat_hood)item(mekanism:hazmat_mask)item(mekanism:mekasuit_helmet))"
+						}
+					}
+				}
+				{
+					id: "10F20222C1125FB4"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(sta:hazmat_suit)item(mekanism:hazmat_gown)item(mekanism:mekasuit_bodyarmor))"
+						}
+					}
+				}
+				{
+					id: "34460503E62A9D16"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(sta:hazmat_trousers)item(mekanism:hazmat_pants)item(mekanism:mekasuit_pants))"
+						}
+					}
+				}
+				{
+					id: "303E0B3C3DB0739B"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(sta:hazmat_boots)item(mekanism:hazmat_boots)item(mekanism:mekasuit_boots))"
+						}
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "31A53FC933353AF0"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "12AAC54F5242BE66"
+			x: 2.4d
+			y: 0.95d
+			dependencies: [
+				"117DB44F3052B1DD"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "3414FE833341DF86"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "30734CF48147F849"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+				}
+			]
+		}
+		{
+			id: "1173CD4DC2C3EA0D"
+			x: 4.8d
+			y: -1.9d
+			dependencies: [
+				"342F830D6F74AFDA"
+			]
+			tasks: [
+				{
+					id: "3E1FB0B71FC260FE"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:crater_glass"
+					}
+					count: 32L
+				}
+			]
+			rewards: [
+				{
+					id: "3C75C800371044C9"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1795DA8C49A8CE49"
+			x: 4.8d
+			y: 0.0d
+			dependencies: [
+				"342F830D6F74AFDA"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "11BBA0DB794DDB3A"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:notes_3"
+					}
+				}
+				{
+					id: "37DFA12F48C2EB41"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:notes_5"
+					}
+				}
+				{
+					id: "38BBD154CF7D0C9D"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:notes_7"
+					}
+				}
+				{
+					id: "3AB16AE1926D03C1"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:notes_8"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "35284376326CC4AF"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 10
+				}
+				{
+					id: "148D06BA0657B2CE"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			id: "1185C3155DCE6040"
+			x: 7.199999999999999d
+			y: -0.95d
+			dependencies: [
+				"1795DA8C49A8CE49"
+				"1173CD4DC2C3EA0D"
+			]
+			shape: "gear"
+			size: 1.8d
+			tasks: [
+				{
+					id: "10DE31D60D28BFA6"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:rev10_plan"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1B4FAAA865B2C578"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:sunshard"
+					}
+				}
+				{
+					id: "3F857633E3C75B11"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 20
+				}
+				{
+					id: "1F796F9E9FF3B994"
+					type: "xp"
+					xp: 500
+				}
+			]
+		}
+	]
+}

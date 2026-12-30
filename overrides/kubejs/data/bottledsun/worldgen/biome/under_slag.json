@@ -1,0 +1,102 @@
+{
+ "has_precipitation": false,
+ "temperature": 2.0,
+ "downfall": 0.0,
+ "effects": {
+  "fog_color": 7023116,
+  "sky_color": 7023116,
+  "water_color": 4872762,
+  "water_fog_color": 2763288,
+  "particle": {
+   "options": {
+    "type": "minecraft:ash"
+   },
+   "probability": 0.05
+  },
+  "mood_sound": {
+   "sound": "minecraft:ambient.cave",
+   "tick_delay": 6000,
+   "block_search_extent": 8,
+   "offset": 2.0
+  },
+  "ambient_sound": "minecraft:ambient.basalt_deltas.loop",
+  "additions_sound": {
+   "sound": "minecraft:ambient.basalt_deltas.additions",
+   "tick_chance": 0.002
+  }
+ },
+ "carvers": {},
+ "features": [
+  [],
+  [],
+  [
+   "bottledsun:under/slag_pool",
+   "bottledsun:under/slag_columns"
+  ],
+  [],
+  [],
+  [],
+  [
+   "bottledsun:under/deepslate_coal_ore",
+   "bottledsun:under/deepslate_iron_ore",
+   "bottledsun:under/deepslate_copper_ore",
+   "bottledsun:under/deepslate_gold_ore",
+   "bottledsun:under/deepslate_redstone_ore",
+   "bottledsun:under/deepslate_lapis_ore",
+   "bottledsun:under/deepslate_diamond_ore",
+   "bottledsun:under/deepslate_zinc_ore",
+   "bottledsun:under/deepslate_lead_ore",
+   "bottledsun:under/deepslate_osmium_ore",
+   "bottledsun:under/deepslate_tin_ore",
+   "bottledsun:under/deepslate_nickel_ore",
+   "bottledsun:under/deepslate_lithium_ore",
+   "bottledsun:under/deepslate_uranium_ore",
+   "bottledsun:under/fluorite_ore",
+   "bottledsun:under/zirconium_ore",
+   "bottledsun:res/under_slag/cinder_ore",
+   "bottledsun:res/under_slag/slag_crust",
+   "bottledsun:res/under_slag/motherlode"
+  ],
+  [],
+  [
+   "bottledsun:under/slag_fall"
+  ],
+  [
+   "bottledsun:res/under_slag/slag_crust_ground"
+  ],
+  []
+ ],
+ "spawners": {
+  "ambient": [],
+  "axolotls": [],
+  "creature": [],
+  "misc": [],
+  "monster": [
+   {
+    "type": "minecraft:magma_cube",
+    "weight": 10,
+    "minCount": 1,
+    "maxCount": 1
+   },
+   {
+    "type": "minecraft:skeleton",
+    "weight": 3,
+    "minCount": 1,
+    "maxCount": 1
+   }
+  ],
+  "underground_water_creature": [],
+  "water_ambient": [],
+  "water_creature": []
+ },
+ "spawn_costs": {
+  "minecraft:magma_cube": {
+   "charge": 0.8,
+   "energy_budget": 0.14
+  },
+  "minecraft:skeleton": {
+   "charge": 0.8,
+   "energy_budget": 0.14
+  }
+ }
+}

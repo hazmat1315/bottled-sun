@@ -1,0 +1,133 @@
+CHAPTER 13, "THE LONG DARK": FACTS AND DRAFT TEXT FOR THE QUEST WRITER
+Difficulty order everywhere: Easy / Medium / Hard / Impossible. Lines marked (check) were not seen in the game yet, only in a simulation.
+
+==================================================================
+A. FACTS
+==================================================================
+GETTING THERE
+- At a full swarm (stage 12) every player online gets one Swarm Heart. It stays in the crafting grid and is never used up. Lost it? /stars heart sells one for 10 Works Tokens.
+- Star Gate: a machine that grows a ring 9 wide and 9 tall when you place it. The space has to be clear. Walk through, or right-click the block. Break it and the ring folds away.
+- The arrival island has the way home (walk through that ring) and eight Sling Pads, one for each sun. Right-click a pad and it throws you there in about 3 seconds. Every sun island has one pad back.
+- Falling off puts you back on the last island you stood on. On Impossible that costs 1 Works Token, or 3 hearts if you have none. It never kills.
+- The suns take about 30 seconds to appear the very first time.
+- You cannot fly here at first, even with a full swarm. The Lonely One fixes that. (Mekanism and Create jetpacks still work.) (check)
+
+LIGHTING A SUN
+1. Right-click the Broken Dock with an Ignition Dock. Nine in all, counting the last sun. They cannot be taken back.
+2. Fill the order. Goods go in the 3x3 of barrels under the dock, or in a Star Uplink at home.
+3. When it is full, right-click the dock with one Bottled Star.
+4. Watch. It takes about 75 seconds. The order never goes backwards and nothing can fail.
+- Star Uplink: sits on a barrel like the Works Intake and uses the 3x3 around it. It also needs power by cable. Goods arrive at once and are stored, even when nobody is in the Long Dark. Click it to pick one sun, or leave it on "whoever is hungry". Several uplinks are fine.
+- Power: 100 / 250 / 400 / 600 million FE for each unit. The swarm makes 48 million FE a tick, so this is what it is for. 60 units of power can be stored.
+- Bottled Star: craft an Empty Star Jar, then put it under a Tesla Coil. 6 / 12 / 18 / 24 million FE, about 5 minutes on Medium with one coil (check). Nine needed.
+- Unattended, a sun eats 1 or 2 units every 10 seconds. If you go and play by its rule, it eats 3 to 5 times faster.
+- Half way through each sun something turns up: a handful of Echoes with combat on, a lunchbox with combat off. Both pay the same.
+
+THE ORDERS (units, then totals)
+- The Anchor 100/200/250/300 units; Steel 1200/2400/3000/3600, Brass Sheets 1000/2000/2500/3000, Osmium 800/1600/2000/2400, Nickel 600/1200/1500/1800, Sturdy Sheets 400/800/1000/1200
+- The Slick 90/180/225/270 units; Plastic 360/720/900/1080, Rubber 270/540/675/810, Synthetic String 360/720/900/1080, HDPE 90/180/225/270
+- The Cold Furnace 90/180/225/270 units; Fluoride 540/1080/1350/1620, Sulfur Dust 540/1080/1350/1620, Copper Sulfate 270/540/675/810, Thermite 270/540/675/810, Lithium 360/720/900/1080
+- The Clerk 80/160/200/240 units; Circuit Boards 80/160/200/240, Elite Circuits 80/160/200/240, Engineering Processors 240/480/600/720, Precision Mechanisms 160/320/400/480, Electron Tubes 320/640/800/960
+- The Tide 60/120/150/180 units; Pressure Alloy 60/120/150/180, Abyssal Nodules 240/480/600/720, Dried Kelp Blocks 240/480/600/720, Copper Sheets 480/960/1200/1440
+- The Metronome 80/160/200/240 units; Fuel Pellets 480/960/1200/1440, Zirconium 800/1600/2000/2400, Steel Casings 480/960/1200/1440, Nuclear Waste 160/320/400/480, Yellowcake 240/480/600/720
+- The Lonely One 50/100/125/150 units; Titanium Sheets 300/600/750/900, Martian Steel 150/300/375/450, Tungsten 150/300/375/450, Space Circuits 100/200/250/300, Helium-3 25/50/62/75
+- The Almost 50/100/125/150 units; Plutonium Pellets 25/50/62/75, Polonium Pellets 25/50/62/75, Atomic Alloy 150/300/375/450, Refined Obsidian 100/200/250/300, Antimatter Pellets 2/4/5/6
+- Yours 60/120/150/180 units; Steel 360/720/900/1080, Plastic 120/240/300/360, Thermite 60/120/150/180, Engineering Processors 120/240/300/360, Pressure Alloy 30/60/75/90, Fuel Pellets 120/240/300/360, Titanium Sheets 120/240/300/360, Atomic Alloy 60/120/150/180, Antimatter Pellets 0/1/1/2
+
+THE EIGHT RULES
+1 The Anchor: tugs you towards it every 2 seconds, harder as it fills. Sneak to hold on. Wanted goods thrown off the edge (by hand, dispenser or ejector) count one and a half times.
+2 The Slick: click the dock for 2, 4 or 6 units at a time. Each unit adds 4 pressure, 8 leaks away every 10 seconds. At 100 it burps and stops for a minute. Three vents take off 25 each, once every 20 seconds.
+3 The Cold Furnace: needs Warmth. Cinder gives 10, a Blaze Cake 8, Coal Coke 1. It loses 8 every 10 seconds. Under 25 it eats nothing, over 60 it eats three times as fast. Send fuel through the uplink like any other goods. You freeze if you wander off from the dock.
+4 The Clerk: crashes four times. Light all nine floor lamps; each one flips itself and its neighbours. Solve it and it runs at double speed until the next crash. Left alone it restarts in 5 minutes.
+5 The Tide: gravity turns over every minute. There is a second island overhead, upside down. Open the valve at the end you fall to and it eats four times as fast until the next turn.
+6 The Metronome: tick, tick, tick, thump, every 8 seconds. Click the dock on the thump, or power it with redstone. Hits in a row feed 1, 2, 3, 4, then 5 units. The Beat Lamp changes on the thump, so an observer next to it can run the whole thing. Do not tell the player this too plainly.
+7 The Lonely One: eats 1 unit for every other sun that ate in the last minute. Every two burning suns count as one. You standing there count as one. Alone: nothing.
+8 The Almost: stops at 25, 50 and 75 percent until someone comes. Combat on: a wave of Echoes. Combat off: four pads play a tune, 4 notes, then 5, then 6; play it back.
+
+GIFTS (permanent, for everyone)
+1 five more hearts and no knockback. 2 fire and lava do nothing. 3 never hungry, never frozen. 4 break blocks twice as fast, reach 3 further. 5 breathe and move freely in water. 6 /stars dawn, noon, dusk, midnight, clear (every 5 minutes). 7 fly in the Long Dark, /stars go 1 to 8, hub or home. 8 once in 10 minutes a killing blow leaves you standing.
+Each also gives a keepsake (bottledsun:keep_1 to keep_8). One word is stamped on each. In order: LEAVE THE LIGHT ON FOR WHOEVER COMES NEXT. Please do not spell this out before the last quest.
+
+THE ENDING
+- Eight lit: stage 13, and the outline of a ninth sun appears over the arrival island. It wants a bit of everything, a dock and a star.
+- Then the last night shift: three waves with combat on. Combat off: roll call, where each sun rings once and you go and stand on its pad.
+- Then it lights, there are fireworks, and the credits are read out in chat over about a minute and a half. Everyone gets The Pen (bottledsun:keep_9).
+- After that the ninth dock takes open orders for ever, each about 12 percent bigger. They pay tokens and glowing sun blocks. Ranks at 1, 3, 5, 10, 15, 20, 30, 40 and 50. /stars trail from the first, /stars halo from the tenth.
+
+==================================================================
+B. DRAFT QUESTS (18). Format: key | title | subtitle | tasks | rewards | needs
+==================================================================
+ld_heart | Something Fell Off | It is humming | bottledsun:swarm_heart | 16 bottledsun:works_lamp, xp 300 | the 100% swarm quest
+  A full swarm has a pulse, apparently. This is it. Everything in this chapter is crafted around the Swarm Heart, and it always stays in the grid.
+  Do not put it in the Surplus Bin. Lost it anyway? /stars heart.
+
+ld_gate | A Hole in the Sky | Mind the step | bottledsun:star_gate | 8 minecraft:golden_carrot, 4 ae2:fluix_pearl | ld_heart
+  Eight revisions made a light. Eight lights went out. They all went to the same place, and now you have enough power to hold the door open.
+  Put it down somewhere clear, 9 wide and 9 tall, and walk through. Bring lunch.
+
+ld_arrive | The Long Dark | Your eyes will adjust. Your nerves are your own business | dimension bottledsun:long_dark | 8 bottledsun:works_token | ld_gate
+  Eight dead suns, one for each revision. The Sling Pads round the edge will throw you at them. This is the approved method.
+  Every island has an old terminal, and they are worth reading.
+
+ld_dock | Jump Leads | Red to red, black to void | bottledsun:ignition_dock | 2 sta:steel_casing, xp 200 | ld_arrive
+  Right-click a Broken Dock with one of these. The sun will notice you, and tell you what it wants.
+  You will need nine of these in the end.
+
+ld_uplink | Post Room | Your parcel has been left with a neighbour, 900 light years away | bottledsun:star_uplink | 9 minecraft:barrel, 8 create:andesite_funnel | ld_dock
+  Works like the Intake: put it on a 3x3 of barrels and run your belts in. It also needs a serious power cable.
+  Whatever you feed it turns up at the suns at once, whether or not you are there, so you can stop carrying things.
+
+ld_star | A Star, To Go | Lid on. Always lid on | bottledsun:bottled_star | 2 mekanismgenerators:hohlraum | ld_dock
+  An empty jar, a Tesla Coil and an indecent amount of electricity. Each sun needs one, used by hand, when its order is full.
+  This is the one step worth doing in person.
+
+ld_1 | Revision One: The Anchor | Heavy going | bottledsun:keep_1 | 16 bottledsun:sun_1, 10 bottledsun:works_token | ld_uplink, ld_star
+  They tried to burn iron. It only got heavier. It still pulls at anything that comes near, so sneak when you feel the tug.
+  It wants metals, a great many of them. Anything it wants that you throw off the edge counts one and a half times.
+
+ld_2 | Revision Two: The Slick | It has never once said "I am full" | bottledsun:keep_2 | 16 bottledsun:sun_2, 10 bottledsun:works_token | ld_uplink, ld_star
+  A sun made of petrol. It wants plastic, rubber and speed. Give it as much speed as your nerve allows, and keep a hand near the vents.
+
+ld_3 | Revision Three: The Cold Furnace | Bring a jumper | bottledsun:keep_3 | 16 bottledsun:sun_3, 10 bottledsun:works_token | ld_uplink, ld_star
+  The Underworks are hot because this one gave them everything. Pay it back. Fuel first, chemistry second.
+
+ld_4 | Revision Four: The Clerk | Have you tried turning it off and on again? It has | bottledsun:keep_4 | 16 bottledsun:sun_4, 10 bottledsun:works_token | ld_uplink, ld_star
+  A computer ran this one until it asked what the light was for, and nobody in the room had an answer.
+  You do not need an answer either. Just turn up with circuits, and be patient when it stops to think.
+
+ld_5 | Revision Five: The Tide | This way up, and also this way up | bottledsun:keep_5 | 16 bottledsun:sun_5, 10 bottledsun:works_token | ld_uplink, ld_star
+  The sea came in. In here it never stopped coming in, then going out, with you attached. Every other minute the ceiling is the floor.
+  Deep sea goods, and two valves. You will get to know them both.
+
+ld_6 | Revision Six: The Metronome | Do not blink on the beat | bottledsun:keep_6 | 16 bottledsun:sun_6, 10 bottledsun:works_token | ld_uplink, ld_star
+  Tick, tick, tick, thump. Feed it on the thump. Five in a row and it eats like a horse.
+  Your thumb will get tired. Your redstone will not.
+
+ld_7 | Revision Seven: The Lonely One | Table for two | bottledsun:keep_7 | 16 bottledsun:sun_7, 10 bottledsun:works_token | ld_uplink, ld_star
+  Nothing was ever wrong with this one. The crew went home, and it saw no reason to carry on.
+  It only eats in company. Feed another sun at the same time, or go and stand with it yourself, which also counts.
+
+ld_8 | Revision Eight: The Almost | Eleven seconds | bottledsun:keep_8 | 16 bottledsun:sun_8, 10 bottledsun:works_token | ld_uplink, ld_star
+  You have stood in the crater. You know how this ended. The last shift does not, so they keep coming back to finish it.
+  Stay with them. It wants antimatter, which you have been making anyway, you maniac.
+
+ld_all | Eight of Eight | Somebody should tell the moths | bottledsun:keep_1 to bottledsun:keep_8 (all eight) | 32 bottledsun:works_token, 2 bottledsun:sunshard | ld_1 to ld_8
+  With eight suns lit you can see the whole place for the first time.
+  Go back to the first island and look up. There is a gap.
+
+ld_nine | No Revision Number | There is a pen | bottledsun:keep_9 | 32 bottledsun:sun_9, 64 bottledsun:works_token, xp 2000 | ld_all
+  Nobody planned this one. There is no blueprint, no note in the margin, no crater. There is a dock, and a line for a name.
+  It wants a little of everything you ever built. Bring the last star yourself.
+
+ld_words | Leave the Light On | Turn them over | checkmark | none | ld_nine
+  Lay the eight keepsakes out in order and read the backs.
+  You started with a loaf, a pickaxe and a blueprint that had already killed eight tries. You never met any of them, and you finished it for them.
+  &6LEAVE THE LIGHT ON FOR WHOEVER COMES NEXT.&r
+  That is all of it. Thank you for playing. The kettle is on.
+
+ld_open | Open All Hours | Optional, in the way that breathing is optional | checkmark | 8 bottledsun:sun_9 | ld_nine (optional)
+  The ninth dock keeps taking orders. They get bigger. So does your job title. /stars has the details.
+  There is no last one, so stop whenever you like.
+
+FINAL LINES ALREADY SAID IN CHAT BY THE SCRIPT (do not repeat word for word in the book)
+  "Nine suns. The first eight were lit by people who did not get to see this." ... "There is no Revision Eleven. There does not need to be." ... "The page with no number had a line at the bottom for a name. Somebody has written on it: <player names>."

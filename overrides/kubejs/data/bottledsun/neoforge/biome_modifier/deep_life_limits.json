@@ -1,0 +1,33 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "hybrid_aquatic"
+  }
+ ],
+ "type": "neoforge:add_spawn_costs",
+ "biomes": [
+  "bottledsun:deep_slope",
+  "bottledsun:deep_garden",
+  "bottledsun:deep_trench"
+ ],
+ "entity_types": [
+  "hybrid_aquatic:hatchetfish",
+  "hybrid_aquatic:snailfish",
+  "hybrid_aquatic:ratfish",
+  "hybrid_aquatic:anglerfish",
+  "hybrid_aquatic:viperfish",
+  "hybrid_aquatic:fangtooth",
+  "hybrid_aquatic:tripod_fish",
+  "hybrid_aquatic:vampire_squid",
+  "hybrid_aquatic:umbrella_octopus",
+  "hybrid_aquatic:comb_jelly",
+  "hybrid_aquatic:cosmic_jellyfish",
+  "hybrid_aquatic:giant_isopod",
+  "hybrid_aquatic:yeti_crab"
+ ],
+ "spawn_cost": {
+  "charge": 0.5,
+  "energy_budget": 0.35
+ }
+}

@@ -1,7 +1,7 @@
 """amount-aware raw cost: how many raw units (ore, log, 100 mB crude...) one of an item costs by its cheapest route, using only what each chapter unlocks"""
 import json,sys,re
 D=json.load(open(sys.argv[1] if len(sys.argv)>1 and sys.argv[1].endswith('.json') else 'server/kubejs/dump_recipes.json')); TG=json.load(open('server/kubejs/dump_tags.json')); TI=TG["item"]; TF=TG.get("fluid",{})
-T={int(k):set(v) for k,v in json.load(open('data/tiers.json')).items()}
+T={int(k):set(v) for k,v in json.load(open('tiers.json')).items()}
 for i,k in enumerate(['andesite_core','brass_core','deep_core','pressure_core','logic_core','fissile_core','critical_core','plasma_core']):
     for t in range(i+1,10): T[t].add('bottledsun:'+k)
 OUT=("result","results","output","outputs","item_output","fluid_output","chemical_output","main_output","secondary_output")

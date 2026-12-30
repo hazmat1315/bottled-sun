@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "bottledsun:under_hall",
+   "weight": 5
+  },
+  {
+   "structure": "bottledsun:under_lift",
+   "weight": 3
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 9,
+  "separation": 5,
+  "salt": 20283757,
+  "exclusion_zone": {
+   "other_set": "bottledsun:under_big",
+   "chunk_count": 4
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "has_precipitation": false,
+ "temperature": 2.0,
+ "downfall": 0.0,
+ "effects": {
+  "fog_color": 1913666,
+  "sky_color": 1913666,
+  "water_color": 4872762,
+  "water_fog_color": 2763288,
+  "particle": {
+   "options": {
+    "type": "minecraft:electric_spark"
+   },
+   "probability": 0.0025
+  },
+  "mood_sound": {
+   "sound": "minecraft:ambient.cave",
+   "tick_delay": 6000,
+   "block_search_extent": 8,
+   "offset": 2.0
+  },
+  "ambient_sound": "minecraft:ambient.warped_forest.loop",
+  "additions_sound": {
+   "sound": "minecraft:block.beacon.ambient",
+   "tick_chance": 0.002
+  }
+ },
+ "carvers": {},
+ "features": [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+   "bottledsun:under/deepslate_coal_ore",
+   "bottledsun:under/deepslate_iron_ore",
+   "bottledsun:under/deepslate_copper_ore",
+   "bottledsun:under/deepslate_gold_ore",
+   "bottledsun:under/deepslate_redstone_ore",
+   "bottledsun:under/deepslate_lapis_ore",
+   "bottledsun:under/deepslate_diamond_ore",
+   "bottledsun:under/deepslate_zinc_ore",
+   "bottledsun:under/deepslate_lead_ore",
+   "bottledsun:under/deepslate_osmium_ore",
+   "bottledsun:under/deepslate_tin_ore",
+   "bottledsun:under/deepslate_nickel_ore",
+   "bottledsun:under/deepslate_lithium_ore",
+   "bottledsun:under/deepslate_uranium_ore",
+   "bottledsun:under/fluorite_ore",
+   "bottledsun:under/zirconium_ore",
+   "bottledsun:res/under_storm/cinder_ore",
+   "bottledsun:res/under_storm/fulgurite",
+   "bottledsun:res/under_storm/motherlode"
+  ],
+  [
+   "bottledsun:under/stalactites"
+  ],
+  [],
+  [
+   "bottledsun:under/bolts",
+   "bottledsun:under/bolts_small",
+   "bottledsun:under/fulgurite",
+   "bottledsun:res/under_storm/fulgurite_on_ground"
+  ],
+  []
+ ],
+ "spawners": {
+  "ambient": [],
+  "axolotls": [],
+  "creature": [],
+  "misc": [],
+  "monster": [
+   {
+    "type": "minecraft:skeleton",
+    "weight": 6,
+    "minCount": 1,
+    "maxCount": 1
+   },
+   {
+    "type": "minecraft:zombie",
+    "weight": 3,
+    "minCount": 1,
+    "maxCount": 1
+   }
+  ],
+  "underground_water_creature": [],
+  "water_ambient": [],
+  "water_creature": []
+ },
+ "spawn_costs": {
+  "minecraft:skeleton": {
+   "charge": 0.8,
+   "energy_budget": 0.14
+  },
+  "minecraft:zombie": {
+   "charge": 0.8,
+   "energy_budget": 0.14
+  }
+ }
+}

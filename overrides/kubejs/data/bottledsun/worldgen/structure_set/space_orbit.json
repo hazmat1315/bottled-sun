@@ -1,0 +1,26 @@
+{
+ "structures": [
+  {
+   "structure": "bottledsun:space_orbit_freighter",
+   "weight": 1
+  },
+  {
+   "structure": "bottledsun:space_orbit_yard",
+   "weight": 1
+  },
+  {
+   "structure": "bottledsun:space_orbit_ring",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 13,
+  "separation": 6,
+  "salt": 71871987,
+  "exclusion_zone": {
+   "other_set": "bottledsun:orbital_station",
+   "chunk_count": 4
+  }
+ }
+}

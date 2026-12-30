@@ -1,0 +1,50 @@
+{
+ "type": "minecraft:disk",
+ "config": {
+  "state_provider": {
+   "fallback": {
+    "type": "minecraft:weighted_state_provider",
+    "entries": [
+     {
+      "data": {
+       "Name": "bottledsun:nodule_ore"
+      },
+      "weight": 2
+     },
+     {
+      "data": {
+       "Name": "minecraft:gravel"
+      },
+      "weight": 4
+     },
+     {
+      "data": {
+       "Name": "minecraft:mud"
+      },
+      "weight": 1
+     }
+    ]
+   },
+   "rules": []
+  },
+  "target": {
+   "type": "minecraft:matching_blocks",
+   "blocks": [
+    "minecraft:gravel",
+    "minecraft:mud",
+    "minecraft:tuff",
+    "minecraft:blackstone",
+    "minecraft:smooth_basalt",
+    "minecraft:cobbled_deepslate",
+    "minecraft:deepslate",
+    "minecraft:stone"
+   ]
+  },
+  "radius": {
+   "type": "minecraft:uniform",
+   "min_inclusive": 2,
+   "max_inclusive": 4
+  },
+  "half_height": 1
+ }
+}

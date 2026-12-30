@@ -1,0 +1,344 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "15_prod"
+	group: "3AE68615B6C7B912"
+	icon: {
+		count: 1
+		id: "create:crushing_wheel"
+	}
+	id: "1641AE76E1738396"
+	order_index: 15
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1F4EBF3D4B09D213"
+			x: 0.0d
+			y: 0.0d
+			optional: true
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "14FD588E9DCC7A94"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3602E1B8F06AA16C"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:andesite_funnel"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "1A4D0FD9AE039AE0"
+			x: 2.4d
+			y: -2.85d
+			dependencies: [
+				"1F4EBF3D4B09D213"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "346001B58FB2113E"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:blast_furnace_output"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3E6D2DB0EEF02DD8"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:coal_coke"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "3E23A7988F91AB35"
+			x: 2.4d
+			y: -0.95d
+			dependencies: [
+				"1F4EBF3D4B09D213"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "3A19C5C1ABD6F0A5"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:blaze_cake"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "1A5BF4A4922A05D0"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:blaze_cake"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "126A3DE82BC5E27F"
+			x: 4.8d
+			y: -3.33d
+			dependencies: [
+				"1A4D0FD9AE039AE0"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "1775EEC784366643"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:circuit_board"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3C9B5A9B3FF81B48"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:circuit_board"
+					}
+				}
+			]
+		}
+		{
+			id: "30D63519AC2C25D0"
+			x: 4.8d
+			y: -1.42d
+			dependencies: [
+				"3E23A7988F91AB35"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "103937ACFB39400F"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:logic_processor"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "1218D477DE08D270"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:silicon"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "3112B909B767DE7B"
+			x: 2.4d
+			y: 0.95d
+			dependencies: [
+				"1F4EBF3D4B09D213"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "16A37802C06BAC41"
+					type: "item"
+					item: {
+						count: 1
+						id: "createoreexcavation:drilling_machine"
+					}
+					count: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "34FCB33ED901D27D"
+					type: "item"
+					item: {
+						count: 1
+						id: "createoreexcavation:diamond_drill"
+					}
+				}
+			]
+		}
+		{
+			id: "3DC2B7D79D333967"
+			x: 2.4d
+			y: 2.85d
+			dependencies: [
+				"1F4EBF3D4B09D213"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "1F7864AAAB9F9D35"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(create:crimsite)item(create:asurine)item(create:veridium)item(create:ochrum))"
+						}
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "3192E6A2AFA1A8BC"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:gravel"
+					}
+					count: 32
+				}
+			]
+		}
+		{
+			id: "3E7C4D9D3B5FD5C8"
+			x: 4.8d
+			y: 0.48d
+			dependencies: [
+				"3112B909B767DE7B"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "30F2D026BEB1C3A9"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:enrichment_chamber"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "329EFDC6E3DBB146"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_speed"
+					}
+				}
+			]
+		}
+		{
+			id: "3ACBDAF616ABE4FD"
+			x: 7.199999999999999d
+			y: -3.33d
+			dependencies: [
+				"126A3DE82BC5E27F"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "11E420EE69BE249C"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:chemical_oxidizer"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "199813E8D07949E6"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:hdpe_sheet"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1F7D9295B154B4D4"
+			x: 7.199999999999999d
+			y: -1.42d
+			dependencies: [
+				"30D63519AC2C25D0"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "3178C07D126F1112"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fission_reactor_casing"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "144899BA47EBAE74"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fission_reactor_casing"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "33D58AFFCE86EC2C"
+			x: 4.8d
+			y: 2.37d
+			dependencies: [
+				"3112B909B767DE7B"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "129CF6850DA5AD24"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:lithium_ingot"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "12863BC5CDAA5C91"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:lithium_ingot"
+					}
+					count: 8
+				}
+			]
+		}
+	]
+}

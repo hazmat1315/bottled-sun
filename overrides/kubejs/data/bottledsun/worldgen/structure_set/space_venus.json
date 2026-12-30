@@ -1,0 +1,18 @@
+{
+ "structures": [
+  {
+   "structure": "bottledsun:space_venus_refinery",
+   "weight": 1
+  },
+  {
+   "structure": "bottledsun:space_venus_airship",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 14,
+  "separation": 6,
+  "salt": 31871987
+ }
+}

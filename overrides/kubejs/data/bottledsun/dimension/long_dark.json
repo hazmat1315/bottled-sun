@@ -1,0 +1,18 @@
+{
+ "type": "bottledsun:long_dark",
+ "generator": {
+  "type": "minecraft:flat",
+  "settings": {
+   "biome": "bottledsun:long_dark",
+   "features": true,
+   "lakes": false,
+   "layers": [
+    {
+     "block": "minecraft:air",
+     "height": 1
+    }
+   ],
+   "structure_overrides": []
+  }
+ }
+}

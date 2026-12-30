@@ -1,0 +1,54 @@
+{
+ "type": "minecraft:ore",
+ "config": {
+  "size": 8,
+  "discard_chance_on_air_exposure": 0.0,
+  "targets": [
+   {
+    "target": {
+     "predicate_type": "minecraft:block_match",
+     "block": "bottledsun:crater_rock"
+    },
+    "state": {
+     "Name": "bottledsun:crater_glass"
+    }
+   },
+   {
+    "target": {
+     "predicate_type": "minecraft:block_match",
+     "block": "minecraft:smooth_basalt"
+    },
+    "state": {
+     "Name": "bottledsun:crater_glass"
+    }
+   },
+   {
+    "target": {
+     "predicate_type": "minecraft:block_match",
+     "block": "minecraft:basalt"
+    },
+    "state": {
+     "Name": "bottledsun:crater_glass"
+    }
+   },
+   {
+    "target": {
+     "predicate_type": "minecraft:block_match",
+     "block": "minecraft:blackstone"
+    },
+    "state": {
+     "Name": "bottledsun:crater_glass"
+    }
+   },
+   {
+    "target": {
+     "predicate_type": "minecraft:block_match",
+     "block": "minecraft:calcite"
+    },
+    "state": {
+     "Name": "bottledsun:crater_glass"
+    }
+   }
+  ]
+ }
+}

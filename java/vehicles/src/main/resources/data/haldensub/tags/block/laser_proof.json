@@ -1,0 +1,64 @@
+{
+ "values": [
+  {
+   "id": "bottledsun:dive_bell",
+   "required": false
+  },
+  {
+   "id": "bottledsun:pit_cage",
+   "required": false
+  },
+  {
+   "id": "bottledsun:crater_gate",
+   "required": false
+  },
+  {
+   "id": "bottledsun:habitat_core",
+   "required": false
+  },
+  {
+   "id": "bottledsun:coolant_post",
+   "required": false
+  },
+  {
+   "id": "bottledsun:star_gate",
+   "required": false
+  },
+  {
+   "id": "bottledsun:gate_ring",
+   "required": false
+  },
+  {
+   "id": "bottledsun:ignition_dock",
+   "required": false
+  },
+  {
+   "id": "bottledsun:star_uplink",
+   "required": false
+  },
+  {
+   "id": "bottledsun:camp_heart",
+   "required": false
+  },
+  {
+   "id": "bottledsun:camp_shield",
+   "required": false
+  },
+  {
+   "id": "bottledsun:relay_mast",
+   "required": false
+  },
+  {
+   "id": "bottledsun:survey_beacon",
+   "required": false
+  },
+  {
+   "id": "bottledsun:clean_bench",
+   "required": false
+  },
+  {
+   "id": "bottledsun:bottle_plinth",
+   "required": false
+  }
+ ]
+}

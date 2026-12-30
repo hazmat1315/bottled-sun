@@ -1,0 +1,32 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "hybrid_aquatic"
+  }
+ ],
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "bottledsun:deep_garden"
+ ],
+ "spawners": [
+  {
+   "type": "hybrid_aquatic:firework_jellyfish",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "hybrid_aquatic:big_red_jellyfish",
+   "weight": 4,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "hybrid_aquatic:sea_angel",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 2
+  }
+ ]
+}

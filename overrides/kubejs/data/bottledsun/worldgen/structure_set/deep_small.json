@@ -1,0 +1,30 @@
+{
+ "structures": [
+  {
+   "structure": "bottledsun:deep_outpost",
+   "weight": 5
+  },
+  {
+   "structure": "bottledsun:whale_fall",
+   "weight": 4
+  },
+  {
+   "structure": "bottledsun:deep_relay",
+   "weight": 3
+  },
+  {
+   "structure": "bottledsun:smoker_garden",
+   "weight": 3
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 10,
+  "separation": 5,
+  "salt": 20267919,
+  "exclusion_zone": {
+   "other_set": "bottledsun:deep_big",
+   "chunk_count": 5
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "values": {
+  "minecraft:blaze_rod": {
+   "fuel": 40
+  },
+  "tfmg:coal_coke_block": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:item_exists",
+     "item": "tfmg:coal_coke_block"
+    }
+   ],
+   "fuel": 120
+  },
+  "bottledsun:cinder": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:item_exists",
+     "item": "bottledsun:cinder"
+    }
+   ],
+   "fuel": 250
+  },
+  "bottledsun:helium3": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:item_exists",
+     "item": "bottledsun:helium3"
+    }
+   ],
+   "fuel": 1000
+  },
+  "tfmg:coal_coke": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:item_exists",
+     "item": "tfmg:coal_coke"
+    }
+   ],
+   "fuel": 13
+  }
+ }
+}

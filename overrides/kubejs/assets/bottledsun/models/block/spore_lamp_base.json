@@ -1,0 +1,1 @@
+{"parent": "minecraft:block/cross", "render_type": "minecraft:cutout", "textures": {"cross": "bottledsun:block/spore_lamp", "particle": "bottledsun:block/spore_lamp"}}

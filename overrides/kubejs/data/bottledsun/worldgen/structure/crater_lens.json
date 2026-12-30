@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:jigsaw",
+ "biomes": [
+  "bottledsun:crater_drift",
+  "bottledsun:crater_bloom",
+  "bottledsun:crater_shards"
+ ],
+ "step": "surface_structures",
+ "spawn_overrides": {},
+ "terrain_adaptation": "none",
+ "start_pool": "bottledsun:crater_lens",
+ "start_jigsaw_name": "bottledsun:anchor",
+ "size": 1,
+ "max_distance_from_center": 80,
+ "use_expansion_hack": false,
+ "liquid_settings": "ignore_waterlogging",
+ "start_height": {
+  "type": "minecraft:uniform",
+  "min_inclusive": {
+   "absolute": 112
+  },
+  "max_inclusive": {
+   "absolute": 136
+  }
+ }
+}

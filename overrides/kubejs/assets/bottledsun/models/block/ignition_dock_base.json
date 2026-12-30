@@ -1,0 +1,1 @@
+{"parent": "minecraft:block/cube_bottom_top", "textures": {"top": "bottledsun:block/ignition_dock_top", "side": "bottledsun:block/ignition_dock_side", "bottom": "bottledsun:block/works_plating"}}

@@ -3,10 +3,10 @@ from dsl import *
 C("oil","5. Oil and Silicon","There will be spreadsheets","tfmg:circuit_board","main",tier=5)
 Q("scan","Finding Oil","I drink your milkshake",
  ["Two ways to find crude: &bTFMG&r deposits, or the &bDiesel Generators&r oil scanner. Both count, and both sorts of crude end up in the same tanks.",
-  "Deserts and oceans tend to be generous. If a scan says 'low', keep walking. If it says 'high', build an empire and alienate your family."],
+  "Deserts and oceans tend to be generous. If a scan says 'low', keep walking. If it says 'high', put a marker on the map."],
  ["createdieselgenerators:oil_scanner"],["8 create:fluid_tank"],["core4"],shape="hexagon",size=1.5)
 Q("pumpjack","Pumpjack","The nodding donkey",
- ["It bobs. It pumps. It bobs again. There is no more hypnotic machine on Earth, and now it is next to your bedroom.",
+ ["It nods up and down all day and oil comes out. You will catch yourself watching it.",
   "TFMG's pumpjack and Diesel Generators' pumpjack are both fine. Either finishes this quest."],
  ["1 tfmg:pumpjack_base|createdieselgenerators:pumpjack_bearing"],["16 create:fluid_pipe","2 create:mechanical_pump"],["scan"],shape="hexagon")
 Q("distill","Distillation","It is just a very tall kettle",
@@ -15,7 +15,7 @@ Q("distill","Distillation","It is just a very tall kettle",
  ["1 tfmg:steel_distillation_controller|createdieselgenerators:distillation_controller"],["4 tfmg:steel_fluid_tank"],["pumpjack"],shape="hexagon",size=1.5)
 Q("bigdiesel","Huge Diesel Engine","It said 'huge' and it meant it",
  ["With real fuel on tap you can run the big engines. TFMG also has its own: gasoline, LPG, turbine and a properly enormous simple engine.",
-  "You now have at least six ways to make power. The Power Routes book ranks them. Arguing about the ranking is a cherished tradition."],
+  "That makes at least six ways to generate power. The Power Routes book compares them."],
  ["createdieselgenerators:huge_diesel_engine"],["createdieselgenerators:engine_turbocharger"],["distill"],opt=True)
 Q("plastic","Plastic","I just want to say one word to you",
  ["Crack your oil products in a &bchemical vat&r to get ethylene or propylene, then molten plastic, then pour it in a casting basin.",
@@ -39,7 +39,7 @@ Q("core5","The Logic Core","Chapter 5 complete",
  ["bottledsun:logic_core"],["4 bottledsun:logic_core","xp 600"],["plastic"],shape="gear",size=2.0)
 Q("autocraft","Autocrafting","You are now management",
  ["&bCrafting unit&r plus crafting storage makes a CPU. &bPattern providers&r hold recipes. &bMolecular assemblers&r do the work. Encode a pattern, press a button, go make tea.",
-  "Pattern providers can push into Create machines too. That is when it stops being a storage mod and starts being a lifestyle."],
+  "Pattern providers can push into Create machines too. That way the network can run your mixers and presses for you."],
  ["ae2:pattern_encoding_terminal","ae2:molecular_assembler","ae2:1k_crafting_storage"],["4 ae2:pattern_provider","16 ae2:blank_pattern"],["core5"],shape="hexagon",size=1.5,tier=6)
 Q("wireless","Your Factory In Your Pocket","Bathroom mode",
  ["A wireless crafting terminal means you can check stock levels from anywhere. We both know where."],
@@ -53,16 +53,16 @@ Q("geiger","Tick Tick Tick","The friendly sound of doom",
   "&cThree rules:&r distance, shielding, and do not keep fuel in your bedroom."],
  ["sta:geiger_counter","sta:dosimeter"],["sta:decontamination_soap","8 sta:potassium_iodide"],["core5"],shape="hexagon",size=1.5)
 Q("hazmat","Dressed for Success","Freeman's Mind not included",
- ["Hazmat gear catches fallout dust and filters your air. It does &cnothing&r against radiation shining straight at you from fuel or waste. For that you want iron, concrete and a sense of shame.",
+ ["Hazmat gear catches fallout dust and filters your air. It does &cnothing&r against radiation shining straight at you from fuel or waste. For that you want iron or concrete in the way.",
   "The hood, suit, trousers and boots are mostly leather and dried kelp. This was the lowest bidder."],
  ["sta:hazmat_hood","sta:hazmat_suit","sta:hazmat_trousers","sta:hazmat_boots"],["4 sta:prussian_blue"],["geiger"])
 Q("uranium","Uranium","Heavy metal, the original",
  ["Uranium, fluorite and zirconium each have ordinary ore underground and an &bendless vein&r. The veins need a &bdiamond drill&r.",
-  "Pro tip: do not store it next to where you sleep. Marie Curie's notebooks are still kept in lead boxes, and she did not even have a mod for this."],
+  "Do not store it next to where you sleep. A chest does not block radiation."],
  ["16 sta:raw_uranium","16 sta:raw_fluorite","16 sta:raw_zirconium"],["createoreexcavation:diamond_drill"],["geiger"],shape="hexagon")
 Q("cake","Yellowcake","Do not eat the yellowcake",
- ["Crush the ore, mix it with water into &buranium solution&r, then cook that in a heated mixer until it becomes a bright, cheerful, extremely not edible powder.",
-  "There is an advancement for not eating it. There are consequences for eating it. Fun fact: it also superheats a blaze burner."],
+ ["Crush the ore, mix it with water into &buranium solution&r, then cook that in a heated mixer until it becomes a bright yellow powder.",
+  "There are consequences for eating it. A blaze burner can have some, though, and it goes straight to superheat."],
  ["8 sta:yellowcake"],["8 sta:yellowcake"],["uranium"],shape="hexagon")
 Q("fluoride","Fluoride","Great for teeth",
  ["Crush fluorite, wash it with a fan. The centrifuge needs one fluoride for every yellowcake."],
@@ -75,23 +75,23 @@ Q("centrifuge","The Centrifuge","Is it still spinning?",
 Q("cascade","The Cascade","Good. Now do it three more times.",
  ["One run gives 1.08% U-235. Reactor fuel wants about &b3%&r. Feed the product of one centrifuge into the next: each pass takes two and returns one, richer.",
   "Three passes after the first run gives &b3.54%&r, which costs eight yellowcake. Lovely fuel. Only identical grades stack, so keep each stage in its own lane.",
-  "You &ocan&r keep going to 90%. It costs 131,072 yellowcake each. At that point somebody from the IAEA would like a word."],
+  "You &ocan&r keep going to 90%. It costs 131,072 yellowcake each. That also buys you a visit from some very serious people."],
  ["3 sta:basic_centrifuge"],["8 sta:uranium_hexafluoride"],["centrifuge"])
 Q("waste","Waste Not","There is no 'away'",
  ["Nuclear waste goes in a &bwaste drum&r. One drum holds 2,048. Bury it behind concrete, away from anything you love.",
-  "Do not throw it away! Chapter 8 turns this exact rubbish into the most expensive stuff in the pack. Your future self is going to feel like a genius."],
+  "Do not throw it away! Chapter 8 turns this exact rubbish into the most expensive stuff in the pack."],
  ["sta:nuclear_waste_drum"],["sta:nuclear_waste_drum"],["centrifuge"],shape="hexagon")
 Q("pellet","Fuel Pellets","Spicy Tic Tacs",
  ["Crush the hexafluoride into oxide powder, then press it. One pellet is about the size of a fingertip and holds roughly as much energy as a tonne of coal.",
-  "That is a real number, by the way. The universe is showing off."],
+  "That is the real figure, too."],
  ["8 sta:fuel_pellet"],["4 sta:zirconium_ingot"],["cascade"])
 Q("rod","Fuel Rod","One rod to power them all",
- ["Pellets down the middle, zirconium either side. Fresh rods are only mildly radioactive, so you can carry them. Used rods are a very different conversation.",
-  "Zirconium is used because it barely notices neutrons. It is the most unbothered metal."],
+ ["Pellets down the middle, zirconium either side. Fresh rods are only mildly radioactive, so you can carry them. Used ones will kill you.",
+  "Zirconium is used because it barely notices neutrons."],
  ["4 sta:fuel_rod"],["2 sta:fuel_rod"],["pellet"],shape="hexagon",size=1.5)
 Q("core6","The Fissile Core","Chapter 6 complete",
  ["Fuel rod, Logic Core, zirconium, steel casing, bonk. &bThree&r per run, because you are about to need a lot of vat.",
-  "You have placed uranium in a hydraulic press for science. The internet would be proud."],
+  ],
  ["bottledsun:fissile_core"],["6 bottledsun:fissile_core","xp 800"],["rod","waste"],shape="gear",size=2.0)
 
 # ============================================================ CHAPTER 7
@@ -105,7 +105,7 @@ Q("plan","Read This One Properly","No jokes in this one. Well, one.",
 Q("vat","The Vessel","A bucket with a PhD",
  ["Steel vats make a floor, walls and lid: a square with its corners cut off, around a diamond-shaped inside of &bradius 1 to 5&r. Walls stand 4 to 32 tall. One Core makes &b16&r vats here, so it is not a slog.",
   "Place a vat on top of a wall to lay a whole ring at once. When it is complete, red and blue nozzles appear on each flat side.",
-  "Swap in &breactor glass&r anywhere to watch. You will want to watch."],
+  "Swap in &breactor glass&r anywhere to watch."],
  ["64 sta:steel_vat"],["16 sta:steel_vat","8 sta:reactor_glass_casing"],["plan"],shape="hexagon")
 Q("rods","Control Rods First","ALWAYS control rods first",
  ["&cBefore the fuel gets wet, at least one control rod must touch it.&r Otherwise it runs away and explodes about 45 seconds later.",
@@ -126,24 +126,24 @@ Q("turbine","The Turbine","It goes whoosh, professionally",
   "Steam goes in the top. Exhaust comes out underneath into a &bcondenser&r. Five condenser blocks per stage is plenty."],
  ["2 sta:turbine_hp_stage","2 sta:turbine_lp_stage","8 sta:condenser"],["4 sta:turbine_hp_vanes","4 sta:turbine_lp_vanes"],["plan"],shape="hexagon")
 Q("tower","Cooling Tower","The Simpsons intro",
- ["Basins on the floor, sprays above, one over each. Build a tall shell around it with an open top. That is not smoke, it is a cloud. Please tell your relatives.",
+ ["Basins on the floor, sprays above, one over each. Build a tall shell around it with an open top. What comes out is cloud, not smoke, whatever your relatives say.",
   "Or just pump cold water from a lake and pretend you planned a scenic location."],
  ["16 sta:cooling_tower_basin","16 sta:cooling_tower_spray"],["64 minecraft:light_gray_concrete"],["turbine"],opt=True)
 Q("generator","Generators and Cables","Turning turning into electricity",
  ["The generator turns rotation into &bFE&r, 0.125 per SU per tick, and bigger blocks waste less. &bAccumulators&r hold 2 million FE per block.",
-  "Live cables hurt. Insulate them with kelp. This is not a joke, that is really the recipe."],
+  "Live cables hurt, so insulate them. The recipe really does use kelp."],
  ["sta:electric_generator","sta:accumulator"],["8 sta:insulated_cable","4 sta:cable_connector"],["turbine"],shape="hexagon")
 Q("control","Mission Control","It is all lies until it has a gauge",
- ["&bSystem links&r, &breadout screens&r, &bannunciator panels&r. You do not strictly need a control room. You &nneed&r a control room.",
+ ["&bSystem links&r, &breadout screens&r, &bannunciator panels&r. You can manage without a control room, right up to the first alarm.",
   "Point a comparator at things that matter and wire them to the control rod gearshift. That is a SCRAM, and one day it will save your sheep."],
  ["sta:system_link","sta:readout_screen"],["2 sta:annunciator_panel","sta:civil_defense_siren"],["generator"],opt=True)
 Q("critical","Going Critical","'Critical' is the good one",
- ["Final checks. Control rod touching fuel? Lid closed? Pressuriser spinning on its own power? Three loops, three sets of pumps, none touching? Somewhere to run?",
+ ["Final checks. Is a control rod touching the fuel, and is the lid closed? Is the pressuriser on its own power? Are the three loops separate, each with its own pump? Do you have somewhere to run?",
   "Now pump water in through a blue inlet and stand nearby. When it lights up &bblue&r, that is Cherenkov light: particles outrunning light in water. It is the prettiest warning sign in physics.",
   "3.6 roentgen. Not great, not terrible."],
  [("adv","sta:reactor/doctor_manhattan","Be nearby when a reactor first lights up")],["4 bottledsun:cherenkov_crystal","xp 1000"],["rods","primary","generator"],shape="gear",size=2.0,icon="sta:fuel_rod")
 Q("respare","Lost Your Crystal?","It happens to the best of us",
- ["Dropped it in lava? Fed it to a cactus? Click here as often as you need. No judgement. A bit of judgement."],
+ ["If your crystal met some lava or a cactus, click here for another. You can do it as often as you need."],
  [("check","I am careless")],["bottledsun:cherenkov_crystal"],["critical"],opt=True,repeat=True,icon="bottledsun:cherenkov_crystal")
 Q("spent","Spent Fuel","Do not lick",
  ["Rods last about 30 in-game days and come out much, much angrier than they went in. Move them with contraptions or arms, store them deep under water, and give them half an hour to calm down.",
@@ -157,7 +157,7 @@ Q("core7","The Critical Core","Chapter 7 complete",
 # ============================================================ CHAPTER 8
 C("physics","8. New Physics","Now it is a different mod","mekanism:metallurgic_infuser","main",tier=8)
 Q("infuser","Metallurgic Infuser","Everything starts here",
- ["Welcome to &bMekanism&r. It is loud, it is powerful, and it has been waiting behind a locked door for seven chapters.",
+ ["Welcome to &bMekanism&r. It has been waiting behind a locked door for seven chapters.",
   "The infuser puts redstone, carbon or diamond &ointo&r metals. Feed it FE. You have some of that now."],
  ["mekanism:metallurgic_infuser"],["32 mekanism:ingot_osmium"],["core7"],shape="hexagon",size=1.5)
 Q("circuits","Circuits and Alloys","Basic, Advanced, Elite, Ultimate, Show-off",
@@ -169,11 +169,11 @@ Q("mekcasing","Steel Casing","Three mods, three steel casings",
  ["4 mekanism:steel_casing"],["4 mekanism:steel_casing"],["infuser"],shape="hexagon")
 Q("ultimate","Ultimate Circuit","The shiny purple one",
  ["Reinforced alloy with diamond, atomic alloy with refined obsidian. Refined obsidian wants an &bosmium compressor&r.",
-  "It takes a while the first time. The second time takes one click. This is called progress."],
+  "The first one takes a while. Teach the recipe to your autocrafting and the second takes one click."],
  ["2 mekanism:ultimate_control_circuit","4 mekanism:alloy_atomic"],["2 mekanism:ultimate_control_circuit"],["circuits","mekcasing"],shape="hexagon")
-Q("x5","Five Times The Ore","Drake meme, but it is ore doubling",
+Q("x5","Five Times The Ore","Not needed. Very satisfying.",
  ["Mekanism's top chain turns one raw ore into &bfive ingots&r. It takes about nine machines and several acids.",
-  "Do you need it? No. You have endless veins. Will you build it? You were always going to build it."],
+  "With endless veins you do not need it. You will probably build it anyway."],
  ["mekanism:chemical_dissolution_chamber"],["mekanism:chemical_washer"],["ultimate"],opt=True)
 Q("hdpe","Plastic, Again","But fancier",
  ["The &bpressurised reaction chamber&r turns biofuel and water into substrate, then ethene, then &bHDPE&r. Now you have two plastics and can start a collection.",
@@ -181,7 +181,7 @@ Q("hdpe","Plastic, Again","But fancier",
  ["mekanism:pressurized_reaction_chamber","4 mekanism:hdpe_sheet"],["4 mekanism:hdpe_sheet"],["mekcasing","circuits"],shape="hexagon")
 Q("sna","Solar Neutron Activator","A magnifying glass for the sun",
  ["Put it outside under open sky. It does two jobs you care about: &bwaste into polonium&r and &blithium into tritium&r. You will want several.",
-  "It does not work at night. Neither do we."],
+  "It does not work at night, or in the shade."],
  ["2 mekanism:solar_neutron_activator"],["mekanism:solar_neutron_activator"],["hdpe"],shape="hexagon")
 Q("polonium","Polonium","Remember that waste?",
  ["Told you to keep it. Drop &bSplit the Atom nuclear waste&r in a &bchemical oxidizer&r, pipe it to the activator, and combine the polonium with fluorite and water in the reaction chamber.",
@@ -200,7 +200,7 @@ Q("suit","MekaSuit","I am inevitable",
  ["mekanism:mekasuit_bodyarmor"],["mekanism:pellet_polonium"],["polonium"],opt=True)
 Q("core8","The Plasma Core","Chapter 8 complete",
  ["Critical Core, ultimate circuit, atomic alloy, polonium pellet, laser amplifier, bonk. One per run, and you only need &bone&r.",
-  "It is slightly warm on one side. We are not sure which side. It changes."],
+  "It is warm on one side, and the side keeps changing."],
  ["bottledsun:plasma_core"],["mekanism:ultimate_energy_cube","xp 1500"],["ultimate","polonium","laser"],shape="gear",size=2.0)
 
 # ============================================================ CHAPTER 9
@@ -224,7 +224,7 @@ Q("frames","The Cage","36 frames, no scaffolding, good luck",
  ["36 mekanismgenerators:fusion_reactor_frame","16 mekanismgenerators:reactor_glass"],["8 mekanismgenerators:reactor_glass"],["deut"],shape="hexagon",size=1.5)
 Q("ports","Ports and Controller","Plugs and a big red button",
  ["&bFusion ports&r take fuel in and give power out. Two or three is plenty. Set one to output with a configurator.",
-  "One side needs a &blaser focus matrix&r for the starting shot. Aim the amplifier straight at it. Straight. At it."],
+  "One side needs a &blaser focus matrix&r for the starting shot. Line the amplifier up with it exactly."],
  ["mekanismgenerators:fusion_reactor_controller","2 mekanismgenerators:fusion_reactor_port","mekanismgenerators:laser_focus_matrix"],["mekanism:configurator"],["frames"],shape="hexagon")
 Q("ignite","Ignition","Let there be light. Specifically, there.",
  ["Fuel hooked up. Loaded hohlraum in the controller. Laser amplifier charged to at least 1 GJ and pointed at the focus matrix. Injection rate on 2 to begin with.",

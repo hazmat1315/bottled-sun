@@ -1,0 +1,189 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "10_ch10"
+	group: "1A9336C56FCF6978"
+	icon: {
+		count: 1
+		id: "mekanism:pellet_antimatter"
+	}
+	id: "1BEE5A11AB4CF558"
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3A61E4785DBE2EB7"
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"1F4B9C5BE92AF27C"
+			]
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{
+					id: "323DE6FE5A548681"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:bottled_sun"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "308DD9BC956EE67A"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 10
+				}
+			]
+		}
+		{
+			id: "311721A07CAA03F5"
+			x: 2.4d
+			y: -0.95d
+			dependencies: [
+				"3A61E4785DBE2EB7"
+			]
+			shape: "hexagon"
+			size: 1.5d
+			icon: {
+				count: 1
+				id: "bottledsun:seal_9"
+			}
+			tasks: [
+				{
+					id: "310F5C77BB18D791"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:seal_9"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3FA3DC62407AC6C3"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 12
+				}
+				{
+					id: "13CF30E04F58654A"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "36D1DDBAAD9668F7"
+			x: 2.4d
+			y: 0.95d
+			dependencies: [
+				"3A61E4785DBE2EB7"
+			]
+			tasks: [
+				{
+					id: "30CE4A8D3A384A9C"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:sps_casing"
+					}
+					count: 72L
+				}
+			]
+			rewards: [
+				{
+					id: "1602C9533126F85F"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1B8AD1C2E79EB749"
+			x: 4.8d
+			y: 0.95d
+			dependencies: [
+				"36D1DDBAAD9668F7"
+			]
+			tasks: [
+				{
+					id: "1A07BE832789574F"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:sps_port"
+					}
+					count: 3L
+				}
+				{
+					id: "12B385F298D3E0DE"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:supercharged_coil"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1720EA134233690D"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 6
+				}
+			]
+		}
+		{
+			id: "349B766236A70163"
+			x: 7.199999999999999d
+			y: 0.95d
+			dependencies: [
+				"1B8AD1C2E79EB749"
+			]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [
+				{
+					id: "18330FF31E2F9F63"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:pellet_antimatter"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "323A4A68DFBBE0DF"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:sunshard"
+					}
+				}
+				{
+					id: "1AF54EF4D86669AF"
+					type: "xp"
+					xp: 500
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,87 @@
+{
+ "type": "minecraft:random_patch",
+ "config": {
+  "tries": 20,
+  "xz_spread": 6,
+  "y_spread": 3,
+  "feature": {
+   "feature": {
+    "type": "minecraft:block_column",
+    "config": {
+     "direction": "up",
+     "allowed_placement": {
+      "type": "minecraft:matching_blocks",
+      "blocks": "minecraft:water"
+     },
+     "prioritize_tip": true,
+     "layers": [
+      {
+       "height": {
+        "type": "minecraft:biased_to_bottom",
+        "min_inclusive": 1,
+        "max_inclusive": 6
+       },
+       "provider": {
+        "type": "minecraft:simple_state_provider",
+        "state": {
+         "Name": "minecraft:prismarine_wall",
+         "Properties": {
+          "waterlogged": "true"
+         }
+        }
+       }
+      },
+      {
+       "height": 1,
+       "provider": {
+        "type": "minecraft:weighted_state_provider",
+        "entries": [
+         {
+          "data": {
+           "Name": "minecraft:ochre_froglight"
+          },
+          "weight": 1
+         },
+         {
+          "data": {
+           "Name": "minecraft:sea_lantern"
+          },
+          "weight": 2
+         },
+         {
+          "data": {
+           "Name": "minecraft:verdant_froglight"
+          },
+          "weight": 1
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   "placement": [
+    {
+     "type": "minecraft:block_predicate_filter",
+     "predicate": {
+      "type": "minecraft:all_of",
+      "predicates": [
+       {
+        "type": "minecraft:matching_blocks",
+        "blocks": "minecraft:water"
+       },
+       {
+        "type": "minecraft:solid",
+        "offset": [
+         0,
+         -1,
+         0
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

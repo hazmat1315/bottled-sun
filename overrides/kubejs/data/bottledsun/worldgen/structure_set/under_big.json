@@ -1,0 +1,22 @@
+{
+ "structures": [
+  {
+   "structure": "bottledsun:under_boiler",
+   "weight": 4
+  },
+  {
+   "structure": "bottledsun:under_cathedral",
+   "weight": 3
+  },
+  {
+   "structure": "bottledsun:sleeping_turbine",
+   "weight": 2
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 22,
+  "separation": 9,
+  "salt": 20275838
+ }
+}

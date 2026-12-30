@@ -13,7 +13,8 @@ const BSD = (() => {
   }
   let d = T[lvl] || T.medium
   d.id = T[lvl] ? lvl : 'medium'
-  console.info('Bottled Sun difficulty: ' + d.name)
+  d.combat = !(f && f.combat === false)
+  console.info('Bottled Sun difficulty: ' + d.name + (d.combat ? '' : ', combat off'))
   return d
 })()
 // how many of a core one assembly run makes on this difficulty

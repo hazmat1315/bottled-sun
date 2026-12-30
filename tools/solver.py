@@ -21,6 +21,7 @@ def load_loot():
                 try: CHEMTAG.setdefault(m[1]+":"+m[2],set()).update(v if isinstance(v,str) else v["id"] for v in json.loads(z.read(n))["values"])
                 except Exception: pass
 load_loot()
+for _f in glob.glob('overrides/kubejs/data/bottledsun/loot_table/**/*.json',recursive=True): LOOT['bottledsun:'+_f.split('loot_table/')[1][:-5]]=json.load(open(_f))
 def chem(tag,seen=()):
     o=set()
     for v in CHEMTAG.get(tag,()):
@@ -152,9 +153,11 @@ def build(R):
                 if o and (o&tr): continue
                 need.append(o)
         if t=="createoreexcavation:drilling": need.append(opts("#"+d["drill"]["tag"]) if isinstance(d["drill"],dict) and "tag" in d["drill"] else opts(d["drill"]))
+        for vk,pl in(("nodule_field","deep"),("cinder_seam","under"),("mixed_lode","under"),("trinity_bed","crater")):
+            if d.get("veinId")=="bottledsun:vein/"+vk: need.append({"special:"+pl})
         h=d.get("heat_requirement")
         if h in("heated","superheated"): need.append({"create:blaze_burner","createaddition:liquid_blaze_burner","createdieselgenerators:burner"})
-        if h=="superheated": need.append({"create:blaze_cake","special:superheat","sta:yellowcake"})
+        if h=="superheated": need.append({"create:blaze_cake","special:superheat","sta:yellowcake","bottledsun:cinder"})
         if t.startswith("minecraft:smelt"): need.append({"minecraft:furnace"})
         outs=set()
         for k in OUTK:
@@ -191,10 +194,10 @@ def extra():
     e("mek_antimatter",["chem:mekanism:antimatter"],"mekanism:sps_casing","mekanism:sps_port","mekanism:supercharged_coil","chem:mekanism:polonium")
     e("heavy_water",["fluid:mekanism:heavy_water"],"mekanism:electric_pump","mekanism:upgrade_filter")
     e("crystal",["bottledsun:cherenkov_crystal"],"special:sta_reactor")
-    K=["andesite_core","brass_core","deep_core","pressure_core","logic_core","fissile_core","critical_core","plasma_core"]
+    K=["andesite_core","brass_core","deep_core","pressure_core","logic_core","fissile_core","critical_core","plasma_core","bottled_sun","rev10_plan"]
     js=open("overrides/kubejs/server_scripts/55_factory.js").read()
     ords=re.findall(r"\{ units: \d+, parts: \[(.*?)\] \}",js)
-    assert len(ords)==8
+    assert len(ords)==10
     for i,o in enumerate(ords):
         need=[tuple(x.split("|")) for x in re.findall(r"\['([^']+)', \d+,",o)]
         e(f"order{i+1}",[f"bottledsun:seal_{i+1}"],"bottledsun:"+K[i],"bottledsun:intake","minecraft:barrel",*need)
@@ -203,6 +206,18 @@ def extra():
         e("patent_"+pid,["bottledsun:patent_"+pid],*(["bottledsun:"+K[int(st)-1]] if int(st) else ["minecraft:stick"]))
     e("ruins",["bottledsun:sealed_patent","bottledsun:sunshard"],"minecraft:stick")
     for dim,goods in re.findall(r"'northstar:(\w+)': \['[^']+', \[(.*?)\]\]",js[js.index("drones: {"):]): e("drone_"+dim,re.findall(r"\['([^']+)', \d+\]",goods+"]"),"bottledsun:drone_pad","bottledsun:prospector_drone","bottledsun:seal_7","special:orbit",*([] if dim in("moon","earth_orbit") else ["northstar:interplanetary_navigator"]))
+    # ---- 2.0: new places. Loot from our own chests counts once you can get there
+    CH=lambda *n:[i for k in n for i in loot_items(LOOT.get("bottledsun:chests/"+k,{}))]
+    BL=lambda *n:[i for k in n for i in [f"bottledsun:{k}"]+list(loot_items(LOOT.get("bottledsun:blocks/"+k,{})))]
+    e("under",["special:under"]+CH("under_hall","under_boiler","under_cathedral","under_turbine")+BL("cinder_ore","lost_machine"),"bottledsun:pit_cage")
+    e("deep",["special:deep"]+CH("deep_outpost","deep_lab","deep_leviathan")+BL("nodule_ore","vent_crystal"),"bottledsun:dive_bell",("create:copper_diving_helmet","create:netherite_diving_helmet","mekanism:scuba_mask"))
+    e("crater",["special:crater"]+CH("crater_cache","crater_lens","rev8")+BL("crater_glass","crater_rock"),"bottledsun:crater_gate")
+    e("station",CH("orbital_station","notes_7","space_orbit_freighter","space_orbit_ring","space_orbit_yard","space_pod","space_crate"),"special:orbit")
+    e("moonloot",CH("space_moon_freighter","space_moon_observatory","space_moon_outpost"),"special:orbit"); e("planetloot",CH(*[k.split("chests/")[1] for k in LOOT if re.match(r"bottledsun:chests/space_(mars|venus|mercury)",k)]),"special:orbit","northstar:interplanetary_navigator")
+    for n in(3,5,7,8): pass
+    e("plan",["bottledsun:rev10_plan"],"special:crater",*["bottledsun:notes_%d"%n for n in(3,5,7,8)])
+    e("swarm",["special:swarm","bottledsun:swarm_heart"],"dysoncubeproject:em_railejector_controller","dysoncubeproject:beam","dysoncubeproject:solar_sail")
+    e("camps",["bottledsun:camp_banner","bottledsun:camp_intel"],"bottledsun:brass_core")
     e("quest_sun",["bottledsun:bottled_sun"],"special:fusion")
     e("orbit",["special:orbit"],"northstar:rocket_controls","northstar:rocket_station","northstar:rocket_thruster","northstar:iron_space_suit_chestpiece",("northstar:liquid_oxygen_bucket","fluid:northstar:liquid_oxygen","fluid:northstar:oxygen","fluid:createdieselgenerators:gasoline","fluid:tfmg:gasoline","fluid:northstar:hydrocarbon"))
     NS=lambda pl:[b for b in IDS["block"] if re.match(r"northstar:("+pl+r")_.*(ore|stone|sand|soil|gravel)$",b) and b in ITEMS]
@@ -242,6 +257,7 @@ def sources(no_meteor=False):
     add(NAT_RE,base); add(MODNAT,base); add(NETHER,neth); add(END,end)
     for k,v in LOOT.items():
         n,p=k.split(":",1)
+        if n=="bottledsun": continue   # ours are handled per place in extra()
         if p.startswith("entities/"):
             tgt=neth if re.search("blaze|ghast|magma_cube|wither|piglin|hoglin|strider|zoglin",p) else end if re.search("shulker|dragon",p) else base
             tgt |= loot_items(v)
