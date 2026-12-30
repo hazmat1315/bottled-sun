@@ -393,7 +393,7 @@ const bcJudge = (server, over, c, list) => {
   })
   if (typed.length) c.lh = typed.map(h => ({ x: h.x, z: h.z, t: h.t }))
   if (sum > 0 || blocked || emp) { if (!c.k) c.k = 1; c.kt = 1; bcDirty = true }
-  if (emp) bsSay(server, 'The shield over the ' + T.name + ' just went out. So did their kettle. It is soft now.', 'aqua')
+  if (emp) bsSay(server, 'The shield over the ' + T.name + ' just went out. Ordinary warheads will work on it now.', 'aqua')
   if (blocked && !emp) bsSay(server, 'Direct hit on the ' + T.name + ', and the shield ate it. It needs an EMP, or someone on foot with a pickaxe.', 'yellow')
   if (dud && !emp && sum < 1) bsSay(server, 'The EMP went off over the ' + T.name + '. Nothing there was plugged in.', 'gray')
   if (sum >= 1) {
@@ -414,7 +414,7 @@ const bcDown = (server, over, c, kind, who) => {
   let T = BC.types[c.t], quiet = bcQuiet(over), d = bsData(server)
   S.list = S.list.filter(x => x !== c); if (bcQ && bcQ.i === c.i) bcQ = null
   if (c.fl) S.hold.push([c.fx, c.fz, bcNow(over) + 500])   // chunks held for a missile are let go a little later
-  S.kills++; S.calm = bcNow(over) + 24000; S.due.push(bcNow(over) + Math.round(BC.back[BSD.n] * 1200 * (0.85 + Math.random() * 0.3)))
+  S.kills++; S.calm = bcNow(over) + 24000; S.due.push(bcNow(over) + Math.round((quiet ? 20 : BC.back[BSD.n]) * 1200 * (0.85 + Math.random() * 0.3)))
   d.putInt('camps', S.kills)
   bcHits = bcHits.filter(h => h.c !== c.i); c.ml.forEach(id => { if (BCX) bcMissiles().forEach(m => { if (m.id === id) BCX.M.removeMissile(BCX.W, m.u) }) })
   let here = c.b === 2 && bcLoaded(over, c.x, c.z, T.R)
@@ -510,7 +510,7 @@ const bcLaunch = (server, over, c, now, all) => {
     c.ml.forEach(id => { if (up[id]) still.push(id); else if (bcLand[id]) { hit++; delete bcLand[id] } else shot++ })
     if (hit || shot) {
       c.ml = still; bcDirty = true
-      if (shot) { bsSay(server, (shot > 1 ? shot + ' missiles' : 'Missile') + ' shot down. Somebody in the hills owes somebody else a lot of money.', 'green'); server.players.forEach(p => p.give(Item.of('bottledsun:works_token', 2 * shot))) }
+      if (shot) { bsSay(server, (shot > 1 ? shot + ' missiles' : 'Missile') + ' shot down. You get paid for the scrap.', 'green'); server.players.forEach(p => p.give(Item.of('bottledsun:works_token', 2 * shot))) }
       if (hit) bsSay(server, 'Impact. It hit the garden, mostly. A Fire Control Radar with a SAM or CIWS turret linked to it would have stopped that.', 'gold')
     }
     return
@@ -613,7 +613,7 @@ ItemEvents.rightClicked('bottledsun:camp_intel', e => {
   if (!e.server || String(e.hand) !== 'MAIN_HAND') return
   let over = e.server.getLevel('minecraft:overworld'), c = bcOff(over) ? null : bcReveal(e.server, e.player, true)
   if (!c) { e.player.tell(Text.of(bcQuiet(over) ? 'A rota for a night shift that no longer exists. Nice handwriting.' : 'Nothing here you did not know. Keep it for the next lot.').gray()); return }
-  e.item.shrink(1); e.player.tell(Text.of('A hand-drawn map, some gravy, and a camp.').gold()); bcLine(e.server, e.player, c)
+  e.item.shrink(1); e.player.tell(Text.of('A hand-drawn map with gravy on it. It shows a camp.').gold()); bcLine(e.server, e.player, c)
 })
 // a powered search radar also hears their radio: one location every ten minutes
 BlockEvents.rightClicked('ballistix:radar', e => {
@@ -643,7 +643,7 @@ ServerEvents.basicPublicCommand('camps', e => {
   let over = e.server.getLevel('minecraft:overworld'), S = bcGet(e.server), quiet = bcQuiet(over), stage = bsData(e.server).getInt('stage')
   if (bcOff(over)) { p.tell(Text.of('No camps. Combat is off, so the night shift stayed home, and they say thank you.').green()); return }
   if (stage < 2) { p.tell(Text.of('Nobody out there cares about you yet. Make a Brass Core and that will change.').gray()); return }
-  if (quiet) p.tell(Text.of('Combat is off: no camps, no attacks. The night shift took redundancy and left these condemned sites. The Council pays for each one you knock down.').green())
+  if (quiet) p.tell(Text.of('Combat is off: no camps, no attacks. The night shift moved out and left these condemned sites. The Council pays for each one you knock down.').green())
   p.tell(Text.of(S.list.length ? (quiet ? 'Condemned sites: ' : 'Raider camps: ') + S.list.length + '. Flattened so far: ' + S.kills + '.' : 'Nothing standing. Flattened so far: ' + S.kills + '.').gold())
   S.list.forEach(c => bcLine(e.server, p, c))
   if (S.due.length && S.list.length < 3) p.tell(Text.of('  Next arrival in about ' + Math.max(1, Math.round((Math.min.apply(null, S.due) - bcNow(over)) / 1200)) + ' minutes.').gray())

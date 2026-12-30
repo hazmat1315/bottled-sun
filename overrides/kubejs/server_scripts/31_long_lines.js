@@ -113,7 +113,7 @@ ServerEvents.recipes(event => {
 
   // ================================================================ 2. THE CINDER AND SLAG LINE
   // Easy 4 steps, Medium and up 7
-  crush('lost_machine', I(B + 'lost_machine'), (N === 0 ? av(B + 'hotwork_shard', 2) : []).concat(av(B + 'machine_scrap', by(2, 4, 3.5, 3)), [ch('tfmg:screw', 2, 0.5), ch('minecraft:redstone', 2, 0.5), ch(B + 'salvage', 1, 0.25)]), 300)
+  crush('lost_machine', I(B + 'lost_machine'), (N === 0 ? av(B + 'hotwork_shard', 2) : []).concat(av(B + 'machine_scrap', by(4, 4, 3.5, 3)), [ch('tfmg:screw', 2, 0.5), ch('minecraft:redstone', 2, 0.5), ch(B + 'salvage', 1, 0.25)]), 300)
   go('salvage_scrap', { type: 'create:milling', ingredients: [I(B + 'salvage')], results: [{ id: B + 'machine_scrap' }, ch('minecraft:iron_nugget', 2, 0.5)], processing_time: 150 })
   wash('machine_scrap', I(B + 'machine_scrap'), [ch(B + 'hotwork_shard', 1, by(0.5, 0.35, 0.3, 0.25)), ch('minecraft:iron_nugget', 3, 0.6), ch('create:copper_nugget', 2, 0.5)])
   // TFMG: 20 mB of molten slag casts into a block, and the block crushes to 2.3 slag. One steel ingot's slag gave back 17 iron nuggets, so the furnace made more iron than it ate

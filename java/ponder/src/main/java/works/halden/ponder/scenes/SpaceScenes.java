@@ -41,7 +41,7 @@ public final class SpaceScenes {
         s.click(s.side(3, 2, 3, Direction.WEST), "bottledsun:flare_flask", 70);
         s.say(s.side(3, 2, 3, Direction.WEST), "Put Empty Flare Flasks in the barrel under the Mast. The Mast needs open sky");
         s.every(20, () -> { for (int i = 0; i < 3; i++) s.beam(ParticleTypes.END_ROD, new Vec3(1 + i * 2, 12, -1), new Vec3(2 + i, 1, 3.5), 1.4f, 20); });
-        s.say(s.mid(3, 6, 1), "In orbit and on Mercury the sun sometimes loses its temper for a minute. Get under a solid roof. Glass does not count", PonderPalette.RED);
+        s.say(s.mid(3, 6, 1), "In orbit and on Mercury the sun sometimes flares up for a minute. Get under a solid roof. Glass does not count", PonderPalette.RED);
         for (int i = 0; i < 3; i++) { s.beam(ParticleTypes.ELECTRIC_SPARK, new Vec3(3.5, 9, 3.5), s.top(3, 3, 3), 12, 8); s.yes(s.at(3, 3, 3)); s.wait(20); }
         s.stopAll();
         var f = s.prop(s.mid(1, 4, 1), "bottledsun:flare_flask_full", .9f);

@@ -116,7 +116,13 @@ const bsMinute = (server, over, t, dt) => {
   if (sun) smog = Math.max(0, smog - 60 * dt)   // the Bottle keeps the sky clean for good
   d.putDouble('smog', smog); d.putDouble('waste', w)
   let lvl = bsLevel(smog)
-  if (lvl !== before) bsSay(server, lvl > before ? ['', 'The air has a taste now. That is probably you.', 'Your factory has weather. People in the hills are starting to notice.', 'You cannot see the hills. The hills can see you.', 'Visibility: no. Every angry thing for miles knows exactly where you live.'][lvl] : 'The air is clearing: ' + BSW.names[lvl] + '.', BSW.colours[lvl])
+  if (lvl !== before) bsSay(server, lvl > before ? (bsPeace(over) ? ['', 'The air has a taste now. That is probably you.', 'Your factory has weather. The hills have shut their windows.', 'You cannot see the hills. They have rung to ask if you are all right.', 'Visibility: no. The post is being delivered by smell.'] : ['', 'The air has a taste now. That is probably you.', 'Your factory has weather. People in the hills are starting to notice.', 'You cannot see the hills. The hills can see you.', 'Visibility: no. Every angry thing for miles knows exactly where you live.'])[lvl] : 'The air is clearing: ' + BSW.names[lvl] + '.', BSW.colours[lvl])
+  // combat off: nobody attacks a smoky factory, so a clean one is thanked instead
+  let day = Math.floor(over.getLevelData().getDayTime() / 24000)
+  if (d.getInt('clearDay') !== day) {
+    d.putInt('clearDay', day)
+    if (!BSD.combat && !sun && d.getInt('stage') >= 1 && lvl === 0) { let n = 1 + Math.floor(d.getInt('stage') / 3); server.players.forEach(p => p.give(Item.of('bottledsun:works_token', n))); bsSay(server, 'The Parish Council thanks you for a clear morning. ' + n + (n > 1 ? ' tokens.' : ' token.'), 'green') }
+  }
   // who is watching
   let stage0 = d.getInt('stage'), gain0 = stage0 < 1 || bsPeace(over) || (!sun && d.getBoolean('siege')) || (sun && !d.getBoolean('siege')) ? 0 : Math.min(BS_FASTEST, bsGain(server, d, lvl, w) * BSD.raid), goal = bfGoal(server)
   let eta = gain0 > 0 ? Math.ceil((30 - d.getDouble('threat')) / gain0) : -1

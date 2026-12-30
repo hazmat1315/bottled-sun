@@ -275,7 +275,7 @@
 	quest.1185C3155DCE6040.quest_desc: [
 		"In the middle of the ring, &5Revision Eight&r is still trying to finish. Touch it."
 		""
-		"It pulses three times. If combat is on, each pulse wakes up some former colleagues. If it is off, just stay close and let it talk."
+		"It pulses three times. If combat is on, each pulse wakes a group of Echoes, the old staff, and they attack. If it is off, just stay close and let it talk."
 		""
 		"Be kind to it."
 	]
@@ -315,16 +315,16 @@
 	quest.11CB72030EF7F89D.quest_desc: [
 		"You have stood in the crater. You know how this ended. The last shift does not, so they keep coming back to finish it."
 		""
-		"Stay with them. It wants antimatter, which you have been making anyway, you maniac."
+		"Stay with them. It wants antimatter, so keep the Phase Shifter or the Collider running."
 		""
-		"&aYours for good:&r once in ten minutes, dying does not take."
+		"&aYours for good:&r once every ten minutes, you survive something that should have killed you."
 	]
 	quest.11CB72030EF7F89D.quest_subtitle: "Eleven seconds"
 	quest.11CB72030EF7F89D.title: "Revision Eight: The Almost"
 	quest.11CEA32C082467EC.quest_desc: [
 		"Etch 4 wafers in a &bmixer vat&r with 200 mB of acid, no heat. Then dope them in a &bheated mixer&r: 16 etched wafers to 1 Flue Dust, or 8 to 1 gallium."
 		""
-		"Now saw them up. Every Doped Wafer gives 4 chips. On an open saw one in ten is grade A, half are grade B, and the rest can count to three."
+		"Now saw them up. Every Doped Wafer gives 4 chips. On an open saw one in ten is grade A, half are grade B, and the rest are grade C."
 	]
 	quest.11CEA32C082467EC.quest_subtitle: "The lazy version, part two"
 	quest.11CEA32C082467EC.title: "Chips With Everything"
@@ -419,7 +419,7 @@
 	quest.12B23E0E80725BA0.quest_subtitle: "10 pillagers"
 	quest.12B23E0E80725BA0.title: "Hostile Takeover"
 	quest.12B9626D741ABFCF.quest_desc: [
-		"Halden left things lying about on every planet. Find one, walk in, plant a Survey Beacon. Get paid for having been somewhere, which is all explorers ever did."
+		"Halden left wrecks and buildings on every planet. Find one, walk in and plant a Survey Beacon, and you get paid for it."
 		""
 		"/survey lists the places. [find] points at the nearest, for three tokens."
 	]
@@ -431,7 +431,7 @@
 	quest.12BA0827E850609F.quest_subtitle: "It makes the noise"
 	quest.12BA0827E850609F.title: "Tesla Coil"
 	quest.12C7D4AC95EF30C1.quest_desc: [
-		"Everyone you rescue joins the Works. At two, wages go up. At five, there are more jobs. At eight, somebody starts haggling for you. At twelve, somebody can finally read a map."
+		"Everyone you rescue joins the Works. At two, every job pays 2 more tokens. At five, the board has a fourth job. At eight, jobs ask for a quarter less. At twelve, /survey charts are free."
 		""
 		"/jobs crew tells you who they are. Colin is fine."
 	]
@@ -523,7 +523,7 @@
 	quest.1366B42006061C9A.quest_subtitle: "Two tanks, one barrel, a stack of sugar"
 	quest.1366B42006061C9A.title: "Moving In"
 	quest.13843530B4B704A0.quest_desc: [
-		"Nobody planned this one. There is no blueprint, no note in the margin, no crater. There is a dock, and a line for a name."
+		"Nobody planned this one. It has no blueprint. There is a dock, and a line for a name."
 		""
 		"It wants a little of everything you ever built. Bring the last star yourself."
 	]
@@ -546,7 +546,7 @@
 	quest.13AA3EFCBB2B40D7.quest_subtitle: "The Nodule Line, lazy version"
 	quest.13AA3EFCBB2B40D7.title: "Potato Soup"
 	quest.13C0E50CB5EDDAF2.quest_desc: [
-		"Put empty flasks in the barrel under a Relay Mast, in orbit or on Mercury. When the sun loses its temper, they fill up. On Venus, lightning does the same job with more shouting."
+		"Put empty flasks in the barrel under a Relay Mast, in orbit or on Mercury. A solar flare fills them up. On Venus, lightning does it."
 		""
 		"If you are in a hurry, hold a flask and stand outside. It works, and it hurts."
 	]
@@ -580,7 +580,7 @@
 		""
 		"It hums very faintly. Nobody designed it to do that."
 		""
-		"This opens up &bheat&r, and heat opens up brass. It also opens the gates: from now on, smog brings back the old &cnight shift&r, and they are not here to work. Read &6The Night Shift&r before you light many fires."
+		"This opens up &bheat&r, and heat opens up brass. It also opens the gates: from now on, smog brings back the old &cnight shift&r, and they are not here to work. With Combat off, nobody comes. Read &6The Night Shift&r before you light many fires."
 	]
 	quest.14673C20CFC9B1E5.quest_subtitle: "Chapter 1 complete"
 	quest.14673C20CFC9B1E5.title: "The Andesite Core"
@@ -659,7 +659,7 @@
 	quest.15168581219014B7.quest_subtitle: "Halden's canteen was never cleaned"
 	quest.15168581219014B7.title: "Something Behind The Kettle"
 	quest.151DC7808D385966.quest_desc: [
-		"At three quarters, a swarm has a pulse. This is it. Everything in this chapter is crafted around the Swarm Heart, and it always stays in the grid."
+		"At three quarters, a swarm has a pulse. It drops this Swarm Heart. Everything in this chapter is crafted around it, and the grid gives it back every time."
 		""
 		"Do not put it in the Surplus Bin. Lost it anyway? /stars heart."
 	]
@@ -717,7 +717,7 @@
 	quest.15ACF5A5E2C9CC7E.quest_desc: [
 		"Tier 1 missiles and condensive warheads press out on a Create line for about twelve raw materials each. Build it once and stop counting."
 		""
-		"It is less about the damage than about somebody in the hills hearing a noise and thinking: again?"
+		"A few condensive warheads are enough for most small camps."
 	]
 	quest.15ACF5A5E2C9CC7E.quest_subtitle: "About twelve raw a piece"
 	quest.15ACF5A5E2C9CC7E.title: "Bulk Delivery"
@@ -738,7 +738,7 @@
 	quest.15B7C5F16A5CF86B.quest_subtitle: "Minus 271, give or take"
 	quest.15B7C5F16A5CF86B.title: "Colder Than Space"
 	quest.15BC8DF93D32507A.quest_desc: [
-		"When a dust storm on Mars blows over, look for a glitter. Crates turn up. Nobody remembers burying them."
+		"When a dust storm on Mars blows over, look for something glittering in the sand. It is a buried crate."
 	]
 	quest.15BC8DF93D32507A.quest_subtitle: "The storm does the digging"
 	quest.15BC8DF93D32507A.title: "X Marks The Square"
@@ -788,7 +788,7 @@
 		""
 		"There is no last one, so stop whenever you like."
 	]
-	quest.15F92D87FE750E83.quest_subtitle: "Optional, in the way that breathing is optional"
+	quest.15F92D87FE750E83.quest_subtitle: "Overtime, if you want it"
 	quest.15F92D87FE750E83.title: "Open All Hours"
 	quest.160D3B03BA7A9D4D.quest_desc: [
 		"Heavy machinery casing, Deep Core, steel mechanism, steel sheet, seal, bonk. Two per run on Medium."
@@ -828,7 +828,7 @@
 	quest.16A82B7258E0FE9F.quest_subtitle: "Going up"
 	quest.16A82B7258E0FE9F.title: "Escalators"
 	quest.16B72CED0BA2654F.quest_desc: [
-		"&bRare Mud&r turns up in Leach Residue, leached uranium, and Red Mud from an arc vat smelting bauxite powder with fluoride. Four Red Mud and a coke dust in a heated mixer make one or two."
+		"&bRare Mud&r turns up in Leach Residue, leached uranium, and Red Mud from an arc vat smelting bauxite powder with fluoride. On Easy that vat gives Rare Mud straight away. Four Red Mud and a coke dust in a heated mixer make one or two."
 		""
 		"&bSteel mixer vat, heat 2&r: 4 Rare Mud and 250 mB of acid. Then a &bsteel centrifuge vat&r, no heat: 500 mB of that and 100 mB of kerosene, for 2 gallium and 2 didymium. Pipe the kerosene back in, because 90 mB of it survives."
 		""
@@ -876,12 +876,12 @@
 		""
 		"Leave jars in a barrel under a Nursery and they fill themselves. Sneak and right-click the Nursery to keep only the ones that beat your records."
 	]
-	quest.17143D888E9B670C.quest_subtitle: "Insurance against butterfingers"
+	quest.17143D888E9B670C.quest_subtitle: "A copy of your best ones"
 	quest.17143D888E9B670C.title: "The Seed Bank"
 	quest.174420BFA8680BA0.quest_desc: [
 		"It takes 150 TeV on Medium and an antimatter pellet a go, and about four goes in ten give you a lump. A second detector on the same ring doubles your chances."
 		""
-		"One lump turns 16 osmium into four antimatter pellets."
+		"On Medium, one lump turns 16 osmium into four antimatter pellets."
 	]
 	quest.174420BFA8680BA0.quest_subtitle: "Keep it off the carpet"
 	quest.174420BFA8680BA0.title: "Strange Matter"
@@ -960,7 +960,7 @@
 	quest.17E5169564AFE396.quest_subtitle: "The last page is damp"
 	quest.17E5169564AFE396.title: "Revision Five"
 	quest.17F83917F3C1B0EC.quest_desc: [
-		"Remember all that nuclear waste? The bit you put in a chest and stopped opening? Collide it. You get lead, plutonium, and the unfamiliar feeling of having tidied up."
+		"Put your nuclear waste in the Injector and collide it. You get lead and plutonium, and you can empty that chest you stopped opening."
 	]
 	quest.17F83917F3C1B0EC.quest_subtitle: "Yours, mostly"
 	quest.17F83917F3C1B0EC.title: "Somebody Else's Problem, Solved"
@@ -1028,11 +1028,11 @@
 	quest.18F00DB077728607.quest_subtitle: "Washing machine, smoker, exorcist"
 	quest.18F00DB077728607.title: "Encased Fan"
 	quest.1907DAC9B8BBCF06.quest_desc: [
-		"Checklist: fuel piped in, loaded hohlraum in the controller, amplifier charged to 1 GJ and aimed at the focus matrix, injection rate on 2, &cguns loaded&r."
+		"Checklist: fuel piped in, loaded hohlraum in the controller, amplifier charged to 1 GJ and aimed at the focus matrix, injection rate on 2, &cguns loaded&r (not with Combat off)."
 		""
 		"Fire. It needs &b100 million degrees&r, about six times hotter than the middle of the Sun. The Sun cheats by being enormous."
 		""
-		"A minute later, every shift that ever clocked off comes back at once. Three waves. Keep it burning."
+		"A minute later, every shift that ever clocked off comes back at once. Three waves. With Combat off, the valley comes out to watch instead. Keep it burning."
 		""
 		"Take the screen from this quest, right-click it, pick &bBottle It&r, and place it against the output port."
 	]
@@ -1069,7 +1069,7 @@
 	quest.1935259E7495F34C.quest_subtitle: "The first one is free"
 	quest.1935259E7495F34C.title: "Belts"
 	quest.1945892DE4398748.quest_desc: [
-		"Eight revisions made a light. Eight lights went out. They all went to the same place, and a full swarm has the power to hold the door open."
+		"Eight revisions each made a light. All eight went out and ended up in the same place, and a full swarm has the power to hold the door open."
 		""
 		"Put it down somewhere clear, 9 wide and 9 tall, and walk through. Bring lunch. The gate takes two Books of Answers and a Plasma Core."
 	]
@@ -1147,7 +1147,7 @@
 	quest.19ACF3968D77CA74.quest_subtitle: "Drone delivery"
 	quest.19ACF3968D77CA74.title: "Robo Bees"
 	quest.19B048C58DBC28D5.quest_desc: [
-		"A greenhouse run by a tree, a tower run by a kettle, and three rovers that spent a week following themselves. Compared to them, you are doing very well."
+		"A greenhouse run by a tree, a tower run by a kettle, and three rovers that spent a week following their own tracks."
 		""
 		"&aThe full set:&r dust storms no longer blind you."
 	]
@@ -1231,7 +1231,7 @@
 	quest.1AA0B6151049EA16.quest_subtitle: "Your own submarine"
 	quest.1AA0B6151049EA16.title: "Yellow Is Extra"
 	quest.1AD08F7C33B475FB.quest_desc: [
-		"Sometimes the radio crackles. Follow the arrow and you will find a pod with a face in the window. If the hatch is jammed, click when it sparkles green. Three times. If you click on red, it starts again."
+		"Sometimes the radio crackles. Follow the arrow and you will find a pod with a face in the window. If the hatch is jammed, click it three times, each time while it sparkles green. If you click on red, it starts again."
 		""
 		"Then choose: the people, or their stuff."
 	]
@@ -1249,7 +1249,7 @@
 	quest.1AEF49390877EE0D.quest_subtitle: "Everybody, all at once"
 	quest.1AEF49390877EE0D.title: "First Light"
 	quest.1B4C1426D7230D57.quest_desc: [
-		"A sun made of petrol. It wants plastic, rubber and speed. Give it as much speed as your nerve allows, and keep a hand near the vents."
+		"A sun made of petrol. It wants plastic, rubber and speed. Click the dock to feed it faster. Every bite adds pressure, so open the vents before it reaches 100."
 		""
 		"&aYours for good:&r fire and lava do not hurt you."
 	]
@@ -1372,11 +1372,13 @@
 	quest.1D10261F4C673E58.quest_desc: [
 		"A nuclear warhead always works. It also vaporises the strongbox, adds waste to your air and makes the next raid glow."
 		""
-		"Good for a &eRailhead&r or a &eCitadel&r (EMP it first). Silly for a shed."
+		"Good for a &eRailhead&r or a &eCitadel&r (EMP it first). Anything smaller does not need one."
 		""
 		"Antimatter is cleaner, though not clean."
 		""
-		"It needs a &btier 3 missile&r on a &btier 3 platform&r. An old computer once worked out that the best way to win this is to go and play chess."
+		"It needs a &btier 3 missile&r on a &btier 3 platform&r."
+		""
+		"A computer in a 1983 film worked out that the only way to win this is not to play, and suggested chess."
 	]
 	quest.1D10261F4C673E58.quest_subtitle: "The camp goes. So does everything in it"
 	quest.1D10261F4C673E58.title: "About the Big Ones"
@@ -1393,9 +1395,9 @@
 	quest.1D27E1D1E24B547F.quest_subtitle: "No refunds for leaks"
 	quest.1D27E1D1E24B547F.title: "Space Suit"
 	quest.1D4ED7413615D991.quest_desc: [
-		"Nothing up here is required. But the Moon has &bhelium-3&r, a cheeky short cut to tritium, and there is no smog up there. No smog, no night shift."
+		"Nothing up here is required. But the Moon has &bhelium-3&r, a short cut to tritium, and there is no smog up there. No smog, no night shift."
 		""
-		"You need a Logic Core for the controls, titanium for the hull, and a suit, because of the air. There is none."
+		"You need a Logic Core for the controls, titanium for the hull, and a space suit, because there is no air."
 	]
 	quest.1D4ED7413615D991.quest_subtitle: "Because the valley is on fire"
 	quest.1D4ED7413615D991.title: "Why Go To Space?"
@@ -1517,12 +1519,12 @@
 	quest.1E68085B5BC75B7C.quest_subtitle: "Shocking"
 	quest.1E68085B5BC75B7C.title: "Charger and Fluix"
 	quest.1E6CAB27323D1531.quest_desc: [
-		"One of these opens a launch site, a bunker or a difficult conversation."
+		"One of these opens a launch site or a bunker."
 	]
 	quest.1E6CAB27323D1531.quest_subtitle: "It borrows the air"
 	quest.1E6CAB27323D1531.title: "Thermobaric"
 	quest.1E86986347CC88D4.quest_desc: [
-		"The mornings are a touch dimmer. The Lower Halden Parish Council has written to you about its tomatoes. It will write again. It has found a printer."
+		"The mornings are a touch dimmer. The Lower Halden Parish Council has written to you about its tomatoes. It has found a printer, so expect more. &b/swarm letters&r stops the post and the dim mornings."
 		""
 		"&aYours for good:&r the swarm holds you up, so you can fly in every world it reaches."
 	]
@@ -1585,6 +1587,8 @@
 		"The numbers in this chapter are for Medium. Press R on anything in JEI to see yours."
 		""
 		"Vats do most of the work here. &bHeat 2&r means two fed Blaze Burners under a vat two blocks wide, or one burner on Cinder under a vat one block wide."
+		""
+		"&aOn Easy&r a heated mixer skips whole steps. Rutile and coke dust make titanium. Four Noble Sand and 250 mB of acid make platinum and benthium. Four Rare Mud and 250 mB of acid make gallium and didymium. Eight wafers, a gallium and 400 mB of acid make Doped Wafers. Tiles have one too, in a heated press: 2 slag, 2 fireclay and a Cinder."
 	]
 	quest.1F27773A7477AB8C.quest_subtitle: "Optional, and worth it"
 	quest.1F27773A7477AB8C.title: "The Long Lines"
@@ -1595,7 +1599,7 @@
 		""
 		"A single water wheel would need about a year and a half with no toilet breaks."
 		""
-		"Put the kettle on. Then get back on the wall."
+		"Put the kettle on. Then get back on the wall, if you have Combat on."
 	]
 	quest.1F4B9C5BE92AF27C.quest_subtitle: "25,000,000,000 FE"
 	quest.1F4B9C5BE92AF27C.title: "Bottle It"
@@ -1726,7 +1730,7 @@
 	quest.3080F83FDAA32B99.quest_subtitle: "180 m"
 	quest.3080F83FDAA32B99.title: "Deeper Still"
 	quest.30BA4A0F5BD4073D.quest_desc: [
-		"An empty jar, a Tesla Coil and an indecent amount of electricity. Each sun needs one, used by hand, when its order is full."
+		"Put an Empty Star Jar under a Tesla Coil with a lot of power for a few minutes, and you get a Bottled Star. Each sun needs one, used by hand, when its order is full."
 		""
 		"This is the one step worth doing in person."
 	]
@@ -1763,7 +1767,7 @@
 	quest.311721A07CAA03F5.quest_desc: [
 		"The Intake is open again. It wants &bHDPE, atomic alloy, steel, precision mechanisms, zirconium and electron tubes&r, so most of your old lines go back to work."
 		""
-		"Seal IX opens the way to the Crater. The perk makes you break blocks half again as fast."
+		"Seal IX opens the way to the Crater. The perk makes you break blocks 50% faster."
 		""
 		"When it fills, the night shift finds out you are still in business. With combat on, they come back better dressed."
 		""
@@ -1813,7 +1817,7 @@
 	quest.31C1AA5B0B73E6E3.quest_desc: [
 		"From here on, the big machines ask for a Book of Answers. Put 8 Worked Solutions and a sheet of paper in a basin under a Mechanical Press to make one. It takes 4 on Easy, 12 on Hard and 16 on Impossible. There are two ways to get solutions."
 		""
-		"The Number Cruncher eats chips. It is slow, it is simple, and you could build one today. The other way is alive, and gets far more out of far less."
+		"The Number Cruncher eats chips. It is slow, it is simple, and you could build one today. The other way is to grow a living brain, which takes more care and gives far more answers for its food."
 	]
 	quest.31C1AA5B0B73E6E3.quest_subtitle: "Two ways to get them"
 	quest.31C1AA5B0B73E6E3.title: "Answers Wanted"
@@ -1832,11 +1836,11 @@
 	quest.32016141F290F496.quest_subtitle: "Tier 1. Dutch."
 	quest.32016141F290F496.title: "Big Windmill"
 	quest.32399F64BAE19A73.quest_desc: [
-		"Use one anywhere: the Works Intake runs double for three minutes. On a Drone Pad: the drone comes home early. On a jammed hatch: what hatch? In a mixer with four Moon sand: helium-3, no digging."
+		"Use one anywhere and the Works Intake runs double for three minutes. Use it on a Drone Pad and the drone comes home early, or on a jammed hatch and it opens. Mix one with four Moon sand to get helium-3."
 		""
-		"You get the flask back every time. Return your bottles, everyone."
+		"You get the flask back every time."
 	]
-	quest.32399F64BAE19A73.quest_subtitle: "Not a lamp. Please."
+	quest.32399F64BAE19A73.quest_subtitle: "Four ways to use one"
 	quest.32399F64BAE19A73.title: "What To Do With A Spare Sunrise"
 	quest.3251B532927E8F84.quest_desc: [
 		"Open the lid, put in yellowcake and fluoride, close the lid. It needs at least &b32 RPM&r and is happiest at &b256&r."
@@ -1881,7 +1885,7 @@
 	quest.32E43E8B3ACE6832.quest_subtitle: "On purpose, this time"
 	quest.32E43E8B3ACE6832.title: "Going In Circles"
 	quest.32FAFE8B2B3359E5.quest_desc: [
-		"You came all this way to get away from the clipboard. Type /jobs. The clipboard got here first."
+		"Type &b/jobs&r for the jobs board. You came all this way to get away from the clipboard, and it got here first."
 		""
 		"Right-click a Relay Mast to hand things in. Put it on a barrel and the belts can do the handing."
 	]
@@ -1921,7 +1925,7 @@
 		""
 		"Fire some beams first, then sails, and keep the beams ahead all the way."
 		""
-		"On Medium the whole swarm takes 4,000 beams. That is 125 Pressure Alloy and 500 titanium sheets, so leave the Nodule Line running."
+		"On Medium the whole swarm takes 4,000 beams, and on Easy half that. That is 125 Pressure Alloy and 500 titanium sheets, so leave the Nodule Line running."
 	]
 	quest.33577A3165427537.quest_subtitle: "The skeleton"
 	quest.33577A3165427537.title: "Beams First"
@@ -1946,7 +1950,7 @@
 	quest.3395889D030E8266.quest_desc: [
 		"The sea came in. In here it never stopped coming in, then going out, with you attached. Every other minute the ceiling is the floor."
 		""
-		"Deep sea goods, and two valves. You will get to know them both."
+		"It wants deep sea goods. After each turn, open the valve at the end you landed on and it eats four times as fast."
 		""
 		"&aYours for good:&r you breathe water and swim freely."
 	]
@@ -1976,9 +1980,7 @@
 	quest.339E2AB0419D813C.quest_subtitle: "The Half-Life aesthetic"
 	quest.339E2AB0419D813C.title: "Catwalks and Girders"
 	quest.33A1C60B93FAAE7E.quest_desc: [
-		"The ninth is a Little Sun. It sometimes comes from two different kinds that were themselves bred, it is friends with everybody, and it belongs in the middle."
-		""
-		"Revision Ten was drawn up with a pencil. You have a tank of these."
+		"The ninth is a Little Sun. It sometimes comes from two different kinds that were themselves bred, it is friends with everybody, and it belongs in the middle, touching as many tanks as it can."
 	]
 	quest.33A1C60B93FAAE7E.quest_subtitle: "Nine kinds, one of them glowing"
 	quest.33A1C60B93FAAE7E.title: "The Full Set"
@@ -2069,7 +2071,7 @@
 		""
 		"Do not tell Terry."
 	]
-	quest.349B766236A70163.quest_subtitle: "The size of a pea. Do not"
+	quest.349B766236A70163.quest_subtitle: "The size of a pea"
 	quest.349B766236A70163.title: "One Pellet"
 	quest.349BECE9B95C0E04.quest_desc: [
 		"The plan has a drawing of the sun, an arrow, and the words &6\"just use that one\"&r."
@@ -2153,7 +2155,7 @@
 	quest.3541B0FD2D478138.quest_subtitle: "The legend returns"
 	quest.3541B0FD2D478138.title: "Chisel"
 	quest.3547381580BF104C.quest_desc: [
-		"A Shuttle flies in any direction in orbit and on every planet. At home it only hovers a few blocks up, so do not dive out of the bottom of orbit. You land at home and your rocket does not."
+		"A Shuttle flies in any direction in orbit and on every planet. At home it only hovers a few blocks up, so do not fly out of the bottom of orbit. You would land at home and leave your rocket behind."
 		""
 		"Right-click it with fuel in your hand. Helium-3 is best by a long way, then Cinder and Coal Coke blocks. Hold left click to fire the laser, which mines ore and rock up to 24 blocks away and puts it straight in the hold."
 		""
@@ -2162,9 +2164,9 @@
 	quest.3547381580BF104C.quest_subtitle: "Two seats and a laser"
 	quest.3547381580BF104C.title: "Somewhere To Sit"
 	quest.355968F5227DDAD2.quest_desc: [
-		"Tick, tick, tick, thump. Feed it on the thump. Five in a row and it eats like a horse."
+		"Tick, tick, tick, thump. Click the dock on the thump. Every hit in a row feeds it more, up to five."
 		""
-		"Your thumb will get tired. Your redstone will not."
+		"A redstone pulse on the thump counts too, which saves your thumb."
 		""
 		"&aYours for good:&r you set the time with &b/stars dawn&r, noon, dusk or midnight."
 	]
@@ -2303,7 +2305,7 @@
 	quest.3770EE82366DDFEC.quest_subtitle: "Chapter 8 complete"
 	quest.3770EE82366DDFEC.title: "The Plasma Core"
 	quest.378166FE96638913.quest_desc: [
-		"When it gets really bad, going outside without a mask makes you weak. Any diving helmet, gas mask, hazmat hood or space helmet works."
+		"When it gets really bad, going outside without a mask makes you weak. On Easy it does not. Any diving helmet, gas mask, hazmat hood or space helmet works."
 	]
 	quest.378166FE96638913.quest_subtitle: "Fashion for the end times"
 	quest.378166FE96638913.title: "Breathe Through This"
@@ -2515,7 +2517,7 @@
 	quest.3A2CCBBF2A578546.quest_subtitle: "Tier 5. Brum."
 	quest.3A2CCBBF2A578546.title: "Huge Diesel"
 	quest.3A61E4785DBE2EB7.quest_desc: [
-		"Fusion was loud. Everyone in the valley heard it, and several of them moved. Antimatter is the opposite of loud. It is also the opposite of everything else, which is why you keep it in a very good box."
+		"Everyone in the valley heard the fusion reactor start, and several of them moved. Antimatter makes no noise at all. It does destroy anything it touches, so it needs a very good box."
 		""
 		"The jar was only the prototype. The book goes on: four more chapters, a crater, and rather more sky than you were expecting."
 		""
@@ -2529,7 +2531,7 @@
 	quest.3A626EE9B52BCFF3.quest_subtitle: "Small, square, loyal"
 	quest.3A626EE9B52BCFF3.title: "Turtles"
 	quest.3A667406A11C98CB.quest_desc: [
-		"No missiles yet? Go on foot. Break any &9shield emitters&r, then break the &6Camp Heart&r. It takes a pickaxe and about eight guards' worth of patience."
+		"No missiles yet? Go on foot. Break any &9shield emitters&r, then break the &6Camp Heart&r. The Heart needs a pickaxe, and about eight guards will try to stop you."
 		""
 		"The strongbox is worth the walk."
 	]
@@ -2545,7 +2547,7 @@
 		""
 		"&bMoon:&r scrubbers work twice as hard. &bMars:&r 90 seconds of warning and smaller attacks. &bVenus:&r the Intake runs twice as fast. &bMercury:&r drones bring double."
 		""
-		"Go in any order. Mars is the cautious first choice and Venus is the greedy one."
+		"Go in any order. Mars is the cautious first choice and Venus is the greedy one. With Combat off, Mars does nothing, so go to Venus."
 	]
 	quest.3A93871CA6C5B968.quest_subtitle: "One from each world"
 	quest.3A93871CA6C5B968.title: "Souvenirs"
@@ -2579,7 +2581,7 @@
 		""
 		"Four deployers and a press in a row, in that order. Or one deployer over a depot, and you swap its item by hand like an intern."
 		""
-		"Raiders now have camps in the hills. &b/camps&r lists the ones you know about, and the &cWar Room&r book covers what to do."
+		"Raiders now have camps in the hills. &b/camps&r lists the ones you know about, and the &cWar Room&r book covers what to do. With Combat off they are empty buildings, and the Council pays you to knock them down."
 	]
 	quest.3AB80B82A17D312E.quest_subtitle: "Chapter 2 complete"
 	quest.3AB80B82A17D312E.title: "The Brass Core"
@@ -2598,7 +2600,7 @@
 	quest.3B13810BF3E2F776.quest_desc: [
 		"Each one has its own rule. &bMars&r has dust storms, so stay near a roof. &bVenus&r eats armour in the open. &bMercury&r burns by day and is quick and rich at night. You need an interplanetary navigator to reach any of them."
 		""
-		"Martian steel is worth the trip. Venus is worth avoiding, so naturally you will go there twice."
+		"Go to Mars first, because Martian steel is worth the trip."
 	]
 	quest.3B13810BF3E2F776.quest_subtitle: "The commute is terrible"
 	quest.3B13810BF3E2F776.title: "Mars, Venus, Mercury"
@@ -2646,7 +2648,7 @@
 	quest.3B7229178A2A4B21.quest_subtitle: "Route B"
 	quest.3B7229178A2A4B21.title: "The Other Way: Processors"
 	quest.3B7D89DCDFC76A63.quest_desc: [
-		"An acid-proof refinery with one door they forgot, and an airship that sank. In air. Once you have seen both, the acid leaves you alone for good."
+		"An acid-proof refinery with one door they forgot, and an airship that sank. Once you have seen both, the acid leaves you alone for good."
 	]
 	quest.3B7D89DCDFC76A63.quest_subtitle: "Nice weather for a statue"
 	quest.3B7D89DCDFC76A63.title: "Venus, Finished"
@@ -2754,6 +2756,8 @@
 		"The gold line above your air tells you what to do next. &b/goal&r hides it."
 		""
 		"Attacks come from camps in the hills. You can go and find them, or you can post them something. &cThe War Room&r book covers it, and opens after the Brass Core."
+		""
+		"With Combat off nobody visits. Smog then only spoils the Clean Bench, but the Council pays a few tokens for every morning with a clear sky."
 	]
 	quest.3CF91B87B62782D1.quest_subtitle: "How everything here connects"
 	quest.3CF91B87B62782D1.title: "The Valley Is Watching"
@@ -2820,9 +2824,9 @@
 	quest.3D6F2856F347B058.quest_desc: [
 		"Put 8 lead in the Injector and give the desk some power. Then listen. The hum goes up, the lights chase each other round the building, and the big red barrel opens like it has something to show you."
 		""
-		"It does. It is gold. Alchemists tried this for two thousand years, and their mistake was not owning a ring road."
+		"Inside is gold. Alchemists tried to make it from lead for two thousand years, and none of them had a ring this size."
 	]
-	quest.3D6F2856F347B058.quest_subtitle: "Technically a very small one"
+	quest.3D6F2856F347B058.quest_subtitle: "Lead goes in"
 	quest.3D6F2856F347B058.title: "Bang"
 	quest.3D867407E4EB312C.quest_desc: [
 		"Put the bench on a barrel and the Doped Wafers in the barrel. It does 8 every 10 seconds and puts the chips back in the same barrel, so leave three slots free."
@@ -2913,9 +2917,9 @@
 	quest.3E4F21D4A4213292.quest_subtitle: "Forty shells, eighty yokes"
 	quest.3E4F21D4A4213292.title: "The Onion"
 	quest.3E611D525A739975.quest_desc: [
-		"There are two ways to make antimatter. The Phase Shifter eats fifty pellets of polonium for one on Medium. This needs 100 TeV on Medium (120 on Hard, 140 on Impossible) and eats four osmium, two helium-3 and a lot of floor space."
+		"There are two ways to make antimatter. The Phase Shifter eats fifty pellets of polonium for one on Medium. This needs 80 TeV on Easy, 100 on Medium, 120 on Hard and 140 on Impossible, and eats four osmium, two helium-3 and a lot of floor space."
 		""
-		"Out of helium-3? Lithium dust makes it. In here. The ring feeds the ring."
+		"Out of helium-3? Collide lithium dust in the same ring and you get more."
 	]
 	quest.3E611D525A739975.quest_subtitle: "No polonium was harmed"
 	quest.3E611D525A739975.title: "The Back Door"
@@ -2990,12 +2994,12 @@
 		""
 		"&aThe full set:&r micrometeorites miss you, and you dig faster still up here."
 	]
-	quest.3F870C9292BB59F6.quest_subtitle: "No refunds on craters"
+	quest.3F870C9292BB59F6.quest_subtitle: "Four places and one odd cellar"
 	quest.3F870C9292BB59F6.title: "The Moon, Finished"
 	quest.3F8907C6844E74E0.quest_desc: [
 		"It is a real &bcontraption&r. Any shape you like, held together with glue, with thrusters underneath and controls you can reach. Fuel comes from your refinery."
 		""
-		"Check the seals. Check the fuel. Check that you did not glue it to the house."
+		"Before you launch, check the seals and the fuel, and make sure you did not glue it to the house."
 	]
 	quest.3F8907C6844E74E0.quest_subtitle: "Not a furnace with a seat this time"
 	quest.3F8907C6844E74E0.title: "A Rocket, Built By You"
@@ -3015,7 +3019,7 @@
 		""
 		"Work on two suns at once. Seven only eats in company, and its gift saves the most walking."
 	]
-	quest.3FA1D71691DBA231.quest_subtitle: "Your eyes will adjust. Your nerves are your own business"
+	quest.3FA1D71691DBA231.quest_subtitle: "Your eyes will adjust"
 	quest.3FA1D71691DBA231.title: "The Long Dark"
 	quest.3FA5E4AEC98DEDDD.quest_desc: [
 		"Set them two apart, spinning &btowards&r each other. Feed from the top."

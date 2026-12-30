@@ -188,7 +188,7 @@ Smelt quartz in the &bblast furnace&r for liquid silicon, 40 mB each. Put 432 mB
 
 l_f_saw | Chips With Everything | The lazy version, part two | needs l_f_boule
 Etch 4 wafers in a &bmixer vat&r with 200 mB of acid, no heat. Then dope them in a &bheated mixer&r: 16 etched wafers to 1 Flue Dust, or 8 to 1 gallium.
-Now saw them up. Every Doped Wafer gives 4 chips. On an open saw one in ten is grade A, half are grade B, and the rest can count to three.
+Now saw them up. Every Doped Wafer gives 4 chips. On an open saw one in ten is grade A, half are grade B, and the rest are grade C.
   TASKS ['8 bottledsun:doped_wafer', '8 bottledsun:chip_b']   REWARDS ['8 tfmg:empty_circuit_board', '4 bottledsun:works_token']
 
 l_f_board | What The Grades Are For | None of them go in the bin | needs l_f_saw

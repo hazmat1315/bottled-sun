@@ -88,7 +88,7 @@ public final class FactoryScenes {
         s.dust(ParticleTypes.CAMPFIRE_COSY_SMOKE, s.top(3, 3, 3), .3, new Vec3(0, .02, 0), 1.5f, 24);
         s.fly(drone, home, sky, 50, 2.6);
         s.dust(ParticleTypes.FIREWORK, home, .15, new Vec3(0, -.1, 0), 3, 30); s.wait(54); s.remove(drone);
-        s.say(s.top(3, 3, 3), "Six minutes there and back. It does not need you to watch. It prefers it, honestly");
+        s.say(s.top(3, 3, 3), "Six minutes there and back. You do not have to wait for it");
         var back = s.prop(sky, "bottledsun:prospector_drone", .9f); s.fly(back, sky, home, 46, .5); s.wait(40);
         s.dust(ParticleTypes.CLOUD, home, .3, new Vec3(0, .02, 0), 2, 12); s.wait(10); s.remove(back); s.yes(s.at(3, 3, 3));
         s.show(s.box(0, 1, 3, 2, 2, 3), Direction.EAST); s.show(s.box(1, 1, 4, 1, 1, 6).add(s.box(1, 0, 7, 2, 1, 7)), Direction.NORTH); s.wait(10);

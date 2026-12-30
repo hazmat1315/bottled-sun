@@ -13,7 +13,7 @@ StartupEvents.registry('item', e => {
   keep(5, 'A Tide Glass', 'Turn it over. The sand goes up.', 'The Tide: you breathe water and move through it freely.', 'FOR')
   keep(6, 'A Pendulum', 'It has not lost a second since it stopped.', 'The Metronome: you choose the hour. Try /stars noon.', 'WHOEVER')
   keep(7, 'A Postcard', 'Wish you were here. Never sent. Now delivered.', 'The Lonely One: fly in the Long Dark, and /stars go anywhere.', 'COMES')
-  keep(8, 'An Unfinished Time Card', 'Clocked in, but never clocked out.', 'The Almost: once in ten minutes, dying does not take.', 'NEXT')
+  keep(8, 'An Unfinished Time Card', 'Clocked in, but never clocked out.', 'The Almost: once every ten minutes, you survive something that should have killed you.', 'NEXT')
   it('keep_9', 'The Pen', 'It works first time. Sign anywhere.', 'epic').maxStackSize(1).glow(true)
 })
 StartupEvents.registry('block', e => {

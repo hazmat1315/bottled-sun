@@ -74,7 +74,7 @@ public final class IntakeScenes {
         s.every(46, () -> { if (n[0]++ > 0) { s.b.world().removeItemsFromBelt(s.at(1, 1, 4)); s.b.world().flapFunnel(s.at(1, 2, 4), false); } s.b.world().createItemOnBelt(s.at(4, 1, 4), Direction.UP, works.halden.ponder.Things.item("bottledsun:seal_1")); });
         s.say(s.side(4, 2, 4, Direction.WEST), "A brass funnel under the middle barrel takes them out");
         s.click(s.side(4, 2, 4, Direction.WEST), "bottledsun:seal_1", 60);
-        s.say(s.side(4, 2, 4, Direction.WEST), "Put a Seal in its filter slot, or it will politely empty the whole Intake", PonderPalette.RED);
+        s.say(s.side(4, 2, 4, Direction.WEST), "Put a Seal in its filter slot, or it will empty the whole Intake", PonderPalette.RED);
         s.done();
     }
 }

@@ -85,7 +85,7 @@ public final class WarScenes {
         s.b.world().destroyBlock(s.at(8, 2, 8)); s.set(s.box(10, 2, 6, 11, 4, 10), "minecraft:air", true); s.wait(20);
         s.say(s.mid(8, 2, 8), "Now anything that goes bang will do. A few Condensive warheads close most small camps");
         s.say(s.mid(12, 3, 8), "Different camps mind different things. Hives hate fire, Bunkers need Breaching. The hit report says what to try next");
-        s.say(s.side(9, 2, 10, Direction.NORTH), "Ordinary warheads leave the strongbox in one piece. Nuclear ones do not, and the fallout drifts home with a guest list", PonderPalette.SLOW);
+        s.say(s.side(9, 2, 10, Direction.NORTH), "Ordinary warheads leave the strongbox in one piece. Nuclear ones destroy it, and the fallout drifts home", PonderPalette.SLOW);
         s.done();
     }
     private static void arrive(Stage s, Vec3 from, Vec3 to, String missile) {

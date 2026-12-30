@@ -577,7 +577,7 @@ const bkAnchor = (server, t) => {
 const bkVisit = (server, n) => {   // something finds you half way through each of the others
   if (bkCalm(server)) { bkTell(server, BK.calm[0], BK.suns[n].col); bkBox(server, n); return }
   if (bkMobEnd) { bkGet(server).s[n].visit = 1; return }
-  bkTell(server, 'Something else has noticed the light.', 'red')
+  bkTell(server, 'The light has drawn a crowd. Get ready to fight.', 'red')
   bkSpawn(server, n, 0.6, () => { bkTell(server, 'Quiet again. They left a lunchbox behind.', 'green'); bkBox(server, n) })
 }
 const bkBox = (server, n) => { let q = BKG.at(n, 0, 3, 1), level = bkLevel(server); if (!level.hasChunk(q[0] >> 4, q[2] >> 4)) return; [['bottledsun:works_token', 6 + BSD.n * 2], ['minecraft:golden_carrot', 8], [Math.random() < 0.3 ? 'bottledsun:sunshard' : 'minecraft:diamond', 1]].forEach(x => level.getBlock(new BPos(q[0], q[1], q[2])).popItem(Item.of(x[0], x[1]))) }
@@ -857,7 +857,7 @@ ServerEvents.basicPublicCommand('stars', e => {
     if ((bkCool.time || 0) > s.tickCount) { say('Time needs a rest. Try again in ' + Math.ceil((bkCool.time - s.tickCount) / 1200) + ' min.', 'red'); return }
     bkCool.time = s.tickCount + 6000
     if (a[0] === 'clear') s.runCommandSilent('weather clear 24000'); else { let d = Number(s.getLevel('minecraft:overworld').getLevelData().getDayTime()) % 24000; s.runCommandSilent('time add ' + ((BK_TIME[a[0]] - d + 24000) % 24000)) }
-    say(a[0] === 'clear' ? 'The rain apologises and leaves.' : 'Tick. It is ' + a[0] + ' now.', 'yellow'); return
+    say(a[0] === 'clear' ? 'The rain stops.' : 'Tick. It is ' + a[0] + ' now.', 'yellow'); return
   }
   if (a[0] === 'heart' && p) {
     if (!S.heart) say('The swarm drops the first one at 75%.', 'red'); else if (p.inventory.count('bottledsun:swarm_heart') > 0) say('You are holding one. It is humming.')

@@ -58,14 +58,14 @@ THE ENDING
 B. DRAFT QUESTS (18). Format: key | title | subtitle | tasks | rewards | needs
 ==================================================================
 ld_heart | Something Fell Off | It is humming | bottledsun:swarm_heart | 16 bottledsun:works_lamp, xp 300 | the 100% swarm quest
-  A full swarm has a pulse, apparently. This is it. Everything in this chapter is crafted around the Swarm Heart, and it always stays in the grid.
+  A full swarm has a pulse, apparently. It drops this Swarm Heart. Everything in this chapter is crafted around it, and the grid gives it back every time.
   Do not put it in the Surplus Bin. Lost it anyway? /stars heart.
 
 ld_gate | A Hole in the Sky | Mind the step | bottledsun:star_gate | 8 minecraft:golden_carrot, 4 ae2:fluix_pearl | ld_heart
-  Eight revisions made a light. Eight lights went out. They all went to the same place, and now you have enough power to hold the door open.
+  Eight revisions each made a light. All eight went out and ended up in the same place, and now you have enough power to hold the door open.
   Put it down somewhere clear, 9 wide and 9 tall, and walk through. Bring lunch. The gate takes two Books of Answers and a Plasma Core.
 
-ld_arrive | The Long Dark | Your eyes will adjust. Your nerves are your own business | dimension bottledsun:long_dark | 8 bottledsun:works_token | ld_gate
+ld_arrive | The Long Dark | Your eyes will adjust | dimension bottledsun:long_dark | 8 bottledsun:works_token | ld_gate
   Eight dead suns, one for each revision. The Sling Pads round the edge will throw you at them. This is the approved method.
   Every island has an old terminal, and they are worth reading.
 
@@ -78,7 +78,7 @@ ld_uplink | Post Room | Your parcel has been left with a neighbour, 900 light ye
   Whatever you feed it turns up at the suns at once, whether or not you are there, so you can stop carrying things.
 
 ld_star | A Star, To Go | Lid on. Always lid on | bottledsun:bottled_star | 2 mekanismgenerators:hohlraum | ld_dock
-  An empty jar, a Tesla Coil and an indecent amount of electricity. Each sun needs one, used by hand, when its order is full.
+  Put an Empty Star Jar under a Tesla Coil with a lot of power for a few minutes, and you get a Bottled Star. Each sun needs one, used by hand, when its order is full.
   This is the one step worth doing in person.
 
 ld_1 | Revision One: The Anchor | Heavy going | bottledsun:keep_1 | 16 bottledsun:sun_1, 10 bottledsun:works_token | ld_uplink, ld_star
@@ -86,7 +86,7 @@ ld_1 | Revision One: The Anchor | Heavy going | bottledsun:keep_1 | 16 bottledsu
   It wants metals, a great many of them. Anything it wants that you throw off the edge counts one and a half times.
 
 ld_2 | Revision Two: The Slick | It has never once said "I am full" | bottledsun:keep_2 | 16 bottledsun:sun_2, 10 bottledsun:works_token | ld_uplink, ld_star
-  A sun made of petrol. It wants plastic, rubber and speed. Give it as much speed as your nerve allows, and keep a hand near the vents.
+  A sun made of petrol. It wants plastic, rubber and speed. Click the dock to feed it faster. Every bite adds pressure, so open the vents before it reaches 100.
 
 ld_3 | Revision Three: The Cold Furnace | Bring a jumper | bottledsun:keep_3 | 16 bottledsun:sun_3, 10 bottledsun:works_token | ld_uplink, ld_star
   The Underworks are hot because this one gave them everything. Pay it back. Fuel first, chemistry second.
@@ -97,11 +97,11 @@ ld_4 | Revision Four: The Clerk | Have you tried turning it off and on again? It
 
 ld_5 | Revision Five: The Tide | This way up, and also this way up | bottledsun:keep_5 | 16 bottledsun:sun_5, 10 bottledsun:works_token | ld_uplink, ld_star
   The sea came in. In here it never stopped coming in, then going out, with you attached. Every other minute the ceiling is the floor.
-  Deep sea goods, and two valves. You will get to know them both.
+  It wants deep sea goods. After each turn, open the valve at the end you landed on and it eats four times as fast.
 
 ld_6 | Revision Six: The Metronome | Do not blink on the beat | bottledsun:keep_6 | 16 bottledsun:sun_6, 10 bottledsun:works_token | ld_uplink, ld_star
-  Tick, tick, tick, thump. Feed it on the thump. Five in a row and it eats like a horse.
-  Your thumb will get tired. Your redstone will not.
+  Tick, tick, tick, thump. Click the dock on the thump. Every hit in a row feeds it more, up to five.
+  A redstone pulse on the thump counts too, which saves your thumb.
 
 ld_7 | Revision Seven: The Lonely One | Table for two | bottledsun:keep_7 | 16 bottledsun:sun_7, 10 bottledsun:works_token | ld_uplink, ld_star
   Nothing was ever wrong with this one. The crew went home, and it saw no reason to carry on.
@@ -109,14 +109,14 @@ ld_7 | Revision Seven: The Lonely One | Table for two | bottledsun:keep_7 | 16 b
 
 ld_8 | Revision Eight: The Almost | Eleven seconds | bottledsun:keep_8 | 16 bottledsun:sun_8, 10 bottledsun:works_token | ld_uplink, ld_star
   You have stood in the crater. You know how this ended. The last shift does not, so they keep coming back to finish it.
-  Stay with them. It wants antimatter, which you have been making anyway, you maniac.
+  Stay with them. It wants antimatter, so keep the Phase Shifter or the Collider running.
 
 ld_all | Eight of Eight | Somebody should tell the moths | bottledsun:keep_1 to bottledsun:keep_8 (all eight) | 32 bottledsun:works_token, 2 bottledsun:sunshard | ld_1 to ld_8
   With eight suns lit you can see the whole place for the first time.
   Go back to the first island and look up. There is a gap.
 
 ld_nine | No Revision Number | There is a pen | bottledsun:keep_9 | 32 bottledsun:sun_9, 64 bottledsun:works_token, xp 2000 | ld_all
-  Nobody planned this one. There is no blueprint, no note in the margin, no crater. There is a dock, and a line for a name.
+  Nobody planned this one. It has no blueprint. There is a dock, and a line for a name.
   It wants a little of everything you ever built. Bring the last star yourself.
 
 ld_words | Leave the Light On | Turn them over | checkmark | none | ld_nine
@@ -125,7 +125,7 @@ ld_words | Leave the Light On | Turn them over | checkmark | none | ld_nine
   &6LEAVE THE LIGHT ON FOR WHOEVER COMES NEXT.&r
   That is all of it. Thank you for playing. The kettle is on.
 
-ld_open | Open All Hours | Optional, in the way that breathing is optional | checkmark | 8 bottledsun:sun_9 | ld_nine (optional)
+ld_open | Open All Hours | Overtime, if you want it | checkmark | 8 bottledsun:sun_9 | ld_nine (optional)
   The ninth dock keeps taking orders. They get bigger. So does your job title. /stars has the details.
   There is no last one, so stop whenever you like.
 

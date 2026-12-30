@@ -1,6 +1,6 @@
 {
   "entity.haldensub.submarine": "Submarine",
-  "entity.haldensub.submarine.lost": "The hull has given up. The wreck will float. Kindly do the same.",
+  "entity.haldensub.submarine.lost": "The hull has failed. Swim up. The wreck floats, so look for it at the top.",
   "item.haldensub.submarine_copper": "Copper Submarine",
   "item.haldensub.submarine_steel": "Steel Submarine",
   "item.haldensub.submarine_alloy": "Pressure Alloy Submarine",
@@ -27,7 +27,7 @@
   "entity.haldensub.repaired": "Hull at %s%%",
   "entity.haldensub.shuttle": "Shuttle",
   "entity.haldensub.hauler": "Hauler",
-  "entity.haldensub.shuttle.lost": "The hull has given up. The wreck is glowing, so you can find it. You are not, so hurry.",
+  "entity.haldensub.shuttle.lost": "The hull has failed. The wreck is glowing, so you can find it.",
   "entity.haldensub.hauler.lost": "The hauler is now several smaller haulers. Look for the glow.",
   "entity.haldensub.fuelled": "Tank at %s of %s",
   "entity.haldensub.empty": "The tank is empty. Reserve thrusters only.",

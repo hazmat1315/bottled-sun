@@ -48,7 +48,7 @@ deps("v0","order1"); deps("w0","core2"); deps("uw0","core3"); deps("d0","core4")
 
 # ---- gifts are worth knowing about before the work
 for k,l in dict(ld_1="five more hearts, and nothing knocks you over.",ld_2="fire and lava do not hurt you.",ld_3="you never go hungry and never freeze.",ld_4="you break blocks twice as fast and reach further.",ld_5="you breathe water and swim freely.",
-    ld_6="you set the time with &b/stars dawn&r, noon, dusk or midnight.",ld_7="you fly in the Long Dark, and &b/stars go&r takes you to any sun.",ld_8="once in ten minutes, dying does not take.").items(): add(k,"&aYours for good:&r "+l)
+    ld_6="you set the time with &b/stars dawn&r, noon, dusk or midnight.",ld_7="you fly in the Long Dark, and &b/stars go&r takes you to any sun.",ld_8="once every ten minutes, you survive something that should have killed you.").items(): add(k,"&aYours for good:&r "+l)
 add("ld_arrive","Work on two suns at once. Seven only eats in company, and its gift saves the most walking.")
 for k,l in dict(h_moon="micrometeorites miss you, and you dig faster still up here.",h_orbit="solar flares no longer burn you.",h_mars="dust storms no longer blind you.",h_mercury="the daylight no longer sets you on fire.").items(): add(k,"&aThe full set:&r "+l)
 text("h_fit","Four jobs earn &bThe Long Ear&r, which doubles the distress calls. Nine earn the &bMeteor Net&r, which doubles the size of meteorites. Fifteen earn the &bFlare Sail&r, so masts catch twice as much.","Right-click the Bottle Plinth with one to fit it. It works for ever.")
@@ -66,7 +66,7 @@ add("c_jet","The Yellow Order lets you fly near the Bottle, and First Light cove
 move("r_ore2","lines","v_ore"); move("r_pol2","lines","v_pol")
 CH[:]=[c for c in CH if c["key"]!="prod"]
 cut("g_silo","g_icbm"); deps("g_nuke","g_cannon"); pay("w_pad","2 ballistix:missiletier1","4 ballistix:condensive")
-add("w_nuke","It needs a &btier 3 missile&r on a &btier 3 platform&r. An old computer once worked out that the best way to win this is to go and play chess.")
+add("w_nuke","It needs a &btier 3 missile&r on a &btier 3 platform&r.")
 add("g_radar","Missiles, camps and what to aim at are in the &cWar Room&r book.")
 for k,d in(("o_belt","l0"),("o_cc","l0"),("o_mon","o_cc"),("o_scram","o_cc"),("o_turtle","o_cc")): move(k,"logi",d)
 CH[:]=[c for c in CH if c["key"]!="auto"]
@@ -91,7 +91,7 @@ text("co_ring","Build a loop of Beam Pipe, any size from 20 blocks to 400. Put a
 text("co_hall","The Detector goes in a straight, with two plain pipes on each side and two blocks of air underneath. It wants 40 Tracker Shells and 80 Iron Yokes round it.","Hold either one and click the Detector, or any part of the hall. It puts them in place eight at a time, so there is no need to count.")
 text("co_cold","Magnets stop working when they warm up, so a ring needs Cryo Pumps. They drink ice, Coolant Cells, cooling fluid or liquid oxygen. The desk shows heat on the left and cooling on the right. Keep the right one bigger.","If a pump runs dry, the desk beeps for five seconds and then the beam leaves through a wall. One part gets scorched, and a wrench fixes it.")
 E["co_big"]["desc"][0]="Every corner costs the beam energy, and tight corners cost more, so build long straights and only four corners. Four times the ring gives double the beam, and so does four times the cavities."
-text("co_strange","It takes 150 TeV on Medium and an antimatter pellet a go, and about four goes in ten give you a lump. A second detector on the same ring doubles your chances.","One lump turns 16 osmium into four antimatter pellets.")
+text("co_strange","It takes 150 TeV on Medium and an antimatter pellet a go, and about four goes in ten give you a lump. A second detector on the same ring doubles your chances.","On Medium, one lump turns 16 osmium into four antimatter pellets.")
 
 # ---- pay: nothing prints tokens, and late quests pay in the next step's parts
 for k,n in(("k_plastic",4),("k_steel",3),("k_pm",4)): pay(k,f"{n} bottledsun:works_token")
@@ -134,3 +134,19 @@ rep("ld_gate","and now you have enough power to hold the door open.","and a full
 deps("ld_arrive","ld_gate","sw_100")
 add("order7","A &bGrade A Chip&r counts as a processor here.")
 add("order8","Any &bGrade A&r or &bGrade B Chip&r counts as a basic circuit here.")
+add("w_nuke","A computer in a 1983 film worked out that the only way to win this is not to play, and suggested chess.")
+
+# ---- round 3: Easy, and Combat off
+deps("am_pel","am_sps","co_first"); deps("co_anti","co_first")
+rep("co_anti","This needs 100 TeV on Medium (120 on Hard, 140 on Impossible)","This needs 80 TeV on Easy, 100 on Medium, 120 on Hard and 140 on Impossible,")
+rep("ignite","&cguns loaded&r.","&cguns loaded&r (not with Combat off).")
+rep("ignite","Three waves. Keep it burning.","Three waves. With Combat off, the valley comes out to watch instead. Keep it burning.")
+rep("bottle","Then get back on the wall.","Then get back on the wall, if you have Combat on.")
+rep("core1","and they are not here to work.","and they are not here to work. With Combat off, nobody comes.")
+rep("core2","and the &cWar Room&r book covers what to do.","and the &cWar Room&r book covers what to do. With Combat off they are empty buildings, and the Council pays you to knock them down.")
+add("n0","With Combat off nobody visits. Smog then only spoils the Clean Bench, but the Council pays a few tokens for every morning with a clear sky.")
+rep("n_mask","makes you weak.","makes you weak. On Easy it does not.")
+rep("u_up","Mars is the cautious first choice and Venus is the greedy one.","Mars is the cautious first choice and Venus is the greedy one. With Combat off, Mars does nothing, so go to Venus.")
+add("l_start","&aOn Easy&r a heated mixer skips whole steps. Rutile and coke dust make titanium. Four Noble Sand and 250 mB of acid make platinum and benthium. Four Rare Mud and 250 mB of acid make gallium and didymium. Eight wafers, a gallium and 400 mB of acid make Doped Wafers. Tiles have one too, in a heated press: 2 slag, 2 fireclay and a Cinder.")
+rep("l_f_mud","smelting bauxite powder with fluoride.","smelting bauxite powder with fluoride. On Easy that vat gives Rare Mud straight away.")
+rep("sw_beam","On Medium the whole swarm takes 4,000 beams.","On Medium the whole swarm takes 4,000 beams, and on Easy half that.")

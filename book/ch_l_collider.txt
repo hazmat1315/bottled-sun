@@ -80,9 +80,9 @@ Warm magnets do not magnet. A Cryo Pump drinks ice, Coolant Cells, cooling fluid
 If it runs dry, the desk beeps for five seconds. Then the beam goes home without you, through a wall. Nothing explodes, but one part gets scorched. A wrench fixes it.
   TASKS ['2 haldencollider:cryo_pump', '6 haldencollider:accelerator_cavity']   REWARDS ['16 bottledsun:coolant_cell']
 
-co_first | Bang | Technically a very small one | needs co_hall, co_cold
+co_first | Bang | Lead goes in | needs co_hall, co_cold
 Put 8 lead in the Injector and give the desk some power. Then listen. The hum goes up, the lights chase each other round the building, and the big red barrel opens like it has something to show you.
-It does. It is gold. Alchemists tried this for two thousand years, and their mistake was not owning a ring road.
+Inside is gold. Alchemists tried to make it from lead for two thousand years, and none of them had a ring this size.
   TASKS [('adv','haldencollider:collision','Collide something')]   REWARDS ['32 minecraft:gold_ingot', '6 bottledsun:works_token']
 
 co_big | The Long Way Round | Corners are where beams go to sulk | needs co_first
@@ -92,11 +92,11 @@ Got more than a recipe needs? It runs faster, and the rare results are less rare
 
 co_anti | The Back Door | No polonium was harmed | needs co_big
 There are two ways to make antimatter. The Phase Shifter eats fifty pellets of polonium for one on Medium. This needs 100 TeV on Medium (120 on Hard, 140 on Impossible) and eats four osmium, two helium-3 and a lot of floor space.
-Out of helium-3? Lithium dust makes it. In here. The ring feeds the ring.
+Out of helium-3? Collide lithium dust in the same ring and you get more.
   TASKS [('adv','haldencollider:energy_100','Reach 100 TeV'), '4 mekanism:pellet_antimatter']   REWARDS ['bottledsun:sealed_patent', '12 bottledsun:works_token']
 
 co_waste | Somebody Else's Problem, Solved | Yours, mostly | needs co_first
-Remember all that nuclear waste? The bit you put in a chest and stopped opening? Collide it. You get lead, plutonium, and the unfamiliar feeling of having tidied up.
+Put your nuclear waste in the Injector and collide it. You get lead and plutonium, and you can empty that chest you stopped opening.
   TASKS ['4 mekanism:pellet_plutonium']   REWARDS ['16 bottledsun:helium3']
 
 co_strange | Strange Matter | It would like you to be strange too | needs co_anti | big, gear shape

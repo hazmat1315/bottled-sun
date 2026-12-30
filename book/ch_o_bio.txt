@@ -57,7 +57,7 @@ Tasks written ('adv', id, text) use silent advancements that 63_bio.js grants. A
 
 o_start | Answers Wanted | Two ways to get them | needs the first ending
 From here on, the big machines ask for a Book of Answers. Put 8 Worked Solutions and a sheet of paper in a basin under a Mechanical Press to make one. It takes 4 on Easy, 12 on Hard and 16 on Impossible. There are two ways to get solutions.
-The Number Cruncher eats chips. It is slow, it is simple, and you could build one today. The other way is alive, and gets far more out of far less.
+The Number Cruncher eats chips. It is slow, it is simple, and you could build one today. The other way is to grow a living brain, which takes more care and gives far more answers for its food.
   TASKS [('check','Read this')]   REWARDS ['8 bottledsun:culture_jar']
 
 o_crunch | The Number Cruncher | It counts so that you do not have to | needs o_start | optional
@@ -88,7 +88,7 @@ Put a Culture Nursery so that it touches two tanks that are awake. In a minute o
 If it is better than a parent, pour it into that parent's tank and go again. Thirty rounds of that will more than double what they can do.
   TASKS [('adv','bottledsun:bio/young','Breed a culture')]   REWARDS ['16 bottledsun:culture_jar']
 
-o_bank | The Seed Bank | Insurance against butterfingers | needs o_young
+o_bank | The Seed Bank | A copy of your best ones | needs o_young
 It remembers the best culture of every kind you have ever had, without being asked, and keeps twelve more of your choice. A copy costs one Specimen Jar.
 Leave jars in a barrel under a Nursery and they fill themselves. Sneak and right-click the Nursery to keep only the ones that beat your records.
   TASKS ['bottledsun:seed_bank']   REWARDS ['16 bottledsun:culture_jar']
@@ -109,6 +109,5 @@ Only one brain can have a job at a time, and it prints no solutions while it doe
   TASKS [('adv','bottledsun:bio/job','Give a brain a job at home')]   REWARDS ['16 bottledsun:works_token']
 
 o_all | The Full Set | Nine kinds, one of them glowing | needs o_kinds | big, optional
-The ninth is a Little Sun. It sometimes comes from two different kinds that were themselves bred, it is friends with everybody, and it belongs in the middle.
-Revision Ten was drawn up with a pencil. You have a tank of these.
+The ninth is a Little Sun. It sometimes comes from two different kinds that were themselves bred, it is friends with everybody, and it belongs in the middle, touching as many tanks as it can.
   TASKS [('adv','bottledsun:bio/kinds9','Find all nine kinds')]   REWARDS ['2 bottledsun:answer_book', '32 bottledsun:works_token']

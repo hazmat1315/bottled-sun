@@ -8,7 +8,7 @@ const BY = {
   gold: 'bottledsun:bottle_light_gold',  // falls back to froglights if that block is not registered
   letters: [
     'Lower Halden Parish Council: "The mornings are 4% dimmer. We assume this is you. It is usually you."',
-    'Coldpress Cricket Club: "Bad light stopped play. The umpire would like a word about the sky."',
+    'Coldpress Cricket Club: "Bad light stopped play. Could you leave the sun alone on Saturdays?"',
     'Widow Harrow: "My sunflowers do not know where to look. Kindly pick a side."',
     'A man called Terry: "Is that meant to be there?"',
     'Upper Cinder Bowls Club: "There are hexagons on the sun. We voted. We are against them."',
@@ -90,7 +90,7 @@ const byGoal = server => {
   let r = byLast; if (!r) return ''
   if (d.getInt('dysonStep') < 1) return r.beams > 0 ? 'Swarm: now launch some sails' : 'Next: build a railgun and launch beams'
   let w = byWhy(server.getLevel('minecraft:overworld'))
-  return 'Swarm ' + byShow(r.pct) + '%' + (byShort(r) ? ': needs beams' : w ? ' (guns resting: ' + w + ')' : n === 1 ? ': something is coming at dusk' : '')
+  return 'Swarm ' + byShow(r.pct) + '%' + (byShort(r) ? ': needs beams' : w ? ' (guns resting: ' + w + ')' : n === 1 ? (byCalm(server) ? ': spare parts fall at dusk' : ': something is coming at dusk') : '')
 }
 
 // ------------------------------------------------------------------ staged events

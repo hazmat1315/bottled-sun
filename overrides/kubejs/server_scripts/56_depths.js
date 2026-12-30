@@ -74,11 +74,11 @@ for (let k in BD.gate) {
       if (p.isShiftKeyDown() && BD_MAP[dim]) { if (p.inventory.count('bottledsun:works_token') < 1) { p.tell(Text.of('Charts cost 1 Works Token. The printer is coin operated.').red()); return } bfPay(p, 'bottledsun:works_token', 1); bdMap(s, p, dim); return }
       bdHome(s, p); e.cancel(); return
     }
-    if (here !== BD.home) { p.tell(Text.of('It hums, then thinks better of it. This only works from the Overworld.').gray()); return }
+    if (here !== BD.home) { p.tell(Text.of('This only works from the Overworld.').gray()); return }
     if (dim === BD.deep) {
       let wet = false; [[1, 0, 0], [-1, 0, 0], [0, 0, 1], [0, 0, -1], [0, -1, 0], [0, 1, 0]].forEach(o => { if (/water/.test(bdBlk(e.level, b.x + o[0], b.y + o[1], b.z + o[2]))) wet = true })
       if (!wet) { p.tell(Text.of('A diving bell needs water. Put it next to some.').red()); return }
-      if (!bdRate(p)) { p.tell(Text.of('You are dressed for lunch. Wear a diving helmet or any sealed suit first.').red()); return }
+      if (!bdRate(p)) { p.tell(Text.of('Your hat will not keep the sea out. Wear a diving helmet or any sealed suit first.').red()); return }
     }
     if (dim === BD.under && b.y > 0) { p.tell(Text.of('The cable is not that long. Put the cage below Y 0.').red()); return }
     D.homes[p.uuid] = [Math.floor(p.x), Math.floor(p.y), Math.floor(p.z) - 1]; bdSave(s)

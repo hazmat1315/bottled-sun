@@ -71,7 +71,7 @@ Tasks written ('adv', id, text) use silent advancements that 61_space_life.js gr
 Never use bottledsun:space/jumpers as a requirement: it can only be earned with combat on.
 
 h_start | Work Has Followed You | There is a jobs board in space | needs u_moon
-You came all this way to get away from the clipboard. Type /jobs. The clipboard got here first.
+Type &b/jobs&r for the jobs board. You came all this way to get away from the clipboard, and it got here first.
 Right-click a Relay Mast to hand things in. Put it on a barrel and the belts can do the handing.
   TASKS ['bottledsun:relay_mast']   REWARDS ['4 bottledsun:survey_beacon']
 
@@ -88,17 +88,17 @@ Fifteen jobs. You now know more about interplanetary cake delivery than anyone a
   TASKS [('adv','bottledsun:space/jobs','Finish 15 jobs')]   REWARDS ['bottledsun:sealed_patent', '16 bottledsun:works_token']
 
 h_call | Mayday, Mayday | Also, they are out of milk | needs h_start
-Sometimes the radio crackles. Follow the arrow and you will find a pod with a face in the window. If the hatch is jammed, click when it sparkles green. Three times. If you click on red, it starts again.
+Sometimes the radio crackles. Follow the arrow and you will find a pod with a face in the window. If the hatch is jammed, click it three times, each time while it sparkles green. If you click on red, it starts again.
 Then choose: the people, or their stuff.
   TASKS [('adv','bottledsun:space/rescue','Rescue somebody')]   REWARDS ['4 minecraft:cake']
 
 h_crew | A Full Canteen | Somebody has to feed them. It is you. | needs h_call
-Everyone you rescue joins the Works. At two, wages go up. At five, there are more jobs. At eight, somebody starts haggling for you. At twelve, somebody can finally read a map.
+Everyone you rescue joins the Works. At two, every job pays 2 more tokens. At five, the board has a fourth job. At eight, jobs ask for a quarter less. At twelve, /survey charts are free.
 /jobs crew tells you who they are. Colin is fine.
   TASKS [('adv','bottledsun:space/crew','Rescue five people')]   REWARDS ['32 create:builders_tea', '12 bottledsun:works_token']
 
 h_survey | You Are Here | Stick a flag in it | needs h_start
-Halden left things lying about on every planet. Find one, walk in, plant a Survey Beacon. Get paid for having been somewhere, which is all explorers ever did.
+Halden left wrecks and buildings on every planet. Find one, walk in and plant a Survey Beacon, and you get paid for it.
 /survey lists the places. [find] points at the nearest, for three tokens.
   TASKS [('adv','bottledsun:space/survey','Survey one place')]   REWARDS ['bottledsun:black_box']
 
@@ -106,7 +106,7 @@ h_box | The Black Box | It is orange. Do not start. | needs h_survey
 It plays the last thing they said, then marks somewhere you have not been yet. Open it in space. At home it is just a sad radio play.
   TASKS ['bottledsun:black_box']   REWARDS ['4 bottledsun:survey_beacon']
 
-h_moon | The Moon, Finished | No refunds on craters | needs h_survey
+h_moon | The Moon, Finished | Four places and one odd cellar | needs h_survey
 An outpost, an observatory somebody buried on purpose, a freighter that followed its own arrow, and a base that was not ours and has nicer carpets.
 In the observatory, go down to the cellar. Count the balls. Then count them again.
   TASKS [('adv','bottledsun:space/charted_moon','Survey all of the Moon')]   REWARDS ['16 bottledsun:helium3']
@@ -116,11 +116,11 @@ The station, a cargo ship, a scrapyard and a ring road. The ring road has no exi
   TASKS [('adv','bottledsun:space/charted_orbit','Survey everything in orbit')]   REWARDS ['16 bottledsun:works_token']
 
 h_mars | Mars, Finished | Beryl says well done | needs h_survey
-A greenhouse run by a tree, a tower run by a kettle, and three rovers that spent a week following themselves. Compared to them, you are doing very well.
+A greenhouse run by a tree, a tower run by a kettle, and three rovers that spent a week following their own tracks.
   TASKS [('adv','bottledsun:space/charted_mars','Survey all of Mars')]   REWARDS ['16 northstar:martian_steel_ingot']
 
 h_venus | Venus, Finished | Nice weather for a statue | needs h_survey
-An acid-proof refinery with one door they forgot, and an airship that sank. In air. Once you have seen both, the acid leaves you alone for good.
+An acid-proof refinery with one door they forgot, and an airship that sank. Once you have seen both, the acid leaves you alone for good.
   TASKS [('adv','bottledsun:space/charted_venus','Survey all of Venus')]   REWARDS ['8 bottledsun:flare_flask']
 
 h_mercury | Mercury, Finished | Halden's bottom drawer | needs h_survey
@@ -138,21 +138,21 @@ They never land on anything you built.
   TASKS [('adv','bottledsun:space/meteor','Sit through a meteor shower'), '8 bottledsun:meteor_ore']   REWARDS ['8 northstar:titanium_ingot']
 
 h_flare | Bottling It | The clue was in the name of the game | needs h_start
-Put empty flasks in the barrel under a Relay Mast, in orbit or on Mercury. When the sun loses its temper, they fill up. On Venus, lightning does the same job with more shouting.
+Put empty flasks in the barrel under a Relay Mast, in orbit or on Mercury. A solar flare fills them up. On Venus, lightning does it.
 If you are in a hurry, hold a flask and stand outside. It works, and it hurts.
   TASKS [('adv','bottledsun:space/flare','Catch a flare')]   REWARDS ['8 bottledsun:flare_flask']
 
-h_flare2 | What To Do With A Spare Sunrise | Not a lamp. Please. | needs h_flare
-Use one anywhere: the Works Intake runs double for three minutes. On a Drone Pad: the drone comes home early. On a jammed hatch: what hatch? In a mixer with four Moon sand: helium-3, no digging.
-You get the flask back every time. Return your bottles, everyone.
+h_flare2 | What To Do With A Spare Sunrise | Four ways to use one | needs h_flare
+Use one anywhere and the Works Intake runs double for three minutes. Use it on a Drone Pad and the drone comes home early, or on a jammed hatch and it opens. Mix one with four Moon sand to get helium-3.
+You get the flask back every time.
   TASKS ['bottledsun:flare_flask_full']   REWARDS ['8 bottledsun:works_token']
 
 h_dust | X Marks The Square | The storm does the digging | needs u_far
-When a dust storm on Mars blows over, look for a glitter. Crates turn up. Nobody remembers burying them.
+When a dust storm on Mars blows over, look for something glittering in the sand. It is a buried crate.
   TASKS [('adv','bottledsun:space/crate','Open a buried crate')]   REWARDS ['2 bottledsun:black_box']
 
 h_ship | Somewhere To Sit | Two seats and a laser | needs h_start
-A Shuttle flies in any direction in orbit and on every planet. At home it only hovers a few blocks up, so do not dive out of the bottom of orbit. You land at home and your rocket does not.
+A Shuttle flies in any direction in orbit and on every planet. At home it only hovers a few blocks up, so do not fly out of the bottom of orbit. You would land at home and leave your rocket behind.
 Right-click it with fuel in your hand. Helium-3 is best by a long way, then Cinder and Coal Coke blocks. Hold left click to fire the laser, which mines ore and rock up to 24 blocks away and puts it straight in the hold.
 Mend the hull with metal plates.
   TASKS ['haldensub:shuttle']   REWARDS ['16 bottledsun:helium3']

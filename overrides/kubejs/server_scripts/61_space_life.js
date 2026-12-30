@@ -218,7 +218,7 @@ const blJump = (server, level, p, at, what, job) => {
   }
   if (!gang.length) return 0
   blGang = { m: gang, d: blDim(p), job: job || 0, tok: 2 + Math.floor(st / 3), t: server.tickCount }
-  blTitle(server, blDim(p), what, 'They would like a word about ownership.', 'red')
+  blTitle(server, blDim(p), what, 'They say this spot is theirs.', 'red')
   return gang.length
 }
 EntityEvents.death(e => {
@@ -251,7 +251,7 @@ const blCallStep = (server, dim, c, near, nd, t) => {
   c.left--
   if (c.left <= 0) {
     if (c.built === 2 && blHas(level, c.px, c.pz) && blId(level, new BPos(c.px, c.py, c.pz)) === 'bottledsun:survival_pod') level.getBlock(new BPos(c.px, c.py, c.pz)).set('bottledsun:works_grille')
-    delete S.calls[dim]; blDirty = true; blTell(server, dim, 'The distress call has stopped. Somebody else got there. Probably. Let us say so.', 'gray'); return
+    delete S.calls[dim]; blDirty = true; blTell(server, dim, 'The distress call has stopped. You ran out of time, and another ship picked them up.', 'gray'); return
   }
   if (!near || nd > 72) return
   if (!c.built && blHas(level, c.x, c.z)) {
@@ -289,7 +289,7 @@ BlockEvents.rightClicked('bottledsun:survival_pod', e => {
   let S = blGet(e.server), dim = String(e.level.dimension), c = blPodAt(S, dim, e.block), p = e.player
   if (!c) { if (BL.dims[dim] && !p.isCreative()) { e.block.set('bottledsun:works_grille'); p.tell(Text.of('Empty. They left a note: "Gone with the other ship. It had snacks."').gray()) } return }
   if (c.tidy && c.lock < 3) {
-    if (String(e.item.id) === 'bottledsun:flare_flask_full') { blUsed = e.server.tickCount; e.item.shrink(1); blGive(e.server, p, 'bottledsun:flare_flask', 1); c.lock = 3; p.tell(Text.of('You point a small sunrise at the hinges. The hatch reconsiders.').gold()) }
+    if (String(e.item.id) === 'bottledsun:flare_flask_full') { blUsed = e.server.tickCount; e.item.shrink(1); blGive(e.server, p, 'bottledsun:flare_flask', 1); c.lock = 3; p.tell(Text.of('The flare melts the lock and the hatch swings open.').gold()) }
     else if ((e.server.tickCount + 53) % 60 < 24) { c.lock++; e.server.runCommandSilent('execute as ' + p.username + ' at @s run playsound minecraft:block.note_block.bell master @s ~ ~ ~ 1 ' + (0.8 + c.lock * 0.3)); p.setStatusMessage(Text.of('Clunk. ' + c.lock + ' of 3.').green()) }
     else { c.lock = 0; e.server.runCommandSilent('execute as ' + p.username + ' at @s run playsound minecraft:block.note_block.bass master @s ~ ~ ~ 1 0.5'); p.setStatusMessage(Text.of('Wrong moment. The lock starts again. Wait for green.').red()) }
     blDirty = true
@@ -579,7 +579,7 @@ ItemEvents.rightClicked('bottledsun:flare_flask_full', e => {
   if (!e.server || String(e.hand) !== 'MAIN_HAND' || e.server.tickCount - blUsed < 5) return
   let S = blGet(e.server); if (S.boost >= 90) { e.player.tell(Text.of('The Intake is already going as fast as anyone dares.').gray()); return }
   blUsed = e.server.tickCount; e.item.shrink(1); blGive(e.server, e.player, 'bottledsun:flare_flask', 1); S.boost += 18; blSave(e.server)
-  e.player.tell(Text.of('You uncork it. Somewhere at home, the Works Intake sits up straight. Double speed for ' + Math.ceil(S.boost / 6) + ' minutes.').gold())
+  e.player.tell(Text.of('You uncork it. The Works Intake at home runs at double speed for ' + Math.ceil(S.boost / 6) + ' minutes.').gold())
 })
 BlockEvents.rightClicked('bottledsun:drone_pad', e => {
   if (!e.server || String(e.hand) !== 'MAIN_HAND' || String(e.item.id) !== 'bottledsun:flare_flask_full') return
@@ -668,7 +668,7 @@ const blSun = (server, ps, t) => {
       if (!blOpen(p)) return
       if (!S.chart.orbit) { blHurt(server, p, 1); p.setStatusMessage(Text.of('Factor 50 is not enough. Get inside.').red()) }
     })
-    if (blFlare % 10 === 0) { ps.forEach(p => { if (blOpen(p) && blHandCatch(server, p)) { blCaught++; p.setStatusMessage(Text.of('Flask full. It is purring.').gold()) } }); S.masts.forEach(m => { if (m[0] === 'northstar:earth_orbit' || m[0] === 'northstar:mercury') blCaught += blCatch(server, m, 1) }) }
+    if (blFlare % 10 === 0) { ps.forEach(p => { if (blOpen(p) && blHandCatch(server, p)) { blCaught++; p.setStatusMessage(Text.of('Flask full.').gold()) } }); S.masts.forEach(m => { if (m[0] === 'northstar:earth_orbit' || m[0] === 'northstar:mercury') blCaught += blCatch(server, m, 1) }) }
     if (!blFlare) { ps.forEach(p => p.tell(Text.of('The flare has passed. ' + (blCaught ? blCaught + ' flasks filled.' : 'Nothing caught. Next time put empty flasks in the barrel under a Relay Mast, out in the open.')).green())) }
     return
   }
