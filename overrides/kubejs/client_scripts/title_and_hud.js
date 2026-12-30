@@ -41,10 +41,26 @@ const bsText = (g, f, t, x, y, c) => {
   if (k > 0.99) { g.drawString(f, m, Math.floor(x), Math.floor(y), c | 0); return }
   let q = g.pose(); q.pushPose(); q.translate(x, y + (1 - k) * 4, 0); q.scale(k, k, 1); g.drawString(f, m, 0, 0, c | 0); q.popPose()
 }
+// big announcements. The game's own do not fit on a small window, so ours shrink until they do
+const BSTINT = { gold: 0xFFAA00, red: 0xFF5555, dark_red: 0xE0392F, green: 0x55FF55, aqua: 0x55FFFF, light_purple: 0xFF77FF, dark_purple: 0xC24BE0, yellow: 0xFFFF55, white: 0xFFFFFF, gray: 0xCFCFCF }
+let bsBig = null, bsBigAt = 0
+NetworkEvents.dataReceived('bottledsun_title', e => { bsBig = { a: String(e.data.getString('a')), b: String(e.data.getString('b')), c: BSTINT[String(e.data.getString('c'))] || 0xFFAA00 }; bsBigAt = Date.now() })
+const bsBigLine = (g, f, t, y, size, rgb, alpha, bold) => {
+  let m = bold ? Text.of(t).bold() : Text.of(t)
+  let w = Math.max(1, f.width(m)), k = Math.min(size, g.guiWidth() * 0.8 / w), q = g.pose()
+  q.pushPose(); q.translate(g.guiWidth() / 2, y, 200); q.scale(k, k, 1); g.drawString(f, m, -Math.floor(w / 2), -4, ((alpha << 24) | rgb) | 0); q.popPose()
+}
+const bsDrawBig = ev => {
+  if (!bsBig) return
+  let t = Date.now() - bsBigAt; if (t > 5000) { bsBig = null; return }
+  let a = Math.floor(255 * Math.min(1, t / 400, (5000 - t) / 900)), g = ev.getGuiGraphics(), f = Client.font; if (a < 12) return
+  bsBigLine(g, f, bsBig.a, g.guiHeight() * 0.33, 3, bsBig.c, a, true)
+  if (bsBig.b) bsBigLine(g, f, bsBig.b, g.guiHeight() * 0.33 + 24, 1.5, 0xE6E6E6, a, false)
+}
 let bsHudBad = 0
 NativeEvents.onEvent('net.neoforged.neoforge.client.event.RenderGuiEvent$Post', ev => {
   if (bsHudBad > 5) return   // a broken line of text is not worth a crash
-  try { bsDrawHud(ev) } catch (x) { bsHudBad++; console.error('Bottled Sun display: ' + x) }
+  try { bsDrawBig(ev); bsDrawHud(ev) } catch (x) { bsHudBad++; console.error('Bottled Sun display: ' + x) }
 })
 const bsDrawHud = ev => {
   let mc = Client

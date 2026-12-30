@@ -450,7 +450,7 @@ public class ShipEntity extends HaldenCraft {
             stopCutting();
             cutting = pos.immutable();
         }
-        cut += shipType().laser * laserPower / (hardness * 14F + 3F);
+        cut += shipType().laser * laserPower / (hardness * 5F + 2F);
         if (cut >= 1F) {
             stopCutting();
             breakInto(level, pilot, pos, state);

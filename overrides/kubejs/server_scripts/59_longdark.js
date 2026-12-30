@@ -236,7 +236,7 @@ const bkEnter = (server, p, n, g) => {
     p.persistentData.putBoolean('bkMet', true)
     if (!S.t0) S.t0 = bkNow(server)
     server.scheduleInTicks(40, () => {
-      server.runCommandSilent('title ' + p.username + ' subtitle {"text":"' + BK.hello[1] + '","color":"gray"}'); server.runCommandSilent('title ' + p.username + ' title {"text":"' + BK.hello[0] + '","color":"dark_purple","bold":true}')
+      bsTitleTo(p, BK.hello[0], BK.hello[1], 'light_purple')
       ;['Give your eyes a moment. Eight dead suns are hanging out there.', 'Right-click a Sling Pad at the edge to be thrown at one. It is safer than it sounds.', 'If you fall off, you come back here. /stars shows how far you have got.'].forEach(s => p.tell(Text.of(s).lightPurple()))
     })
   }
@@ -827,7 +827,7 @@ ServerEvents.loaded(e => {
   if (bkLitCount(S) === 8) { if (!S.ninth) bkNinth(s); else if (!S.s[9].laid) { S.ninth = 0; bkNinth(s) } }
 })
 ServerEvents.tick(e => {
-  let s = e.server, t = s.tickCount; if (!bkRec) return
+  let s = e.server, t = s.tickCount; if (!bkRec) bkGet(s)
   try {
     if (bkJobs.length) bkWork(s)
     for (let k in bkRide) { bkSling(s); break }

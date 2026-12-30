@@ -96,7 +96,7 @@ const byGoal = server => {
 // ------------------------------------------------------------------ staged events
 const byGive = (server, list) => server.players.forEach(p => list.forEach(x => p.give(Item.of(x[0], x[1]))))
 const byRing = server => server.runCommandSilent('execute as @a at @s run playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 0.8 1')
-const byRockets = (server, n, gap) => { for (let i = 0; i < n; i++) server.scheduleInTicks(20 + i * gap, () => server.runCommandSilent('execute at @a run summon minecraft:firework_rocket ~' + (Math.floor(Math.random() * 24) - 12) + ' ~1 ~' + (Math.floor(Math.random() * 24) - 12) + ' {LifeTime:28,FireworksItem:{id:"minecraft:firework_rocket",count:1,components:{"minecraft:fireworks":{explosions:[{shape:"' + ['large_ball', 'star', 'burst'][i % 3] + '",colors:[I;16766720,16755200],fade_colors:[I;16777215],has_trail:true,has_twinkle:true}]}}}}')) }
+const byRockets = (server, n, gap) => { for (let i = 0; i < n; i++) { let shape = ['large_ball', 'star', 'burst'][i % 3], hue = ['16766720,16755200', '7855591,16777215', '16737894,16766720', '12092939,8439583'][i % 4]; server.scheduleInTicks(20 + i * gap, () => server.runCommandSilent('execute at @a run summon minecraft:firework_rocket ~' + (Math.floor(Math.random() * 24) - 12) + ' ~1 ~' + (Math.floor(Math.random() * 24) - 12) + ' {LifeTime:28,FireworksItem:{id:"minecraft:firework_rocket",count:1,components:{"minecraft:fireworks":{explosions:[{shape:"' + shape + '",colors:[I;' + hue + '],fade_colors:[I;16777215],has_trail:true,has_twinkle:true}]}}}}')) } }
 const byEvent = (server, step) => {
   let d = bsData(server)
   if (step === 1) {

@@ -354,7 +354,7 @@ const bfIndoors = p => { let v = p.vehicle; return !!v && /^haldensub:(shuttle|h
 const bfWorlds = (server, t) => server.players.forEach(p => {
   let d = String(p.level.dimension); if (!BF_RULE[d] || p.isSpectator()) return
   let F = bfGet(server)
-  if (!F.seen[d]) { F.seen[d] = true; bfSave(server); server.runCommandSilent('title ' + p.username + ' title {"text":"' + BSF.drones[d][0].toUpperCase() + '","color":"aqua","bold":true}') ; p.tell(Text.of(BF_RULE[d]).aqua()); p.tell(Text.of('Prospector drones can fly here from now on.').gray()) }
+  if (!F.seen[d]) { F.seen[d] = true; bfSave(server); bsTitleTo(p, BSF.drones[d][0].toUpperCase(), '', 'aqua'); p.tell(Text.of(BF_RULE[d]).aqua()); p.tell(Text.of('Prospector drones can fly here from now on.').gray()) }
   if (p.isCreative()) return
   let open = !bfIndoors(p) && p.level.canSeeSky(p.blockPosition().above()), fx = (id, s, a) => p.potionEffects.add(id, s * 20, a || 0, true, false)
   if (d === 'northstar:moon') fx('minecraft:haste', 12, 1)

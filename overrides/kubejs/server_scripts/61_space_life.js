@@ -95,12 +95,7 @@ const blId = (level, pos) => String(BIR.BLOCK.getKey(level.getBlockState(pos).ge
 const blHas = (level, x, z) => level.hasChunk(Math.floor(x) >> 4, Math.floor(z) >> 4)
 const blIn = (server, dim, fn) => server.players.forEach(p => { if (blDim(p) === dim && !p.isSpectator()) fn(p) })
 const blTell = (server, dim, text, colour) => blIn(server, dim, p => p.tell(Text.of(text).color(colour || 'aqua')))
-const blTitle = (server, dim, a, b, c) => blIn(server, dim, p => {
-  let n = p.username
-  server.runCommandSilent('title ' + n + ' times 10 60 20')
-  server.runCommandSilent('title ' + n + ' subtitle ' + JSON.stringify({ text: b, color: 'gray' }))
-  server.runCommandSilent('title ' + n + ' title ' + JSON.stringify({ text: a, color: c, bold: true }))
-})
+const blTitle = (server, dim, a, b, c) => blIn(server, dim, p => bsTitleTo(p, a, b, c))
 const blSound = (server, dim, s, pitch) => blIn(server, dim, p => server.runCommandSilent('execute as ' + p.username + ' at @s run playsound ' + s + ' master @s ~ ~ ~ 0.8 ' + pitch))
 const blFx = (server, dim, what, x, y, z, spread, n) => server.runCommandSilent('execute in ' + dim + ' run particle ' + what + ' ' + x + ' ' + y + ' ' + z + ' ' + spread + ' 0.02 ' + n + ' force')
 const blHurt = (server, p, n) => { if (!p.isCreative() && p.getHealth() > 6) server.runCommandSilent('damage ' + p.username + ' ' + n + ' minecraft:generic') }
@@ -390,7 +385,7 @@ const blLook = (server, p) => {
   if (blLast[u] === key) return
   blLast[u] = key; if (!f) return
   let S = blS, n = p.username, claimed = S.claim[f.key]
-  server.runCommandSilent('title ' + n + ' times 10 50 20'); server.runCommandSilent('title ' + n + ' subtitle ' + JSON.stringify({ text: f.s[4], color: 'gray' })); server.runCommandSilent('title ' + n + ' title ' + JSON.stringify({ text: f.s[3], color: 'gold' }))
+  bsTitleTo(p, f.s[3], f.s[4], 'gold')
   let T0 = S.track[u]; if (T0 && T0.s === f.s[0]) { delete S.track[u]; blDirty = true }
   if (claimed) return
   p.setStatusMessage(Text.of('Not surveyed yet. Plant a Survey Beacon anywhere inside.').aqua())

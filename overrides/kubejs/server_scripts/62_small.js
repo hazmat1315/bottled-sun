@@ -266,7 +266,7 @@ const smArrive = (server, p) => {
   smMeter(server, p); if (S.seen[id]) return
   S.seen[id] = 1; smSave(server)
   server.scheduleInTicks(20, () => {
-    server.runCommandSilent('title ' + p.username + ' subtitle {"text":"' + SM.hello[1] + '","color":"gray"}'); server.runCommandSilent('title ' + p.username + ' title {"text":"' + SM.hello[0] + '","color":"light_purple","bold":true}')
+    bsTitleTo(p, SM.hello[0], SM.hello[1], 'light_purple')
     SM.hello[2].forEach(s => p.tell(Text.of(s).lightPurple()))
   })
 }

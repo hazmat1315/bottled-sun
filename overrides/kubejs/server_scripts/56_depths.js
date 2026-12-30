@@ -59,7 +59,7 @@ const bdArrive = (server, p, dim) => {
   let D = bdGet(server), H = BD.hello[dim]; if (D.seen[dim + p.uuid]) return
   D.seen[dim + p.uuid] = true; bdSave(server)
   server.scheduleInTicks(30, () => {
-    server.runCommandSilent('title ' + p.username + ' subtitle {"text":"' + H[1] + '","color":"gray"}'); server.runCommandSilent('title ' + p.username + ' title {"text":"' + H[0] + '","color":"aqua","bold":true}')
+    bsTitleTo(p, H[0], H[1], 'aqua')
     H[2].forEach(s => p.tell(Text.of(s).aqua())); if (BD_MAP[dim]) bdMap(server, p, dim)
   })
 }

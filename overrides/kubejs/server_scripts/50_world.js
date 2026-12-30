@@ -32,10 +32,10 @@ const bsData = server => {
 }
 const bsLevel = smog => { let l = 0; for (let i = 0; i < 5; i++) if (smog >= BSW.levels[i]) l = i; return l }
 const bsSay = (server, text, colour) => server.players.forEach(p => p.tell(Text.of(text).color(colour || 'gray')))
+// drawn by title_and_hud.js, because the game's own titles run off the screen when they are long
+const bsTitleTo = (p, a, b, c) => p.sendData('bottledsun_title', { a: String(a), b: String(b || ''), c: String(c || 'gold') })
 const bsTitle = (server, a, b, c) => {
-  server.runCommandSilent('title @a times 10 60 20')
-  server.runCommandSilent('title @a subtitle {"text":"' + b + '","color":"gray"}')
-  server.runCommandSilent('title @a title {"text":"' + a + '","color":"' + c + '","bold":true}')
+  server.players.forEach(p => bsTitleTo(p, a, b, c))
 }
 
 // ------------------------------------------------------------------ scanning (one chunk per player per tick, so it costs next to nothing)
