@@ -1,0 +1,93 @@
+{
+ "type": "bottledsun:underworks",
+ "generator": {
+  "type": "minecraft:noise",
+  "settings": "bottledsun:underworks",
+  "biome_source": {
+   "type": "minecraft:multi_noise",
+   "biomes": [
+    {
+     "biome": "bottledsun:under_gallery",
+     "parameters": {
+      "temperature": [
+       -0.15,
+       0.17
+      ],
+      "humidity": [
+       -2.0,
+       2.0
+      ],
+      "continentalness": [
+       -2.0,
+       2.0
+      ],
+      "erosion": [
+       -2.0,
+       2.0
+      ],
+      "depth": 0.0,
+      "weirdness": [
+       -2.0,
+       2.0
+      ],
+      "offset": 0.0
+     }
+    },
+    {
+     "biome": "bottledsun:under_slag",
+     "parameters": {
+      "temperature": [
+       0.17,
+       2.0
+      ],
+      "humidity": [
+       -2.0,
+       2.0
+      ],
+      "continentalness": [
+       -2.0,
+       2.0
+      ],
+      "erosion": [
+       -2.0,
+       2.0
+      ],
+      "depth": 0.0,
+      "weirdness": [
+       -2.0,
+       2.0
+      ],
+      "offset": 0.0
+     }
+    },
+    {
+     "biome": "bottledsun:under_storm",
+     "parameters": {
+      "temperature": [
+       -2.0,
+       -0.15
+      ],
+      "humidity": [
+       -2.0,
+       2.0
+      ],
+      "continentalness": [
+       -2.0,
+       2.0
+      ],
+      "erosion": [
+       -2.0,
+       2.0
+      ],
+      "depth": 0.0,
+      "weirdness": [
+       -2.0,
+       2.0
+      ],
+      "offset": 0.0
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,115 @@
+THE SMALL: FACTS AND DRAFT QUESTS FOR THE QUEST WRITER
+All numbers come from server_scripts/62_small.js and 33_small_recipes.js. Lines marked (check) were not seen in the game yet, only in a simulation.
+Goes in chapter 8, after the player has a Clean Bench and a teleportation core. Everything here is optional. All of it works with combat off.
+
+==================================================================
+A. FACTS
+==================================================================
+GETTING THERE
+- The Reducer: 2 Doped Wafers, Mekanism laser, 2 elite circuits, teleportation core, 2 steel casings, Critical Core. Place it anywhere and right-click it. You shrink for a second and a half, then you are there. (check)
+- You need six empty inventory slots.
+- The first trip takes a few seconds longer because the scenery is being built.
+- The Way Home is the block at the left end of the desk. /small home does the same. You come back to the exact spot you left. Dying down there also just brings you home, with everything.
+- You can fly down there.
+
+THE DIE
+- 24 by 24 cells. One die for the whole world, so friends can work on it together.
+- Parts are free and never run out: Trace, Via, Heat Sink, Snips, Probe. They cannot leave.
+- The pads and gates for the brief are already on the die. Break one to pick it up, place it to move it. Placing it a second time moves it.
+- Trace joins anything it touches: other trace, pads and gates. So two different signals need a gap of one cell.
+- Sneak while placing a Trace to draw a straight line from the last one.
+- Via: dives under other wires and comes up at another via in the same line, up to six cells away. It only joins on its open end, behind the arrow. Right-click one to turn it.
+- Snips: right-click a wire to lift all of it.
+- Probe: right-click a part to see what it is joined to. Right-click the air to test.
+- Each design is remembered per brief when you swap. There are three save slots, your best is kept for you, and there is an undo.
+
+THE FIVE BRIEFS
+1 Doorbell: A > Amp > Q
+2 Counter: A > Adder > Latch, and the Latch goes to both Q and back to the Adder
+3 Sorter: A and B each go to Compare, High and Low. Compare > High, Low. High > Q. Low > R
+4 Memory: A > Cell 1, Cell 2. B > Driver. Clock > Driver, Amp. Driver > Cell 1, Cell 2. Both cells > Amp. Amp > Q
+5 Mind: A, B > Notice. Clock > Notice, Decide, Habit. Notice > Latch, Compare. Latch > Compare, Worry. Compare, Worry > Decide. Decide > Q, Habit, Latch. Habit > R
+- The next brief opens as soon as the last one works, however badly.
+
+THE THREE NUMBERS, 1 to 3 stars each
+- Speed: the slowest journey a signal has to make. Trace 1 step, via 3, gate 3. GHz is 100 divided by the steps. The slowest trip glows red after a test.
+- Heat: the hottest gate. Gates less than 7 cells apart warm each other, more the closer they are. A Heat Sink takes 8 degrees off every gate it touches, corners too. Two on one gate is the most that helps.
+- Area: the rectangle round everything you placed. Pads have to be on its edge.
+- Short wires are fast but put gates close together, which is hot. Sinks cool it but take up room.
+- Targets on Medium (two stars / three stars / Halden). Easy gives a third more room.
+  Doorbell  steps 9 / 6 / 5   heat 60 / 55 / 36   cells 16 / 9 / 9
+  Counter   steps 16 / 11 / 9   heat 75 / 66 / 56   cells 36 / 20 / 12
+  Sorter    steps 30 / 19 / 15   heat 82 / 68 / 66   cells 130 / 80 / 58
+  Memory    steps 38 / 27 / 22   heat 105 / 82 / 74   cells 140 / 88 / 66
+  Mind      steps 66 / 54 / 46   heat 105 / 85 / 75   cells 240 / 150 / 120
+- One Works Token for each new star. A tenth star if one design beats all three of Halden's own numbers.
+
+WHAT IT IS FOR
+- Every new best prints a Chip Mask. The Mask Printer makes more, free.
+- Put the mask in the barrel under a Clean Bench, with the Doped Wafers. It is never used up. If there are several, the bench uses the best.
+- Area stars: 4, 4.5 or 5 chips a wafer. Heat stars: 0, 40 or 75 percent fewer duds. Speed stars and the brief: how many are Grade S. With three speed stars and a perfect clean room on Medium: Doorbell 4%, Counter 10%, Sorter 17%, Memory 25%, Mind 34%. One or two speed stars give 60 or 80 percent of that. The tenth star adds 4.
+- 8 wafers in a perfect clean room on Medium: no mask makes about 52 circuit boards' worth of chips. A plain Doorbell mask makes 68, a nine star Doorbell 79, a nine star Sorter 112, a plain Mind 96 and a ten star Mind 165
+- Grade S Chip counts as a good chip anywhere, but its own recipes are much better (Medium): 8 circuit boards, 4 elite circuits, 4 ultimate circuits, 16 AE2 processors of any kind, 32 solar sails, 24 Collider detector shells. The Number Cruncher counts one as 10 points, a Grade A as 4.
+
+SECRETS
+- Five engravings are hidden among the scenery. 2 tokens each, and a Sunshard for all five.
+- One is next to a teapot that somebody scratched on the ground. You can only see it from the air.
+- One is next to a crumb the size of a house.
+- One stands by the chip that ran Revision Four, the computer that asked what the light was for (the Clerk in the Long Dark). The Mind brief is the same question again.
+
+==================================================================
+B. DRAFT QUESTS
+==================================================================
+Tasks written ('adv', id, text) use silent advancements that 62_small.js grants, so they tick themselves off.
+
+n_start | The Reducer | Mind your head on the way back up | needs l_f_bench
+Build a Reducer, empty eight inventory slots and right-click it. It makes you about four microns tall and puts you on a silicon chip, where the wiring is up to you.
+To come home, click the machine at the left end of the desk, or type /small home. You arrive exactly where you left.
+  TASKS ['bottledsun:reducer', ('adv','bottledsun:small/there','Visit the Small')]   REWARDS ['8 bottledsun:doped_wafer']
+
+n_bell | Doorbell | Ding | needs n_start
+Join Pad A to the Amp with Trace, then join the Amp to Pad Q. Right-click the air with the Probe to test it, and watch the light run down the wire.
+You can fly here, and the job is much easier from above.
+  TASKS [('adv','bottledsun:small/doorbell','Get the Doorbell working')]   REWARDS ['6 bottledsun:works_token']
+
+n_print | Print It | | needs n_bell
+A working chip gives you a Chip Mask. Put it in the barrel under your Clean Bench, next to the Doped Wafers, and leave it there. It never wears out, and some of the chips will now come out Grade S.
+Whenever you beat your own design you get a better mask. Swap it for the old one.
+  TASKS ['bottledsun:mask', 'bottledsun:chip_s']   REWARDS ['16 bottledsun:doped_wafer']
+
+n_nine | Closer | Nine stars, the easy way | needs n_bell
+Break Pad A and Pad Q and put them down again right beside the Amp, with one piece of Trace in each gap. Test it. Shorter wires make a faster chip, and a smaller chip means more of them fit on a wafer.
+Nine stars on any brief will do for this one, but the Doorbell is the place to get them.
+  TASKS [('adv','bottledsun:small/nine','Get nine stars on one design')]   REWARDS ['8 bottledsun:works_token']
+
+n_count | Counter | One, two, and so on | needs n_bell
+The Latch sends its signal to two places: out to Pad Q, and back to the Adder so that it knows where it got to. One wire can split, or you can run two wires from different sides of the Latch.
+Keep one empty cell between wires that carry different signals. If they touch, they join.
+  TASKS [('adv','bottledsun:small/counter','Get the Counter working')]   REWARDS ['8 bottledsun:chip_a']
+
+n_sort | Sorter | Something has to go underneath | needs n_count
+Two signals have to cross here, so use a pair of Vias. Put one at the end of a wire, then another in line with it on the far side, and the signal goes under whatever is in between.
+Once that works, try it again with no Vias at all. It can be done if you are willing to move the pads round the edge.
+  TASKS [('adv','bottledsun:small/sorter','Get the Sorter working')]   REWARDS ['16 bottledsun:chip_a']
+
+n_heat | Room To Breathe | Also a Heat Sink | needs n_sort
+Gates warm each other when they are less than seven cells apart. Put a Heat Sink against the hottest one, or on the corner between two of them, and it takes 8 degrees off each. Two sinks on one gate is as much as it can use.
+Get six stars on the Sorter, or on anything harder. The board behind the die tells you how far off the next star is.
+  TASKS [('adv','bottledsun:small/six','Get six stars on one design')]   REWARDS ['8 bottledsun:works_token']
+
+n_mem | Memory | It holds two things. Your phone holds more. | needs n_sort
+Five gates and ten connections. Place the two Cells between the Driver and the Amp first, then run the Clock round the outside. The slowest trip glows red after each test, so shorten that one and leave the rest alone.
+  TASKS [('adv','bottledsun:small/memory','Get the Memory working')]   REWARDS ['bottledsun:sealed_patent']
+
+n_mind | Mind | Revision Four, second attempt | needs n_mem | big, gear shape
+Seven gates. Worry runs hotter than anything else you will ever place, so put it near an edge with two Heat Sinks on it. Save before you try something clever: there are three slots on the desk.
+Revision Four ran on a chip like this. It asked what the light was for, and nobody told it.
+  TASKS [('adv','bottledsun:small/mind','Get the Mind working')]   REWARDS ['16 bottledsun:chip_s', '16 bottledsun:works_token']
+
+n_note | Very Small Print | | needs n_start
+Five engravings are hidden among the towers and wires round the die. Fly around and right-click them. One of them is easier to understand from high up.
+  TASKS [('adv','bottledsun:small/notes','Read all five engravings')]   REWARDS ['4 bottledsun:chip_s']
+
+n_ten | Beat The Boss | He kept his numbers | needs n_nine, n_sort
+Halden laid these chips out himself once, and the board shows you his number wherever you have three stars. Beat all three in a single design and it earns a tenth star, which makes the mask better again.
+  TASKS [('adv','bottledsun:small/halden','Beat all three of Halden\'s numbers at once')]   REWARDS ['bottledsun:sunshard', '8 bottledsun:chip_s']

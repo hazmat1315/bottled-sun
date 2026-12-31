@@ -1,0 +1,48 @@
+{
+ "carvers": {},
+ "downfall": 0.0,
+ "effects": {
+  "fog_color": 13762355,
+  "sky_color": 0,
+  "water_color": 13762355,
+  "water_fog_color": 329011,
+  "particle": {
+   "options": {
+    "type": "minecraft:dust",
+    "color": [
+     0.82,
+     1,
+     0.2
+    ],
+    "scale": 1.2
+   },
+   "probability": 0.004
+  },
+  "music": {
+   "sound": "minecraft:music.creative",
+   "min_delay": 1200,
+   "max_delay": 6000,
+   "replace_current_music": false
+  }
+ },
+ "features": [
+  [
+   "bottledsun:dark_islet_rock",
+   "bottledsun:dark_islet_glass",
+   "bottledsun:dark_islet_high"
+  ]
+ ],
+ "has_precipitation": false,
+ "spawn_costs": {},
+ "spawners": {
+  "ambient": [],
+  "axolotls": [],
+  "creature": [],
+  "misc": [],
+  "monster": [],
+  "underground_water_creature": [],
+  "water_ambient": [],
+  "water_creature": []
+ },
+ "temperature": 0.5
+}

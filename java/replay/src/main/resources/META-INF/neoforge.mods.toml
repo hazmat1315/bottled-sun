@@ -1,0 +1,27 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "See the Bottled Sun repository"
+
+[[mods]]
+modId = "haldenreplay"
+version = "1.0.0"
+displayName = "Halden Works Replay"
+authors = "Halden Works"
+description = '''
+Remembers what your factory looked like, from bare grass to now. Pause, press Replay, watch.
+There is nothing to set up.
+'''
+
+[[dependencies.haldenreplay]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.200,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.haldenreplay]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"

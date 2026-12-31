@@ -1,0 +1,14 @@
+{
+ "structures": [
+  {
+   "structure": "bottledsun:crater_lens",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 30,
+  "separation": 13,
+  "salt": 20291676
+ }
+}

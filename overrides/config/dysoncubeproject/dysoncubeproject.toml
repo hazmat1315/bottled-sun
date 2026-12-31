@@ -1,0 +1,20 @@
+# Bottled Sun: the mod's own default is 50 million sails. Ours is a project, not a prison sentence.
+# MAX_SOLAR_PANELS and POWER_PER_SAIL are set again by kubejs/server_scripts/58_dyson.js to fit the chosen difficulty (these are the Medium numbers).
+# A volley of n items costs n x n x RAIL_EJECTOR_CONSUME every tick, so a buffer of 140,000 allows volleys of up to 5.
+[Config]
+	#The maximum number of solar panels the Dyson Sphere can have
+	MAX_SOLAR_PANELS = 24000
+	#How many solar panels each beam can support
+	BEAM_TO_SOLAR_PANEL_RATIO = 6
+	#The amount of power generated per sail
+	POWER_PER_SAIL = 2000
+	#Always show sphere at max progress
+	SHOW_AT_MAX_PROGRESS = false
+	#The power that the ray receiver can extract from the sphere every tick
+	RAY_RECEIVER_EXTRACT_POWER = 50000000
+	#The power that the ray receiver buffer has
+	RAY_RECEIVER_POWER_BUFFER = 100000000
+	#The power that the em railejector buffer has
+	RAIL_EJECTOR_POWER_BUFFER = 260000
+	#The power that the em railejector consumes each tick per sent item
+	RAIL_EJECTOR_CONSUME = 4000

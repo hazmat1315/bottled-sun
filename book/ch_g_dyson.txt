@@ -1,0 +1,167 @@
+CHAPTERS 10 AND 12: FACTS AND DRAFT TEXT FOR THE QUEST WRITER
+Numbers come from the mod files (bytecode, configs, recipes) and from our own scripts. Lines marked (check) were not seen in the game yet.
+Difficulty order everywhere below: Easy / Medium / Hard / Impossible.
+
+==================================================================
+A. ANTIMATTER (chapter 10, "The Quiet Kind")
+==================================================================
+GATE
+- SPS Casing and Supercharged Coil both need a Bottled Sun in the grid. It is kept, not used up. The jar is only given out by the first ending.
+- Lost the jar? /swarm jar sells a new one for 10 Works Tokens, after the first ending only.
+- AE2 patterns work, but the jar has to be in the system.
+
+RECIPES
+- 8 SPS Casing: 4 HDPE, 2 polonium pellets, 2 atomic alloy, jar (kept).
+- 1 Supercharged Coil: 2 copper ingots, 2 ultimate circuits, 1 laser, 3 polonium pellets, jar (kept).
+- SPS Port: Mekanism's own recipe, 4 casings and an ultimate circuit.
+- 1 antimatter pellet: 30 / 50 / 75 / 100 mB of antimatter in a Chemical Crystallizer.
+
+SHAPE OF THE SUPERCRITICAL PHASE SHIFTER
+- 7 x 7 x 7, hollow (5 x 5 x 5 inside), with the corners missing. All six faces look like this:
+      . . F F F . .
+      . F W W W F .
+      F W W W W W F
+      F W W W W W F
+      F W W W W W F
+      . F W W W F .
+      . . F F F . .
+  F = must be SPS Casing (60 blocks in all). W = casing, port or glass (126 blocks). Dots stay empty.
+- Smallest bill: 60 casings, 3 ports (12 more casings), 123 glass. That is 72 casings, so 9 crafts and 18 polonium pellets.
+- Structural Glass or Reactor Glass goes in the W places (check).
+- One Supercharged Coil sits INSIDE, stuck to the inner side of a port. Power goes into that same port from outside.
+- Second port: polonium gas in. Third port: antimatter out. Switch it to output with a Configurator (check).
+- Keep out while it runs. It hurts anyone standing inside.
+
+AMOUNTS FOR ONE ANTIMATTER PELLET (Medium)
+- 50 mB antimatter = 50,000 mB polonium = 500,000 mB nuclear waste = 250 Split the Atom nuclear waste.
+- A Mekanism fission reactor makes 1 mB of waste for every mB it burns. Burning 20 mB a tick: about 21 minutes a pellet. At 10 mB a tick: about 42.
+- Other difficulties at 20 mB a tick: Easy 13 minutes, Hard 31, Impossible 42.
+- One Solar Neutron Activator handles up to 640 mB of waste a tick in full sun, much less in rain, and nothing at night. Activators are not the bottleneck. Waste is.
+- Power: 1 million joules per mB of polonium, so 50 billion joules (20 billion FE) a pellet on Medium. Spread over half an hour that is about 1.4 million J a tick.
+- The whole swarm project needs one pellet per railgun.
+
+==================================================================
+B. THE SWARM (chapter 12, "The Other Sun")
+==================================================================
+GATE
+- Both controllers need Revision 10 (bottledsun:rev10_plan) in the grid. It is kept.
+- Each railgun uses up one Works Seal X. Spare seals come from the Works Intake, one per 5 units.
+
+RECIPES
+- EM Rail Ejector Controller: Seal X, 2 beams, 2 ultimate circuits, 2 pressure alloy, 1 antimatter pellet, Revision 10 (kept).
+- Ray Receiver Controller: 3 sails, 2 titanium sheets, 2 pressure alloy, 1 elite circuit, Revision 10 (kept).
+- 8 Solar Sails: 1 TFMG plastic, 2 clear glass panes, 2 silicon (AE2 or TFMG), 2 aluminium sheets.
+- Solar Sail Package (holds 8 sails): 8 sails and a steel plate.
+- 32 Beams: 1 pressure alloy, 4 steel, 4 titanium sheets.
+- Beam Package (holds 4 beams): 4 beams and a copper sheet.
+- Multiblock Structure has no recipe and needs none. The game places it for you.
+
+THE RAILGUN: HOW TO BUILD IT
+- You place ONE block, the controller. The rest appears by itself.
+- It needs a clear 3 x 3 x 3 space, controller in the middle of the bottom layer. Even grass or a torch in the way stops it. If nothing is placed, that is why.
+- Afterwards there is a full 3 x 3 base and a pillar two blocks high in the middle.
+- Nothing may be built above it, ever. It needs open sky.
+- Break any part and the whole gun comes down. You get the controller back.
+
+THE RAILGUN: ITEMS AND POWER
+- Items go in from BELOW the controller only, or by hand (right-click). Leave room underneath.
+- What works from below: an AE2 export bus facing up, or a Mekanism Logistical Transporter. A hopper cannot push upwards.
+- Power goes in from below the controller, or into any free side of the first pillar block, right above the controller. The base ring takes no power.
+- Packages are the way to go. One package takes the same place in a shot as one loose sail.
+- There is one slot, so a gun holds sails or beams, never both. Two guns, two jobs, no arguments.
+
+THE RAILGUN: WHEN IT FIRES
+- Daytime only, and never in rain.
+- It pauses when the sun is straight overhead, about 95 seconds around noon (ticks 5,046 to 6,954 of the day). This is normal.
+- It can work about 9 minutes 20 seconds of each 20 minute day. Sleeping through the night nearly doubles your speed.
+- One shot every 7.5 seconds.
+- No power: 1 package a shot. With power each shot carries one more than the last: 1, 2, 3, 4, 5, then back to 1.
+- A shot of n packages draws n x n x 4,000 FE a tick while it charges. The top shot needs 100,000 FE a tick, the average is about 35,000.
+- If the slot runs dry or the power dips, the count goes back to 1.
+
+PACKAGES PER HOUR, ONE GUN
+                         nights awake     nights slept
+  no power                   about 220        about 405
+  50,000 FE a tick           about 440        about 810
+  100,000 FE a tick or more  about 660        about 1,215
+
+SIZE OF THE JOB
+                          Easy     Medium    Hard     Impossible
+  sails for 100%          12,000   24,000    36,000   48,000
+  beams for 100%          2,000    4,000     6,000    8,000
+  sail packages           1,500    3,000     4,500    6,000
+  beam packages           500      1,000     1,500    2,000
+  FE a tick per sail      4,000    2,000     1,333    1,000
+- Medium shopping list: 3,000 plastic, 6,000 silicon, 6,000 aluminium sheets, 6,000 glass panes, 3,000 steel plates, 500 steel, 500 titanium sheets, 125 pressure alloy, 1,000 copper sheets.
+- Medium, fully powered: one gun needs 3.3 to 6 hours, three guns 1.1 to 2. In practice the plastic decides: 12 sheets a minute is a 4 hour swarm.
+
+ORDER OF STEPS
+1. Fill the Sky Order (order 10). Its lines are the same ones the swarm needs, so keep them running.
+2. Craft beams, then a railgun. Put it in the open.
+3. Launch BEAMS FIRST. Each beam holds 6 sails. With no beams, a gun full of sails does nothing at all.
+4. Launch sails. 25 beam packages and 75 sail packages are 2.5%, which is 4 minutes with full power and about 13 without.
+5. Build a Ray Receiver and let the swarm pay for its own guns.
+6. Keep beams a little ahead, all the way. A volley of sails that is bigger than the space left loses the extra sails.
+7. More guns, a bed, and patience.
+
+THE RAY RECEIVER
+- Also one block. It needs a clear 3 x 3 x 6 space (six high) and open sky.
+- Power comes out of the BOTTOM only. It pushes into whatever is directly below. Put an Induction Port or a big cable there.
+- Works by day, not in rain. Noon is fine. Nothing at night, so store it.
+- 1% of the swarm gives 480,000 FE a tick, 100% gives 48 million, on every difficulty. One receiver can take all of it. More receivers share it, they do not add to it.
+
+CAN YOU SEE IT? YES.
+- A see-through sheet of moving blue hexagons slides across the sun from one edge, wider with every sail. At 10% it is a stripe, at 50% it covers half, at 100% the whole sun.
+- It is about 11 degrees wide, just over the bright part of the sun. It moves with the sun, sets with it, and hides when it rains.
+- The mod does not check the world you are in, so it can also show in other worlds with a sky. Caves and roofs hide it.
+- Cost: one flat square with a small shader. On screen it is roughly 150 to 260 pixels wide, only while you look at the sun. Not worth worrying about.
+
+THE GAME REACTS (58_dyson.js)
+- first sail: a message.
+- 10%: 15 tokens, a Sunshard.
+- 25%: 20 tokens, a Lost Patent. From then on a letter every morning and 5 seconds of dim light. /swarm letters turns both off.
+- 50%: the Long Night, two waves at the next dusk, once. With combat off: Falling Stars, 15 loot drops around you over two and a half minutes. Both pay 30 tokens and a Sunshard.
+- 100%: fireworks, 64 tokens, 2 Sunshards, flight in every world, the Bottle's sun turns gold, 5 tokens every sunrise, and the way to the Long Dark (stage 12).
+- /swarm shows sails, beams, power, speed, time left and why the guns are quiet.
+- Quest tasks can use the mod's own advancements: dysoncubeproject:main/em_railejector_controller/5, 15, 25, 50, 75 and 100. (Our script signs players up for them. Without it the mod never gives them out.)
+
+COMMON MISTAKES
+- Sails before beams. Nothing fires. The gun's own screen says "Needs more beams", if you open it.
+- Pipe or cable on the side of the base. It must be underneath, or on the pillar for power.
+- A roof, a tree or a glass dome over the gun.
+- Thinking it is broken at noon.
+- A hopper underneath. Hoppers do not push up.
+- Loose sails instead of packages: eight times slower.
+
+==================================================================
+C. DRAFT QUEST TEXT
+==================================================================
+1. The Quiet Kind (chapter opener)
+Fusion was loud. Everyone in the valley heard it, and several of them moved. Antimatter is the opposite of loud. It is also the opposite of everything else, which is why you keep it in a very good box.
+
+2. Bring the Jar
+The Phase Shifter casings only take shape next to a working sun. You have one. Leave it in the crafting grid and it comes back every time, slightly smug. If you lose it, /swarm jar will sell you another and not ask questions.
+
+3. Seven by Seven by Seven
+Build a hollow ball seven blocks wide, edges in casing, the rest in glass. Stick one coil on the inside of a port and feed that port power. Polonium in one side, antimatter out the other. Do not stand in the middle to check.
+
+4. One Pellet
+Several hundred lumps of nuclear waste went into this, and it is the size of a pea. Do not drop it. Do not lick it. Do not tell Terry.
+
+5. Revision Ten
+The plan is one page long. There is a drawing of the sun, an arrow, and the words "just use that one".
+
+6. Beams First
+A beam holds six sails. No beams, no sails, and the railgun will sit there politely doing nothing, like a man waiting to be introduced. Fire beams. Then fire sails. Then keep firing beams.
+
+7. The Big Gun
+Put the controller down in a clear three by three by three with nothing but sky above. The rest builds itself. Items go in from underneath. Power goes in from underneath or into the pillar. The neighbours go inside.
+
+8. Weather Permitting
+It will not fire at night, in the rain, or when the sun is straight overhead, because what goes up would come down on the gun. Three good reasons to go and have lunch.
+
+9. Free Electricity
+The Ray Receiver catches what the swarm sends down and pushes it out of the bottom. One percent of a star is still rather a lot. Put something large under it.
+
+10. The Other Sun
+Every sail up. The whole star, neatly wrapped, with your name on the bill. Eight revisions failed to make a sun small enough to keep. You just went and got the big one.

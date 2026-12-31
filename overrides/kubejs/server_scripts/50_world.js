@@ -32,10 +32,10 @@ const bsData = server => {
 }
 const bsLevel = smog => { let l = 0; for (let i = 0; i < 5; i++) if (smog >= BSW.levels[i]) l = i; return l }
 const bsSay = (server, text, colour) => server.players.forEach(p => p.tell(Text.of(text).color(colour || 'gray')))
+// drawn by title_and_hud.js, because the game's own titles run off the screen when they are long
+const bsTitleTo = (p, a, b, c) => p.sendData('bottledsun_title', { a: String(a), b: String(b || ''), c: String(c || 'gold') })
 const bsTitle = (server, a, b, c) => {
-  server.runCommandSilent('title @a times 10 60 20')
-  server.runCommandSilent('title @a subtitle {"text":"' + b + '","color":"gray"}')
-  server.runCommandSilent('title @a title {"text":"' + a + '","color":"' + c + '","bold":true}')
+  server.players.forEach(p => bsTitleTo(p, a, b, c))
 }
 
 // ------------------------------------------------------------------ scanning (one chunk per player per tick, so it costs next to nothing)
@@ -79,6 +79,13 @@ ServerEvents.tick(ev => {
   if (t % 100 === 0) { bsBreathe(server, over); bfWorlds(server, t); let F = bfGet(server); server.players.forEach(p => bfFly(p, F)) }
 })
 
+// how fast the next attack builds. Before the first ending it is your smoke; after it, they can see the light
+const BS_FASTEST = 3   // threat a minute. A raid needs 30, so there are always ten minutes to build something
+const bsGain = (server, d, lvl, w) => {
+  let st = d.getInt('stage'), g = d.getInt('sun') > 0 ? 1 + 0.2 * Math.max(0, st - 9) + Math.min(1, w * 0.02) : [0, 1, 1.7, 2.6, 3.8][lvl] + Math.min(1.5, w * 0.03)
+  if (typeof bcRaidFactor !== 'undefined') { try { g *= bcRaidFactor(server) } catch (x) { } }
+  return g
+}
 const bsMinute = (server, over, t, dt) => {
   let d = bsData(server), e = 0, w = 0, hub = null, best = 0
   for (let k in bsChunks) {
@@ -101,19 +108,26 @@ const bsMinute = (server, over, t, dt) => {
       }
     })
   }
+  if (typeof bcFallout !== 'undefined') w += bcFallout(server)
   if (hub) { d.putInt('hx', hub.x); d.putInt('hz', hub.z); d.putBoolean('hub', true) }
   let sun = d.getInt('sun') > 0
   let smog = d.getDouble('smog'), before = bsLevel(smog)
   smog = Math.max(0, smog + (Math.max(-6, e) * BSD.smog - smog * 0.05) * dt)
-  if (sun && !d.getBoolean('siege')) smog = Math.max(0, smog - 60 * dt)
+  if (sun) smog = Math.max(0, smog - 60 * dt)   // the Bottle keeps the sky clean for good
   d.putDouble('smog', smog); d.putDouble('waste', w)
   let lvl = bsLevel(smog)
-  if (lvl !== before) bsSay(server, lvl > before ? ['', 'The air has a taste now. That is probably you.', 'Your factory has weather. People in the hills are starting to notice.', 'You cannot see the hills. The hills can see you.', 'Visibility: no. Every angry thing for miles knows exactly where you live.'][lvl] : 'The air is clearing: ' + BSW.names[lvl] + '.', BSW.colours[lvl])
+  if (lvl !== before) bsSay(server, lvl > before ? (bsPeace(over) ? ['', 'The air has a taste now. That is probably you.', 'Your factory has weather. The hills have shut their windows.', 'You cannot see the hills. They have rung to ask if you are all right.', 'Visibility: no. The post is being delivered by smell.'] : ['', 'The air has a taste now. That is probably you.', 'Your factory has weather. People in the hills are starting to notice.', 'You cannot see the hills. The hills can see you.', 'Visibility: no. Every angry thing for miles knows exactly where you live.'])[lvl] : 'The air is clearing: ' + BSW.names[lvl] + '.', BSW.colours[lvl])
+  // combat off: nobody attacks a smoky factory, so a clean one is thanked instead
+  let day = Math.floor(over.getLevelData().getDayTime() / 24000)
+  if (d.getInt('clearDay') !== day) {
+    d.putInt('clearDay', day)
+    if (!BSD.combat && !sun && d.getInt('stage') >= 1 && lvl === 0) { let n = 1 + Math.floor(d.getInt('stage') / 3); server.players.forEach(p => p.give(Item.of('bottledsun:works_token', n))); bsSay(server, 'The Parish Council thanks you for a clear morning. ' + n + (n > 1 ? ' tokens.' : ' token.'), 'green') }
+  }
   // who is watching
-  let stage0 = d.getInt('stage'), gain0 = stage0 < 1 || bsPeace(over) || (!sun && d.getBoolean('siege')) || (sun && !d.getBoolean('siege')) ? 0 : ([0, 1, 1.7, 2.6, 3.8][lvl] + Math.min(1.5, w * 0.03)) * BSD.raid, goal = bfGoal(server)
+  let stage0 = d.getInt('stage'), gain0 = stage0 < 1 || bsPeace(over) || (!sun && d.getBoolean('siege')) || (sun && !d.getBoolean('siege')) ? 0 : Math.min(BS_FASTEST, bsGain(server, d, lvl, w) * BSD.raid), goal = bfGoal(server)
   let eta = gain0 > 0 ? Math.ceil((30 - d.getDouble('threat')) / gain0) : -1
   server.players.forEach(p => {
-    let tag = { goal: p.persistentData.getBoolean('bsNoGoal') ? '' : goal, eta: eta, smog: lvl, waste: Math.round(w), threat: Math.round(Math.min(100, d.getDouble('threat') * 100 / 30)), raid: bsRaiders.length, sun: sun && !d.getBoolean('siege'), diff: BSD.name }
+    let tag = { goal: p.persistentData.getBoolean('bsNoGoal') ? '' : goal, eta: eta, smog: lvl, waste: Math.round(w), threat: Math.round(Math.min(100, d.getDouble('threat') * 100 / 30)), raid: bsRaiders.length, sun: sun, calm: bsPeace(over) || sun && !d.getBoolean('siege'), diff: BSD.name }
     p.sendData('bottledsun_hud', tag)
   })
   if (sun && !d.getBoolean('siege')) return
@@ -129,9 +143,9 @@ const bsMinute = (server, over, t, dt) => {
   if (bsPeace(over)) return
   let stage = d.getInt('stage')
   if (stage < 1 || server.players.size() === 0) return
-  let gain = [0, 1, 1.7, 2.6, 3.8][lvl] + Math.min(1.5, w * 0.03)
+  let gain = bsGain(server, d, lvl, w)
   if (gain <= 0 || bsRaiders.length > 0) return
-  let threat = d.getDouble('threat') + gain * BSD.raid * dt
+  let threat = d.getDouble('threat') + Math.min(BS_FASTEST, gain * BSD.raid) * dt
   let p0 = server.players[0]
   if (threat >= 30) {
     threat = 30
@@ -150,12 +164,13 @@ const bsRoster = stage => {
   if (stage >= 5) r.push(['minecraft:ravager', 0.6], ['minecraft:stray', 2])
   if (stage >= 6) r.push(['mutantmonsters:mutant_zombie', 0.35], ['minecraft:witch', 1])
   if (stage >= 7) r.push(['mutantmonsters:mutant_skeleton', 0.35], ['minecraft:wither_skeleton', 2])
+  if (stage >= 9 && typeof BC_ROSTER_LATE !== 'undefined') for (let n = 9; n <= stage; n++) (BC_ROSTER_LATE[n] || []).forEach(x => r.push(x))
   return r
 }
 const bsPick = r => { let s = 0; r.forEach(x => s += x[1]); let n = Math.random() * s; for (let i = 0; i < r.length; i++) { n -= r[i][1]; if (n <= 0) return r[i][0] } return r[0][0] }
-const BS_TAUNT = ['The previous shift is coming back. HR sent them.', 'Surprise inspection. They did not bring clipboards.', 'A delegation has concerns about your air quality.', 'Someone left the gate open. It was you. In 1987.', 'The neighbours have formed a committee.', 'Your smog has reached a five star reviewer.']
+const BS_TAUNT = ['The previous shift is coming back. HR sent them.', 'Surprise inspection. They did not bring clipboards.', 'A delegation has concerns about your air quality.', 'Someone left the gate open. It was you. In 1987.', 'The neighbours have formed a committee.', 'Somebody has brought a petition. And axes.']
 let bsHorn = false
-const bsPeace = over => String(over.getDifficulty()) === 'PEACEFUL'
+const bsPeace = over => !BSD.combat || String(over.getDifficulty()) === 'PEACEFUL'
 const bsWarn = (server, over, p) => {
   bsHorn = true
   let d = bsData(server), n = d.getInt('raids') + 1
@@ -184,7 +199,7 @@ const bsWave = (server, over, p, scale) => {
   let d = bsData(server), stage = d.getInt('stage'), lvl = bsLevel(d.getDouble('smog'))
   let bx = p.x, bz = p.z
   if (d.getBoolean('hub') && Math.hypot(d.getInt('hx') - p.x, d.getInt('hz') - p.z) < 96) { bx = d.getInt('hx'); bz = d.getInt('hz') }
-  let count = Math.min(36, Math.round((3 + stage * 1.6 + lvl * 1.2) * BSD.count * scale * (bfGet(server).up.mars ? 0.75 : 1))), roster = bsRoster(stage)
+  let count = Math.min(40, Math.round((3 + Math.min(stage, 9) * 1.6 + lvl * 1.2) * BSD.count * scale * (bfGet(server).up.mars ? 0.75 : 1) * (typeof bcCountFactor !== 'undefined' ? bcCountFactor(server) : 1))), roster = bsRoster(stage)
   let ang = Math.random() * Math.PI * 2
   for (let k = 0; k < 24 && Math.hypot(bx + Math.cos(ang) * 50 - p.x, bz + Math.sin(ang) * 50 - p.z) > 80; k++) ang = Math.random() * Math.PI * 2
   let hot = Math.min(0.6, d.getDouble('waste') * 0.04)
@@ -204,10 +219,10 @@ const bsWave = (server, over, p, scale) => {
     m.setPersistenceRequired()
     try {
       let fr = m.getAttribute(Attr.FOLLOW_RANGE); if (fr) fr.setBaseValue(96)
-      if (BSD.hp > 0) { let h = m.getAttribute(Attr.MAX_HEALTH); h.setBaseValue(h.getBaseValue() + BSD.hp); m.setHealth(m.getMaxHealth()) }
+      let more = BSD.hp + Math.max(0, stage - 8) * [4, 7, 10, 14][BSD.n]; if (more > 0) { let h = m.getAttribute(Attr.MAX_HEALTH); h.setBaseValue(h.getBaseValue() + more); m.setHealth(m.getMaxHealth()) }
     } catch (x) { }
     if (/zombie|skeleton|husk|stray|pillager/.test(id) && id.indexOf('mutant') < 0) {
-      let tier = stage >= 6 ? 'diamond' : stage >= 4 ? 'iron' : stage >= 2 ? 'chainmail' : 'leather'
+      let tier = stage >= 10 ? 'netherite' : stage >= 6 ? 'diamond' : stage >= 4 ? 'iron' : stage >= 2 ? 'chainmail' : 'leather'
       m.setHeadArmorItem(Item.of('minecraft:' + tier + '_helmet')); m.setDropChance('head', 0)
       if (stage >= 3 && Math.random() < 0.5) { m.setChestArmorItem(Item.of('minecraft:' + tier + '_chestplate')); m.setDropChance('chest', 0) }
       if (/zombie|husk/.test(id) && Math.random() < 0.6) { m.setMainHandItem(Item.of(stage >= 5 ? 'minecraft:diamond_axe' : stage >= 3 ? 'minecraft:iron_axe' : 'minecraft:stone_pickaxe')); m.setDropChance('mainhand', 0) }
@@ -215,6 +230,8 @@ const bsWave = (server, over, p, scale) => {
       if (id === 'minecraft:skeleton' || id === 'minecraft:stray') m.setMainHandItem(Item.of('minecraft:bow'))
     }
     if (id === 'minecraft:vindicator') m.setMainHandItem(Item.of('minecraft:iron_axe'))
+    if (id === 'minecraft:illusioner') m.setMainHandItem(Item.of('minecraft:bow'))
+    if (id === 'minecraft:wither_skeleton') { m.setMainHandItem(Item.of('minecraft:stone_sword')); m.setDropChance('mainhand', 0) }
     if (Math.random() < hot) {   // your waste made these
       m.persistentData.putBoolean('bsHot', true); m.setCustomName(Text.of('Irradiated').green())
       m.potionEffects.add('minecraft:glowing', 999999, 0, false, false); m.potionEffects.add('minecraft:strength', 999999, 0, false, false); m.potionEffects.add('minecraft:regeneration', 999999, 0, false, false)
@@ -262,7 +279,7 @@ const bsHerd = (server, over, t) => {
     d.putInt('due', 0)
     if (!won) { if (due > 0) bsSay(server, 'They got bored and went home. No bonus for that.', 'gray'); return }
     bsTitle(server, 'SHIFT OVER', 'Clock out. Mop up. Count the sheep.', 'green')
-    let tok = 2 + Math.floor(d.getInt('stage') / 2) + BSD.n
+    let tok = 2 + Math.floor(d.getInt('stage') / 2) + BSD.n + Math.max(0, d.getInt('stage') - 8)
     server.players.forEach(p => { if (p.level === over) p.give(Item.of('bottledsun:works_token', tok)) })
   }
 }
@@ -272,6 +289,13 @@ EntityEvents.death(e => {
   let D = bsData(e.server); D.putInt('kills', D.getInt('kills') + 1)
   m.block.popItem(Item.of('bottledsun:salvage', 1 + Math.floor(Math.random() * 3)))
   if (m.persistentData.getBoolean('bsHot') && Math.random() < 0.4) m.block.popItem(Item.of('sta:nuclear_waste', 1 + Math.floor(Math.random() * 3)))
+})
+// raid creepers hurt people, not machines. Hard and above may still open a wall
+LevelEvents.afterExplosion(e => {
+  let m = e.exploder
+  if (!m || !m.persistentData || !m.persistentData.getBoolean('bsRaid')) return
+  if (BSD.breakHard <= 0) { e.removeAllAffectedBlocks(); return }
+  e.getAffectedBlocks().forEach(b => { let h = e.level.getBlockState(b.pos).getDestroySpeed(e.level, b.pos); if (e.level.getBlockEntity(b.pos) || h > BSD.breakHard) e.removeAffectedBlock(b) })
 })
 
 // ------------------------------------------------------------------ breathing it in
@@ -292,21 +316,41 @@ const bsStage = (server, n) => {
   let d = bsData(server)
   if (n > d.getInt('stage')) {
     d.putInt('stage', n)
-    if (n > 1) bsSay(server, 'The valley noticed your progress. Expect better dressed visitors.', 'gold')
+    if (!BSD.combat) bsCalmQuests(server)
+    if (n > 1) bsSay(server, BSD.combat ? 'The valley noticed your progress. Expect better dressed visitors.' : 'The valley noticed your progress. Somebody clapped.', 'gold')
   }
 }
+PlayerEvents.inventoryChanged('bottledsun:seal_9', e => { if (e.player.server && bsData(e.player.server).getInt('sun') > 0) { let s = e.player.server; bsStage(s, 10); let d = bsData(s); if (d.getInt('sun') === 1 && !d.getBoolean('noencore') && !bsPeace(s.getLevel('minecraft:overworld'))) { d.putInt('sun', 2); d.putBoolean('siege', true); d.putDouble('threat', 0); bsSay(s, 'The night shift has unionised, retrained and bought better boots. They are back. (/encore sends them home.)', 'red') } } })
+PlayerEvents.inventoryChanged('bottledsun:rev10_plan', e => { if (e.player.server && bdGet(e.player.server).plan) bsStage(e.player.server, 11) })
 BSW.cores.forEach((c, i) => PlayerEvents.inventoryChanged('bottledsun:' + c, e => { if (e.player.server) bsStage(e.player.server, i + 1) }))
 
+// combat off: every quest that asks for a kill is handed over, signed by HR
+// each at about the stage where you could have done it, same order as the file
+const BS_HR = [1, 1, 1, 3, 4, 2, 5, 6, 7, 6]
+const bsCalmQuests = s => {
+  let L = []; try { let j = JsonIO.read('kubejs/config/bottledsun_kills.json'); if (j) j.quests.forEach(q => L.push(String(q))) } catch (x) { }
+  s.scheduleInTicks(60, () => {
+    let st = bsData(s).getInt('stage')
+    s.players.forEach(p => L.forEach((q, i) => {
+      if (st < (BS_HR[i] || 1) || p.persistentData.getBoolean('bsHR' + i)) return
+      p.persistentData.putBoolean('bsHR' + i, true); s.runCommandSilent('ftbquests change_progress ' + p.username + ' complete ' + q)
+    }))
+  })
+}
 PlayerEvents.loggedIn(e => {
   let s = e.server, d = bsData(s)
   s.runCommandSilent('gamerule naturalRegeneration ' + BSD.regen)
-  if (!bsPeace(s.getLevel('minecraft:overworld'))) s.runCommandSilent('difficulty ' + ['easy', 'normal', 'hard', 'hard'][BSD.n])
+  if (!BSD.combat) { s.runCommandSilent('difficulty peaceful'); d.putBoolean('calm', true); bsCalmQuests(s) }
+  else if (d.getBoolean('calm') || !bsPeace(s.getLevel('minecraft:overworld'))) { s.runCommandSilent('difficulty ' + ['easy', 'normal', 'hard', 'hard'][BSD.n])
+    if (d.getBoolean('calm') && d.getInt('stage') >= 10 && d.getInt('sun') === 1 && !d.getBoolean('noencore')) { d.putInt('sun', 2); d.putBoolean('siege', true); d.putDouble('threat', 0); bsSay(s, 'Combat is back on, and so is the night shift. (/encore sends them home.)', 'red') }
+    d.putBoolean('calm', false)
+  }
   if (!e.player.persistentData.getBoolean('bsMet')) {
     e.player.persistentData.putBoolean('bsMet', true)
     e.player.give('ftbquests:book')
     e.player.tell(Text.of('Halden Works, day one. Open the book. Mind the crater.').gold())
   }
-  e.player.tell(Text.of('Difficulty: ' + BSD.name + '. Change it on the title screen. Type /smog for an air report.').gray())
+  e.player.tell(Text.of('Difficulty: ' + BSD.name + (BSD.combat ? '' : ', combat off') + '. Change it on the title screen. Type /smog for an air report.').gray())
 })
 ServerEvents.basicPublicCommand('smog', e => {
   let d = bsData(e.server), l = bsLevel(d.getDouble('smog'))
@@ -315,9 +359,9 @@ ServerEvents.basicPublicCommand('smog', e => {
   e.respond(Text.of('Factory output: ' + em.toFixed(1) + ' per minute. Stored waste: ' + Math.round(d.getDouble('waste')) + ' drums or worse.').gray())
   let by = {}; for (let k in bsChunks) for (let i in bsChunks[k].by) by[i] = (by[i] || 0) + bsChunks[k].by[i]
   let top = Object.keys(by).sort((a, b) => by[b] - by[a]).slice(0, 3); if (top.length) e.respond(Text.of('Worst offenders: ' + top.map(i => Block.getBlock(i).getName().getString() + ' ' + by[i].toFixed(1)).join(', ') + '.').gray())
-  let g = d.getInt('stage') < 1 ? 0 : ([0, 1, 1.7, 2.6, 3.8][l] + Math.min(1.5, d.getDouble('waste') * 0.03)) * BSD.raid
-  if (g > 0) e.respond(Text.of('At this rate they arrive in about ' + Math.ceil((30 - d.getDouble('threat')) / g) + ' minutes, roughly ' + Math.min(36, Math.round((3 + d.getInt('stage') * 1.6 + l * 1.2) * BSD.count * (bfGet(e.server).up.mars ? 0.75 : 1))) + ' of them.').gray())
-  e.respond(Text.of('Next attack: ' + Math.round(Math.min(100, d.getDouble('threat') * 100 / 30)) + '% ready. Attacks so far: ' + d.getInt('raids') + '. Stage ' + d.getInt('stage') + '.').gray())
+  let g = d.getInt('stage') < 1 || bsPeace(e.server.getLevel('minecraft:overworld')) || d.getInt('sun') === 1 ? 0 : Math.min(BS_FASTEST, bsGain(e.server, d, l, d.getDouble('waste')) * BSD.raid)
+  if (g > 0) e.respond(Text.of('At this rate they arrive in about ' + Math.ceil((30 - d.getDouble('threat')) / g) + ' minutes, roughly ' + Math.min(40, Math.round((3 + Math.min(d.getInt('stage'), 9) * 1.6 + l * 1.2) * BSD.count * (bfGet(e.server).up.mars ? 0.75 : 1) * (typeof bcCountFactor !== 'undefined' ? bcCountFactor(e.server) : 1))) + ' of them.').gray())
+  if (g > 0) e.respond(Text.of('Next attack: ' + Math.round(Math.min(100, d.getDouble('threat') * 100 / 30)) + '% ready. Attacks so far: ' + d.getInt('raids') + '. Stage ' + d.getInt('stage') + '.').gray())
 })
 
 // ------------------------------------------------------------------ relics: ruins contain machines you do not understand yet
@@ -339,8 +383,8 @@ const bsIgnite = s => {   // the ignition quest
   let d = bsData(s)
   if (d.getInt('sun') > 0 || d.getBoolean('siege')) return
   d.putBoolean('siege', true)
-  bsTitle(s, 'ALL SHIFTS IN', 'They can see the light from the hills. Fill the jar.', 'gold')
-  bsSay(s, 'Three waves. Keep the reactor alive and keep pouring.', 'gold')
+  if (bsPeace(s.getLevel('minecraft:overworld'))) { bsTitle(s, 'FIRST LIGHT', 'The whole valley has come out to watch. Fill the jar.', 'gold'); bsSay(s, 'No pressure. Well, about two hundred atmospheres.', 'gold'); s.runCommandSilent('time set night') }
+  else { bsTitle(s, 'ALL SHIFTS IN', 'They can see the light from the hills. Fill the jar.', 'gold'); bsSay(s, 'Three waves. Keep the reactor alive and keep pouring.', 'gold') }
   d.putInt('wave', 0); d.putDouble('waveIn', 60)
 }
 const bsFull = s => {     // the jar is full
@@ -353,7 +397,7 @@ const bsFull = s => {     // the jar is full
   bsTitle(s, 'LIGHTS ON', 'Halden Works, reopened.', 'gold')
   s.runCommandSilent('execute as @a at @s run playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 1 1')
   for (let i = 0; i < 12; i++) s.scheduleInTicks(20 + i * 15, () => s.runCommandSilent('execute at @a run summon minecraft:firework_rocket ~' + (Math.floor(Math.random() * 16) - 8) + ' ~1 ~' + (Math.floor(Math.random() * 16) - 8) + ' {LifeTime:25,FireworksItem:{id:"minecraft:firework_rocket",count:1,components:{"minecraft:fireworks":{explosions:[{shape:"large_ball",colors:[I;16755200,16777130],fade_colors:[I;16733440],has_trail:true}]}}}}'))
-  bsSay(s, 'The smog lifts for good and the attacks stop. If you miss them, /encore brings the night shift back.', 'gold')
+  bsSay(s, 'The smog lifts for good and the attacks stop, for now. The book has four more chapters. The jar was only the prototype.', 'gold'); bsStage(s, 9)
 }
 FTBQuestsEvents.completed('1907DAC9B8BBCF06', e => bsIgnite(e.server))
 FTBQuestsEvents.completed('1F4B9C5BE92AF27C', e => bsFull(e.server))
@@ -368,6 +412,6 @@ const bsEnding = server => {
 ServerEvents.basicPublicCommand('encore', e => {
   let d = bsData(e.server)
   if (d.getInt('sun') < 1) { e.respond(Text.of('Finish the pack first.').red()); return }
-  d.putInt('sun', d.getInt('sun') > 1 ? 1 : 2); d.putBoolean('siege', d.getInt('sun') > 1)
+  d.putInt('sun', d.getInt('sun') > 1 ? 1 : 2); d.putBoolean('siege', d.getInt('sun') > 1); d.putBoolean('noencore', d.getInt('sun') < 2)
   e.respond(Text.of(d.getInt('sun') > 1 ? 'The night shift has been rehired.' : 'The night shift has been let go. Again.').gold())
 })

@@ -1,8 +1,8 @@
 // Bottled Sun: deeper processing lines with useful by-products
 ServerEvents.recipes(event => {
-  const RID = id => 'bottledsun:line/' + id, I = i => ({ item: i }), T = t => ({ tag: t }), F = (f, a) => ({ type: 'neoforge:single', fluid: f, amount: a })
+  let RID = id => 'bottledsun:line/' + id, I = i => ({ item: i }), T = t => ({ tag: t }), F = (f, a) => ({ type: 'neoforge:single', fluid: f, amount: a })
   // acid leaching: crushed ore + sulfuric acid gives finished metal plus a trace of something else. Never outputs crushed ore, so it cannot loop
-  const leach = (m, ingot, nugget, by, chance) => event.custom({ type: 'create:mixing', heat_requirement: 'heated', ingredients: [I('create:crushed_raw_' + m), F('tfmg:sulfuric_acid', 50)], results: [{ id: ingot, count: 1 }, { id: nugget, count: BSD.n >= 2 ? 5 : 7 }, { id: by, chance: chance }] }).id(RID('leach_' + m))
+  let leach = (m, ingot, nugget, by, chance) => event.custom({ type: 'create:mixing', heat_requirement: 'heated', ingredients: [I('create:crushed_raw_' + m), F('tfmg:sulfuric_acid', 50)], results: [{ id: ingot, count: 1 }, { id: nugget, count: BSD.n >= 2 ? 5 : 7 }, { id: by, chance: chance }] }).id(RID('leach_' + m))
   leach('iron', 'minecraft:iron_ingot', 'minecraft:iron_nugget', 'tfmg:nickel_nugget', 0.4)
   leach('copper', 'minecraft:copper_ingot', 'create:copper_nugget', 'minecraft:gold_nugget', 0.35)
   leach('zinc', 'create:zinc_ingot', 'create:zinc_nugget', 'mekanism:nugget_lead', 0.35)

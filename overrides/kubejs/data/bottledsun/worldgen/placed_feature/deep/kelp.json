@@ -1,0 +1,25 @@
+{
+ "feature": "minecraft:kelp",
+ "placement": [
+  {
+   "type": "minecraft:count",
+   "count": 60
+  },
+  {
+   "type": "minecraft:in_square"
+  },
+  {
+   "type": "minecraft:heightmap",
+   "heightmap": "OCEAN_FLOOR"
+  },
+  {
+   "type": "minecraft:noise_threshold_count",
+   "noise_level": -0.2,
+   "below_noise": 0,
+   "above_noise": 1
+  },
+  {
+   "type": "minecraft:biome"
+  }
+ ]
+}

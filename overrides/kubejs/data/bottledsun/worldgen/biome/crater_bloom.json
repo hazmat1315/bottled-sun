@@ -1,0 +1,72 @@
+{
+ "has_precipitation": false,
+ "temperature": 0.5,
+ "downfall": 0.0,
+ "effects": {
+  "fog_color": 11565116,
+  "sky_color": 9060272,
+  "water_color": 11565823,
+  "water_fog_color": 3809116,
+  "particle": {
+   "options": {
+    "type": "minecraft:end_rod"
+   },
+   "probability": 0.0012
+  },
+  "mood_sound": {
+   "sound": "minecraft:ambient.cave",
+   "tick_delay": 6000,
+   "block_search_extent": 8,
+   "offset": 2.0
+  },
+  "additions_sound": {
+   "sound": "minecraft:block.amethyst_block.chime",
+   "tick_chance": 0.003
+  }
+ },
+ "carvers": {},
+ "features": [
+  [],
+  [],
+  [
+   "bottledsun:crater/debris_few"
+  ],
+  [],
+  [],
+  [],
+  [
+   "bottledsun:res/crater_bloom/crater_glass"
+  ],
+  [],
+  [],
+  [
+   "bottledsun:crater/grove",
+   "bottledsun:crater/amethyst",
+   "bottledsun:res/crater_bloom/glass_bloom_on_ground"
+  ],
+  []
+ ],
+ "spawners": {
+  "ambient": [],
+  "axolotls": [],
+  "creature": [],
+  "misc": [],
+  "monster": [
+   {
+    "type": "minecraft:enderman",
+    "weight": 1,
+    "minCount": 1,
+    "maxCount": 1
+   }
+  ],
+  "underground_water_creature": [],
+  "water_ambient": [],
+  "water_creature": []
+ },
+ "spawn_costs": {
+  "minecraft:enderman": {
+   "charge": 1.0,
+   "energy_budget": 0.05
+  }
+ }
+}

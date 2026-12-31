@@ -1,0 +1,44 @@
+{
+ "type": "minecraft:disk",
+ "config": {
+  "state_provider": {
+   "fallback": {
+    "type": "minecraft:simple_state_provider",
+    "state": {
+     "Name": "bottledsun:fallout_ash"
+    }
+   },
+   "rules": []
+  },
+  "target": {
+   "type": "minecraft:matching_blocks",
+   "blocks": [
+    "minecraft:stone",
+    "minecraft:deepslate",
+    "minecraft:cobbled_deepslate",
+    "minecraft:tuff",
+    "minecraft:blackstone",
+    "minecraft:basalt",
+    "minecraft:smooth_basalt",
+    "minecraft:calcite",
+    "minecraft:gravel",
+    "minecraft:sand",
+    "minecraft:sandstone",
+    "minecraft:clay",
+    "minecraft:mud",
+    "minecraft:packed_mud",
+    "minecraft:magma_block",
+    "minecraft:warped_nylium",
+    "minecraft:end_stone",
+    "minecraft:purpur_block",
+    "bottledsun:crater_rock"
+   ]
+  },
+  "radius": {
+   "type": "minecraft:uniform",
+   "min_inclusive": 2,
+   "max_inclusive": 3
+  },
+  "half_height": 1
+ }
+}

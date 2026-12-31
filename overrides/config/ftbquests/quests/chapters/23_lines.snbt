@@ -1,0 +1,443 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "23_lines"
+	group: "3AE68615B6C7B912"
+	icon: {
+		count: 1
+		id: "create:schedule"
+	}
+	id: "344962F4D8A0CA7C"
+	order_index: 23
+	quest_links: [ ]
+	quests: [
+		{
+			id: "18EBC432960C880A"
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"307AFC66454DFE8D"
+			]
+			optional: true
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1E0F3CF795B17DDF"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1D40C1B4CE6F0B91"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:schedule"
+					}
+				}
+			]
+		}
+		{
+			id: "389A1FB31A5718C6"
+			x: 2.4d
+			y: -0.95d
+			dependencies: [
+				"18EBC432960C880A"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "1F6F63768526CDEA"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_funnel"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3C459FA14DEA9F5E"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_funnel"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "1003FA76A3BEE61E"
+			x: 4.8d
+			y: -1.9d
+			dependencies: [
+				"389A1FB31A5718C6"
+			]
+			optional: true
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "376F10A6469C1DFC"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3D75841D7DA2F0E4"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:crushed_raw_iron"
+					}
+					count: 32
+				}
+			]
+		}
+		{
+			id: "146252DA1BB8D3B6"
+			x: 4.8d
+			y: 0.0d
+			dependencies: [
+				"389A1FB31A5718C6"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "1D23E4B445A98876"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:ingots/steel)"
+						}
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "3762E2D7F9E468B9"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:slag"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3C510DA103E64006"
+			x: 7.199999999999999d
+			y: -0.63d
+			dependencies: [
+				"146252DA1BB8D3B6"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "32EC9027B4064E73"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:sulfuric_acid_bucket"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3C0C9C535D26FE9F"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:dust_sulfur"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3C29E9135950BA5B"
+			x: 7.199999999999999d
+			y: 1.27d
+			dependencies: [
+				"146252DA1BB8D3B6"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "16BE6400C7E69073"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:plastic_sheet"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "326A22898B35D9D4"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:steel_fluid_tank"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "112FE075D78E7FC5"
+			x: 9.6d
+			y: 0.8d
+			dependencies: [
+				"3C510DA103E64006"
+				"3C29E9135950BA5B"
+			]
+			optional: true
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3AA2C47FAD5D19E0"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:circuit_board"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "36B4A10620A48738"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:circuit_board"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "1D6EFB5BA2818BBA"
+			x: 9.6d
+			y: -1.1d
+			dependencies: [
+				"3C510DA103E64006"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "3FD4C2C8675AA2EE"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:uranium_hexafluoride"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3F442BC499E17ED7"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:yellowcake"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "39836EFBA3BBE5C7"
+			x: 12.0d
+			y: -1.1d
+			dependencies: [
+				"1D6EFB5BA2818BBA"
+			]
+			optional: true
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3059AB2033EFADC4"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:reactor_heat_pipe"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "158EC5F8481B376E"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:reinforced_fluid_pipe"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "13189236423C9AF4"
+			x: 14.399999999999999d
+			y: -1.1d
+			dependencies: [
+				"39836EFBA3BBE5C7"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "167378911B5B0E01"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:nuclear_waste"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "104903E84116B618"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:hdpe_sheet"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "1361BEDE92E8A760"
+			x: 16.8d
+			y: -2.05d
+			dependencies: [
+				"13189236423C9AF4"
+			]
+			optional: true
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1848FD32BF3EF2A5"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:chemical_oxidizer"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "39365A65B74B4EF8"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:lithium_ingot"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3D5A2BE1C11A85B4"
+			x: 2.4d
+			y: 0.95d
+			dependencies: [
+				"18EBC432960C880A"
+			]
+			optional: true
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1E607373405115AC"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:intake"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1326AB93144212CE"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:andesite_funnel"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "3DC2B7D79D333967"
+			x: 7.199999999999999d
+			y: -2.53d
+			dependencies: [
+				"1003FA76A3BEE61E"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "1F7864AAAB9F9D35"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(create:crimsite)item(create:asurine)item(create:veridium)item(create:ochrum))"
+						}
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "3192E6A2AFA1A8BC"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:gravel"
+					}
+					count: 32
+				}
+			]
+		}
+		{
+			id: "1F7D9295B154B4D4"
+			x: 16.8d
+			y: -0.15d
+			dependencies: [
+				"13189236423C9AF4"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "3178C07D126F1112"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fission_reactor_casing"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "144899BA47EBAE74"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fission_reactor_casing"
+					}
+					count: 8
+				}
+			]
+		}
+	]
+}

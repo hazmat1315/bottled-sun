@@ -1,0 +1,24 @@
+{
+ "feature": "bottledsun:deep/nodule_lumps",
+ "placement": [
+  {
+   "type": "minecraft:rarity_filter",
+   "chance": 3
+  },
+  {
+   "type": "minecraft:in_square"
+  },
+  {
+   "type": "minecraft:heightmap",
+   "heightmap": "OCEAN_FLOOR_WG"
+  },
+  {
+   "type": "minecraft:surface_relative_threshold_filter",
+   "heightmap": "WORLD_SURFACE_WG",
+   "max_inclusive": -150
+  },
+  {
+   "type": "minecraft:biome"
+  }
+ ]
+}

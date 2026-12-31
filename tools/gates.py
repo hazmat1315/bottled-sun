@@ -10,7 +10,12 @@ SIG={2:["bottledsun:seal_1","create:brass_ingot","create:brass_casing","create:p
 6:["bottledsun:seal_5","ae2:crafting_unit","ae2:molecular_assembler","ae2:pattern_encoding_terminal","sta:basic_centrifuge","sta:uranium_hexafluoride","sta:uranium_oxide_powder","sta:fuel_pellet","sta:fuel_rod","sta:nuclear_waste","ballistix:launchercontrolpaneltier1","ballistix:launchercontrolpaneltier2","ballistix:launchercontrolpaneltier3","ballistix:laserturret","ballistix:railgunturret","ae2wtlib:wireless_pattern_encoding_terminal","northstar:rocket_controls","special:orbit","bottledsun:helium3"],
 7:["bottledsun:seal_6","sta:steel_vat","sta:control_rod","sta:pressuriser","special:sta_reactor","bottledsun:cherenkov_crystal"],
 8:["bottledsun:seal_7","mekanism:metallurgic_infuser","mekanism:steel_casing","mekanism:basic_control_circuit","mekanism:alloy_infused","mekanism:enrichment_chamber","mekanism:crusher","mekanismgenerators:heat_generator","mekanismgenerators:wind_generator","mekanismgenerators:solar_generator","mekanism:digital_miner","mekanism:atomic_disassembler","mekanism:jetpack","ballistix:nuclear","sta:nuclear_bomb_small","sta:nuclear_bomb_medium","sta:nuclear_bomb_large","mekanism:laser","mekanism:pellet_polonium","mekanism:electrolytic_separator"],
-9:["bottledsun:seal_8","mekanismgenerators:fusion_reactor_controller","special:fusion","bottledsun:bottled_sun"]}
+9:["bottledsun:seal_8","mekanismgenerators:fusion_reactor_controller","special:fusion","bottledsun:bottled_sun"],
+10:["mekanism:sps_casing","bottledsun:seal_9","mekanism:pellet_antimatter","haldencollider:strange_matter"],
+11:["bottledsun:crater_gate","bottledsun:crater_glass","bottledsun:notes_8","bottledsun:rev10_plan"],
+12:["bottledsun:seal_10","dysoncubeproject:em_railejector_controller","dysoncubeproject:ray_receiver_controller"],
+13:["bottledsun:star_gate","bottledsun:bottled_star"]}
+HOLD={10:"bottledsun:bottled_sun",11:"bottledsun:seal_9",12:"bottledsun:rev10_plan",13:"special:swarm"}
 RC=S.build(S.R)+S.extra(); b,n,e=S.sources()
 bad=0
 full,why,order=S.solve(RC,b,n,e)
@@ -28,9 +33,15 @@ for ch in range(2,10):
         ok=any(all(q&hv for q in r[1]) for r in prod)
         if st: print("    STUCK before core:",st); 
         if not ok: print("    CORE NOT CRAFTABLE",C(ch)); bad+=1
+for ch,hold in HOLD.items():
+    have,w,o=S.solve(RC,b,n,e,block=[hold,"bottledsun:swarm_heart"] if ch==13 else [hold])
+    leaks=[x for c in range(ch,14) for x in SIG[c] if x in have]
+    print(f"chapter {ch}: withhold {hold:26s} -> {len(have)} reachable;","LEAKS "+str(leaks) if leaks else "sealed"); bad+=len(leaks)
+SIG={c:[x for x in v if x in S.ITEMS or x.startswith(("special","fluid","chem"))] for c,v in SIG.items()}
 print("all signatures reachable at the end:",[x for c in SIG for x in SIG[c] if x not in full] or "yes"); print("total reachable",len(full),"problems",bad)
 print("unmodelled:",S.UNK)
-json.dump({ch:sorted(S.solve(RC,b,n,e,block=[C(ch)])[0]) for ch in range(1,9)}|{9:sorted(full)},open("data/tiers.json","w"))
+T10={ch:sorted(S.solve(RC,b,n,e,block=[h,"bottledsun:swarm_heart"] if ch==13 else [h])[0]) for ch,h in HOLD.items()}
+json.dump({ch:sorted(S.solve(RC,b,n,e,block=[C(ch)])[0]) for ch in range(1,9)}|{9:T10[10],10:T10[11],11:T10[12],12:T10[13],13:sorted(full)},open("data/tiers.json","w"))
 if "-p" in sys.argv:
     k=int(sys.argv[2]); have,w,o=S.solve(RC,b,n,e,block=[C(k-1)])
     for x in sys.argv[3:]: S.path(x,w,RC,o,5)

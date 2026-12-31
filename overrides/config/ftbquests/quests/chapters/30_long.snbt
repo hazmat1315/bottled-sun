@@ -1,0 +1,1382 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "30_long"
+	group: "3AE68615B6C7B912"
+	icon: {
+		count: 1
+		id: "bottledsun:abyssal_nodule"
+	}
+	id: "32560BEE22E1550B"
+	order_index: 30
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1F27773A7477AB8C"
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"160D3B03BA7A9D4D"
+			]
+			optional: true
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{
+					id: "1258D6B007466CC1"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "388531B0E6FEC338"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:goggles"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "13AA3EFCBB2B40D7"
+			x: 2.4d
+			y: -3.8d
+			dependencies: [
+				"1F27773A7477AB8C"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "37AC62CD379E2929"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:nodule_matte"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "3CE2A399E929AFAF"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:abyssal_nodule"
+					}
+					count: 16
+				}
+				{
+					id: "339F30F309429F22"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "3B1EF83087DA664F"
+			x: 4.8d
+			y: -4.43d
+			dependencies: [
+				"13AA3EFCBB2B40D7"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "324B4B06C731AB84"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:nodule_liquor_bucket"
+					}
+				}
+				{
+					id: "364A120FD0C1FEF1"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:leach_residue"
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "3A091C368007F65C"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:dust_sulfur"
+					}
+					count: 16
+				}
+				{
+					id: "197ED610A0FE2D5C"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 3
+				}
+			]
+		}
+		{
+			id: "3A9D37606DA7C125"
+			x: 7.199999999999999d
+			y: -8.02d
+			dependencies: [
+				"3B1EF83087DA664F"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "3A4C2F89FBA84263"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:nickel_ingot"
+					}
+					count: 16L
+				}
+				{
+					id: "1E6A0826D271C612"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:manganese_dust"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "1E8E399F63FCA515"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:copper_electrode"
+					}
+					count: 2
+				}
+				{
+					id: "1CC5D489F192DB33"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "30214D3C070DE57D"
+			x: 7.199999999999999d
+			y: -6.12d
+			dependencies: [
+				"3B1EF83087DA664F"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "34B01623C4F98A60"
+					type: "item"
+					item: {
+						count: 1
+						id: "northstar:rutile_concentrate"
+					}
+					count: 16L
+				}
+				{
+					id: "3113401080192D71"
+					type: "item"
+					item: {
+						count: 1
+						id: "northstar:titanium_ingot"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "1D09C499BABD47D1"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:salt"
+					}
+					count: 16
+				}
+				{
+					id: "32D40F7FB67E42E7"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1269E2D05A1EDD42"
+			x: 9.6d
+			y: -6.12d
+			dependencies: [
+				"30214D3C070DE57D"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "35547908C58DC233"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:royal_water_bucket"
+					}
+				}
+				{
+					id: "1FD837C0B2648F40"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:platinum_nugget"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "1DEDADF9880A2FF5"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:nitrate_dust"
+					}
+					count: 8
+				}
+				{
+					id: "165DBECB7C6B42E7"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 5
+				}
+			]
+		}
+		{
+			id: "1986BEDBD9D9F183"
+			x: 12.0d
+			y: -6.7d
+			dependencies: [
+				"1269E2D05A1EDD42"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "30D69FE7B965A387"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:benthium_ingot"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3D76D8E3A48E9DA9"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:sealed_patent"
+					}
+				}
+				{
+					id: "3BDCECDB5F7755C9"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "3D9865B18518AFDE"
+			x: 2.4d
+			y: -1.9d
+			dependencies: [
+				"1F27773A7477AB8C"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "3BDCBD6033696ECC"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:machine_scrap"
+					}
+					count: 16L
+				}
+				{
+					id: "1BD884BDE9A3E73A"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:hotwork_ingot"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1BBE2EAC97CBB570"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:cinder"
+					}
+					count: 16
+				}
+				{
+					id: "168A6E4F1115906C"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 3
+				}
+			]
+		}
+		{
+			id: "39ED655EA666E74F"
+			x: 4.8d
+			y: -2.53d
+			dependencies: [
+				"3D9865B18518AFDE"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "163F3828B2897852"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:hotwork_shard"
+					}
+					count: 12L
+				}
+			]
+			rewards: [
+				{
+					id: "38272635C0D24B40"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:cinder"
+					}
+					count: 8
+				}
+				{
+					id: "156B417897CEF9BC"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 3
+				}
+			]
+		}
+		{
+			id: "358D985EBE49EE86"
+			x: 7.199999999999999d
+			y: -4.22d
+			dependencies: [
+				"39ED655EA666E74F"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "3B727650CF63F1F0"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:hotwork_ingot"
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "18040199299D163E"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:manganese_dust"
+					}
+					count: 8
+				}
+				{
+					id: "1DD48B0628558D2F"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 5
+				}
+			]
+		}
+		{
+			id: "3ABA37572CF3D053"
+			x: 4.8d
+			y: -0.63d
+			dependencies: [
+				"3D9865B18518AFDE"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "3C5A3A6369680BEB"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:slag_wool"
+					}
+					count: 32L
+				}
+				{
+					id: "318FA50FDA485C3A"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:flue_dust"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "3059D3385F3A5CF7"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:slag"
+					}
+					count: 16
+				}
+				{
+					id: "170CA478B112977B"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 3
+				}
+			]
+		}
+		{
+			id: "3C66FA09B425AC50"
+			x: 7.199999999999999d
+			y: -2.32d
+			dependencies: [
+				"3ABA37572CF3D053"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "18A1DDF0AC27E1BC"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:refractory_tile"
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "1C38F45FCA3380E5"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:fireclay_ball"
+					}
+					count: 16
+				}
+				{
+					id: "34705CAFBF75535B"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 3
+				}
+			]
+		}
+		{
+			id: "3E9F8B009D25558B"
+			x: 9.6d
+			y: -3.27d
+			dependencies: [
+				"3C66FA09B425AC50"
+				"358D985EBE49EE86"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "334FBF0B0BF181A6"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:fireproof_chemical_vat"
+					}
+					count: 9L
+				}
+				{
+					id: "371338209B5B105D"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:graphite_electrode"
+					}
+					count: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "18D352D6A706969C"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:sealed_patent"
+					}
+				}
+				{
+					id: "3B3ACE36FBC9CD68"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "1FFE0955C88D05A4"
+			x: 2.4d
+			y: 0.0d
+			dependencies: [
+				"1F27773A7477AB8C"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "310C85E78F70A1EC"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:quasicrystal"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3ACAC173B75B3E15"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:crater_glass"
+					}
+					count: 16
+				}
+				{
+					id: "13F83062A9C5C14B"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1FFA883FED4958DF"
+			x: 12.0d
+			y: -2.21d
+			dependencies: [
+				"1FFE0955C88D05A4"
+				"3E9F8B009D25558B"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "18FDB4F2A3597D84"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:trinity_melt_bucket"
+					}
+				}
+				{
+					id: "3542BA59791BC6EA"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:quasi_seed"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "3550179A7F874E5F"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:shocked_grit"
+					}
+					count: 8
+				}
+				{
+					id: "1ECA9C82C55ADD44"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1D17F33261AF6A34"
+			x: 14.399999999999999d
+			y: -3.16d
+			dependencies: [
+				"1FFA883FED4958DF"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "32F059E379AE1B66"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:quasicrystal"
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "107A1D815E15DF3E"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:helium3"
+					}
+					count: 4
+				}
+				{
+					id: "148E649F08DA29F6"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 6
+				}
+			]
+		}
+		{
+			id: "35ECC1B6EE5A1054"
+			x: 16.8d
+			y: -4.11d
+			dependencies: [
+				"1D17F33261AF6A34"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "1C27A8C5CCFA7A37"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:mirror_film"
+					}
+					count: 64L
+				}
+			]
+			rewards: [
+				{
+					id: "391E581B7CAAB1B4"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:platinum_nugget"
+					}
+					count: 8
+				}
+				{
+					id: "3722DF5798BBC4A1"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 6
+				}
+			]
+		}
+		{
+			id: "15017136E2D2C852"
+			x: 16.8d
+			y: -2.21d
+			dependencies: [
+				"1D17F33261AF6A34"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "3A6F2479C95F1575"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:exotic_matter"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1EF5F753FC4034EC"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:sunshard"
+					}
+				}
+				{
+					id: "11618AD820007FD7"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "1EA9B8BDA1D1DDFB"
+			x: 14.399999999999999d
+			y: -1.26d
+			dependencies: [
+				"1FFA883FED4958DF"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "1408B713FC19C376"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:bloom_bed"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "3F7B4C04CDD47C6D"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:glass_bloom"
+					}
+					count: 16
+				}
+				{
+					id: "1A642BC9B647693E"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 3
+				}
+			]
+		}
+		{
+			id: "39772578C9418173"
+			x: 2.4d
+			y: 1.9d
+			dependencies: [
+				"1F27773A7477AB8C"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "19EA40DE72D135F9"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:silicon_boule"
+					}
+				}
+				{
+					id: "13FC350283F281C1"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:silicon_wafer"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "13940F2BA819098B"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:quartz"
+					}
+					count: 16
+				}
+				{
+					id: "3CAFCE59C0F8AC1E"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 3
+				}
+			]
+		}
+		{
+			id: "11CEA32C082467EC"
+			x: 4.8d
+			y: 1.27d
+			dependencies: [
+				"39772578C9418173"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "131BE8FA893C8F1B"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:doped_wafer"
+					}
+					count: 8L
+				}
+				{
+					id: "13E299D45AC3225A"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:chip_b"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "37FE32DC17BC6CE6"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:empty_circuit_board"
+					}
+					count: 8
+				}
+				{
+					id: "3E959E97FC567D23"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "303FD1EA46D46F8E"
+			x: 7.199999999999999d
+			y: -0.42d
+			dependencies: [
+				"11CEA32C082467EC"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "354FD9DCEC77FF65"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:circuit_board"
+					}
+					count: 8L
+				}
+				{
+					id: "36C5692F6C699F44"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:chip_c"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "39720FF7FDA7EEC4"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:capacitor_item"
+					}
+					count: 8
+				}
+				{
+					id: "3FDE44F000554ADB"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 5
+				}
+			]
+		}
+		{
+			id: "3D867407E4EB312C"
+			x: 7.199999999999999d
+			y: 1.48d
+			dependencies: [
+				"11CEA32C082467EC"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "3B9668EEBA419877"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:clean_bench"
+					}
+				}
+				{
+					id: "3C92C0B181AF4BF3"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:chip_a"
+					}
+					count: 32L
+				}
+			]
+			rewards: [
+				{
+					id: "1904B61D2F98AC68"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:carbon_filter"
+					}
+					count: 16
+				}
+				{
+					id: "3FA85B63780EC8AF"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 6
+				}
+			]
+		}
+		{
+			id: "16B72CED0BA2654F"
+			x: 7.199999999999999d
+			y: 3.38d
+			dependencies: [
+				"11CEA32C082467EC"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "1763E60241A29D0C"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:gallium_dust"
+					}
+					count: 4L
+				}
+				{
+					id: "345744EC4DB3F961"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:didymium_dust"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "107F4DF91145A073"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:rare_mud"
+					}
+					count: 8
+				}
+				{
+					id: "19D21E5DD0572B4D"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "351017269D1666A5"
+			x: 9.6d
+			y: 3.38d
+			dependencies: [
+				"16B72CED0BA2654F"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "31A4D3F350228CF2"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:supermagnet"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "13AABC7F0980BFA5"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "17AA1C8652DC125A"
+			x: 7.199999999999999d
+			y: 5.28d
+			dependencies: [
+				"11CEA32C082467EC"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "35C7A47EFA6E5010"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:smoker_brine_bucket"
+					}
+				}
+				{
+					id: "1B1571B66AB3AF6B"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:fulgurite"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "3861DE517CA680F5"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:cinder"
+					}
+					count: 8
+				}
+				{
+					id: "1B2B87AA062E7260"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "3E070F196E260D0D"
+			x: 2.4d
+			y: 3.8d
+			dependencies: [
+				"1F27773A7477AB8C"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "189258850D06D0F8"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:spent_acid_bucket"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1356A794CC7AE45A"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:steel_fluid_tank"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "149FC045BC89CEE0"
+			x: 4.8d
+			y: 3.17d
+			dependencies: [
+				"3E070F196E260D0D"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "1FC2442D6D040D4D"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:sulfuric_acid_bucket"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "1F02EAA84C7C4131"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:dust_sulfur"
+					}
+					count: 16
+				}
+				{
+					id: "1D7F83971928A7F6"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 3
+				}
+			]
+		}
+		{
+			id: "1E8E384C489872D2"
+			x: 4.8d
+			y: 5.07d
+			dependencies: [
+				"3E070F196E260D0D"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "3E614C4348B8B0F1"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:warm_coolant_bucket"
+					}
+				}
+				{
+					id: "162582660CFFE12A"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:cooling_fluid_bucket"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "1D28D9B5B0D9C461"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:packed_ice"
+					}
+					count: 16
+				}
+				{
+					id: "3D8E96CBACAD7183"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 3
+				}
+			]
+		}
+		{
+			id: "11101F9F50E1E759"
+			x: 7.199999999999999d
+			y: 7.18d
+			dependencies: [
+				"149FC045BC89CEE0"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "309CBBFF78FC065E"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:living_ooze_bucket"
+					}
+				}
+				{
+					id: "3739443E01D26BD1"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:ooze_bed"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "35D989DF6F9A6FE4"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:spore_lamp"
+					}
+					count: 8
+				}
+				{
+					id: "3820C383213A083C"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1D0C847EE8D5848C"
+			x: 12.0d
+			y: -0.32d
+			dependencies: [
+				"149FC045BC89CEE0"
+				"1269E2D05A1EDD42"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "1295265FF192CE90"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:platinum_nugget"
+					}
+					count: 8L
+				}
+				{
+					id: "13F2E15424BC265E"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:sulfuric_acid_bucket"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "3F1D94B9A74B900D"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:platinum_ingot"
+					}
+				}
+				{
+					id: "3B3445519459C999"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 6
+				}
+			]
+		}
+	]
+}

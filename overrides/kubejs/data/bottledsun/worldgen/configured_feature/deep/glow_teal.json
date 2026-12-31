@@ -1,0 +1,34 @@
+{
+ "type": "minecraft:huge_fungus",
+ "config": {
+  "valid_base_block": {
+   "Name": "minecraft:warped_nylium"
+  },
+  "stem_state": {
+   "Name": "minecraft:stripped_warped_hyphae",
+   "Properties": {
+    "axis": "y"
+   }
+  },
+  "hat_state": {
+   "Name": "minecraft:warped_wart_block"
+  },
+  "decor_state": {
+   "Name": "minecraft:verdant_froglight",
+   "Properties": {
+    "axis": "y"
+   }
+  },
+  "replaceable_blocks": {
+   "type": "minecraft:matching_blocks",
+   "blocks": [
+    "minecraft:water",
+    "minecraft:kelp",
+    "minecraft:kelp_plant",
+    "minecraft:seagrass",
+    "minecraft:tall_seagrass"
+   ]
+  },
+  "planted": false
+ }
+}

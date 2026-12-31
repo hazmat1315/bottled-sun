@@ -1,0 +1,44 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "See the Bottled Sun repository"
+
+[[mods]]
+modId = "haldenponder"
+version = "1.0.0"
+displayName = "Halden Works Ponders"
+authors = "Halden Works"
+description = '''
+Little moving pictures for every machine Halden Works ever bolted together.
+Hold W on a block and somebody finally explains it.
+'''
+
+[[mixins]]
+config="haldenponder.mixins.json"
+
+[[dependencies.haldenponder]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.200,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.haldenponder]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.haldenponder]]
+modId = "create"
+type = "required"
+versionRange = "[6.0.8,)"
+ordering = "AFTER"
+side = "CLIENT"
+
+[[dependencies.haldenponder]]
+modId = "ponder"
+type = "required"
+versionRange = "[1.0.80,)"
+ordering = "AFTER"
+side = "CLIENT"

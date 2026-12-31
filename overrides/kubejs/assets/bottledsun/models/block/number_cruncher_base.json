@@ -1,0 +1,1 @@
+{"parent": "minecraft:block/cube_bottom_top", "textures": {"top": "bottledsun:block/number_cruncher_top", "side": "bottledsun:block/number_cruncher_side", "bottom": "bottledsun:block/works_plating"}}

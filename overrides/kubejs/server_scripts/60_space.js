@@ -1,6 +1,6 @@
 // Bottled Sun: space is an optional route. It opens after plastics and circuits, and pays you back with an easier fusion fuel.
 ServerEvents.recipes(event => {
-  const RID = id => 'bottledsun:space/' + id, I = i => ({ item: i }), T = t => ({ tag: t })
+  let RID = id => 'bottledsun:space/' + id, I = i => ({ item: i }), T = t => ({ tag: t })
   event.remove({ id: 'northstar:mechanical_crafting/rocket_controls' })
   event.custom({ type: 'create:mechanical_crafting', accept_mirrored: true, pattern: ['L L', 'TKT', 'CCC', 'III'], key: { L: I('minecraft:lever'), T: T('c:plates/titanium'), K: I('bottledsun:logic_core'), C: I('northstar:circuit'), I: I('create:industrial_iron_block') }, result: { id: 'northstar:rocket_controls', count: 1 } }).id(RID('rocket_controls'))
   // moon dust holds a little helium-3; ice caves and asteroids hold the rest

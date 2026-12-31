@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:netherrack_replace_blobs",
+ "config": {
+  "target": {
+   "Name": "minecraft:air"
+  },
+  "state": {
+   "Name": "minecraft:smooth_basalt"
+  },
+  "radius": {
+   "type": "minecraft:uniform",
+   "min_inclusive": 0,
+   "max_inclusive": 2
+  }
+ }
+}

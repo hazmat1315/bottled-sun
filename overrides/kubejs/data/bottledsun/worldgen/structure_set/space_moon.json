@@ -1,0 +1,26 @@
+{
+ "structures": [
+  {
+   "structure": "bottledsun:space_moon_outpost",
+   "weight": 1
+  },
+  {
+   "structure": "bottledsun:space_moon_observatory",
+   "weight": 1
+  },
+  {
+   "structure": "bottledsun:space_moon_freighter",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 15,
+  "separation": 7,
+  "salt": 11871987,
+  "exclusion_zone": {
+   "other_set": "northstar:lunar_base",
+   "chunk_count": 5
+  }
+ }
+}

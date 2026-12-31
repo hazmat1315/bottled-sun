@@ -1,0 +1,26 @@
+{
+ "structures": [
+  {
+   "structure": "bottledsun:crater_shelter",
+   "weight": 5
+  },
+  {
+   "structure": "bottledsun:crater_pylon",
+   "weight": 4
+  },
+  {
+   "structure": "bottledsun:glass_storm",
+   "weight": 4
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 14,
+  "separation": 6,
+  "salt": 20299595,
+  "exclusion_zone": {
+   "other_set": "bottledsun:crater_big",
+   "chunk_count": 5
+  }
+ }
+}

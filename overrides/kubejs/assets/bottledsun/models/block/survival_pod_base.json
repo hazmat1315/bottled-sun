@@ -1,0 +1,9 @@
+{
+ "parent": "minecraft:block/cube_bottom_top",
+ "textures": {
+  "side": "bottledsun:block/survival_pod_side",
+  "top": "bottledsun:block/survival_pod_top",
+  "bottom": "bottledsun:block/works_plating",
+  "particle": "bottledsun:block/survival_pod_side"
+ }
+}

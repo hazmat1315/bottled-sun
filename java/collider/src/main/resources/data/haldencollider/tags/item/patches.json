@@ -1,0 +1,19 @@
+{
+ "values": [
+  {
+   "id": "#c:plates/copper",
+   "required": false
+  },
+  {
+   "id": "#c:plates/steel",
+   "required": false
+  },
+  {
+   "id": "#c:plates/titanium",
+   "required": false
+  },
+  {
+   "id": "minecraft:copper_ingot"
+  }
+ ]
+}

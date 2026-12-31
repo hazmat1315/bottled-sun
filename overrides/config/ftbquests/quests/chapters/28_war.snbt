@@ -1,0 +1,449 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "28_war"
+	group: "3AE68615B6C7B912"
+	icon: {
+		count: 1
+		id: "ballistix:missiletier1"
+	}
+	id: "18D604D58742503C"
+	order_index: 28
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1CE4C83976EED438"
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"3AB80B82A17D312E"
+			]
+			optional: true
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3808D475336F0936"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "10C787210C1A08C7"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:gunpowder"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1BC1FD3050719770"
+			x: 2.4d
+			y: -1.9d
+			dependencies: [
+				"1CE4C83976EED438"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "3EFEF1F00F7FE0CC"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(bottledsun:camp_intel)item(ballistix:radar))"
+						}
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "329A103BEC5F5E84"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "3A667406A11C98CB"
+			x: 2.4d
+			y: 0.0d
+			dependencies: [
+				"1CE4C83976EED438"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "3857FCA6E5DC4EA7"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:camp_banner"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1A0D181A2AE067F4"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 6
+				}
+			]
+		}
+		{
+			id: "187458FC2812A2EE"
+			x: 2.4d
+			y: 1.9d
+			dependencies: [
+				"1CE4C83976EED438"
+			]
+			optional: true
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "3C0BA9ACA3C86FA8"
+					type: "item"
+					item: {
+						count: 1
+						id: "ballistix:launcherplatformtier1"
+					}
+				}
+				{
+					id: "34BEE67D213055A3"
+					type: "item"
+					item: {
+						count: 1
+						id: "ballistix:launchercontrolpaneltier1"
+					}
+				}
+				{
+					id: "10BF86323D14E2A1"
+					type: "item"
+					item: {
+						count: 1
+						id: "ballistix:missiletier1"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "372A2EF63457AAAE"
+					type: "item"
+					item: {
+						count: 1
+						id: "ballistix:missiletier1"
+					}
+					count: 2
+				}
+				{
+					id: "1D7EF028FC60585B"
+					type: "item"
+					item: {
+						count: 1
+						id: "ballistix:condensive"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "15ACF5A5E2C9CC7E"
+			x: 4.8d
+			y: 0.95d
+			dependencies: [
+				"187458FC2812A2EE"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "1A2E0CB70177E209"
+					type: "item"
+					item: {
+						count: 1
+						id: "ballistix:missiletier1"
+					}
+					count: 16L
+				}
+				{
+					id: "1EACC769E8E6C78A"
+					type: "item"
+					item: {
+						count: 1
+						id: "ballistix:condensive"
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "1C28DA5295110C9C"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 6
+				}
+			]
+		}
+		{
+			id: "304D936EFBB0499C"
+			x: 4.8d
+			y: 2.85d
+			dependencies: [
+				"187458FC2812A2EE"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "3A1B10005277F74E"
+					type: "item"
+					item: {
+						count: 1
+						id: "ballistix:breaching"
+					}
+				}
+				{
+					id: "11ECB17AC470E0ED"
+					type: "item"
+					item: {
+						count: 1
+						id: "ballistix:fragmentation"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "318D400D72247EE6"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "3979CD19BBDBCFF2"
+			x: 7.199999999999999d
+			y: 1.9d
+			dependencies: [
+				"304D936EFBB0499C"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "170DDC64C8570D86"
+					type: "item"
+					item: {
+						count: 1
+						id: "ballistix:emp"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "345A75192AF19AAD"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 6
+				}
+			]
+		}
+		{
+			id: "3540189A68CE2DC9"
+			x: 7.199999999999999d
+			y: 3.8d
+			dependencies: [
+				"304D936EFBB0499C"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "1F85519E7973D703"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(ballistix:samturret)item(ballistix:ciwsturret)item(ballistix:laserturret))"
+						}
+					}
+				}
+				{
+					id: "3596A9AFE1042324"
+					type: "item"
+					item: {
+						count: 1
+						id: "ballistix:firecontrolradar"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "15A0CB594E2BD702"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 4
+				}
+				{
+					id: "37094804856B0273"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:carbon_filter"
+					}
+				}
+			]
+		}
+		{
+			id: "1E6CAB27323D1531"
+			x: 9.6d
+			y: 1.9d
+			dependencies: [
+				"3979CD19BBDBCFF2"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "1CA41C27FABEDB2A"
+					type: "item"
+					item: {
+						count: 1
+						id: "ballistix:thermobaric"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1BF2BACFF1B06E7A"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 6
+				}
+			]
+		}
+		{
+			id: "38C39F20A674FFBC"
+			x: 12.0d
+			y: 1.9d
+			dependencies: [
+				"1E6CAB27323D1531"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "16EFAA2B6014F343"
+					type: "item"
+					item: {
+						count: 1
+						id: "ballistix:hypersonic"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1B64CE8A800E4D62"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "1D10261F4C673E58"
+			x: 14.399999999999999d
+			y: 1.9d
+			dependencies: [
+				"38C39F20A674FFBC"
+			]
+			optional: true
+			shape: "diamond"
+			tasks: [
+				{
+					id: "182C3981BBC924AA"
+					type: "item"
+					item: {
+						count: 1
+						id: "ballistix:nuclear"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3CC66A283EB1CAA2"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 10
+				}
+			]
+		}
+		{
+			id: "32A5880F1694A82C"
+			x: 16.8d
+			y: 1.9d
+			dependencies: [
+				"1D10261F4C673E58"
+			]
+			optional: true
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{
+					id: "1EE4F2F8B67757B5"
+					type: "item"
+					item: {
+						count: 1
+						id: "ballistix:largeantimatter"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "36B976FD882DAED7"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:sunshard"
+					}
+					count: 2
+				}
+				{
+					id: "1538B60CCA75611D"
+					type: "xp"
+					xp: 2000
+				}
+			]
+		}
+	]
+}

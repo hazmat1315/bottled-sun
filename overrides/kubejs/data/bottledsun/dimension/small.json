@@ -1,0 +1,22 @@
+{
+ "type": "bottledsun:small",
+ "generator": {
+  "type": "minecraft:flat",
+  "settings": {
+   "biome": "bottledsun:small",
+   "features": true,
+   "lakes": false,
+   "layers": [
+    {
+     "block": "minecraft:air",
+     "height": 48
+    },
+    {
+     "block": "bottledsun:sm_silicon",
+     "height": 16
+    }
+   ],
+   "structure_overrides": []
+  }
+ }
+}

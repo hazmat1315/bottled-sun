@@ -1,0 +1,147 @@
+{
+ "type": "bottledsun:deep",
+ "generator": {
+  "type": "minecraft:noise",
+  "settings": "bottledsun:deep",
+  "biome_source": {
+   "type": "minecraft:multi_noise",
+   "biomes": [
+    {
+     "biome": "bottledsun:deep_shelf",
+     "parameters": {
+      "temperature": [
+       -2.0,
+       2.0
+      ],
+      "humidity": [
+       -2.0,
+       2.0
+      ],
+      "continentalness": [
+       0.42,
+       2.0
+      ],
+      "erosion": [
+       -2.0,
+       2.0
+      ],
+      "depth": 0.0,
+      "weirdness": [
+       -2.0,
+       2.0
+      ],
+      "offset": 0.0
+     }
+    },
+    {
+     "biome": "bottledsun:deep_slope",
+     "parameters": {
+      "temperature": [
+       -2.0,
+       0.18
+      ],
+      "humidity": [
+       -2.0,
+       2.0
+      ],
+      "continentalness": [
+       0.13,
+       0.42
+      ],
+      "erosion": [
+       -2.0,
+       2.0
+      ],
+      "depth": 0.0,
+      "weirdness": [
+       -2.0,
+       2.0
+      ],
+      "offset": 0.0
+     }
+    },
+    {
+     "biome": "bottledsun:deep_trench",
+     "parameters": {
+      "temperature": [
+       -2.0,
+       0.38
+      ],
+      "humidity": [
+       -2.0,
+       2.0
+      ],
+      "continentalness": [
+       -2.0,
+       0.13
+      ],
+      "erosion": [
+       -2.0,
+       2.0
+      ],
+      "depth": 0.0,
+      "weirdness": [
+       -2.0,
+       2.0
+      ],
+      "offset": 0.0
+     }
+    },
+    {
+     "biome": "bottledsun:deep_garden",
+     "parameters": {
+      "temperature": [
+       0.18,
+       2.0
+      ],
+      "humidity": [
+       -2.0,
+       2.0
+      ],
+      "continentalness": [
+       0.13,
+       0.42
+      ],
+      "erosion": [
+       -2.0,
+       2.0
+      ],
+      "depth": 0.0,
+      "weirdness": [
+       -2.0,
+       2.0
+      ],
+      "offset": 0.0
+     }
+    },
+    {
+     "biome": "bottledsun:deep_garden",
+     "parameters": {
+      "temperature": [
+       0.38,
+       2.0
+      ],
+      "humidity": [
+       -2.0,
+       2.0
+      ],
+      "continentalness": [
+       -2.0,
+       0.13
+      ],
+      "erosion": [
+       -2.0,
+       2.0
+      ],
+      "depth": 0.0,
+      "weirdness": [
+       -2.0,
+       2.0
+      ],
+      "offset": 0.0
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "structures": [
+  {
+   "structure": "bottledsun:space_mars_greenhouse",
+   "weight": 1
+  },
+  {
+   "structure": "bottledsun:space_mars_relay",
+   "weight": 1
+  },
+  {
+   "structure": "bottledsun:space_mars_convoy",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 15,
+  "separation": 7,
+  "salt": 21871987,
+  "exclusion_zone": {
+   "other_set": "northstar:martian_base",
+   "chunk_count": 5
+  }
+ }
+}

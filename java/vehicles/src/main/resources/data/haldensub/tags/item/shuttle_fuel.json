@@ -1,0 +1,24 @@
+{
+ "values": [
+  {
+   "id": "minecraft:blaze_rod",
+   "required": false
+  },
+  {
+   "id": "tfmg:coal_coke",
+   "required": false
+  },
+  {
+   "id": "tfmg:coal_coke_block",
+   "required": false
+  },
+  {
+   "id": "bottledsun:cinder",
+   "required": false
+  },
+  {
+   "id": "bottledsun:helium3",
+   "required": false
+  }
+ ]
+}

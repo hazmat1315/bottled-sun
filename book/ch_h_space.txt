@@ -1,0 +1,163 @@
+SPACE LIFE: FACTS AND DRAFT QUESTS FOR THE QUEST WRITER
+All numbers come from server_scripts/61_space_life.js and space2.py. Lines marked (check) were not seen in the game yet.
+Goes after the existing [space] chapter "Upwards" (u0, u_suit, u_rocket, u_moon, u_rocks, u_far, u_drone, u_up). Everything here is optional.
+
+==================================================================
+A. FACTS
+==================================================================
+FIRST TIME IN SPACE
+- You are handed 3 Survey Beacons and a Relay Mast, once.
+- /jobs is the board. /survey is the list of places. An arrow at the bottom of the screen points at whatever is marked. /survey stop turns it off.
+
+PLACES (16 to survey: 13 new, the old station, and Northstar's own two bases)
+- Orbit: Revision Seven (the station), HFV Second Shift, The Breaker's Yard, Ring Road. New ones float between height 60 and 170.
+- Moon: Outpost Three, The Buried Observatory, HFV This Way Up, The Lunar Base.
+- Mars: New Hope Gardens, Relay One, The Lost Convoy, The Martian Base.
+- Venus: The Acid-Proof Refinery, HMS Buoyant.
+- Mercury: The Solar Foundry, The Shadow Vault.
+- What each is good for: Outpost = helium-3. Observatory = beacons and black boxes. This Way Up = plastic and titanium sheet. Gardens = Martian seeds and saplings. Relay One = advanced circuits and masts. Convoy = Martian steel. Refinery = flasks and plastic. Buoyant = gold, emeralds, patents. Foundry = tungsten and Bottled Flares. Vault = patents. Second Shift = bulk ingots. Yard = salvage. Ring Road = cake, discs, helium-3.
+- Each has a lectern with a log. Together they tell the story of Revision 7 (below).
+
+SURVEY LOG
+- Plant a Survey Beacon anywhere inside. First of a kind: 6 tokens (8 on Mars, 9 on Venus and Mercury). Same kind again somewhere else: 3.
+- /survey, then [find]: marks the nearest one for 3 tokens. Free once 12 people are rescued. Black Boxes also mark one for free if you open them in space.
+- Finish a planet: 10 tokens, a Lost Patent, and its rule stops applying to you for good. Orbit: flares do not burn. Moon: micrometeorites miss, and digging is faster still. Mars: storms do not blind. Venus: acid does nothing. Mercury: daylight does not burn.
+- Finish all 16: 30 tokens, a Sunshard, and free flight on every planet and in orbit.
+- Surveying the old station also hands over the Revision 7 notes, in case they were missed.
+
+DISTRESS CALLS (all five places)
+- First one about 4 minutes after arriving, then every 14 to 23 minutes spent there. 130 to 260 blocks away. They wait 25 minutes.
+- Some hatches are jammed: click the pod while it sparkles GREEN, three times. A wrong click starts again. A Bottled Flare opens it at once.
+- Then pick one. Rescue the crew: 3 or more tokens and a new name in the canteen. Take the cargo: a barrel of goods and a Black Box.
+- People rescued: 2 = jobs pay 2 more tokens. 5 = a fourth job on the board. 8 = jobs ask for a quarter fewer goods. 12 = free charts. /jobs crew lists everyone.
+- Combat on: claim jumpers turn up about 6 times in 10, never more than six. They scale with the stage. Combat off: nobody comes, and jammed hatches are twice as common.
+
+RELAY MAST
+- Right-click: hands in goods you carry and shows the board. On a barrel it also takes goods from belts and pipes, checked every 10 seconds, and catches flares and lightning in empty flasks.
+- One on every planet is a good idea. One at home works for samples too.
+
+JOBS
+- Three at a time. Deliver goods to a planet, bring samples home, survey a new place, put a mast at a marked spot, answer a call, or (combat on only) clear a spot of claim jumpers.
+- 5 to 8 tokens, plus 2 or 3 for the far planets, plus 1 for every 3 stages. Some add a patent, helium-3 or flasks. Only planets you have visited. They never expire. Three swaps a day.
+- 4 jobs: The Long Ear. 9 jobs: the Meteor Net. 15 jobs: the Flare Sail. All three go on the Bottle Plinth.
+  Long Ear: calls twice as often, pods pay more. Meteor Net: bigger meteorites. Flare Sail: masts catch double, and each flare boosts the Intake for 3 minutes.
+- Every 10th job after that: a patent and a cake.
+
+WEATHER (only counts down while somebody is there)
+- Moon, meteor shower: first after 10 minutes, then every 22 to 35. 30 seconds of warning. 5 to 9 meteorites, 26 to 60 blocks away, never on anything built. Crush Meteorite for titanium, osmium, gold, sometimes helium-3 or a diamond.
+- Orbit and Mercury, solar flare: first after 8 minutes, then every 18 to 30. 45 seconds of warning, 60 seconds long. Get under a solid roof. Glass does not count. Fills a flask every 10 seconds in each mast's barrel, or in your hand if you stand outside.
+- Venus, lightning: first after 7 minutes, then every 13 to 21. Lasts 48 seconds. Hits masts first. Bare ground turns to ore. It can also hit someone holding an empty flask. That someone gets a full flask and a haircut.
+- Mars: every dust storm (6 minutes apart, 1 minute long) uncovers a buried crate or two near you. They glitter.
+
+BOTTLED FLARE (keeps the flask)
+- Use it anywhere: the Works Intake runs at double speed for 3 minutes. On a Drone Pad: the drone comes home now. On a jammed pod: opens it. In a mixer with 4 Moon sand: 3 helium-3.
+
+STORY OF REVISION 7, IN ORDER
+- Mr. Halden puts the sun in orbit, because space is cold and nobody lives there to complain. Space is not cold. Space is EMPTY, which makes it a very good thermos. He had put a kettle in a thermos.
+- The cooling fins never arrive (Second Shift turns round, This Way Up follows its own arrow into the Moon). The Gardens send strawberries. The Refinery sends paint. Relay One forwards the last message: it is getting beautifuller. Head Office is at lunch.
+- It runs for nine seconds. The Yard buys the wreck. "Condition: warm."
+- The Observatory counted seven dark suns hanging in a row, with a gap for number eight. They buried it to stop them looking. (Leads to the Long Dark.)
+- The Vault holds a drawing on the back of a menu: a shell of mirrors round the real sun, filed under LATER. (Leads to the Dyson swarm.)
+
+RECIPES
+- 4 Survey Beacons: glowstone, Northstar circuit, 2 titanium ingots.
+- 2 Relay Masts: lightning rod, circuit, 2 titanium ingots, 3 works plating.
+- 4 Empty Flare Flasks: 7 tinted glass, 1 titanium ingot.
+
+==================================================================
+B. DRAFT QUESTS
+==================================================================
+Tasks written ('adv', id, text) use silent advancements that 61_space_life.js grants, so they tick themselves off. All work with combat off.
+Never use bottledsun:space/jumpers as a requirement: it can only be earned with combat on.
+
+h_start | Work Has Followed You | There is a jobs board in space | needs u_moon
+Type &b/jobs&r for the jobs board. You came all this way to get away from the clipboard, and it got here first.
+Right-click a Relay Mast to hand things in. Put it on a barrel and the belts can do the handing.
+  TASKS ['bottledsun:relay_mast']   REWARDS ['4 bottledsun:survey_beacon']
+
+h_job | Paid In Tokens | And exposure. Mostly to radiation. | needs h_start
+Three jobs hang on the board and none of them expire. If you do not fancy one, swap it. The clerk allows three a day and enjoys saying no to the fourth.
+  TASKS [('adv','bottledsun:space/job','Finish a job')]   REWARDS ['6 bottledsun:works_token']
+
+h_fit | Long Service Award | You get a gadget. The clerk gets your parking space. | needs h_job
+Four jobs earn you The Long Ear, nine the Meteor Net and fifteen the Flare Sail. Fit them to the Bottle Plinth and they work for ever, unlike the clerk.
+  TASKS [('adv','bottledsun:space/fitting','Fit one to the Bottle Plinth')]   REWARDS ['8 bottledsun:works_token']
+
+h_jobs | Employee Of The Orbit | There is a plaque. It is you, but sideways. | needs h_fit
+Fifteen jobs. You now know more about interplanetary cake delivery than anyone alive.
+  TASKS [('adv','bottledsun:space/jobs','Finish 15 jobs')]   REWARDS ['bottledsun:sealed_patent', '16 bottledsun:works_token']
+
+h_call | Mayday, Mayday | Also, they are out of milk | needs h_start
+Sometimes the radio crackles. Follow the arrow and you will find a pod with a face in the window. If the hatch is jammed, click it three times, each time while it sparkles green. If you click on red, it starts again.
+Then choose: the people, or their stuff.
+  TASKS [('adv','bottledsun:space/rescue','Rescue somebody')]   REWARDS ['4 minecraft:cake']
+
+h_crew | A Full Canteen | Somebody has to feed them. It is you. | needs h_call
+Everyone you rescue joins the Works. At two, every job pays 2 more tokens. At five, the board has a fourth job. At eight, jobs ask for a quarter less. At twelve, /survey charts are free.
+/jobs crew tells you who they are. Colin is fine.
+  TASKS [('adv','bottledsun:space/crew','Rescue five people')]   REWARDS ['32 create:builders_tea', '12 bottledsun:works_token']
+
+h_survey | You Are Here | Stick a flag in it | needs h_start
+Halden left wrecks and buildings on every planet. Find one, walk in and plant a Survey Beacon, and you get paid for it.
+/survey lists the places. [find] points at the nearest, for three tokens.
+  TASKS [('adv','bottledsun:space/survey','Survey one place')]   REWARDS ['bottledsun:black_box']
+
+h_box | The Black Box | It is orange. Do not start. | needs h_survey
+It plays the last thing they said, then marks somewhere you have not been yet. Open it in space. At home it is just a sad radio play.
+  TASKS ['bottledsun:black_box']   REWARDS ['4 bottledsun:survey_beacon']
+
+h_moon | The Moon, Finished | Four places and one odd cellar | needs h_survey
+An outpost, an observatory somebody buried on purpose, a freighter that followed its own arrow, and a base that was not ours and has nicer carpets.
+In the observatory, go down to the cellar. Count the balls. Then count them again.
+  TASKS [('adv','bottledsun:space/charted_moon','Survey all of the Moon')]   REWARDS ['16 bottledsun:helium3']
+
+h_orbit | Orbit, Finished | Parking was awful | needs h_survey
+The station, a cargo ship, a scrapyard and a ring road. The ring road has no exit. The committee is aware.
+  TASKS [('adv','bottledsun:space/charted_orbit','Survey everything in orbit')]   REWARDS ['16 bottledsun:works_token']
+
+h_mars | Mars, Finished | Beryl says well done | needs h_survey
+A greenhouse run by a tree, a tower run by a kettle, and three rovers that spent a week following their own tracks.
+  TASKS [('adv','bottledsun:space/charted_mars','Survey all of Mars')]   REWARDS ['16 northstar:martian_steel_ingot']
+
+h_venus | Venus, Finished | Nice weather for a statue | needs h_survey
+An acid-proof refinery with one door they forgot, and an airship that sank. Once you have seen both, the acid leaves you alone for good.
+  TASKS [('adv','bottledsun:space/charted_venus','Survey all of Venus')]   REWARDS ['8 bottledsun:flare_flask']
+
+h_mercury | Mercury, Finished | Halden's bottom drawer | needs h_survey
+A foundry that melts metal with a mirror, and a black wedge that brings its own shade. Read drawer seven. He was still working on it.
+  TASKS [('adv','bottledsun:space/charted_mercury','Survey all of Mercury')]   REWARDS ['16 northstar:tungsten_ingot']
+
+h_all | Cartographer | Every mistake, on one map | needs h_moon, h_orbit, h_mars, h_venus, h_mercury | big, gear shape
+Sixteen places where it nearly worked. You now have the full set, and you can fly wherever there is no ground.
+The observatory counted seven dark suns. Your map has room for one more. Funny, that.
+  TASKS [('adv','bottledsun:space/charted_all','Survey everything')]   REWARDS ['64 minecraft:firework_rocket', '32 bottledsun:works_token']
+
+h_rain | Free Delivery | From quite high up | needs h_start
+Every half hour or so the Moon gets rocks thrown at it. You get 30 seconds to find a roof. Afterwards the rocks are yours, and they crush into titanium and other useful things.
+They never land on anything you built.
+  TASKS [('adv','bottledsun:space/meteor','Sit through a meteor shower'), '8 bottledsun:meteor_ore']   REWARDS ['8 northstar:titanium_ingot']
+
+h_flare | Bottling It | The clue was in the name of the game | needs h_start
+Put empty flasks in the barrel under a Relay Mast, in orbit or on Mercury. A solar flare fills them up. On Venus, lightning does it.
+If you are in a hurry, hold a flask and stand outside. It works, and it hurts.
+  TASKS [('adv','bottledsun:space/flare','Catch a flare')]   REWARDS ['8 bottledsun:flare_flask']
+
+h_flare2 | What To Do With A Spare Sunrise | Four ways to use one | needs h_flare
+Use one anywhere and the Works Intake runs double for three minutes. Use it on a Drone Pad and the drone comes home early, or on a jammed hatch and it opens. Mix one with four Moon sand to get helium-3.
+You get the flask back every time.
+  TASKS ['bottledsun:flare_flask_full']   REWARDS ['8 bottledsun:works_token']
+
+h_dust | X Marks The Square | The storm does the digging | needs u_far
+When a dust storm on Mars blows over, look for something glittering in the sand. It is a buried crate.
+  TASKS [('adv','bottledsun:space/crate','Open a buried crate')]   REWARDS ['2 bottledsun:black_box']
+
+h_ship | Somewhere To Sit | Two seats and a laser | needs h_start
+A Shuttle flies in any direction in orbit and on every planet. At home it only hovers a few blocks up, so do not fly out of the bottom of orbit. You would land at home and leave your rocket behind.
+Right-click it with fuel in your hand. Helium-3 is best by a long way, then Cinder and Coal Coke blocks. Hold left click to fire the laser, which mines ore and rock up to 24 blocks away and puts it straight in the hold.
+Mend the hull with metal plates.
+  TASKS ['haldensub:shuttle']   REWARDS ['16 bottledsun:helium3']
+
+h_haul | Moving House | Bring all of it | needs h_ship
+The Hauler seats four and carries twice what the Shuttle does. It is slower and it turns like a warehouse.
+You build it out of a Shuttle, so empty the hold first.
+  TASKS ['haldensub:hauler']   REWARDS ['12 bottledsun:works_token']

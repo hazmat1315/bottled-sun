@@ -1,0 +1,99 @@
+{
+ "has_precipitation": false,
+ "temperature": 0.5,
+ "downfall": 0.0,
+ "effects": {
+  "fog_color": 133654,
+  "sky_color": 5,
+  "water_color": 1325670,
+  "water_fog_color": 199964,
+  "particle": {
+   "options": {
+    "type": "minecraft:white_ash"
+   },
+   "probability": 0.016
+  },
+  "mood_sound": {
+   "sound": "minecraft:ambient.cave",
+   "tick_delay": 6000,
+   "block_search_extent": 8,
+   "offset": 2.0
+  },
+  "additions_sound": {
+   "sound": "minecraft:ambient.underwater.loop.additions.ultra_rare",
+   "tick_chance": 0.0009
+  }
+ },
+ "carvers": {},
+ "features": [
+  [],
+  [],
+  [],
+  [],
+  [
+   "bottledsun:deep/smoker"
+  ],
+  [],
+  [
+   "bottledsun:deep/coal_ore",
+   "bottledsun:deep/iron_ore",
+   "bottledsun:deep/copper_ore",
+   "bottledsun:deep/gold_ore",
+   "bottledsun:deep/redstone_ore",
+   "bottledsun:deep/lapis_ore",
+   "bottledsun:deep/diamond_ore",
+   "bottledsun:deep/zinc_ore",
+   "bottledsun:deep/lead_ore",
+   "bottledsun:deep/osmium_ore",
+   "bottledsun:deep/tin_ore",
+   "bottledsun:deep/nickel_ore",
+   "bottledsun:deep/nodule_field",
+   "bottledsun:deep/bubble_vent",
+   "bottledsun:res/deep_trench/nodule_ore",
+   "bottledsun:res/deep_trench/vent_crystal"
+  ],
+  [],
+  [],
+  [
+   "bottledsun:deep/nodule_lumps",
+   "bottledsun:deep/crystals",
+   "bottledsun:res/deep_trench/smoker_vent_seabed",
+   "bottledsun:res/deep_trench/smoker_vent_seabed_3"
+  ],
+  []
+ ],
+ "spawners": {
+  "ambient": [],
+  "axolotls": [],
+  "creature": [],
+  "misc": [],
+  "monster": [
+   {
+    "type": "minecraft:drowned",
+    "weight": 8,
+    "minCount": 1,
+    "maxCount": 1
+   }
+  ],
+  "underground_water_creature": [
+   {
+    "type": "minecraft:glow_squid",
+    "weight": 10,
+    "minCount": 1,
+    "maxCount": 3
+   }
+  ],
+  "water_ambient": [],
+  "water_creature": []
+ },
+ "spawn_costs": {
+  "minecraft:drowned": {
+   "charge": 1.0,
+   "energy_budget": 0.1
+  },
+  "minecraft:glow_squid": {
+   "charge": 0.8,
+   "energy_budget": 0.25
+  }
+ }
+}

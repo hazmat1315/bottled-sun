@@ -1,0 +1,120 @@
+{
+ "type": "bottledsun:crater",
+ "generator": {
+  "type": "minecraft:noise",
+  "settings": "bottledsun:crater",
+  "biome_source": {
+   "type": "minecraft:multi_noise",
+   "biomes": [
+    {
+     "biome": "bottledsun:crater_bowl",
+     "parameters": {
+      "temperature": [
+       -2.0,
+       2.0
+      ],
+      "humidity": [
+       -2.0,
+       2.0
+      ],
+      "continentalness": [
+       -0.42,
+       2.0
+      ],
+      "erosion": [
+       -2.0,
+       2.0
+      ],
+      "depth": 0.0,
+      "weirdness": [
+       -2.0,
+       2.0
+      ],
+      "offset": 0.0
+     }
+    },
+    {
+     "biome": "bottledsun:crater_drift",
+     "parameters": {
+      "temperature": [
+       -0.13,
+       0.17
+      ],
+      "humidity": [
+       -2.0,
+       2.0
+      ],
+      "continentalness": [
+       -2.0,
+       -0.42
+      ],
+      "erosion": [
+       -2.0,
+       2.0
+      ],
+      "depth": 0.0,
+      "weirdness": [
+       -2.0,
+       2.0
+      ],
+      "offset": 0.0
+     }
+    },
+    {
+     "biome": "bottledsun:crater_shards",
+     "parameters": {
+      "temperature": [
+       0.17,
+       2.0
+      ],
+      "humidity": [
+       -2.0,
+       2.0
+      ],
+      "continentalness": [
+       -2.0,
+       -0.42
+      ],
+      "erosion": [
+       -2.0,
+       2.0
+      ],
+      "depth": 0.0,
+      "weirdness": [
+       -2.0,
+       2.0
+      ],
+      "offset": 0.0
+     }
+    },
+    {
+     "biome": "bottledsun:crater_bloom",
+     "parameters": {
+      "temperature": [
+       -2.0,
+       -0.13
+      ],
+      "humidity": [
+       -2.0,
+       2.0
+      ],
+      "continentalness": [
+       -2.0,
+       -0.42
+      ],
+      "erosion": [
+       -2.0,
+       2.0
+      ],
+      "depth": 0.0,
+      "weirdness": [
+       -2.0,
+       2.0
+      ],
+      "offset": 0.0
+     }
+    }
+   ]
+  }
+ }
+}

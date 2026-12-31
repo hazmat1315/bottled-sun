@@ -1,0 +1,2 @@
+# lets KubeJS scripts call getIntegrity(), getDepth() and friends on the submarine
++ works.halden.sub

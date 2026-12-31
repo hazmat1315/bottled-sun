@@ -1,0 +1,222 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "26_under"
+	group: "3AE68615B6C7B912"
+	icon: {
+		count: 1
+		id: "bottledsun:pit_cage"
+	}
+	id: "3AB3C6D585111D08"
+	order_index: 26
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1995115728954A45"
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"3399561B51E88A8B"
+			]
+			optional: true
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "18A1220BAF6F39A0"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:pit_cage"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "365DFD39BBD7A6EA"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:coolant_cell"
+					}
+					count: 6
+				}
+				{
+					id: "1B80CF6B5FE7E87B"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "34B4AA80197AF639"
+			x: 2.4d
+			y: 0.0d
+			dependencies: [
+				"1995115728954A45"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "18F73DD82DB380BA"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:coolant_cell"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "10F413D0E6610BD3"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "35DD085753DCB71A"
+			x: 4.8d
+			y: -1.9d
+			dependencies: [
+				"34B4AA80197AF639"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "1F594552736EB55C"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:coolant_post"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "32AC7C832552A49D"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:coolant_cell"
+					}
+					count: 12
+				}
+			]
+		}
+		{
+			id: "3BF75CDDE53A051E"
+			x: 4.8d
+			y: 0.0d
+			dependencies: [
+				"34B4AA80197AF639"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "385EE0F08D278D96"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:cinder"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "32F6F825400F237A"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 3
+				}
+			]
+		}
+		{
+			id: "3FBAA06C8532AAAB"
+			x: 4.8d
+			y: 1.9d
+			dependencies: [
+				"34B4AA80197AF639"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "10E4BCEB848A2FE2"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(bottledsun:lost_machine)item(bottledsun:salvage))"
+						}
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3075EAC9B00C7813"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:sealed_patent"
+					}
+				}
+			]
+		}
+		{
+			id: "3D05DE850155741B"
+			x: 7.199999999999999d
+			y: -0.95d
+			dependencies: [
+				"35DD085753DCB71A"
+				"3BF75CDDE53A051E"
+			]
+			optional: true
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [
+				{
+					id: "192A14B4902C84E3"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:notes_3"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "116BBAC7F1FD6A1C"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 10
+				}
+				{
+					id: "1F97792C1E1984B3"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:sealed_patent"
+					}
+				}
+				{
+					id: "10888C2F943C35D5"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+	]
+}

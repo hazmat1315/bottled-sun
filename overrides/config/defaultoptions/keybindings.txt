@@ -69,7 +69,7 @@ key_key.sophisticatedcore.transfer_to_storage:key.keyboard.left.bracket:NONE
 key_key.sophisticatedcore.transfer_to_inventory:key.keyboard.right.bracket:NONE
 key_key.ntgl.reload:key.keyboard.r:NONE
 key_key.ntgl.unload:key.keyboard.r:ALT
-key_key.ntgl.attachments:key.keyboard.z:NONE
+key_key.ntgl.attachments:key.keyboard.semicolon:NONE
 key_key.ntgl.inspect:key.keyboard.h:NONE
 key_key.ntgl.fire_select:key.keyboard.g:NONE
 key_key.ntgl.ammo_select:key.keyboard.y:NONE
@@ -185,7 +185,7 @@ key_key.tacz.fire_select.desc:key.keyboard.g:NONE
 key_key.tacz.melee.desc:key.keyboard.v:NONE
 key_key.tacz.zoom.desc:key.keyboard.x:NONE
 key_key.tacz.interact.desc:key.keyboard.i:NONE
-key_key.tacz.refit.desc:key.keyboard.z:NONE
+key_key.tacz.refit.desc:key.keyboard.semicolon:NONE
 key_key.tacz.open_config.desc:key.keyboard.unknown:NONE
 key_key.tacz.shoot.desc:key.mouse.left:NONE
 key_key.mekanism.mode:key.keyboard.n:NONE
@@ -308,3 +308,6 @@ key_key.constructionstick.open_gui:key.keyboard.period:NONE
 key_key.constructionstick.undo:key.keyboard.unknown:NONE
 key_key.constructionstick.show_previous:key.keyboard.unknown:NONE
 key_key.entityculling.toggle:key.keyboard.unknown:NONE
+key_keybinds.combat_roll.roll:key.keyboard.z:NONE
+key_key.haldensub.dive:key.keyboard.left.alt:NONE
+key_key.haldensub.boost:key.keyboard.r:NONE

@@ -1,0 +1,337 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "14_power"
+	group: "3AE68615B6C7B912"
+	icon: {
+		count: 1
+		id: "create:large_cogwheel"
+	}
+	id: "33C7EDAB2D117DBE"
+	order_index: 14
+	quest_links: [ ]
+	quests: [
+		{
+			id: "15A1BC06E78010D1"
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"14673C20CFC9B1E5"
+			]
+			optional: true
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3013881523303F83"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1668B9A30A89358E"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:stressometer"
+					}
+				}
+			]
+		}
+		{
+			id: "3DD5FF3EBE879247"
+			x: 2.4d
+			y: -1.9d
+			dependencies: [
+				"15A1BC06E78010D1"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "3049D98B2B1B827C"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:large_water_wheel"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "314B648055D75389"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:large_water_wheel"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "32016141F290F496"
+			x: 2.4d
+			y: 0.0d
+			dependencies: [
+				"15A1BC06E78010D1"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "1A80DA7DFFBCC7D9"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(create:white_sail)item(create:sail_frame))"
+						}
+					}
+					count: 64L
+				}
+			]
+			rewards: [
+				{
+					id: "3413B12988B33FFB"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:sail_frame"
+					}
+					count: 32
+				}
+			]
+		}
+		{
+			id: "19DAFB4FA1D1776C"
+			x: 4.8d
+			y: 0.0d
+			dependencies: [
+				"32016141F290F496"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "14E9A76EB3C85648"
+					type: "item"
+					item: {
+						count: 1
+						id: "createdieselgenerators:bulk_fermenter"
+					}
+				}
+				{
+					id: "129D8B64B540244C"
+					type: "item"
+					item: {
+						count: 1
+						id: "createdieselgenerators:diesel_engine"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3E57155C7EA9A832"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					count: 32
+				}
+			]
+		}
+		{
+			id: "30CDC3E945C1F2C3"
+			x: 4.8d
+			y: -1.9d
+			dependencies: [
+				"3DD5FF3EBE879247"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "144B1BBE42A3FC11"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:steam_engine"
+					}
+					count: 9L
+				}
+			]
+			rewards: [
+				{
+					id: "127F8C5A1DAA5E1E"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:fluid_tank"
+					}
+					count: 9
+				}
+			]
+		}
+		{
+			id: "1029A21CF26E9819"
+			x: 2.4d
+			y: 1.9d
+			dependencies: [
+				"15A1BC06E78010D1"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "34F1CBCD0F0BA430"
+					type: "item"
+					item: {
+						count: 1
+						id: "createaddition:alternator"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "164CFEAFE60DE515"
+					type: "item"
+					item: {
+						count: 1
+						id: "createaddition:connector"
+					}
+					count: 4
+				}
+				{
+					id: "3DF66C6BEB8B9A7C"
+					type: "item"
+					item: {
+						count: 1
+						id: "createaddition:copper_spool"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "12BA0827E850609F"
+			x: 4.8d
+			y: 1.9d
+			dependencies: [
+				"1029A21CF26E9819"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "157D7982FA29C008"
+					type: "item"
+					item: {
+						count: 1
+						id: "createaddition:tesla_coil"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1166E4321A9DB970"
+					type: "item"
+					item: {
+						count: 1
+						id: "createaddition:electrum_ingot"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3A2CCBBF2A578546"
+			x: 7.199999999999999d
+			y: 0.0d
+			dependencies: [
+				"19DAFB4FA1D1776C"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "3C59BE86BED791E1"
+					type: "item"
+					item: {
+						count: 1
+						id: "createdieselgenerators:huge_diesel_engine"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "1B00C1E0E5CF2474"
+					type: "item"
+					item: {
+						count: 1
+						id: "createdieselgenerators:engine_piston"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "1321796E4E391C71"
+			x: 9.6d
+			y: 0.0d
+			dependencies: [
+				"3A2CCBBF2A578546"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "35A92DDC08515243"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(tfmg:regular_engine)item(tfmg:turbine_engine)item(tfmg:large_engine)item(tfmg:simple_large_engine))"
+						}
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "37DAB4AE8F98B408"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:steel_mechanism"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "31BBC0708958B23F"
+			x: 12.0d
+			y: 0.0d
+			dependencies: [
+				"1321796E4E391C71"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "3791D1304FDE5681"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:gas_burning_generator"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "35E95E99600C312F"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_speed"
+					}
+				}
+			]
+		}
+	]
+}

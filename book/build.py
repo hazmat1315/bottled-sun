@@ -1,7 +1,9 @@
 import sys,os,json,hashlib,re,random
 HERE=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,HERE); os.chdir(os.path.dirname(HERE))
-import dsl,ch_a,ch_b,ch_c,ch_d,ch_e,ch_f
-CH=dsl.CH; OUT="overrides/config/ftbquests/quests/"
+import dsl,ch_a,ch_b,ch_c,ch_d,ch_e,ch_f,ch_k,ch_m,ch_z
+CH=dsl.CH
+main=[c for c in CH if c["group"]=="main"]; side=[c for c in CH if c["group"]!="main"]
+CH[:]=main+side; OUT="overrides/config/ftbquests/quests/"
 def hid(s):
     h=hashlib.sha256(("bottledsun/"+s).encode()).hexdigest()[:16].upper(); return "%016X"%((int(h,16)&0x3FFFFFFFFFFFFFFF)|0x1000000000000000)
 ids=set(json.load(open("data/item_ids.json"))["item"]); tags=json.load(open("data/item_tags.json"))["item"]
@@ -9,6 +11,7 @@ tiers={int(k):set(v) for k,v in json.load(open("data/tiers.json")).items()}
 CORE=['andesite_core','brass_core','deep_core','pressure_core','logic_core','fissile_core','critical_core','plasma_core']
 for i,k in enumerate(CORE): tiers[i+1]|={'bottledsun:'+k}
 for t in tiers.values(): t.add('bottledsun:works_token')
+for _t in range(9,14): tiers[_t].add('bottledsun:bottled_sun')
 err=[]
 def parse(s):
     c=s.startswith("!"); s=s.lstrip("!"); m=re.match(r"(\d+) (.*)",s); n,i=(int(m[1]),m[2]) if m else (1,s)
@@ -43,6 +46,8 @@ soft=[]
 groups={"main":hid("group/main"),"side":hid("group/side")}
 allq={q["key"]:(c,q) for c in CH for q in c["q"]}
 TASKID={}
+_n=[q['key'] for c in CH for q in c['q']]
+for _k in {k for k in _n if _n.count(k)>1}: err.append('duplicate key '+_k)
 for c in CH:
     qs=c["q"]; by={q["key"]:q for q in qs}
     # ---- layered layout
@@ -137,4 +142,11 @@ if __name__=="__main__":
     for n,c in enumerate(CH):
         open(OUT+f"chapters/{n:02d}_{c['key']}.snbt","w").write(snb({"default_hide_dependency_lines":False,"default_quest_shape":"","filename":f"{n:02d}_{c['key']}","group":groups[c["group"]],"icon":item(c["icon"]),"id":hid("ch/"+c["key"]),"order_index":n,"quest_links":[],"quests":c["_out"]})+"\n")
     open(OUT+"lang/en_us.snbt","w").write(snb(dict(sorted(lang.items())))+"\n")
+    os.makedirs("overrides/kubejs/config",exist_ok=True); json.dump({"quests":[hid("q/"+q["key"]) for c in CH for q in c["q"] if any(isinstance(t,tuple) and t[0]=="kill" for t in q["tasks"])]},open("overrides/kubejs/config/bottledsun_kills.json","w"),indent=1)
     print("quests",sum(len(c["q"]) for c in CH)); print("ERRORS",len(err)); [print("  ",e) for e in err]; print("TIER WARNINGS",len(soft)); [print("  ",e) for e in soft]
+if __name__=="__main__":
+  os.makedirs("reviews",exist_ok=True)
+  with open("reviews/book.txt","w") as f:
+    for c in CH:
+        f.write(f"\n=================== [{c['key']}] {c['title']} ({c['group']}, tier {c['tier']})\n")
+        for q in c["q"]: f.write(f"\n--- {q['key']} | {q['title']} | {q['sub']} | needs {q['deps']}{' (optional)' if q.get('opt') else ''}\n"+"\n".join(q["desc"])+f"\n  TASKS {q['tasks']}\n  REWARDS {q['rewards']}\n")

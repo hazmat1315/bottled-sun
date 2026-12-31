@@ -1,9 +1,9 @@
 // Bottled Sun: take the grind out of the first hours
 ServerEvents.recipes(event => {
-  const I = i => ({ item: i }), T = t => ({ tag: t })
-  const RID = id => 'bottledsun:easy/' + id
-  const rm = ids => ids.forEach(id => event.remove({ id: id }))
-  const mix = (id, type, ins, res, heat) => { let j = { type: 'create:' + type, ingredients: ins, results: res }; if (heat) j.heat_requirement = heat; event.custom(j).id(RID(id)) }
+  let I = i => ({ item: i }), T = t => ({ tag: t })
+  let RID = id => 'bottledsun:easy/' + id
+  let rm = ids => ids.forEach(id => event.remove({ id: id }))
+  let mix = (id, type, ins, res, heat) => { let j = { type: 'create:' + type, ingredients: ins, results: res }; if (heat) j.heat_requirement = heat; event.custom(j).id(RID(id)) }
 
   // cheaper andesite alloy
   rm(['create:crafting/materials/andesite_alloy', 'create:crafting/materials/andesite_alloy_from_zinc', 'create:mixing/andesite_alloy', 'create:mixing/andesite_alloy_from_zinc'])
@@ -15,8 +15,8 @@ ServerEvents.recipes(event => {
 
   // precision mechanisms: two passes, never fails
   rm(['create:sequenced_assembly/precision_mechanism'])
-  const PM = 'create:incomplete_precision_mechanism'
-  const dep = x => ({ type: 'create:deploying', ingredients: [I(PM), x], results: [{ id: PM }] })
+  let PM = 'create:incomplete_precision_mechanism'
+  let dep = x => ({ type: 'create:deploying', ingredients: [I(PM), x], results: [{ id: PM }] })
   event.custom({ type: 'create:sequenced_assembly', ingredient: T('c:plates/gold'), loops: BSD.pmLoops, transitional_item: { id: PM }, results: BSD.pmChance >= 1 ? [{ id: 'create:precision_mechanism', count: BSD.n === 0 ? 2 : 1 }] : [{ id: 'create:precision_mechanism', chance: BSD.pmChance * 100 }, { id: 'create:golden_sheet', chance: (1 - BSD.pmChance) * 100 }], sequence: [dep(I('create:cogwheel')), dep(I('create:large_cogwheel')), dep(T('c:nuggets/iron'))] }).id(RID('precision_mechanism'))
 
   // rose quartz: 3 redstone instead of 8. Shaped on purpose, so basins never make it by accident
@@ -55,7 +55,7 @@ ServerEvents.recipes(event => {
   // ---- storage network, no meteorites
   mix('certus_quartz', 'mixing', [T('c:gems/quartz'), T('c:gems/amethyst'), T('c:dusts/redstone')], [{ id: 'ae2:certus_quartz_crystal', count: 2 }], 'heated')
   mix('sky_stone', 'compacting', [I('minecraft:deepslate'), I('minecraft:deepslate'), I('minecraft:deepslate'), I('minecraft:deepslate'), I('minecraft:blaze_powder')], [{ id: 'ae2:sky_stone_block', count: 4 }], 'heated')
-  const press = (n, x) => mix(n + '_press', 'mixing', [T('c:plates/iron')].concat(x), [{ id: 'ae2:' + n + '_press' }])
+  let press = (n, x) => mix(n + '_press', 'mixing', [T('c:plates/iron')].concat(x), [{ id: 'ae2:' + n + '_press' }])
   press('silicon', [I('ae2:silicon'), I('ae2:silicon')])
   press('logic_processor', [T('c:ingots/gold'), T('c:ingots/gold')])
   press('calculation_processor', [I('ae2:certus_quartz_crystal'), I('ae2:certus_quartz_crystal')])
@@ -65,7 +65,7 @@ ServerEvents.recipes(event => {
   event.shaped('ae2:inscriber', ['BPB', 'E B', 'BPB'], { B: BSD.n >= 3 ? 'create:brass_casing' : '#c:plates/brass', P: 'create:mechanical_piston', E: 'create:electron_tube' }).id(RID('inscriber'))
   event.shaped('ae2:charger', ['BCB', 'B  ', 'BCB'], { B: '#c:plates/brass', C: '#c:plates/copper' }).id(RID('charger'))
   // inscriber jobs a Create press line can do too
-  const pmix = (n, x) => mix('processor_' + n, 'mixing', [x, I('ae2:silicon'), T('c:dusts/redstone')], [{ id: 'ae2:' + n + '_processor' }], 'heated')
+  let pmix = (n, x) => mix('processor_' + n, 'mixing', [x, I('ae2:silicon'), T('c:dusts/redstone')], [{ id: 'ae2:' + n + '_processor' }], 'heated')
   pmix('logic', T('c:ingots/gold')); pmix('calculation', I('ae2:certus_quartz_crystal')); pmix('engineering', T('c:gems/diamond'))
   mix('fluix', 'mixing', [I('ae2:charged_certus_quartz_crystal'), T('c:gems/quartz'), T('c:dusts/redstone')], [{ id: 'ae2:fluix_crystal', count: 2 }])
 })

@@ -1,0 +1,370 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "31_small"
+	group: "3AE68615B6C7B912"
+	icon: {
+		count: 1
+		id: "bottledsun:reducer"
+	}
+	id: "39E39B3B0AD63B23"
+	order_index: 31
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3E1542743F590BA9"
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"3D867407E4EB312C"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "3B473DEE4C81EA66"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:reducer"
+					}
+				}
+				{
+					id: "16663F8BD51E86D1"
+					type: "advancement"
+					advancement: "bottledsun:small/there"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "130E8D1EB5443BFB"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:doped_wafer"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "337E85A2958A96F7"
+			x: 2.4d
+			y: -0.95d
+			dependencies: [
+				"3E1542743F590BA9"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "3DD83AA17B89DD9B"
+					type: "advancement"
+					advancement: "bottledsun:small/doorbell"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3C768AAAC61A8190"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 6
+				}
+			]
+		}
+		{
+			id: "38FB2E31BEA0F4F9"
+			x: 4.8d
+			y: -2.85d
+			dependencies: [
+				"337E85A2958A96F7"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "11FCAE1CAC72D4F6"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:mask"
+					}
+				}
+				{
+					id: "1CDB1AE6C131F43F"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:chip_s"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3198EE2D2C912925"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:doped_wafer"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "1985B85901966259"
+			x: 4.8d
+			y: -0.95d
+			dependencies: [
+				"337E85A2958A96F7"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "30B08CDB97523731"
+					type: "advancement"
+					advancement: "bottledsun:small/nine"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "134AD04A03BCEC8C"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "14FB997611AF40E3"
+			x: 4.8d
+			y: 0.95d
+			dependencies: [
+				"337E85A2958A96F7"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "36F744D2C7429BEE"
+					type: "advancement"
+					advancement: "bottledsun:small/counter"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1FB00F85AF006159"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:chip_a"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "1BD61579138FF027"
+			x: 7.199999999999999d
+			y: 0.95d
+			dependencies: [
+				"14FB997611AF40E3"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "1F60B1EC8D6C9AEC"
+					type: "advancement"
+					advancement: "bottledsun:small/sorter"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1E9160B0E2526401"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:chip_a"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "11728CEDF7155B82"
+			x: 9.6d
+			y: 0.63d
+			dependencies: [
+				"1BD61579138FF027"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "1DC602EA1B50C315"
+					type: "advancement"
+					advancement: "bottledsun:small/six"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3E1E1977268DD77E"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "36ED777961825E22"
+			x: 9.6d
+			y: 2.53d
+			dependencies: [
+				"1BD61579138FF027"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "123A279AD15AEEFD"
+					type: "advancement"
+					advancement: "bottledsun:small/memory"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "39F0CA82CAB2DEAF"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:sealed_patent"
+					}
+				}
+			]
+		}
+		{
+			id: "17455C93B2B24416"
+			x: 12.0d
+			y: 2.53d
+			dependencies: [
+				"36ED777961825E22"
+			]
+			optional: true
+			shape: "gear"
+			size: 1.6d
+			tasks: [
+				{
+					id: "3CE8263913B52682"
+					type: "advancement"
+					advancement: "bottledsun:small/mind"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1234F22DFCB4FC4E"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:chip_s"
+					}
+					count: 16
+				}
+				{
+					id: "13FE676B78A634B7"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "3A89F312B37D577D"
+			x: 2.4d
+			y: 0.95d
+			dependencies: [
+				"3E1542743F590BA9"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "325D158989301D45"
+					type: "advancement"
+					advancement: "bottledsun:small/notes"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1C6A3C911BEC1A55"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:chip_s"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "33193CF6CD766FFD"
+			x: 9.6d
+			y: -1.27d
+			dependencies: [
+				"1985B85901966259"
+				"1BD61579138FF027"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "1CC7920F61D89C58"
+					type: "advancement"
+					advancement: "bottledsun:small/halden"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "39643592A23470F6"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:sunshard"
+					}
+				}
+				{
+					id: "3E37B338FCC4F814"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:chip_s"
+					}
+					count: 8
+				}
+			]
+		}
+	]
+}

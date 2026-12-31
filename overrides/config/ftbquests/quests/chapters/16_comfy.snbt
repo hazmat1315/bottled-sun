@@ -1,0 +1,255 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "16_comfy"
+	group: "3AE68615B6C7B912"
+	icon: {
+		count: 1
+		id: "farmersdelight:cooking_pot"
+	}
+	id: "31D45CEDE7D78F02"
+	order_index: 16
+	quest_links: [ ]
+	quests: [
+		{
+			id: "36668A2B7F5A7970"
+			x: 0.0d
+			y: 0.0d
+			optional: true
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "174107B2032AE401"
+					type: "item"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:backpack"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3A7E5A744D40148F"
+					type: "item"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:pickup_upgrade"
+					}
+				}
+			]
+		}
+		{
+			id: "3418A6F3657EAAB4"
+			x: 2.4d
+			y: -1.9d
+			dependencies: [
+				"36668A2B7F5A7970"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "1988423D62708F9B"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:cooking_pot"
+					}
+				}
+				{
+					id: "38964F8BCE16BEB4"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:cutting_board"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3BE2A4F6A3B05462"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:tomato"
+					}
+					count: 8
+				}
+				{
+					id: "104C1A2853EAB6BB"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:onion"
+					}
+					count: 8
+				}
+				{
+					id: "13AFA70A5BDA1CF9"
+					type: "item"
+					item: {
+						count: 1
+						id: "farmersdelight:rice"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3B1F33BC33D68ADD"
+			x: 2.4d
+			y: 0.0d
+			dependencies: [
+				"36668A2B7F5A7970"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "19F6E4645CB5D8C0"
+					type: "item"
+					item: {
+						count: 1
+						id: "waystones:waystone"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3064ABCEFB419B41"
+					type: "item"
+					item: {
+						count: 1
+						id: "waystones:warp_scroll"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "14F30BAAAB130AF5"
+			x: 2.4d
+			y: 1.9d
+			dependencies: [
+				"36668A2B7F5A7970"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "1CEF50C44B77B5A8"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:barrel)item(sophisticatedstorage:limited_barrel_1))"
+						}
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "378FC0789677D7F8"
+					type: "item"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:upgrade_base"
+					}
+				}
+			]
+		}
+		{
+			id: "38DA8D899CBDF623"
+			x: 4.8d
+			y: -0.63d
+			dependencies: [
+				"3B1F33BC33D68ADD"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "3466C46B09E709BC"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_jetpack:jetpack"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "11EDDD342A65DAEF"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:netherite_backtank"
+					}
+				}
+			]
+		}
+		{
+			id: "30EF9BB44CAE4012"
+			x: 4.8d
+			y: 1.27d
+			dependencies: [
+				"3B1F33BC33D68ADD"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "34A49D5316BD2A57"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(immersive_aircraft:gyrodyne)item(immersive_aircraft:biplane)item(immersive_aircraft:airship))"
+						}
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "35FAAFC3FA05857A"
+					type: "item"
+					item: {
+						count: 1
+						id: "immersive_aircraft:industrial_gears"
+					}
+				}
+			]
+		}
+		{
+			id: "32B31BFAEB7522A6"
+			x: 4.8d
+			y: -2.53d
+			dependencies: [
+				"3418A6F3657EAAB4"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "1605FFCF1A7F7776"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(create_enchantment_industry:blaze_enchanter)item(create_enchantment_industry:printer))"
+						}
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3706FCB06BFD8B7A"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:experience_nugget"
+					}
+					count: 32
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,8 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "works.halden.ponder.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["PonderLevelMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

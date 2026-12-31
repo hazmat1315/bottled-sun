@@ -1,0 +1,118 @@
+{
+ "engine": {
+  "subtitle": "subtitles.haldensub.engine",
+  "sounds": [
+   {
+    "name": "haldensub:engine",
+    "volume": 0.8
+   }
+  ]
+ },
+ "creak": {
+  "subtitle": "subtitles.haldensub.creak",
+  "sounds": [
+   {
+    "name": "block/iron_door/open1",
+    "pitch": 0.55,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "block/iron_door/open3",
+    "pitch": 0.5,
+    "attenuation_distance": 24
+   },
+   {
+    "name": "mob/irongolem/damage1",
+    "pitch": 0.55,
+    "volume": 0.8,
+    "attenuation_distance": 24
+   }
+  ]
+ },
+ "bump": {
+  "subtitle": "subtitles.haldensub.bump",
+  "sounds": [
+   {
+    "name": "mob/irongolem/damage1",
+    "pitch": 0.8,
+    "volume": 0.7
+   },
+   {
+    "name": "mob/irongolem/damage2",
+    "pitch": 0.8,
+    "volume": 0.7
+   }
+  ]
+ },
+ "leak": {
+  "subtitle": "subtitles.haldensub.leak",
+  "sounds": [
+   "block/pointed_dripstone/drip_water1",
+   "block/pointed_dripstone/drip_water2",
+   "block/pointed_dripstone/drip_water3",
+   "block/pointed_dripstone/drip_water4"
+  ]
+ },
+ "implode": {
+  "subtitle": "subtitles.haldensub.implode",
+  "sounds": [
+   {
+    "name": "random/explode1",
+    "pitch": 0.6,
+    "attenuation_distance": 48
+   },
+   {
+    "name": "random/anvil_land",
+    "pitch": 0.5,
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "repair": {
+  "subtitle": "subtitles.haldensub.repair",
+  "sounds": [
+   "mob/irongolem/repair"
+  ]
+ },
+ "hatch": {
+  "subtitle": "subtitles.haldensub.hatch",
+  "sounds": [
+   {
+    "name": "block/iron_door/open2",
+    "pitch": 0.8,
+    "volume": 0.8
+   },
+   {
+    "name": "block/iron_door/open4",
+    "pitch": 0.8,
+    "volume": 0.8
+   }
+  ]
+ },
+ "thruster": {
+  "subtitle": "subtitles.haldensub.thruster",
+  "sounds": [
+   {
+    "name": "haldensub:thruster",
+    "volume": 0.7
+   }
+  ]
+ },
+ "laser": {
+  "subtitle": "subtitles.haldensub.laser",
+  "sounds": [
+   {
+    "name": "haldensub:laser",
+    "volume": 0.6
+   }
+  ]
+ },
+ "refuel": {
+  "subtitle": "subtitles.haldensub.refuel",
+  "sounds": [
+   "item/bucket/fill_lava1",
+   "item/bucket/fill_lava2",
+   "item/bucket/fill_lava3"
+  ]
+ }
+}

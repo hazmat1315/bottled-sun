@@ -1,0 +1,24 @@
+{
+ "values": {
+  "tfmg:cooling_fluid": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "tfmg"
+    }
+   ],
+   "cold": 150,
+   "power": 50
+  },
+  "northstar:liquid_oxygen": {
+   "neoforge:conditions": [
+    {
+     "type": "neoforge:mod_loaded",
+     "modid": "northstar"
+    }
+   ],
+   "cold": 200,
+   "power": 80
+  }
+ }
+}

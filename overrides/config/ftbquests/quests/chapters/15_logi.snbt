@@ -1,0 +1,426 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "15_logi"
+	group: "3AE68615B6C7B912"
+	icon: {
+		count: 1
+		id: "create:package_frogport"
+	}
+	id: "3BC52E9F53572522"
+	order_index: 15
+	quest_links: [ ]
+	quests: [
+		{
+			id: "139437F3805B9167"
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"14673C20CFC9B1E5"
+			]
+			optional: true
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3876026CDA702AB9"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:packager"
+					}
+				}
+				{
+					id: "1CCCCF817767CB05"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:package_frogport"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "343A3C07D7B70380"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:cardboard"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "3700F7F33A874530"
+			x: 2.4d
+			y: -3.8d
+			dependencies: [
+				"139437F3805B9167"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "18A5C910214E73C3"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:stock_ticker"
+					}
+				}
+				{
+					id: "357165AC9FE9B869"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:stock_link"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "34846262A7DDB12B"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:stock_link"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "3B28A2ACCAA5E4BC"
+			x: 4.8d
+			y: -5.7d
+			dependencies: [
+				"3700F7F33A874530"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "1CC2CA4BAC417333"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:factory_gauge"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3A8A9A5C6A7974FE"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:factory_gauge"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "19ACF3968D77CA74"
+			x: 4.8d
+			y: -3.8d
+			dependencies: [
+				"3700F7F33A874530"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "107EE5E2B037DB35"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_mobile_packages:bee_port"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1948537036F76186"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_mobile_packages:robo_bee"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "17FDF124206881FD"
+			x: 2.4d
+			y: -1.9d
+			dependencies: [
+				"139437F3805B9167"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "3E41B835809B6E70"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:track_station"
+					}
+				}
+				{
+					id: "3E8C5F408D4C26CF"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:track_signal"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1AA049F549DB7FB0"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:track"
+					}
+					count: 64
+				}
+			]
+		}
+		{
+			id: "16A82B7258E0FE9F"
+			x: 2.4d
+			y: 0.0d
+			dependencies: [
+				"139437F3805B9167"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "33EDC39E478F074A"
+					type: "item"
+					item: {
+						count: 1
+						id: "escalated:metal_walkway_steps"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1754C87F6908776B"
+					type: "item"
+					item: {
+						count: 1
+						id: "escalated:metal_walkway_steps"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "15D772594BDE491D"
+			x: 4.8d
+			y: -1.9d
+			dependencies: [
+				"3700F7F33A874530"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "13DAFEDF1A975577"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:import_bus"
+					}
+				}
+				{
+					id: "16FC93557ABFDE3C"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:export_bus"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "15D3D36E80E26FBE"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:interface"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "35B92C471C9C365F"
+			x: 2.4d
+			y: 1.9d
+			dependencies: [
+				"139437F3805B9167"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "10449741F4D29F88"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:stockpile_switch"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "32C2630352AC6055"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_funnel"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "302D1380CE8EF504"
+			x: 2.4d
+			y: 3.8d
+			dependencies: [
+				"139437F3805B9167"
+			]
+			optional: true
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "328365CE13326126"
+					type: "item"
+					item: {
+						count: 1
+						id: "computercraft:computer_normal"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "309737C38860AB93"
+					type: "item"
+					item: {
+						count: 1
+						id: "computercraft:cable"
+					}
+					count: 4
+				}
+				{
+					id: "3EA0EE57661F8F8B"
+					type: "item"
+					item: {
+						count: 1
+						id: "computercraft:wired_modem"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "16E2C7DBBED87AD0"
+			x: 4.8d
+			y: 1.9d
+			dependencies: [
+				"302D1380CE8EF504"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "378C2FDC40ED5878"
+					type: "item"
+					item: {
+						count: 1
+						id: "computercraft:monitor_advanced"
+					}
+					count: 6L
+				}
+			]
+			rewards: [
+				{
+					id: "1F8D095E2D09F339"
+					type: "item"
+					item: {
+						count: 1
+						id: "computercraft:monitor_advanced"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "1681DAA3260D6809"
+			x: 4.8d
+			y: 3.8d
+			dependencies: [
+				"302D1380CE8EF504"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "1F0CB1B2EEDBE358"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(computercraft:redstone_relay)item(computercraft:computer_advanced))"
+						}
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1C5F7BBF7628CC2F"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:gearshift"
+					}
+				}
+				{
+					id: "16E2E616547B3FB5"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "3A626EE9B52BCFF3"
+			x: 4.8d
+			y: 5.7d
+			dependencies: [
+				"302D1380CE8EF504"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "1039D7F7E396CD82"
+					type: "item"
+					item: {
+						count: 1
+						id: "computercraft:turtle_normal"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "354EE2B076AF82EE"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					count: 32
+				}
+			]
+		}
+	]
+}
