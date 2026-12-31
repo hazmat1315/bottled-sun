@@ -21,6 +21,7 @@
 			optional: true
 			shape: "hexagon"
 			size: 1.5d
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "1BCC40497F280DAF"
@@ -251,6 +252,7 @@
 			]
 			optional: true
 			shape: "hexagon"
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "33A60B933CD8FDD5"
@@ -576,7 +578,7 @@
 				"12B9626D741ABFCF"
 			]
 			optional: true
-			shape: "hexagon"
+			shape: "circle"
 			tasks: [
 				{
 					id: "3DE2DAD9F39016F0"
@@ -605,7 +607,7 @@
 				"12B9626D741ABFCF"
 			]
 			optional: true
-			shape: "hexagon"
+			shape: "circle"
 			tasks: [
 				{
 					id: "122579396654EE68"
@@ -634,7 +636,7 @@
 				"12B9626D741ABFCF"
 			]
 			optional: true
-			shape: "hexagon"
+			shape: "circle"
 			tasks: [
 				{
 					id: "189FB7E9FCF81909"
@@ -663,7 +665,7 @@
 				"12B9626D741ABFCF"
 			]
 			optional: true
-			shape: "hexagon"
+			shape: "circle"
 			tasks: [
 				{
 					id: "34E5FAE90CCCD695"
@@ -692,7 +694,7 @@
 				"12B9626D741ABFCF"
 			]
 			optional: true
-			shape: "hexagon"
+			shape: "circle"
 			tasks: [
 				{
 					id: "163B47EBFE847BA0"
@@ -946,4 +948,5 @@
 			]
 		}
 	]
+	autofocus_id: "1D4ED7413615D991"
 }

@@ -96,6 +96,7 @@
 			dependencies: [
 				"1EC07841F9185913"
 			]
+			shape: "hexagon"
 			tasks: [
 				{
 					id: "3B846179A65D6848"
@@ -119,6 +120,14 @@
 						id: "minecraft:diamond"
 					}
 					count: 8
+				}
+				{
+					id: "1DE0D17F7C14BB54"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_power_loader:andesite_chunk_loader"
+					}
 				}
 			]
 		}
@@ -254,6 +263,7 @@
 			dependencies: [
 				"1EC07841F9185913"
 			]
+			shape: "hexagon"
 			tasks: [
 				{
 					id: "3946B802C1500DAA"
@@ -374,6 +384,7 @@
 						count: 1
 						id: "create_power_loader:andesite_chunk_loader"
 					}
+					count: 2L
 				}
 			]
 			rewards: [
@@ -467,4 +478,5 @@
 			]
 		}
 	]
+	autofocus_id: "1E570FC3776F388A"
 }

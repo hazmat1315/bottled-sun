@@ -40,11 +40,16 @@ public final class Index {
         if (list != null) list.remove(desk);
     }
 
+    /** A world is closing. The lists hold desks, desks hold their world, so the weak keys alone never let go of it. */
+    public static void forget(Level level) {
+        (level.isClientSide ? CLIENT : SERVER).remove(level);
+    }
+
     /** The desk whose circle runs through this place, if any. Rings that cross are told apart by what is really there. */
     static ControllerBlockEntity near(Level level, BlockPos pos) {
         ControllerBlockEntity best = null;
         for (ControllerBlockEntity desk : desks(level)) if (desk.reaches(pos)) {
-            if (desk.pieceAt(pos) >= 0) return desk;
+            if (desk.pieceAt(pos) >= 0 || desk.middle(pos)) return desk;
             best = desk;
         }
         return best;

@@ -16,10 +16,11 @@
 			x: 0.0d
 			y: 0.0d
 			dependencies: [
-				"14673C20CFC9B1E5"
+				"307AFC66454DFE8D"
 			]
 			optional: true
 			shape: "hexagon"
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "1C99E40772B93EC8"
@@ -378,4 +379,5 @@
 			]
 		}
 	]
+	autofocus_id: "3B6EA7B5F400A17B"
 }

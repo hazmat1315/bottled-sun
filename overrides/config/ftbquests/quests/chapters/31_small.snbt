@@ -17,9 +17,11 @@
 			y: 0.0d
 			dependencies: [
 				"3D867407E4EB312C"
+				"18E4FF402A516245"
 			]
 			optional: true
 			shape: "circle"
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "3B473DEE4C81EA66"
@@ -367,4 +369,5 @@
 			]
 		}
 	]
+	autofocus_id: "3E1542743F590BA9"
 }

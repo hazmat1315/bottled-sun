@@ -42,6 +42,19 @@ public abstract class PartBlockEntity extends BlockEntity {
     void changed() {
         changes++;
         setChanged();
+        if (level == null || level.isClientSide || signal() == shown) return;
+        shown = signal();
+        Index.Found f = Index.find(level, worldPosition);
+        if (f != null) f.desk().tellComparators(f.slot(), f.kind());
+    }
+
+    private int shown = -1;
+
+    /** Back from an unloaded chunk: the desk looks again, and pipes stop talking to the old copy. */
+    @Override
+    public void onLoad() {
+        super.onLoad();
+        if (level != null) Index.touched(level, worldPosition);
     }
 
     /** May this item go in by hand or by machine? */

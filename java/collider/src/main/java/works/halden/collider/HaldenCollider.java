@@ -113,6 +113,9 @@ public final class HaldenCollider {
     public HaldenCollider(IEventBus modBus) {
         for (DeferredRegister<?> r : List.of(BLOCKS, ITEMS, ENTITIES, MENUS, TYPES, SERIALIZERS, SOUNDS, TABS)) r.register(modBus);
         modBus.addListener(HaldenCollider::capabilities);
+        net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.level.LevelEvent.Unload e) -> {
+            if (e.getLevel() instanceof net.minecraft.world.level.Level level) Index.forget(level);
+        });
         modBus.addListener((RegisterDataMapTypesEvent e) -> {
             e.register(Coolant.ITEMS);
             e.register(Coolant.FLUIDS);

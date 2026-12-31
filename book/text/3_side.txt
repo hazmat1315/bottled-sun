@@ -1,0 +1,475 @@
+=== logi | Moving Things | Parcels, trains, storage and computers
+--- l0 | Parcels | Send items around in boxes
+A &bpackager&r on a chest puts items in a box. A &bfrogport&r grabs the box off a chain conveyor and takes it where it's addressed.
+It's good for big bases where belts would get messy.
+--- l_stock | Stock ticker | Order from every chest at once
+Link your packagers to it and you can order anything from one place. It needs a keeper, so sit a mob in the seat next to it. A villager will do. Right-click it to order.
+--- l_gauge | Factory gauge | Keeps a number of something in stock
+Set it to 64 and it'll keep ordering until you have 64. It's a way to autocraft without AE2.
+--- l_bee | Robo Bees | They bring parcels to you
+Build a port and give it an address. Send a parcel to your own player name and a bee flies it to you, wherever you are.
+--- l_train | Trains with a timetable | Stations and signals
+Put a station at each end and give the train a schedule. If you're running more than one train, you need signals so they don't hit each other.
+--- l_esc | Escalators | From Create: Escalated
+Moving stairs. They run on rotation, like a belt.
+--- l_me | Storage network plumbing | Import, export and interface
+Import buses pull items into your network, export buses push them out, and an interface keeps a set number of something ready.
+Smart cable shows how many of its 8 channels are used.
+--- o_belt | Only belts | No computers
+You can run a whole factory on brass funnels, filters and stockpile switches. A stockpile switch gives a redstone signal when a chest gets full, which is enough to turn most machines off at the right time.
+--- o_cc | ComputerCraft | A computer you program in Lua
+Type &bedit startup&r, write a program, save it, and it'll run whenever the world loads. &bWired modems&r let it read chests, tanks and machines.
+Try this one first: &7while true do redstone.setOutput('back', not redstone.getOutput('back')) sleep(1) end&r. It makes a light blink.
+--- o_mon | Monitors | They join into one big screen
+Try &7peripheral.find('monitor').write('hello')&r on a computer that's touching one. Create's display links can write to them too, if you don't want to code.
+--- o_scram | Automatic shutdown | For the reactor
+Put a &bSystem Link&r on the reactor and right-click it with an &bAnalogue Gauge&r. Place the gauge and right-click it to choose what it reads. Then run a comparator from the gauge to a computer. When the number gets too high, the computer switches the gearshift on your control rods and they drop. It's about ten lines.
+Test it &nbefore&r you need it.
+--- o_turtle | Turtles | Computers that can move and dig
+&7turtle.dig()&r, &7turtle.forward()&r, repeat. Give it some fuel first, and remember where you sent it.
+
+=== comfy | Creature Comforts | Food, bags and getting around
+--- c_bag | Backpack | Carry more
+Put upgrades in it, like a magnet, a feeder or a crafting table. Upgrade the bag itself with metal.
+You can smelt rotten flesh into leather here, so you don't need cows.
+--- c_food | Better food | Cook it in a pot
+A cooking pot over a fire makes meals that keep you full for a long time. Create machines can chop and cook too, if you want to automate it.
+--- c_way | Waystones | Fast travel
+Right-click one to save it, then teleport back to it from any other. A lot of villages already have one.
+--- c_store | Bigger chests | Barrels you can upgrade
+They hold more, and you can add filters and stack upgrades. Use them until your storage network is ready, and for bulk stuff after that.
+--- c_jet | Jetpack | Flies on compressed air
+It needs an elytra, so you have to beat the dragon first. Fill the air in a backtank.
+You'll get to fly near your Bottle after the Yellow Order, and anywhere in the Overworld after First Light, so this is mostly for the Nether or if you can't wait.
+--- c_plane | Planes and airships | From Immersive Aircraft
+The biplane is the most fun. The airship is slow and easy. The gyrodyne needs you to pedal.
+--- c_enchant | Enchanting by machine | Liquid XP
+You can store experience as a liquid and have a blaze enchant things with it. There's a printer that copies enchanted books too.
+
+=== arch | Architecture | Making your base look good
+--- a0 | Building blocks | There are over a thousand
+Everyone's first base is a cobblestone box. When you want something better, search the recipe list for &bchisel&r, &bdecor&r, &bfactory&r, &bcopycat&r or &brechiseled&r.
+@ Okay
+--- a_chisel | Chisel | One block, lots of styles
+Put a block in and pick from all its other versions. It works on whole stacks.
+If you remember this from 2013, hello.
+--- a_stick | Construction stick | Builds a row at a time
+Point it at a wall or floor and it adds more of the same block. It's the fastest way to lay a big floor.
+--- a_gadget | Building gadget | Fill, swap, copy and paste
+It runs on FE. There's also Effortless Building for lines, walls and mirrors, and you don't have to craft anything for that. Press the &bbackslash key&r to open it.
+--- a_deco | Catwalks and railings | From Create Deco
+Catwalks, railings, metal sheets and lamps. Put a catwalk over your machines so you can see what's going on.
+--- a_copy | Copycats | Blocks that look like other blocks
+Cut zinc in a stonecutter to make them. Click one with any block and it takes on that look. That way you can have steel stairs.
+--- a_macaw | Roofs, bridges and stairs | From the Macaw's mods
+Sloped roofs, rope bridges and proper staircases. If your base still looks like a box, start with a roof.
+@ I built a roof
+--- a_light | Lamps | Better than torches
+Street lamps and cage lamps in every colour. Cage lamps start switched off, so right-click them. Once they're lit they stop monsters spawning.
+--- a_print | Copy a build | Schematics
+Craft a &bschematic and quill&r, mark two corners and save. Put an &bempty schematic&r in a &bschematic table&r and pick your file. Hold it and right-click to place the outline, then put it in a &bschematicannon&r with gunpowder, next to a chest of blocks.
+It's great for copying a machine that already works.
+--- a_win | Windows | With shutters and blinds
+There's a set for every kind of wood. The blinds and curtains open and close.
+--- a_door | Doors | Garage, barn and vault
+Garage doors are good for a train shed. They all work with redstone.
+--- a_steel | Coloured steel | Every colour
+Painted steel blocks. Handy for colour coding your pipes.
+--- a_tube | Hypertubes | Fast travel around your base
+Put an entrance at each end with tube between them and give them rotation. You get shot through it.
+--- a_cam | Camera | Take real photos
+Load film, take a photo, develop it, and hang it on the wall. Try it at sunset.
+
+=== arms | The Armoury | Guns, cannons and one very big bomb
+--- g0 | Guns and cannons | All optional
+You can finish the whole pack with a sword. If you'd rather have a gun, start here.
+The first ones use &bpaper cartridges&r. Gunpowder comes from creepers, or later from sulfur and nitrates.
+@ Okay
+--- g_flint | Flintlock | One shot, slow reload
+It hits hard and misses a lot. Get close.
+--- g_revolver | Revolver | Six shots
+You need brass, steel and mechanical crafters. A big step up from the flintlock.
+--- g_shotgun | Shotgun | Best up close
+Good in tunnels, and at your front gate.
+--- g_nail | Nailgun | Runs on compressed air
+Fast and cheap to shoot. Fill it from a backtank.
+If you've played Quake, you already know.
+--- g_gat | Gatling gun | Very fast, very hungry
+It'll empty a chest of ammo quicker than you'd think, so automate the ammo first.
+--- g_cannon | Big cannons | You cast them yourself
+Pour the barrel, drill it out, put it on a mount and load it. Start with cast iron.
+Don't put in more powder than the metal can take. It blows up, and you're standing next to it.
+--- g_autocannon | Autocannon | Smaller, faster, eats from a box
+You need a barrel, a breech, a mount and an ammo box. Put one behind your wall.
+--- g_radar | Radar | Finds missiles and camps
+Power it and right-click it while it's running. It shows missiles on their way, and raider camps.
+The &cWar Room&r book covers what to do about both.
+--- g_nuke | A nuclear bomb | From your own fuel
+Made from the uranium line you built for the reactor. Use the &btimed fuse&r.
+&cBack up your world first.&r The fuse is 60 seconds at most, so have a plane ready. Get &b500 blocks&r away and don't look at it. The fallout drifts with the wind.
+
+=== bounty | Bounty Board | Kill things for tokens
+--- b0 | Bounties | Kill things for tokens
+Each one pays &6Works Tokens&r, which you can spend in the Contracts book. The ones with a loop on them can be done again.
+With Combat off, they get ticked for you as you play, once each.
+@ Okay
+--- b_zom | 20 zombies | They come for the smoke
+The easiest one. Wait until dark.
+--- b_creep | 10 creepers | Keep the gunpowder
+Shoot them from far away, or hit them and step back.
+Not one of them has filled in a form 27B/6.
+--- b_skel | 15 skeletons | Bring a shield
+You'll want the bones for bone meal.
+--- b_pill | 10 pillagers | Patrols, outposts and raids
+An outpost is the quickest place to find ten.
+--- b_rav | A ravager | It comes with raids
+It hits very hard and pushes you back. Use a gun, or get up high.
+--- b_blaze | 10 blazes | Nether fortress
+Bring fire resistance. You'll be back here for burners anyway.
+--- b_guard | An elder guardian | Ocean monument
+It slows down your mining, so bring milk. Water breathing helps a lot.
+--- b_with | The Wither | Drops a nether star
+Fight it in a small tunnel deep underground, so it can't fly. A cannon helps.
+--- b_ward | The Warden | In the Deep Dark
+It can't see, but it can hear you. You can sneak past it. Killing it takes something big.
+--- b_drag | The Ender Dragon | You get an elytra
+Break the crystals on the towers first, because they heal it. The elytra is for the jetpack.
+
+=== contract | Contracts | Sell what you make, and spend the tokens
+--- k0 | Sell what you make | For Works Tokens
+Hand in factory goods here and get &6Works Tokens&r. You can do these orders again and again.
+The quests called &bShop&r take tokens and give you things.
+@ Okay
+--- k_sheet | Order: iron sheets | 64 of them
+Click the task to hand them over. These go to a Mr. Pugh, of Wallsend.
+--- k_brass | Order: brass | 64 ingots
+For somebody who collects ocarinas.
+--- k_pm | Order: mechanisms | 16 of them
+For a man building a very large clock.
+--- k_steel | Order: steel | 64 ingots
+They're building a bridge.
+--- k_plastic | Order: plastic | 64 sheets
+A toy company in Denmark wants these.
+--- s_dia | Shop: diamonds | 5 tokens
+Eight diamonds.
+--- s_ender | Shop: ender pearls | 4 tokens
+Eight ender pearls, one careful owner.
+--- s_xp | Shop: experience | 3 tokens
+500 experience points, not levels.
+--- s_ore | Shop: ore | 12 tokens
+A stack each of crushed iron, copper and zinc.
+--- s_nether | Shop: netherite | 20 tokens
+One ingot.
+--- s_duck | Shop: cake | 1 token
+It's a cake.
+--- t_hatch | Town orders | People in the valley need things
+Put a &6Dispatch Hatch&r on a barrel and right-click it to see three orders. They &bnever run out of time&r, and you can &7[swap]&r three a day if you don't like them. &b/orders&r shows them from anywhere.
+Put the items in the barrel and the tokens come back in the same barrel.
+--- t_bin | Surplus Bin | Sells your spare items
+Put it on a barrel and send your extra stuff in. You get a token for every 100 points. A steel ingot is 3 points, a mechanism 12, a circuit board 20. After 40 tokens in a day it pays half.
+Put one at the &bend of a line&r and that line never gets stuck.
+--- s_patent | Shop: a Lost Patent | 12 tokens
+If you can't find one in the ruins.
+--- s_shard | Shop: a Sunshard | 60 tokens
+It turns each raw ore into four crushed ore, in a deployer, forever. The man selling it was glowing.
+--- s_brass | Shop: lots of brass | 6 tokens
+Two stacks.
+--- s_steel | Shop: lots of steel | 16 tokens
+Two stacks.
+--- s_deco | Shop: Works blocks | 2 tokens
+A stack of plating, a stack of soot brick and some lamps.
+--- s_foil | Shop: solar sails | 20 tokens
+The Parish Council bought these for bunting, then changed its mind. You get 32 packages of sails and 12 of beams, about 1% of the swarm on Medium.
+
+=== hand | The Handbook | Fixes for the usual problems
+--- h0 | When something's wrong | Short fixes
+Nothing here needs doing. Come back when you're stuck.
+@ Okay
+--- h_stress | Everything stopped turning | Too much for your power
+Put on &bEngineer's Goggles&r and look at a shaft. If it says overstressed, add more power or take a machine off.
+&bSlowing it down works too.&r Half the speed uses half the SU.
+If two power sources turn opposite ways on the same shaft, something snaps off. Pick it up and turn one of them round.
+@ Fixed it
+--- h_ratio | Changing speed | Big cog, small cog
+A large cog turning a small one &bdoubles&r the speed. Small turning large halves it. You can chain them, up to 256 RPM.
+Later on, a &brotation speed controller&r lets you just type a number.
+@ Got it
+--- h_line | Assembly lines | How to build one
+Run a belt with deployers and presses above it, one for each step, in order. The item remembers how far it's got, so if the recipe repeats, loop the belt back round.
+Feed each deployer with a funnel or a chute. Put a &bfilter&r on the way out so only finished items leave.
+For a Cherenkov Crystal, give the deployer one. It doesn't get used up.
+@ Got it
+--- h_chan | "Device missing channel" | AE2
+A normal cable carries &b8&r devices and a dense one carries &b32&r. Without a controller the whole network only gets 8.
+Place a controller and run separate cables from different sides of it. Don't join them back up in a loop.
+If it still says no, count your devices again. It's always nine.
+@ It was nine
+--- h_rad | Radiation | How not to get sick
+&bBe quick, stay far away and put something in between.&r Iron, steel and copper block the most. Concrete and obsidian are next, then stone. Two blocks are better than one.
+If you feel sick, use a blood test kit and it tells you what to take. If you're dusty, use soap while standing in water.
+A chest doesn't block anything.
+@ I moved the chest
+--- h_reactor | Fixing the reactor | What each problem means
+&bNo heat:&r the fuel's used up, or the control rods are all the way in.
+&bHot, but no steam:&r the pump's backwards, or the outgoing and returning pipes are touching. It's usually the pipes.
+&bTurbine stopped:&r the condensers are full, or there's no cold water.
+&bPressure falling:&r the pressuriser has slowed down. Check its power.
+&bVery bright light:&r run.
+@ It was the pipes
+--- h_lag | It's running slowly | Find out which kind
+Press &bF3&r (Fn and F3 on a Mac) and find the line that starts with &bIntegrated server&r. If the first number is over 50, the world is working too hard. Pick up loose items, get rid of some animals and turn off machines you don't need.
+If it's under 50 and the picture still stutters, it's your graphics. Turn the render distance down and shaders off.
+A MacBook Air slows itself down when it gets hot. Put it on a desk, not a blanket.
+@ Better
+--- h_oil | What each oil product does | Quick list
+&bNaphtha&r and &bLPG:&r plastic. &bDiesel&r and &bgasoline:&r engines. &bKerosene:&r rockets and turbine engines. &bHeavy oil:&r rubber, with sulfur.
+&bCreosote&r comes from coke ovens, not oil. It hardens planks.
+@ Okay
+
+=== smog | The Night Shift | Smoke, raids and how to stop them
+--- n0 | Smoke brings raids | How it works
+Burning things makes &bsmog&r. When there's enough of it, the people who used to work here come back and attack, day or night.
+The word in the corner of your screen is how bad the air is. The bar under it shows how close the next raid is. &b/smog&r gives you the details.
+Water, wind and solar are clean. Blaze burners, coke ovens, blast furnaces and diesel aren't.
+Raids come from camps in the hills. You can go and destroy them. &cThe War Room&r book opens after the Brass Core and shows how.
+With Combat off there are no raids. You get a few tokens each morning the sky's clear.
+@ Okay
+--- n_diff | Difficulty | Change it on the title screen
+It changes how many Cores you get, how fast drills run, how often assembly lines fail, how big raids are and how fast smog builds up.
+On &bHard&r, raiders dig through wood, stone and brick, but not &bdeepslate bricks&r. On &bImpossible&r you need obsidian, and you don't heal by yourself. They never break machines or chests.
+You can change it whenever you like.
+@ Okay
+--- n_wall | Build a wall | And leave a gap in it
+Raids come from one direction, all together, and you hear a horn &b30 seconds before&r.
+They'll walk to a gap in the wall if there is one. Put drills, saws or crushing wheels in the gap.
+--- n_salvage | Salvage | Raiders drop it
+Crush it for nuggets and machine parts. You find it in old ruins too.
+--- n_scrub | Smog scrubber | Cleans the air
+Put it on top of a &bbarrel&r of carbon filters. Each scrubber cancels out about one blast furnace and uses a filter every five minutes.
+Make filters from charcoal, paper and string. There's a better recipe with cardboard.
+--- n_mask | Wear a mask | When the air's really bad
+You get weak if you go outside without one. Any diving helmet, gas mask, hazmat hood or space helmet works. On Easy you don't need one.
+--- n_glow | Glowing raiders | Because of your nuclear waste
+If you store waste, some raiders turn up &aIrradiated&r. They're stronger and they heal, but you can see them in the dark.
+Use the waste up or bury it a long way off.
+--- n_guns | Modern guns | Made from factory parts
+The &bgun smith table&r makes guns from steel, mechanisms, plastic and salvage.
+Three of them only exist in this pack: &6The Rivet&r, a pistol that shoots rivets, &6Overtime&r and &6Small Sun&r. Don't fire Small Sun indoors.
+--- n_turret | Turrets | They aim by themselves
+Power a CIWS (a fast little anti-air gun), laser or railgun turret from underneath and give it ammo (the laser doesn't need any). Set Target Mode to Hostile Mobs.
+Then you can sleep through the raids.
+
+=== lines | Process Lines | Drawings of the big production lines
+--- v0 | How to read the drawings | Left to right
+Grey is an item, orange is a machine and blue is a liquid. Green is what you want. Red is waste you have to put somewhere.
+Build them backwards. Make sure the green box has somewhere to go, then add the machine before it.
+@ Okay
+--- v_core | Drawing: Cores | The same for every Core
+{image:bottledsun:textures/gui/lines/core.png width:300 height:65 align:center}
+Set the brass funnel at the end to the finished Core. Anything half done goes round again.
+--- v_ore | Drawing: ore | Better with acid
+{image:bottledsun:textures/gui/lines/ore.png width:300 height:97 align:center}
+Mix crushed ore with 50 mB of sulfuric acid over heat and you get nearly twice the metal. You get a little of something else as well: nickel from iron, gold from copper, lead from zinc.
+Switch to this once you have acid.
+@ Okay
+--- v_steel | Drawing: steel | Use the slag too
+{image:bottledsun:textures/gui/lines/steel.png width:300 height:86 align:center}
+&bCrush the slag&r and you get some limesand back for the furnace, plus iron nuggets and gravel.
+--- v_acid | Drawing: acid | Sulfur, nitrate and water
+{image:bottledsun:textures/gui/lines/acid.png width:300 height:78 align:center}
+You'll use it for circuits, ore and nuclear waste, so put a tank after it.
+--- v_oil | Drawing: oil and plastic | Six outputs
+{image:bottledsun:textures/gui/lines/oil.png width:300 height:86 align:center}
+Every output needs somewhere to go, even the ones you don't want. Use a big tank, a flare stack to burn it off, or set that output to &bVoid Excess Fluid&r.
+--- v_circ | Drawing: circuit boards | Lots of parts
+{image:bottledsun:textures/gui/lines/circuit.png width:300 height:108 align:center}
+Give each part its own chest and its own deployer. Don't mix parts on one belt.
+--- v_u | Drawing: uranium | Crush, dissolve, cook, spin
+{image:bottledsun:textures/gui/lines/uranium.png width:300 height:86 align:center}
+Then spin it three more times. Keep each grade on its own belt.
+--- v_pwr | Drawing: the reactor | All three loops
+{image:bottledsun:textures/gui/lines/reactor.png width:300 height:86 align:center}
+Keep this open while you build.
+--- v_pol | Drawing: nuclear waste | Two things to do with it
+{image:bottledsun:textures/gui/lines/polonium.png width:300 height:56 align:center}
+The top route makes polonium. The bottom one gets fuel back: four waste and some hot acid give you three waste and, about a third of the time, a yellowcake.
+--- v_fus | Drawing: fusion fuel | Three ways to make tritium
+{image:bottledsun:textures/gui/lines/fusion.png width:300 height:86 align:center}
+Pick one and finish it.
+--- v_loop | Drawing: the whole factory | Where it all goes
+{image:bottledsun:textures/gui/lines/loop.png width:300 height:86 align:center}
+Use a separate barrel for each part, so too much of one thing doesn't block the rest. When an order's finished the Intake keeps making spare seals until you turn it off.
+--- r_ore2 | Metal from cobblestone | Slow, but it never runs out
+Crush cobble to gravel, then to sand, and wash it each time. You get iron nuggets, flint and clay. Create's coloured stones are better: they crush into zinc, iron, copper and gold.
+If you've ever played skyblock, you know this one.
+--- r_pol2 | More polonium | With Mekanism's reactor
+Mekanism's fission reactor makes waste much faster than yours. If it overheats, it blows up.
+
+=== space | Upwards | Rockets, planets and what's out there
+--- u0 | Going to space | You need it from chapter 11
+You can leave this until chapter 11. Then you need the old space station, and in chapter 13 you need metal from Mars.
+Going early is worth it. The Moon has &bhelium-3&r, which makes tritium easy, and there's no smog up there.
+You need a Logic Core, titanium and a space suit.
+@ Okay
+--- u_suit | Space suit | All four pieces
+Fill the tank with an oxygen filler before you leave.
+--- u_rocket | Build a rocket | Any shape you like
+Glue it together, put thrusters underneath, and put the controls where you can reach them. Hold W on the controls to see one being built.
+Before you launch, check your fuel, and check you haven't glued it to your base.
+--- u_moon | The Moon | Helium-3
+Crush &bmoon sand&r and you sometimes get helium-3. Bring a drill and crushing wheels and leave them running.
+--- u_rocks | Asteroids | And an old station
+The asteroids are full of ore. There's also a &6Halden station&r up here with its lights still on.
+--- u_far | Mars, Venus and Mercury | Go to Mars first
+You need an interplanetary navigator. &bMars&r has dust storms, so stay near a roof. &bVenus&r has acid that eats your armour. &bMercury&r burns you in daylight, but it's fine at night.
+Martian steel is the best thing to bring home.
+--- u_drone | Mining drones | They fetch it for you
+Once you've been somewhere, a drone can go instead. Put a &6Drone Pad&r on a barrel with a &bdrone&r and &b4 firework rockets&r inside. Right-click the pad to pick a place. It's back in six minutes, with the cargo in the same barrel.
+Keep the barrel full of rockets and it never stops.
+--- u_up | Upgrades for the Bottle | One from each world
+Build one and right-click the &6Bottle Plinth&r with it.
+&bMoon:&r scrubbers work twice as well. &bMars:&r 90 seconds of warning and smaller raids. &bVenus:&r the Intake runs twice as fast. &bMercury:&r drones bring twice as much.
+Venus is the best one if you've got Combat off.
+--- h_start | Space jobs | Type /jobs
+There's a list of jobs you can do in space, and they pay tokens.
+Right-click a Relay Mast to hand things in. If you put the mast on a barrel, belts can do it for you.
+--- h_job | Your first job | Pick an easy one
+There are three to choose from and they never run out of time. You can swap three a day.
+@ Finish a job
+--- h_fit | Job rewards | For the Bottle
+Four jobs get you &bThe Long Ear&r, for twice as many distress calls. Nine get the &bMeteor Net&r, for bigger meteorites. Fifteen get the &bFlare Sail&r, so masts catch twice as much.
+Right-click the Bottle Plinth with one to fit it.
+@ Fit one to the Bottle Plinth
+--- h_jobs | 15 jobs | That's all the rewards
+You can keep doing them for tokens.
+@ Finish 15 jobs
+--- h_call | Distress calls | Follow the arrow
+Now and then the radio picks one up. Follow the arrow to a pod. If the hatch is stuck, click it three times, each time while it sparkles green. If you click on red you start again.
+Then you choose: take the people, or take their stuff.
+@ Rescue somebody
+--- h_crew | Your crew | Everyone you rescue
+Each one makes something better. With two, jobs pay 2 more tokens. With five you get a fourth job to choose from. With eight, jobs ask for a quarter less. With twelve, charts are free.
+&b/jobs crew&r shows who they are.
+@ Rescue five people
+--- h_survey | Old buildings | Plant a beacon
+Halden left buildings and wrecks everywhere. Find one, go inside and plant a Survey Beacon to get paid.
+&b/survey&r lists them, and [find] points you to the nearest for three tokens.
+@ Survey one place
+--- h_box | Black box | Play it in space
+It plays the last thing they recorded, then shows you a place you haven't been to yet.
+--- h_moon | All of the Moon | Four places
+An outpost, a buried observatory, a crashed freighter and a base somebody else built. In the observatory, go down to the cellar and count the balls.
+&aYours to keep:&r small meteorites miss you, and you dig faster in space.
+@ Survey all of the Moon
+--- h_orbit | All of orbit | Four places
+The station, a cargo ship, a scrapyard and a ring road with no exit.
+&aYours to keep:&r solar flares don't burn you.
+@ Survey everything in orbit
+--- h_mars | All of Mars | Four places
+A greenhouse, a radio tower, a base somebody else built, and three rovers that spent a week following their own tracks.
+&aYours to keep:&r dust storms don't blind you.
+@ Survey all of Mars
+--- h_venus | All of Venus | Two places
+A refinery built to survive the acid, and an airship that didn't.
+&aYours to keep:&r the acid leaves you alone.
+@ Survey all of Venus
+--- h_mercury | All of Mercury | Two places
+A foundry that melts metal with a mirror, and a black vault. Open drawer seven.
+&aYours to keep:&r daylight doesn't set you on fire.
+@ Survey all of Mercury
+--- h_all | Everything | Sixteen places
+&aYours to keep:&r you can fly in orbit and on every planet. Double-tap jump.
+The observatory counted seven dark suns, and your map has space for one more.
+@ Survey everything
+--- h_rain | Meteor showers | About every half hour
+On the Moon, you get 30 seconds of warning. Get under a roof. Afterwards you can mine the rocks for titanium and other things.
+They never hit anything you built.
+@ Sit through a meteor shower
+--- h_flare | Catch a solar flare | In a flask
+Put empty flasks in the barrel under a Relay Mast in orbit or on Mercury. When there's a flare, they fill up. On Venus lightning does it.
+You can also hold a flask and stand outside, but it hurts.
+@ Catch a flare
+--- h_flare2 | Using a flare | Four ways
+Use it anywhere and the Intake runs twice as fast for three minutes. Use it on a Drone Pad and the drone comes home early. Use it on a stuck hatch and it opens. Or mix it with four Moon sand for helium-3.
+You get the flask back.
+--- h_dust | Buried crates | After a dust storm
+When a storm on Mars clears, look for something glittering in the sand and dig there.
+@ Open a buried crate
+--- h_ship | Shuttle | Your own little ship
+It flies anywhere in orbit and on the planets. At home it only hovers. Don't fly out of the bottom of orbit, or you'll land back home without your rocket.
+Right-click it with fuel in your hand. Helium-3 is the best, then Cinder and blocks of coke. Hold left click to fire the laser, which mines ore up to 24 blocks away and puts it in the hold. Fix the hull with metal sheets.
+--- h_haul | Hauler | Bigger and slower
+Four seats and twice the space. You make it out of a Shuttle, so empty that first.
+
+=== patent | Lost Patents | Better recipes, hidden in ruins
+--- pt0 | Lost Patents | Better recipes, hidden in ruins
+You find these in old buildings. Right-click one and choose &bone of three&r better recipes. The other two can come up again later.
+You only get offered things you're close to being able to use.
+--- pt1 | Using a patent | Put it in a deployer
+Give it to a deployer over a belt. Items that pass underneath get the better recipe, and the patent never wears out.
+If you lose one, &b/patent copy&r makes another for three tokens.
+--- pt_best | The best ones | Look out for these
+&eOne-Pass Mechanism:&r a gold sheet becomes a precision mechanism in one hit, two times in three.
+&eDirect Reduction:&r cast iron straight to steel, half the time. No smoke.
+&eKelp Plastic:&r plastic from dried kelp.
+&ePrinted Circuits:&r an engineering processor becomes a circuit board, half the time.
+&eCast Vessel:&r two reactor blocks from one casing.
+&ePolonium Seeding:&r more from your waste.
+@ Okay
+--- pt_sun | Sunshards | Very rare
+Give one to a deployer and each raw ore becomes &bfour crushed ore&r. It never wears out. Put it on the ore you need most.
+You can buy one in the token shop.
+
+=== under | The Underworks | Hot, deep and full of ore
+--- uw0 | The Underworks | Under the bottom of the world
+&6Revision Three&r was the third sun Halden Works tried to build. All its heat went into the ground down here, and they welded it shut.
+Build a &bPit Cage&r, place it below &bY 0&r in the Overworld and right-click it. There's a lot of ore. You don't have to come here until chapter 11.
+--- uw_heat | The heat bar | Read this before you go
+It goes up all the time you're down here, faster the deeper you are. When it's full you start taking damage.
+Water cools you down, and so does being near your cage. Carry &bCoolant Cells&r and one gets used when you need it.
+A netherite diving helmet, space helmet or MekaSuit helmet cuts it by more than half. A copper one does nothing.
+--- uw_post | Coolant Post | Keeps an area cool
+Put it on a barrel with Coolant Cells, ice or snow blocks inside. It cools 16 blocks around it.
+A cell lasts three minutes, so an hour takes about 20. Mix a copper sheet, 2 kelp, 1 quartz and 500 mB of water for one. Later, a spout of cooling fluid on a copper sheet gives three.
+--- uw_cinder | Cinder | Better than coal
+It's in the blue veins in the rock. Put it in a Blaze Burner and you get blaze cake heat for four minutes, with no smoke.
+There are endless veins of it down here too, so bring a vein finder and a drill.
+--- uw_lost | Lost Machines | Break them for parts
+You get salvage and sometimes a working machine part. Nobody knows what they were for.
+--- uw_notes | Revision Three's notes | In the boiler room
+You get a map on your first trip. Follow it to the &6boiler room&r and look in the chest.
+Lost the map? Sneak and right-click the cage at the bottom. A new one costs a token.
+Keep the notes for chapter 11.
+
+=== abyss | The Deep | The bottom of the sea
+--- d0 | The Deep | The bottom of the sea
+&6Revision Five&r was built down here so the sea could cool it.
+Place a &bDive Bell&r touching water, put on a &bdiving helmet&r or any sealed suit, and right-click it.
+You don't have to come here until chapter 11, but the metal is useful before that.
+A diving helmet needs a full &bbacktank&r on your back, or you'll run out of air once you leave the bell.
+--- d_press | How deep you can go | It depends on your suit
+Copper diving helmet: &b80 m&r. Scuba mask or iron space suit: &b130 m&r. Netherite helmet: &b190 m&r. Martian steel suit: &b240 m&r. MekaSuit: &b320 m&r.
+Your depth is in the corner of the screen. It turns orange, then red. Turn back when it's orange.
+--- d_scoot | Sea scooter | Swim faster
+Hold right-click underwater and it pulls you wherever you're looking.
+--- d_nod | Abyssal Nodules | Lumps of metal on the sea floor
+They lie on the bottom below about &b150 m&r, which is too deep for a copper helmet. Until you've got something better, find a &bNodule Field&r vein in the shallow part and put a drill on it. There's usually one within 350 blocks.
+Each nodule has several metals in it. The Long Lines book has a quick way to get some of them out and a long way to get nearly all of them.
+--- d_hab | Habitat Core | A dry base
+Put it on a barrel with 96 iron sheets or 32 steel. It builds a dome 15 blocks wide and pumps the water out. Inside, you can breathe and there's no pressure.
+It uses a few more sheets every ten minutes. If it runs out it starts to leak, so feed it with a belt.
+--- d_sub | Copper submarine | Down to 80 m
+It has two seats, a lamp and storage. Jump goes up and &bLeft Option&r goes down (Left Alt on Windows).
+If you go too deep, it creaks, then leaks, then breaks. Right-click it with metal sheets to fix it. If it breaks you get it back as an item.
+--- d_sub2 | Steel submarine | Down to 180 m
+Made from the copper one.
+--- d_alloy | Pressure Alloy | From titanium, steel and nodules
+Submarines, the Crater Gate and the railguns all need it.
+You'll want about 300 after fusion, on Medium. The full Nodule Line makes 5 a minute.
+--- d_liner | Pressure Liner | 140 m deeper
+Just carry it with you.
+--- d_sub3 | Alloy submarine | Down to 400 m
+You can go anywhere in this one. It can still break if you drive it into a wall.
+--- d_notes | Revision Five's notes | In the big lab
+Follow the map to the &6laboratory&r. The lights are still on.
+Keep the notes for chapter 11.

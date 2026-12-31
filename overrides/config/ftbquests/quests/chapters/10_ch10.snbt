@@ -20,6 +20,7 @@
 			]
 			shape: "gear"
 			size: 1.6d
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "323DE6FE5A548681"
@@ -89,6 +90,7 @@
 			dependencies: [
 				"3A61E4785DBE2EB7"
 			]
+			shape: "hexagon"
 			tasks: [
 				{
 					id: "30CE4A8D3A384A9C"
@@ -97,7 +99,7 @@
 						count: 1
 						id: "mekanism:sps_casing"
 					}
-					count: 72L
+					count: 60L
 				}
 			]
 			rewards: [
@@ -128,6 +130,7 @@
 			dependencies: [
 				"36D1DDBAAD9668F7"
 			]
+			shape: "hexagon"
 			tasks: [
 				{
 					id: "1A07BE832789574F"
@@ -170,6 +173,7 @@
 			dependency_requirement: "one_completed"
 			shape: "diamond"
 			size: 1.4d
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "18330FF31E2F9F63"
@@ -197,4 +201,5 @@
 			]
 		}
 	]
+	autofocus_id: "3A61E4785DBE2EB7"
 }

@@ -108,7 +108,10 @@ final class RingGeometry {
                 float x = l.centre.getX() + 0.5F - origin.getX(), y = l.centre.getY() + 0.5F - origin.getY(), z = l.centre.getZ() + 0.5F - origin.getZ();
                 RingMesh mesh = new RingMesh((t, p, uv, n, tint, bright) -> {
                     // every face belongs to the section its middle is in
-                    float mx = x + (p[0] + p[3] + p[6] + p[9]) / 4, my = y + (p[1] + p[4] + p[7] + p[10]) / 4, mz = z + (p[2] + p[5] + p[8] + p[11]) / 4;
+                    // pulled in to the blocks of the tube, because Sodium never builds a section with nothing but air in it
+                    float qx = (p[0] + p[3] + p[6] + p[9]) / 4, qy = (p[1] + p[4] + p[7] + p[10]) / 4, qz = (p[2] + p[5] + p[8] + p[11]) / 4;
+                    double far = Math.max(1e-3, Math.sqrt(qx * qx + qz * qz)), in = Mth.clamp(far, l.shape.radius - 1, l.shape.radius + 1) / far;
+                    float mx = (float) (x + qx * in), my = y + Math.min(qy, 1), mz = (float) (z + qz * in);
                     if (mx < 0 || my < 0 || mz < 0 || mx >= 16 || my >= 16 || mz >= 16) return;
                     quad(out, null, t, p, uv, n, tint, bright, x, y, z, (px, py, pz) -> light(region, origin, px, py, pz));
                 }, l.shape);

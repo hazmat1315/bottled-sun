@@ -83,10 +83,15 @@
 		{
 			id: "195974293D38B4EA"
 			x: 2.4d
-			y: 0.0d
+			y: -0.65d
 			dependencies: [
 				"31B99C548EA3040F"
 			]
+			shape: "hexagon"
+			icon: {
+				count: 1
+				id: "ftbquests:book"
+			}
 			tasks: [
 				{
 					id: "35F4F7D2DD8D93A1"
@@ -107,10 +112,15 @@
 		{
 			id: "1EB19C109C123B6A"
 			x: 4.8d
-			y: -3.8d
+			y: -3.25d
 			dependencies: [
 				"195974293D38B4EA"
 			]
+			shape: "hexagon"
+			icon: {
+				count: 1
+				id: "minecraft:crafting_table"
+			}
 			tasks: [
 				{
 					id: "38C1B1EA5DF5BC8B"
@@ -131,11 +141,12 @@
 		}
 		{
 			id: "11EF987042B2971C"
-			x: 7.199999999999999d
-			y: -3.8d
+			x: 2.4d
+			y: 0.65d
 			dependencies: [
-				"1EB19C109C123B6A"
+				"31B99C548EA3040F"
 			]
+			shape: "hexagon"
 			tasks: [
 				{
 					id: "3411E059D02CAAF4"
@@ -173,12 +184,16 @@
 		{
 			id: "1D5AF0142391487A"
 			x: 4.8d
-			y: -1.9d
+			y: -1.95d
 			dependencies: [
 				"195974293D38B4EA"
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "minecraft:snow_block"
+			}
 			tasks: [
 				{
 					id: "394E550581CED552"
@@ -200,12 +215,16 @@
 		{
 			id: "1CCF27C098EA902F"
 			x: 4.8d
-			y: 0.0d
+			y: -0.65d
 			dependencies: [
 				"195974293D38B4EA"
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "minecraft:jukebox"
+			}
 			tasks: [
 				{
 					id: "376A7B0AFCDC5DB3"
@@ -226,12 +245,16 @@
 		{
 			id: "15CAA7D874E76AA0"
 			x: 4.8d
-			y: 1.9d
+			y: 0.65d
 			dependencies: [
 				"195974293D38B4EA"
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "minecraft:oak_button"
+			}
 			tasks: [
 				{
 					id: "12A251E78B037A61"
@@ -253,12 +276,16 @@
 		{
 			id: "159D07F854399A8E"
 			x: 4.8d
-			y: 3.8d
+			y: 1.95d
 			dependencies: [
 				"195974293D38B4EA"
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "minecraft:white_bed"
+			}
 			tasks: [
 				{
 					id: "1F825A80982CD17A"
@@ -278,4 +305,5 @@
 			]
 		}
 	]
+	autofocus_id: "31B99C548EA3040F"
 }

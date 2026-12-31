@@ -21,6 +21,7 @@
 			optional: true
 			shape: "gear"
 			size: 1.5d
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "18A1220BAF6F39A0"
@@ -219,4 +220,5 @@
 			]
 		}
 	]
+	autofocus_id: "1995115728954A45"
 }

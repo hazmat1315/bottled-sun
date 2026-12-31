@@ -20,6 +20,7 @@
 			]
 			optional: true
 			shape: "circle"
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "14D0C749AA71C6E4"
@@ -332,4 +333,5 @@
 			]
 		}
 	]
+	autofocus_id: "32E43E8B3ACE6832"
 }

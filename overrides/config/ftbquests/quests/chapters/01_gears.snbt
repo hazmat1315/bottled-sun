@@ -95,8 +95,9 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "create:water_wheel"
+						id: "create:large_cogwheel"
 					}
+					count: 2
 				}
 			]
 		}
@@ -108,14 +109,16 @@
 				"1514EFCFFA66B3E5"
 			]
 			shape: "hexagon"
+			icon: {
+				count: 1
+				id: "create:water_wheel"
+			}
 			tasks: [
 				{
 					id: "1B1C12B7F0714C04"
-					type: "item"
-					item: {
-						count: 1
-						id: "create:water_wheel"
-					}
+					type: "advancement"
+					advancement: "create:water_wheel"
+					criterion: ""
 				}
 			]
 			rewards: [
@@ -255,6 +258,7 @@
 			dependencies: [
 				"31EAEE429415B85D"
 			]
+			shape: "hexagon"
 			tasks: [
 				{
 					id: "3934674C5BF75206"
@@ -281,7 +285,16 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "create:belt_connector"
+						id: "minecraft:dried_kelp"
+					}
+					count: 24
+				}
+				{
+					id: "1C51706726E26781"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
 					}
 					count: 16
 				}
@@ -410,15 +423,16 @@
 				"3FBCDDA9960A2CB2"
 			]
 			shape: "hexagon"
+			icon: {
+				count: 1
+				id: "create:belt_connector"
+			}
 			tasks: [
 				{
 					id: "1E6ADA283E10479E"
-					type: "item"
-					item: {
-						count: 1
-						id: "create:belt_connector"
-					}
-					count: 8L
+					type: "advancement"
+					advancement: "create:belt"
+					criterion: ""
 				}
 			]
 			rewards: [
@@ -651,4 +665,5 @@
 			]
 		}
 	]
+	autofocus_id: "1D7E501311DA25C1"
 }

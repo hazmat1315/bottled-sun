@@ -324,7 +324,7 @@ def orbit_ring():
     # rooms
     def at(a,o,y): return round(math.cos(math.radians(a))*(R+o)),y,round(math.sin(math.radians(a))*(R+o))
     for a in(20,32,44,56,68): s.put(*at(a,1.9,-1),"create:blue_seat"); s.put(*at(a+5,2.2,-1),"minecraft:bookshelf"); s.put(*at(a+5,2.2,0),"minecraft:potted_dead_bush")
-    for a in(195,207,219,231): s.put(*at(a,1.6,-1),"minecraft:smooth_quartz_slab",type="top"); s.put(*at(a+4,1.6,-1),"create:orange_seat"); s.put(*at(a,-1.8,-1),"minecraft:barrel",facing="up",open=False)
+    for a in(195,207,219,231): s.put(*at(a,1.6,-1),"minecraft:smooth_quartz_slab",type="top"); s.put(*at(a+4,1.6,-1),"create:orange_seat"); s.put(*at(a,-1.8,-1),"create:cardboard_block")
     for a in(300,322,340): s.put(*at(a,1.8,-1),"northstar:computer_rack"); s.put(*at(a,-1.9,-1),"northstar:oxygen_filler" if a==322 else "sta:readout_screen",**({} if a==322 else {"facing":"north"}))
     for a in(38,62,213,310,140): s.loot(*at(a,-1.6,-1),"space_orbit_ring")
     s.loot(3,-1,3,"space_orbit_ring")
@@ -874,8 +874,8 @@ def main():
     for k,f in ALL.items():
         s=f().done(); b,p=s.save(); n+=b; pl=k.split("_")[0]; gi=GROUND.get(k,0); print(f"{k:18s} {s.size} blocks {b} palette {p}")
         w(f"worldgen/template_pool/space/{k}.json",{"fallback":"minecraft:empty","elements":[{"weight":1,"element":{"element_type":"minecraft:single_pool_element","location":f"bottledsun:space/{k}","projection":"rigid","processors":"minecraft:empty"}}]})
-        o={"type":"minecraft:jigsaw","biomes":f"#bottledsun:space/{pl}","step":"surface_structures","spawn_overrides":{},"start_pool":f"bottledsun:space/{k}","size":1,"start_height":{"type":"minecraft:uniform","min_inclusive":{"absolute":60},"max_inclusive":{"absolute":130}} if pl=="orbit" else {"absolute":-gi},"max_distance_from_center":80,"use_expansion_hack":False,"terrain_adaptation":"none" if pl=="orbit" or gi else "beard_thin"}
-        if pl!="orbit": o["project_start_to_heightmap"]="WORLD_SURFACE_WG"
+        if pl=="orbit": o={"type":"minecraft:jigsaw","biomes":f"#bottledsun:space/{pl}","step":"surface_structures","spawn_overrides":{},"start_pool":f"bottledsun:space/{k}","size":1,"start_height":{"type":"minecraft:uniform","min_inclusive":{"absolute":60},"max_inclusive":{"absolute":130}},"max_distance_from_center":80,"use_expansion_hack":False,"terrain_adaptation":"none"}
+        else: o={"type":"haldensub:sited","biomes":f"#bottledsun:space/{pl}","step":"surface_structures","spawn_overrides":{},"start_pool":f"bottledsun:space/{k}","heightmap":"WORLD_SURFACE_WG","sunk":gi,"search":32,"max_drop":5 if gi else 6,"feet":0 if gi else 2,"terrain_adaptation":"none" if gi else "beard_thin"}
         w(f"worldgen/structure/space_{k}.json",o); w(f"tags/worldgen/structure/site/{k}.json",{"values":[f"bottledsun:space_{k}"]}); sets.setdefault(pl,[]).append(f"bottledsun:space_{k}")
     for k,v in {"orbital_station":"bottledsun:orbital_station","lunar_base":"northstar:lunar_base","martian_base":"northstar:martian_base"}.items(): w(f"tags/worldgen/structure/site/{k}.json",{"values":[v]})
     for pl,v in sets.items():

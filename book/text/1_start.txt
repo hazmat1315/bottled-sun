@@ -1,0 +1,288 @@
+=== start | Start Here | How the pack and this book work
+--- welcome | Halden Works | A factory, slightly used
+Halden Works tried to build a small sun. They got through eight versions, and the last one left a crater.
+The plans for the ninth are yours now. Start with a water wheel, finish with a fusion reactor, and build a factory in between.
+Click the grey tick under Tasks, then click your rewards. You get some tools and bread.
+@ Let's go
+--- howto | How this book works | Two minutes, then you can play
+Work down the chapters on the left. Every chapter ends with a &6Core&r (the gear shape), and the next chapter's machines need it. After that comes a big factory order (the diamond), and you have to fill it before you can make the next Core.
+Six-sided quests are the main path. Round ones are optional. When a quest mentions another book, like The Night Shift, it means a chapter further down the list on the left.
+Click a quest's tasks to tick them off, then click its rewards. The bag at the top right collects all your rewards at once. They're usually parts for the next quest, so don't leave them.
+The gold line at the bottom left of your screen always shows what to do next.
+@ Got it
+--- jei | Looking things up | R, U and W
+Point at any item in your inventory and press &bR&r to see how to make it, or &bU&r to see what it's used in. In this book, just click the item.
+Hold &bW&r over a machine and a little animation shows you how to set it up. This works on nearly everything that needs building, so try it before you look for a video.
+If this book and the recipe screen disagree, believe the recipe screen.
+@ I held W
+--- ultimine | Get some wood | Hold the ` key while you mine
+Hold the &b`&r key (under Escape, or next to Z on some Macs) and break one log. The whole tree comes down. It works on ore and stone too.
+Hold it and use &bShift + scroll&r to change the shape, for tunnels and so on.
+--- mac | If you're on a MacBook Air | It has no fan
+Give Minecraft &b8 GB&r of memory in your launcher, not all 16. Your Mac needs the rest.
+The pack starts at 9 chunks of view distance and 60 FPS. If it gets hot or slow, turn the view distance down first. Loose items on the ground and big animal pens slow it down too.
+@ Done
+--- music | The music | C418, in survival
+Six C418 tracks only ever played in Creative mode. Here they play in survival, with the older calm ones, and the gaps between songs are about two minutes instead of twenty.
+@ Nice
+--- keys | The keys | All of them can be changed in Options, Controls
+&bL&r this book, &bM&r map, &bB&r backpack
+&bU&r waypoints, &bX&r zoom, &bC&r crawl
+&b`&r mine a whole vein, &b.&r build stick
+&bbackslash&r build menu, &bCmd Z&r undo a build (Ctrl Z on Windows)
+&bO&r wireless terminal, &bP&r parcels, &bJ&r jetpack, &bK&r hover
+Guns: &bR&r reload, &bG&r fire mode, &bV&r melee, &b;&r attachments, &bZ&r dodge
+@ Okay
+--- calm | Playing without monsters | The Combat button on the title screen
+There's a &bCombat&r button on the title screen, next to Difficulty. Turn it off and nothing will ever attack you. The story and the ending stay the same.
+You can make everything monsters normally drop, like gunpowder and ender pearls. Look them up and you'll see the recipes.
+It applies to every world, and you can switch it whenever you like. Lava, deep water and your own reactor can still kill you.
+@ Good to know
+
+=== gears | 1. First Gears | Water wheels, presses and your first belt
+--- alloy | Andesite alloy | The metal everything early is made of
+Craft andesite with iron or zinc nuggets. You get &b3 per craft&r on Medium. (There are four difficulties. You pick one on the title screen, and it changes things like this.)
+No andesite nearby? Three cobblestone and a gravel make four.
+You'll use hundreds of these, so make a stack or two now.
+--- casing | Andesite casing | Right-click a log
+Strip a log with your axe, then right-click it with andesite alloy in your hand. That's the whole recipe.
+Nearly every machine in this chapter starts with one.
+--- wheel | Water wheel | Your first power
+Put a water wheel where water flows past it and it starts to turn. Connect machines to it with shafts and cogs.
+Two numbers matter. &bRPM&r is how fast it turns. &bSU&r is how much work it can do. If you ask for more SU than you have, everything stops, and the fix is another wheel.
+A &blarge&r water wheel gives twice the SU at half the speed.
+If it doesn't turn, place it facing the other way.
+--- windmill | Windmill | If there's no river
+Place the bearing, build a cross of sails or wool on the front, then right-click the bearing. It needs at least 8. Sails stick to each other. Wool needs superglue.
+More sails means more power, up to 128.
+--- mill | Millstone | Grinds things
+Put wheat in for flour, gravel for flint, or bones for more bone meal than you'd get by hand.
+Items go in the top and power goes in the side.
+--- press | Mechanical press | Turns ingots into sheets
+Put a depot or a belt under the press with &bone empty block&r between them, then click the top of it with some ingots.
+Too slow? Run a large cog into a small cog. That doubles the speed. Do it twice for four times. The cogs came with your water wheel.
+--- sheets | Iron and copper sheets | You need both for the first Core
+Eight of each. Leave the press running, because you'll want a lot more soon.
+--- mixer | Basin and mixer | Makes alloy for you
+Put a mixer above a basin, with one block between them. Stand close and throw things into the basin with &bQ&r. Click it with an empty hand to take them out.
+It makes 3 alloy from one andesite and one nugget, which is half of what it costs by hand.
+Turn it with a cog lying flat next to it. It has to spin at &b30 RPM&r or more and your water wheel only does 8, so go from a large cog to a small cog twice. That takes 8 to 16 to 32. Going faster costs more SU, so there's a second wheel in the rewards.
+--- saw | Mechanical saw | Six planks from a log
+Cuts a log into six planks instead of four. Point it sideways at a tree and it cuts the tree down.
+It hurts to stand on.
+--- drill1 | Mechanical drill | Endless cobblestone
+Let lava and water meet, and point a drill at the spot where the cobble forms. You'll never run out.
+--- belts | Belts | Moves items, and you
+Place two shafts, then click one and then the other with a belt connector.
+The connector needs dried kelp. If you're nowhere near the sea, press leaves in a basin and you get dried kelp from that.
+If you catch yourself saying "the factory must grow", that's normal.
+--- fan | Encased fan | Washes, smokes and smelts
+What it does depends on what you put in front of it. &bWater&r washes items, &bfire&r cooks food, &blava&r smelts and &bsoul fire&r turns things into their Nether versions.
+Wash crushed ore and you get extra nuggets.
+--- crush1 | More metal from your ore | Crush it before you smelt it
+In the next chapter you'll build crushing wheels. Put raw ore through them first and you get more than one ingot from each.
+Until then, a Fortune pick helps. Mining a whole vein at once uses Fortune too.
+@ Okay
+--- core1 | Andesite Core | The end of chapter 1
+Put a casing, a small cog, a large cog, two iron sheets and two copper sheets in a basin with a press over it. You get &6two Cores&r on Medium.
+Cores unlock machines. This one lets you make heat, and heat makes brass.
+From now on, smoke from furnaces and burners attracts raids, day or night. A few fires are fine. Read &6The Night Shift&r before you build a big row of them. With Combat off, nobody comes.
+--- order1 | The first order | Your first real production line
+Every Core after this one needs a &6Works Seal&r. You get seals by filling orders at the &6Works Intake&r.
+Put down a &b3x3 of barrels, one block higher than your belt&r. Hold Shift to place the Intake on top of the middle one. Then hold Shift to put an andesite funnel on an outer barrel, right where the belt ends. (Without Shift, the funnel takes things out instead.) Hold W on the Intake to see it. If the belt runs the wrong way, let the water hit the other side of the wheel.
+It eats 3 iron sheets, 2 copper sheets and 4 alloy every ten seconds. On Medium the whole order is 135 iron sheets, 90 copper sheets and 180 alloy.
+Two presses and a mixer keep up with that, on about three water wheels. When it's done, right-click the Intake to take your seals.
+The next order is much bigger, so it's worth building the line now.
+&aReward for finishing:&r the &6Fitting Jig&r, which makes pipes, funnels and belts in big batches.
+--- bottle0 | The Bottle | It grows as you play
+Place the &6Bottle Plinth&r on flat ground with a space &b9 wide and 19 tall&r. Each order you finish adds a bit more to the Bottle.
+Right-click it to see your current order. If it's in the wrong place, break it and put it somewhere else. You don't lose anything.
+Your base is also being recorded. Press Escape and click &bReplay&r to watch it get built.
+
+=== brass | 2. Brass and Bytes | A trip to the Nether, brass, and a storage network
+--- nether | Catch a Blaze | A short trip to the Nether
+You need a Blaze to get proper heat. Find a Nether fortress with the &bExplorer's Compass&r, then right-click a Blaze with an &bempty blaze burner&r.
+No diamond pick for the portal? Pour it with lava and water buckets, or let a mechanical drill mine the obsidian.
+Bring back about &b200 quartz&r and some &bglowstone&r while you're there. You'll need both soon.
+With Combat off there are no Blazes. Bring home glowstone, magma blocks and lava, then mix two glowstone dust, a magma block and a little lava to make &bblaze powder&r. The burner has its own recipe using that.
+--- brassingot | Brass | Copper and zinc, with heat
+Put the burner under a basin and give it coal or logs. Then mix copper and zinc.
+Keep it fed. If it turns blue, it's had a blaze cake, which makes it extra hot. You'll need that later.
+Hang on to the amethyst from the rewards. You need it for certus quartz.
+--- tubes | Electron tubes | For smarter machines
+Craft rose quartz from a quartz and 3 redstone. (Normal Create needs 8.) Hold it with sandpaper in your other hand and hold right-click to polish it. Then put it with an iron sheet.
+If you run out of quartz, sand and amethyst in a mixer make more.
+--- deployer | Deployer | Uses items for you
+A deployer does what your right hand does. It places blocks, uses tools and puts parts onto other parts.
+You'll use a few in a row for the next quest.
+--- precision | Precision mechanism | Your first assembly line
+Start with a gold sheet. A deployer adds a small cog, the next adds a large cog, the next an iron nugget, and it all goes round &btwice&r.
+Three deployers over a belt that loops back does it. On Medium it never fails. On Hard and Impossible it sometimes does.
+--- crafter | Mechanical crafters | For recipes bigger than 3x3
+Build them as a wall and use a wrench to point all the arrows at one exit.
+Crushing wheels are the first thing you'll make this way. That recipe needs &b21 crafters&r, and the rewards make up the difference.
+--- wheels | Crushing wheels | More metal from every ore
+Place two of them with one block between, turning &btowards&r each other, and drop ore in from above.
+You get about &b1.75&r crushed ore for each raw one. Stay out of them while they're turning, because they hurt.
+--- arm | Mechanical arm | Moves items between machines
+Hold the arm and right-click the places it should take from and give to. Then put it down within about five blocks of them all.
+Good for feeding a row of burners.
+--- certus | Certus quartz | For a storage network
+Applied Energistics normally makes you hunt for meteorites. You don't need them here. Mix quartz, amethyst and redstone over a hot burner instead.
+You need about 32 for the next few quests. This lets you build a searchable storage network very early, so you never have to sort chests.
+--- charger | Charger and fluix | The rest of the network parts
+The charger turns certus into &bcharged certus&r. Put the crank from your last reward on it and hold right-click.
+Mix charged certus, quartz and redstone to get &bfluix&r.
+You'll also want silicon. Grind certus to dust in a millstone and smelt the dust.
+--- presses | Inscriber presses | Only if you want an inscriber
+You can skip these. A mixer over a hot burner makes the same processors from gold, certus or diamond with silicon and redstone.
+If you like the inscriber better, each press is an iron sheet mixed with silicon, gold, certus or diamond.
+--- network | Your storage network | All your items in one search bar
+First make four &blogic processors&r and one &bengineering processor&r. Mix silicon and redstone over a hot burner, with gold for logic or a diamond for engineering.
+Put a &bstorage cell&r in a &bdrive&r. Join the drive, a &bterminal&r and a power source with fluix cable. Now everything you put in shows up in the terminal.
+A &bvibration chamber&r burning coal is enough power to start.
+You can have up to 8 devices without a controller. After that it stops working until you add one.
+--- vibe | Vibration chamber | Burns coal to run the network
+Put coal in and connect it to a cable.
+Or run the network off your water wheel. An &balternator&r and an &bEnergy Acceptor&r do that. It's in the Power Routes book.
+--- craftterm | Crafting terminal | A crafting table that uses your storage
+It pulls ingredients straight out of the network. You probably won't use a normal crafting table again after this.
+--- core2 | Brass Core | The end of chapter 2
+Start with a brass sheet and add a precision mechanism, an electron tube, an Andesite Core and a &bWorks Seal&r, then press it. You get two per run on Medium.
+Four deployers and a press in a row will do it. So will one deployer over a depot, if you don't mind swapping its item yourself.
+Raiders have camps in the hills now. &b/camps&r lists the ones you've found, and the &cWar Room&r book explains how to deal with them. With Combat off they're empty, and you get paid to knock them down.
+--- order2 | The brass order | Mostly electron tubes
+Send in brass sheets, electron tubes and more alloy. The tubes are the hard part, so build a line for them: four crafters for rose quartz, a deployer with sandpaper over a belt, then two crafters for the tube.
+You'll need about 420 redstone and 140 quartz. Sandpaper wears out after 8 uses, so keep the deployer topped up.
+The Intake shows what it's short of on your screen. Leave space next to each machine so you can add another.
+&aReward for finishing:&r the &6Stamping Die&r, which turns 8 ingots into 8 sheets by hand.
+
+=== deep | 3. The Deep Dig | Drills that never run out, and steam
+--- finder | Vein finder | Looks for endless ore
+There are huge ore veins under some chunks, and they never run out. Right-click with the finder and it tells you in chat what's close and roughly how far.
+Walk towards the one you want and keep checking until it says you've found it. Then place a waypoint.
+--- driller | Drilling machine | Mines a vein forever
+Build it on top of a vein, put a drill in it and connect power. It needs &b32 RPM&r, which uses about 3,600 SU on most ores and half that on a Deep Vein.
+Twice the speed gives twice the ore and uses twice the SU. You'll want a steam engine soon, so do that quest next.
+--- iron | Iron without mining | Put a drill on an iron vein
+Move your first drill somewhere useful and send the ore home, or store it there and pick it up.
+There are veins of copper, zinc, gold, coal, redstone, lapis, diamond, certus, tin, osmium, lead, nickel, lithium, bauxite and sulfur too.
+Drills stop when you walk too far away. The &bchunk loader&r in the rewards keeps one running. Put it in the same chunk as the drill and give it rotation. &bF3 + G&r shows you where chunks start and end.
+--- steam | Steam engine | A lot more power
+Start small. Stack four fluid tanks, pump water in, put heat underneath, stick a steam engine on the side and a shaft on the engine. Wear &bEngineer's Goggles&r to see how well it's doing.
+One engine gives &b16,384 SU&r with a fed blaze burner. Lava only gives a little.
+The biggest useful boiler is a 3x3 tank, 8 tall, with nine burners. That runs 9 engines on coal, or 18 on blaze cakes.
+--- diesel1 | Diesel engine | Power from crops
+You don't need oil for this one. Mix plant oil and ethanol to get biodiesel, and both of those come from farming.
+A potato works. GLaDOS ran on one for most of a game.
+--- sample | Core samples | From a Deep Vein
+Find a &bDeep Vein&r (they're common) and put a drill on it. Nothing else gives you core samples.
+You need these for the next Core and for the big order after it.
+The deepest hole anybody ever dug is 12 km. They stopped because the rock went soft.
+--- obsidian | Sturdy sheets | Obsidian, pressed
+Crush obsidian to powder, pour lava on it with a spout, then press it twice.
+The next Core needs them, and so do trains.
+--- doubling | Getting more from ore | Pick whichever you can build
+Crushing wheels then smelting is simple and works well. Washing the crushed ore with a fan first gets you some extra nuggets.
+Later on, Mekanism can get five ingots from one ore block. You don't need to wait for that.
+--- train | Trains | For veins that are far away
+Good veins are often a long way from home. A train can carry the ore back on a schedule.
+Hold W over the track station to see how to put one together.
+--- loader | Keeping things running | When you're not there
+Minecraft only runs the part of the world near you. A chunk loader keeps the chunk it stands in awake, which is 16 by 16 blocks.
+Each one needs rotation, and a ghast inside. Craft it empty, then right-click a &bGhast&r with it. With Combat off, use two ghast tears instead.
+Get one for every drill you want to leave alone.
+--- core3 | Deep Core | The end of chapter 3
+Same kind of line as last time. Start with a core sample and add a Brass Core, a sturdy sheet, an electron tube and a seal, then press.
+This Core also makes the &bPit Cage&r, which takes you down to &bthe Underworks&r. There's good ore down there and bad air. It has its own book.
+--- order3 | The deep order | Crushed ore, lots of it
+Crushed iron, crushed copper, core samples and a few brass sheets. Three or four drills and a pair of crushing wheels do it.
+Run the drills at &b128 RPM&r if you can. One steam engine runs one ore drill at that speed, with a bit left for a chunk loader. The whole order then takes about half an hour. At 32 RPM it's most of an evening.
+&aReward for finishing:&r you can reach and build three blocks further.
+
+=== steel | 4. Heavy Industry | Coke, blast furnaces and steel
+--- castiron | Cast iron | The first step to steel
+Press iron and coal together in a basin over a burner. You need it for pipes and coke ovens.
+--- coke | Coke ovens | Turns coal into fuel for the blast furnace
+Each oven is one block and makes about one coke a minute, so build a row.
+Coke comes out of the front. &bCarbon dioxide&r comes out of the top and needs an &bexhaust&r above it. &bCreosote&r comes out of any other side and needs a tank. If either one fills up, the oven stops without telling you.
+Keep the creosote. You'll use it twice in this chapter.
+--- fireclay | Fireproof bricks | For the walls of the blast furnace
+Mix two clay balls and one sand for four fireclay. Smelt them into bricks and craft four bricks into a block.
+That's 128 bricks in total. A fan blowing through lava bakes whole stacks at once.
+--- blast | Blast furnace | The proper way to make steel
+It's a 3x3 tower, 3 to 10 blocks tall. Fireproof bricks make the floor and walls, and &bFireproof Brick Reinforcement&r goes in the corners. Leave the middle empty. Hold W on the output block and it'll show you the whole thing.
+&bWhat goes in:&r coke, &blimesand&r (that's crushed limestone), and raw or crushed iron. Not ingots. Drop it all in through the hole at the top.
+&bHot air:&r a &bblast stove&r (3 tall) burns creosote and blows hot air into a hatch in the wall. It gets its own air from nine &bair intakes&r in a 3x3, at 128 RPM. The gas from the hatch on top can fuel the stove as well.
+&bWhat comes out:&r liquid steel and liquid &bslag&r, from the output block. Run both into casting basins. The furnace stops if either one backs up, and a &bSmart Fluid Pipe&r on each keeps them apart.
+Raw iron makes twice as much steel as crushed, but needs 192 RPM and two stoves.
+--- crucible | Steel in a mixer | Slow, but quick to build
+&aPick this or the blast furnace.&r Mix one cast iron, one coke and one &blimesand&r (crushed limestone) over a burner running on &bblaze cake&r. You get one steel.
+It's about 5 a minute, which is fine for now and too slow for the big order at the end of the chapter. Not available on Impossible. If you make circuit boards in chapter 5, you'll need the blast furnace then anyway, for silicon.
+--- steelq | Steel | Either way counts
+Nearly everything from here on uses steel. Put a belt on it and leave it running.
+--- hmc | Heavy machinery casing | The base of the next Core
+Pour creosote on planks with a spout to harden them. Place one, then right-click it with a steel ingot, then a steel sheet.
+--- steelmech | Steel mechanism | Like the precision mechanism, but bigger
+Start with a heavy plate. Deployers add a small steel cog, a nickel sheet, a large steel cog, a lead sheet and a screw, then one uses a &bscrewdriver&r. It goes round twice.
+Nickel and lead each have their own vein.
+--- boilerturbine | Steam turbine | Practice for the reactor
+Boil water in a &breinforced tank&r over blaze burners and send the steam through a low pressure &bturbine&r. It makes a lot of power.
+The reactor in chapter 7 uses the same parts, so this is a safe way to learn them. Watch the pressure on your goggles. The tank bursts at 15 MPa.
+--- concrete | Concrete | For floors
+You can mix it as a liquid and pour it, or just craft the blocks.
+There are a lot more building blocks in the Architecture book.
+--- core4 | Pressure Core | The end of chapter 4
+Start with a heavy machinery casing. Add a Deep Core, a steel mechanism, a steel sheet and a seal, then press it. You get two per run on Medium.
+Two new things open here. The &bDive Bell&r takes you to &bthe Deep&r, which is the best place for titanium. &bThe Long Lines&r is a book of bigger production lines for better metals and chips.
+--- order4 | The steel order | You'll want the blast furnace for this
+Send in steel, cast iron and electron tubes. If you've been using the mixer for steel, it won't keep up with this one.
+&aReward for finishing:&r the &6Heavy Mould&r, which makes heavy plates, steel sheets and pipes in bulk.
+
+=== oil | 5. Oil and Silicon | Pumpjacks, plastic and circuit boards
+--- scan | Find some oil | Two scanners, either one works
+Use the oil scanner or the surface scanner from TFMG (The Factory Must Grow, the steel and oil mod). Deserts and oceans are the best places to look.
+If the reading is low, keep walking. When you get a high one, drop a waypoint.
+--- pumpjack | Pumpjack | Gets the oil up
+There are two kinds, and you can use either. Both are several parts glued together, so hold W on one to see how it goes.
+&bDiesel Generators:&r run pipe from a Pumpjack Hole down to bedrock, anywhere in the oil chunk.
+&bTFMG:&r the pipe has to end on the Oil Deposit block at the very bottom.
+Use &bindustrial pipe&r with no gaps. Cut steel in a stonecutter to get eight pipes each, so about 16 steel is enough.
+--- distill | Distillation tower | Splits crude oil into six fuels
+This has to be the TFMG tower. It's a tank &b2 wide and 12 tall&r with a controller at the bottom and &bsix outputs&r stacked above it, with an &bindustrial pipe&r between each one. Pump crude into the controller and put lit blaze burners under the tank. Hold W on the controller to see it.
+You're here for &bnaphtha&r, because that's what plastic is made from.
+Set the outputs you're not using to &bVoid Excess Fluid&r. If one fills up, they all stop.
+--- bigdiesel | Huge diesel engine | Burns what you just made
+Now that you've got real diesel you can run the big engines. TFMG has some of its own for gasoline and LPG.
+The Power Routes book compares them.
+--- plastic | Plastic | From naphtha
+Put naphtha or LPG in a &bchemical vat&r. TFMG's &bIndustrial Mixer&r goes on top, with a &bmixer blade&r in it.
+It needs heat level 2. That's two fed blaze burners under a wide vat, or one on blaze cake.
+You get ethylene or propylene. Put either of them through a vat again for liquid plastic, then pour that in a casting basin.
+--- silicon | Silicon ingots | From quartz, in the blast furnace
+Melt quartz in the blast furnace and cast it.
+This isn't the same item as the silicon you made from certus for AE2. Recipes care which one you use. Two mods, two silicons. Sorry.
+--- circuit | Circuit boards | One of two ways to the next Core
+&aPick this or Processors.&r This way is harder and gives &bthree Cores a run&r on Medium. Processors give one.
+You need transistors, capacitors, resistors, an etched board and some sulfuric acid. It's the longest line so far, so do one part at a time and put a filter on everything.
+--- processors | Processors | The easier way to the next Core
+&aPick this or Circuit Boards.&r No acid. You put one logic, one calculation and one engineering processor on the Core instead.
+You only get &bone Core a run&r. Not available on Impossible.
+--- core5 | Logic Core | The end of chapter 5
+Pressure Core, plastic, then either a circuit board and a precision mechanism, or three processors. Then a seal and the press.
+The &bUpwards&r book opens here. It's about rockets, and you can leave it for now.
+--- autocraft | Autocrafting | Ask for an item and it gets made
+Write a recipe on a &bblank pattern&r in the pattern terminal. Put it in a &bpattern provider&r with a &bmolecular assembler&r next to it. Add some &bcrafting storage&r. Now you can order that item from any terminal.
+A pattern provider can also push items into a Create machine, so your network can run your mixers and presses.
+--- wireless | Wireless terminal | Your storage, from anywhere
+Link it to a wireless access point, then press &bO&r.
+--- alu | Aluminium | Needs a lot of electricity
+Bauxite has its own vein. Crush it and follow the recipes from there.
+The last step is four powder in a &bsteel&r vat (cast iron won't do) with two copper electrodes and heat level 2. It gives off &bcarbon dioxide&r, so add an exhaust or it stops after eight batches.
+--- acid | Sulfuric acid | For circuits, and later for ore and waste
+Three sulfur dust, one nitrate and a bucket of water in a vat with an Industrial Mixer. Sulfur has a vein. Nitrate comes from crushing dirt, about one in twenty.
+Each batch is half a bucket, so run it twice. That takes two nitrate, so bring about 40 dirt.
+You'll use acid for the rest of the pack, so build this one somewhere permanent. There's a drawing in the Process Lines book.
+--- order5 | The plastics order | Plastic, steel and precision mechanisms
+You've got autocrafting now, so let the network make the mechanisms.
+&aReward for finishing:&r you walk up full blocks without jumping, and falls hurt much less.

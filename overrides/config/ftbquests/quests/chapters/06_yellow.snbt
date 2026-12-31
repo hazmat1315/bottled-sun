@@ -65,6 +65,7 @@
 			dependencies: [
 				"1972C2DDD1619090"
 			]
+			shape: "hexagon"
 			tasks: [
 				{
 					id: "1A163F14ED45240C"
@@ -205,6 +206,7 @@
 			dependencies: [
 				"1DEE55D648E6B13F"
 			]
+			shape: "hexagon"
 			tasks: [
 				{
 					id: "313E2841D21880AC"
@@ -276,6 +278,7 @@
 			dependencies: [
 				"3251B532927E8F84"
 			]
+			shape: "hexagon"
 			tasks: [
 				{
 					id: "39BC5D8F0F8EAE99"
@@ -352,6 +355,7 @@
 			dependencies: [
 				"33C134464530754C"
 			]
+			shape: "hexagon"
 			tasks: [
 				{
 					id: "114AC6EC565DB2A4"
@@ -494,4 +498,5 @@
 			]
 		}
 	]
+	autofocus_id: "1972C2DDD1619090"
 }

@@ -139,6 +139,7 @@
 			dependencies: [
 				"3D2C1C730BA44157"
 			]
+			shape: "hexagon"
 			tasks: [
 				{
 					id: "390A9C3D1AB160C0"
@@ -589,4 +590,5 @@
 			]
 		}
 	]
+	autofocus_id: "13FCB9034BE75123"
 }

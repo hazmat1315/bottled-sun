@@ -20,6 +20,7 @@
 			]
 			shape: "gear"
 			size: 1.6d
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "1758733156E8805E"
@@ -54,6 +55,7 @@
 			dependencies: [
 				"117DB44F3052B1DD"
 			]
+			shape: "hexagon"
 			tasks: [
 				{
 					id: "336CF1ECA2B844AC"
@@ -145,6 +147,7 @@
 			dependencies: [
 				"342F830D6F74AFDA"
 			]
+			shape: "hexagon"
 			tasks: [
 				{
 					id: "3E1FB0B71FC260FE"
@@ -273,4 +276,5 @@
 			]
 		}
 	]
+	autofocus_id: "117DB44F3052B1DD"
 }

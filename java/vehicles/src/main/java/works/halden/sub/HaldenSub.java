@@ -14,6 +14,7 @@ import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Rarity;
+import net.minecraft.world.level.levelgen.structure.StructureType;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.capabilities.Capabilities;
@@ -36,7 +37,11 @@ public final class HaldenSub {
     private static final DeferredRegister<EntityType<?>> ENTITIES = DeferredRegister.create(Registries.ENTITY_TYPE, ID);
     private static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(ID);
     private static final DeferredRegister<SoundEvent> SOUNDS = DeferredRegister.create(BuiltInRegistries.SOUND_EVENT, ID);
+    private static final DeferredRegister<StructureType<?>> STRUCTURES = DeferredRegister.create(Registries.STRUCTURE_TYPE, ID);
     private static final DeferredRegister<DataComponentType<?>> COMPONENTS = DeferredRegister.create(Registries.DATA_COMPONENT_TYPE, ID);
+
+    /** "haldensub:sited", for the pack's own buildings: finds level ground and stands on it. */
+    public static final DeferredHolder<StructureType<?>, StructureType<SitedStructure>> SITED = STRUCTURES.register("sited", () -> () -> SitedStructure.CODEC);
 
     public static final DeferredHolder<EntityType<?>, EntityType<SubmarineEntity>> SUBMARINE = ENTITIES.register("submarine",
             () -> EntityType.Builder.<SubmarineEntity>of(SubmarineEntity::new, MobCategory.MISC)
@@ -77,6 +82,7 @@ public final class HaldenSub {
     public HaldenSub(IEventBus modBus) {
         ENTITIES.register(modBus);
         COMPONENTS.register(modBus);
+        STRUCTURES.register(modBus);
         ITEMS.register(modBus);
         SOUNDS.register(modBus);
         modBus.addListener(HaldenSub::fillTab);

@@ -1,3 +1,31 @@
+# 2.1.0
+
+**Start a new world to see the new landscape.** Old worlds still load, but new land won't line up with the old.
+
+## The Overworld
+- Bigger mountains, valleys and underground rivers, from the Tectonic mod.
+- Biomes O' Plenty shows up much more, and the rare biomes are less rare. Five of its bare, brown ones are switched off.
+- A new world now starts you on level ground near water, instead of wherever the game felt like.
+
+## Places
+- Our buildings pick level ground and stand on it. No more bases hanging off a cliff in the Deep.
+- The Deep's slopes have lights and plants on them. Whale skeletons have all of their ribs. Every wreck and glass storm has something to find.
+
+## The quest book
+- All 405 quests rewritten in plain words. They're shorter, they say what to do first, and they explain things as they come up.
+- Side books and late chapters appear when you get to them, so a new game starts with a short list.
+- The gold line on screen shows your actual next quest.
+
+## Fixed
+- Netherite gear and the MekaSuit could not be made. They can now.
+- Turning the difficulty down could leave a dead sun stuck for good.
+- Pipes and cables could stay cut off from the Collider after loading a world, and big rings could stop by themselves when you walked away.
+- Part of the Collider's ring could be invisible at certain heights.
+- Visiting other worlds slowly filled up memory if you had a Collider.
+- Running through the Star Gate sometimes did nothing.
+- The first drills need a bit less power, so one steam engine runs a drill and a chunk loader. The first chunk loader is a reward.
+- Mars drones bring volcanic ash.
+
 # 2.0.0
 
 **Start a new world.** The oceans and several dimensions generate differently now.

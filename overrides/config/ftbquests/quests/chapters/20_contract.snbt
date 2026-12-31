@@ -16,10 +16,11 @@
 			x: 0.0d
 			y: 0.0d
 			dependencies: [
-				"14673C20CFC9B1E5"
+				"1935259E7495F34C"
 			]
 			optional: true
 			shape: "hexagon"
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "37E57C38032B1684"
@@ -362,6 +363,7 @@
 			]
 			optional: true
 			can_repeat: true
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "10DCDD8DACF3EF14"
@@ -551,6 +553,7 @@
 			]
 			optional: true
 			can_repeat: true
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "362778E09ACFC0FE"
@@ -585,6 +588,7 @@
 			]
 			optional: true
 			can_repeat: true
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "3D4DD47065F9F84B"
@@ -670,6 +674,7 @@
 			]
 			optional: true
 			can_repeat: true
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "30EF7FDD6A4C9A7D"
@@ -704,4 +709,5 @@
 			]
 		}
 	]
+	autofocus_id: "118AE5440B292939"
 }

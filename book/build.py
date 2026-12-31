@@ -65,7 +65,7 @@ for c in CH:
             ps=[pos[x][1] for x in by[k]["deps"] if x in pos]; return sum(ps)/len(ps) if ps else 0
         want={k:bary(k) for k in ks}
         ks.sort(key=lambda k:(want[k],by[k]["opt"]))
-        gap=1.9; n=len(ks)
+        gap=1.3 if c["key"]=="start" else 1.9; n=len(ks)
         ys=[]
         for k in ks: ys.append(max(want[k],ys[-1]+gap) if ys else want[k])
         sh=sum(ys)/n-sum(want.values())/n
@@ -82,10 +82,16 @@ for c in CH:
         if deps: o["dependencies"]=[hid("q/"+d) for d in deps]
         if q["anydep"]: o["dependency_requirement"]="one_completed"
         if q["opt"] or c["group"]=="side": o["optional"]=True
-        if q["shape"]: o["shape"]=q["shape"]
+        # one shape, one meaning: gear = Core or milestone, diamond = factory order, hexagon = main path, circle = optional
+        if q["shape"] in("gear","diamond"): o["shape"]=q["shape"]
         elif q["opt"]: o["shape"]="circle"
+        elif c["group"]=="main": o["shape"]="hexagon"
+        elif q["shape"]: o["shape"]=q["shape"]
         if q["size"]: o["size"]=float(q["size"])
         if q["repeat"]: o["can_repeat"]=True
+        # side books, and the chapters after the first ending, turn up when you get to them
+        own={x["key"] for x in qs}
+        if any(d not in own for d in deps) and (c["group"]=="side" or c["key"] in("ch10","ch11","ch12","dark")): o["hide_until_deps_complete"]=True
         if q["icon"]: o["icon"]=item(q["icon"]); 
         ts=[]
         for n,t in enumerate(q["tasks"]):
@@ -140,9 +146,10 @@ if __name__=="__main__":
     open(OUT+"chapter_groups.snbt","w").write(snb({"chapter_groups":[{"id":groups["main"]},{"id":groups["side"]}]})+"\n")
     lang[f"chapter_group.{groups['main']}.title"]="&6The Works"; lang[f"chapter_group.{groups['side']}.title"]="&bSide Books"
     for n,c in enumerate(CH):
-        open(OUT+f"chapters/{n:02d}_{c['key']}.snbt","w").write(snb({"default_hide_dependency_lines":False,"default_quest_shape":"","filename":f"{n:02d}_{c['key']}","group":groups[c["group"]],"icon":item(c["icon"]),"id":hid("ch/"+c["key"]),"order_index":n,"quest_links":[],"quests":c["_out"]})+"\n")
+        open(OUT+f"chapters/{n:02d}_{c['key']}.snbt","w").write(snb({"default_hide_dependency_lines":False,"default_quest_shape":"","filename":f"{n:02d}_{c['key']}","group":groups[c["group"]],"icon":item(c["icon"]),"id":hid("ch/"+c["key"]),"order_index":n,"quest_links":[],"quests":c["_out"],"autofocus_id":hid("q/"+c["q"][0]["key"])})+"\n")
     open(OUT+"lang/en_us.snbt","w").write(snb(dict(sorted(lang.items())))+"\n")
     os.makedirs("overrides/kubejs/config",exist_ok=True); json.dump({"quests":[hid("q/"+q["key"]) for c in CH for q in c["q"] if any(isinstance(t,tuple) and t[0]=="kill" for t in q["tasks"])]},open("overrides/kubejs/config/bottledsun_kills.json","w"),indent=1)
+    json.dump({"list":[{"id":hid("q/"+q["key"]),"k":q["key"],"t":{"welcome":"open the quest book"}.get(q["key"],q["title"])} for c in CH if c["group"]=="main" and c["key"] not in("ch10","ch11","ch12","dark") for q in c["q"] if not q["opt"] and q["key"] not in("howto","jei","bottle0")]},open("overrides/kubejs/config/bottledsun_goal.json","w"),indent=1)
     print("quests",sum(len(c["q"]) for c in CH)); print("ERRORS",len(err)); [print("  ",e) for e in err]; print("TIER WARNINGS",len(soft)); [print("  ",e) for e in soft]
 if __name__=="__main__":
   os.makedirs("reviews",exist_ok=True)

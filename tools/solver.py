@@ -252,7 +252,7 @@ NAT_RE=r"minecraft:(.*_ore|.*_log|.*_leaves|.*_sapling|.*stem|stone|cobblestone|
 NETHER=r"minecraft:(netherrack|nether_.*ore|soul_sand|soul_soil|basalt|blackstone|gilded_blackstone|glowstone|crimson_.*|warped_.*|shroomlight|nether_wart|nether_wart_block|ancient_debris|magma_block|weeping_vines|twisting_vines|bone_block|nether_bricks)$"
 END=r"minecraft:(end_stone|chorus_plant|chorus_flower|purpur_block|end_rod|dragon_egg|shulker_box)$"
 MODNAT=r"(biomesoplenty:.*|create:(zinc_ore|deepslate_zinc_ore|asurine|crimsite|limestone|ochrum|scorchia|scoria|veridium)|sta:(.*uranium_ore|fluorite_ore|zirconium_ore|pegmatite|uranium_bearing_pegmatite)|mekanism:(deepslate_)?(osmium|tin|lead|uranium|fluorite)_ore|mekanism:salt_block|tfmg:.*_ore|tfmg:bauxite|tfmg:galena|tfmg:lignite|tfmg:fireclay|tfmg:sulfur|createdieselgenerators:.*ore|farmersdelight:wild_.*|ae2:(sky_stone_block|quartz_cluster|small_quartz_bud|medium_quartz_bud|large_quartz_bud|flawless_budding_quartz|flawed_budding_quartz|mysterious_cube)|supplementaries:wild_flax)$"
-LATE=re.compile(r'create:(brass|precision|electron|blaze_|deployer|mechanical_arm|crushing|railway|sturdy|steam_engine|rotation_speed)|(tfmg|sta|mekanism|mekanismgenerators|ballistix|northstar|createbigcannons|cgs|tacz):|ae2:.*(processor|press|drive|terminal|cell|sky_stone)|minecraft:(netherite_|ancient_debris)')
+LATE=re.compile(r'create:(brass|precision|electron|blaze_|deployer|mechanical_arm|crushing|railway|sturdy|steam_engine|rotation_speed)|(tfmg|sta|mekanism|mekanismgenerators|ballistix|northstar|createbigcannons|cgs|tacz):|ae2:.*(processor|press|drive|terminal|cell|sky_stone)|minecraft:(netherite_(?!upgrade)|ancient_debris)')
 def sources(no_meteor=False):
     base=set(); neth=set(); end=set()
     def add(rx,into):

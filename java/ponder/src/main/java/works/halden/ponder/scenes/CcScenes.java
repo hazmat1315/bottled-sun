@@ -103,7 +103,7 @@ public final class CcScenes {
         Stage.Loop dig = s.every(8, () -> s.dust(ParticleTypes.CRIT, s.side(2, 1, 0, Direction.SOUTH), .3, Vec3.ZERO, .5f, 8));
         s.say(s.side(2, 1, 1, Direction.WEST), "Something is running, and one day it will need to stop before you get there");
         s.show(s.one(4, 1, 3), Direction.EAST); s.wait(12);
-        s.say(s.top(4, 1, 3), "A Comparator turns how full something is into a number from 0 to 15. On a reactor, put it on the core");
+        s.say(s.top(4, 1, 3), "A Comparator turns how full something is into a number from 0 to 15. For a reactor, put it on a gauge");
         s.show(s.one(3, 1, 3), Direction.DOWN); s.wait(8);
         code(s, s.side(3, 1, 3, Direction.NORTH), "while true do", "  if redstone.getAnalogInput(\"right\") > 10 then", "    redstone.setOutput(\"left\", true)", "  end", "  sleep(0.5)", "end");
         s.say(s.side(3, 1, 3, Direction.NORTH), "The Computer reads that number twice a second. Above 10, it sends redstone to the Clutch on its other side");

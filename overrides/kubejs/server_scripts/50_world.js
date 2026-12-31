@@ -317,6 +317,7 @@ const bsStage = (server, n) => {
   if (n > d.getInt('stage')) {
     d.putInt('stage', n)
     if (!BSD.combat) bsCalmQuests(server)
+    if (n <= 8) { bsTitle(server, 'CHAPTER ' + n + ' DONE', 'The ' + BSF.coreNames[n - 1] + ' works.', 'gold'); server.runCommandSilent('execute as @a at @s run playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 0.7 1') }
     if (n > 1) bsSay(server, BSD.combat ? 'The valley noticed your progress. Expect better dressed visitors.' : 'The valley noticed your progress. Somebody clapped.', 'gold')
   }
 }
@@ -377,6 +378,16 @@ for (let need in BS_RELIC) {
     e.cancel()
   }))
 }
+
+// copycats in old ships are made of brass blocks. Same rule: not before you know what brass is
+;['create:copycat_panel', 'create:copycat_step'].forEach(id => BlockEvents.broken(id, e => {
+  if (!e.player || e.player.isCreative() || !e.player.server || bsData(e.player.server).getInt('stage') >= 1) return
+  let be = e.block.entity, tag = be ? String(e.block.entityData) : ''
+  if (!/create:brass_block/.test(tag)) return
+  e.level.destroyBlock(e.block.pos, false); e.block.popItem(Item.of('bottledsun:salvage', 1))
+  e.player.setStatusMessage(Text.of('Rusted solid. You salvage what you can. (Finish chapter 1 to understand these.)').gold())
+  e.cancel()
+}))
 
 // ------------------------------------------------------------------ the ending
 const bsIgnite = s => {   // the ignition quest

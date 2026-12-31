@@ -1,0 +1,269 @@
+=== war | The War Room | Find the raiders' camps and flatten them
+--- w0 | Raider camps | Where the raids come from
+Every camp you destroy means fewer raids. Destroy them all and it's quiet for a good while.
+&b/camps&r shows where they are and what works on each one.
+With Combat off they're empty buildings, and the council pays you to knock them down.
+@ I opened /camps
+--- w_intel | Finding camps | Paperwork or radar
+Raiders sometimes drop papers. Right-click them to learn where a camp is.
+A running &bRadar&r finds one every ten minutes. You also find a camp by walking up to it.
+--- w_foot | Attack one on foot | Bring a pickaxe
+Break any &9shield emitters&r first, then break the &6Camp Heart&r with your pickaxe. About eight guards will try to stop you.
+There's good loot in the strongbox.
+--- w_pad | Launch pad | Fire missiles at them
+Put down a &bplatform&r. Put the &bcontrol panel&r on one side facing it, and the &bsupport frame&r on the opposite side facing it. Power the panel.
+Load a missile and a warhead. Copy the X and Z from &b/camps&r, then press LAUNCH or use redstone.
+Without a frame you can miss by up to 45 blocks. With a tier 3 frame you don't miss.
+--- w_line | Make lots of missiles | On a Create line
+Tier 1 missiles and condensive warheads can both be made on a belt, for about twelve raw materials each. A few of them will flatten most small camps.
+--- w_types | Which warhead to use | It depends on the camp
+&eShanty:&r anything.
+&eHive:&r fragmentation, incendiary, chemical or cluster.
+&eBunker:&r breaching or thermobaric. Condensive works, but you need about twenty.
+&eShielded:&r an &bEMP&r first, then anything.
+&eLaunch Site:&r anything, but do it quickly, because it shoots back.
+--- w_emp | EMP | Turns off shields
+It turns off your own machines too, so check the coordinates twice.
+--- w_def | Shoot missiles down | They have some too
+From chapter 6, on Medium and harder, a &cLaunch Site&r can fire at you. You get a siren and 90 seconds.
+Power a &bFire Control Radar&r from below, under open sky. Shift-right-click it with the Radar Gun, then do the same to a &bSAM turret&r or CIWS within 32 blocks. Now it shoots at anything coming in.
+You can also destroy the launch site before the time's up.
+--- w_ther | Thermobaric warhead | For bunkers and launch sites
+One is enough.
+--- w_hyper | Hypersonic warhead | For camps underground
+After you finish chapter 9, some camps are &eBurrows&r, deep underground. Normal warheads can't reach them. This one can.
+--- w_nuke | Nuclear warhead | Works on everything
+It also destroys the loot, makes your air worse and makes the next raid glow. Save it for a &eRailhead&r or a &eCitadel&r (use an EMP on that one first).
+It needs a &btier 3 missile&r on a &btier 3 platform&r. An antimatter one is a bit cleaner.
+A computer in a 1983 film worked out that the only way to win is not to play. It suggested chess instead.
+--- w_end | The Eclipse Shrine | The biggest camp
+It turns up when you've finished the swarm. They built it to put your sun out.
+It takes one large antimatter warhead, or two on Hard and Impossible. You can also use an EMP and a lot of nuclear ones.
+
+=== coll | The Collider | Build a particle collider
+--- co_ring | Build the ring | A particle collider
+It smashes tiny things together and keeps whatever comes out. It's one of the two ways to make antimatter.
+Place the Collider Desk and click it to pick a size. You'll see a blue outline. Hold a part, aim at the outline and click to put it in. Sneak to place eight at once.
+You need a magnet in every quarter, an Injector, a Detector, a Cryo Pump and a few Accelerator Cavities. Fill the rest with Beam Pipe. If something's wrong, the desk says what. Click that line and a red light shows you where.
+The desk uses up a &bPlasma Core&r and a Grade A Chip. Each Detector uses up a Plasma Core too. Finish the quiet order in chapter 10, then set your Intake to Seal VII and make a few.
+@ Close the ring
+--- co_hall | Fill the Detector | 40 shells and 80 yokes
+It takes up three spaces in the ring. Click it with a stack of Tracker Shells, then with a stack of Iron Yokes, and it takes what it needs. Click with an empty hand to see what's left.
+It closes when it's finished, and opens again when it finds something.
+@ Finish a Detector
+--- co_cold | Keep it cold | Or it breaks
+The magnets stop working if they get warm, so feed the Cryo Pumps ice, Coolant Cells, cooling fluid or liquid oxygen. The desk shows heat on the left and cooling on the right. Keep the right side bigger.
+If a pump runs out you hear five seconds of beeping, and then a part of the ring gets burnt. A wrench fixes it.
+--- co_first | Run it | Lead into gold
+Put 8 lead in the Injector and turn it on. The smallest ring needs about &b140,000 FE a tick&r, and the big one for antimatter needs over 300,000, so keep your sun lit. The collision takes more on top, and if you're a bit short it only runs slower. If the power drops out halfway, you lose the beam and a part gets burnt.
+People tried to turn lead into gold for two thousand years. You just need a really big magnet.
+@ Collide something
+--- co_big | A bigger ring | Gets more out of it
+A bigger ring gives more energy, which is what TeV measures. Four times the size gives you double, and so do four times as many cavities, but cavities use a lot more power.
+If you've got more energy than a recipe needs, it runs faster and rare results come up more often.
+@ Reach 100 TeV
+--- co_anti | Antimatter | Without any polonium
+It takes 80 TeV on Easy, 100 on Medium, 120 on Hard or 140 on Impossible. Each go uses four osmium and two helium-3, and about 1.3 million FE a tick on Medium, on top of what the ring uses.
+If you run out of helium-3, collide lithium dust to get more.
+--- co_waste | Get rid of nuclear waste | It turns into lead and plutonium
+Put 6 waste in the Injector and run it. It takes 75 TeV on Medium, so you may need a bigger ring.
+--- co_strange | Strange matter | Rare
+Each go takes 150 TeV on Medium, an antimatter pellet and 4 refined obsidian. You get a lump about four times in ten. A second Detector doubles your chances.
+One lump turns 16 osmium into four antimatter pellets, or makes 4 Exotic Matter with 4 Quasicrystals. Eight of those and one more Quasicrystal make a Sunshard.
+@ See something strange
+
+=== long | The Long Lines | Bigger lines for better metals and chips
+--- l_start | Bigger production lines | Optional
+There are four of these, plus one that recycles what they leave behind. Each one starts with a &bquick version&r that uses machines you've got and gets about a third of the metal. Build that, and add the rest when you need more.
+The numbers here are for Medium. Press R on an item to see yours.
+A lot of steps use a chemical vat. &bHeat 2&r means two fed Blaze Burners under a vat two blocks wide, or one burner on Cinder under a vat one block wide. &bSuperheated&r means a burner on blaze cake or Cinder.
+&aOn Easy&r you can skip whole steps with a heated mixer. Look up titanium, platinum, gallium, Doped Wafers and Refractory Tiles to see how.
+@ Okay
+--- l_n_lazy | Nodules, quick version | A bit of nickel and titanium
+{image:bottledsun:textures/gui/lines/nodule.png width:300 height:129 align:center}
+Crush Abyssal Nodules into Nodule Fines. Mix 4 of those with 1 coke dust over heat, then crush the Nodule Matte you get.
+Sixteen nodules make about 4 nickel, 4 titanium and a tiny bit of platinum and benthium.
+Crushing gives copper nuggets as well. Filter them out or they clog the mixer.
+--- l_n_leach | Nodules: acid | Three times the metal
+Put 4 fines and 500 mB of sulfuric acid in a &bmixer vat at heat 2&r. You get 500 mB of Nodule Liquor, which has the nickel, and 3 Leach Residue, which has the rest.
+Doing 16 nodules a minute uses 3,000 mB of acid a minute, so fill a tank first. A cast iron vat is fine.
+On Hard and Impossible, mix each 500 mB of liquor with 1 limesand (crushed limestone) before the next step.
+--- l_n_win | Nodules: nickel | With electricity
+Pump the liquor into a &bsteel vat&r with 2 Electrode Holders and Copper Electrodes, 5 amps each. Every 500 mB gives 2 nickel, 6 copper nuggets, usually a manganese dust, and 450 mB of Spent Acid.
+Drain the Spent Acid through its own pipe. If it gets to 4,000 mB, the vat stops.
+Keep the manganese. One dust turns 432 mB of molten steel into 576 in a superheated mixer.
+--- l_n_ti | Nodules: titanium | Wash it first
+Wash the residue with a fan. It gives rutile four times in five, Noble Sand two times in five, and Rare Mud one time in three. Put three filtered funnels after the fan.
+&bSuperheated mixer:&r 2 rutile, 2 salt, 1 coke dust. Then &bheated mixer:&r 500 mB of that and 3 aluminium nuggets for 1 titanium. The second step gives the salt back, so belt it round to the start.
+Salt is the white blocks at the bottom of rivers and shallow sea. One stack is plenty.
+--- l_n_noble | Nodules: platinum | With Royal Water
+Mix 250 mB of acid, 1 nitrate dust and 2 salt in a mixer vat with no heat. That's Royal Water. Then mix 500 mB of it with 4 Noble Sand in a &bsteel mixer vat at heat 2&r, and add 1 zinc to what comes out for 6 platinum nuggets.
+Keep the black residue for the next step.
+A full line only needs 900 mB a minute, so a small vat and a tank will do. The nitrate takes about 36 dirt a minute, or you can get it for free from a &bFluid Well Extractor&r on a &bBad Air Pocket&r vein in the Underworks. That works like the drilling machine and needs a drill, but it pumps liquid.
+--- l_n_press | Nodules: benthium | For Pressure Alloy
+Put 1 Benthic Residue and 50 mB of Cooling Fluid in a &bsuperheated basin under a press&r. You get 3 benthium nuggets and most of the coolant back.
+Each batch of Pressure Alloy uses two nuggets. A full line is enough for 5 alloy a minute.
+--- l_c_lazy | Hotwork Steel, quick version | From old machines
+{image:bottledsun:textures/gui/lines/cinder.png width:300 height:108 align:center}
+Crush a Lost Machine for scrap. Mix 4 scrap, 1 steel and 1 Cinder over heat to get 72 mB of Hotwork Melt. Two batches fill a Casting Basin, and it works two times in three.
+Hotwork Steel stays hard when it's red hot. You can make an ore drill from it that's as good as netherite.
+--- l_c_sort | Hotwork: sort the scrap | With water
+Wash the scrap with a fan. One in three gives a &bHotwork Shard&r, and the rest give iron and copper nuggets.
+For a steady supply, put a drill on a &bBuried Works&r vein in the Underworks.
+--- l_c_melt | Hotwork: the good way | It never fails
+3 shards, 3 steel and 1 Cinder in a &bsuperheated mixer&r give 432 mB, which is 3 ingots. Add 1 manganese dust and you get 4.
+Then mix 144 mB of melt with 50 mB of Cooling Fluid in a second basin next to it. That never fails, unlike the Casting Basin.
+--- l_c_wool | Slag Wool | Made from slag
+3 slag and 1 Cinder in a &bsuperheated mixer&r make 4 Slag Wool, and usually a &bFlue Dust&r. Keep the dust for making chips.
+If you're low on Cinder, pump molten slag into a &bcentrifuge vat&r with no heat. You get 2 wool from 250 mB.
+--- l_c_tile | Refractory Tiles | They don't melt
+Quick way: 4 fireclay and 1 slag in a &bheated press&r for 1 tile. Better way: 2 wool, 2 fireclay and 100 mB of Cooling Fluid in a &bsuperheated press&r for 2.
+They make fireproof bricks and blast furnace parts, and the vat in the next quest.
+--- l_c_arc | Arc vat | Melts anything
+Two steel vats, 6 tiles and 1 Hotwork Steel make 2 &bFireproof Chemical Vats&r. Build a flat 3x3 of them and attach 3 Electrode Holders with Graphite Electrodes. It doesn't need a burner.
+It gets twice as much aluminium from bauxite if you add fluoride. It's also the only thing that melts Trinity Frit.
+Bauxite gives off carbon dioxide here too, so add a pump and an &bexhaust&r.
+--- l_t_lazy | Quasicrystals, quick version | From crater glass
+{image:bottledsun:textures/gui/lines/trinity.png width:300 height:86 align:center}
+You need glass from the Crater, in chapter 11. Crush Crater Glass into frit and Crater Rock into grit. Then 4 frit, 2 grit and 1 copper in a &bsuperheated mixer&r make a &bQuasicrystal&r.
+There's a real one. They found it in the glass left by the first atomic bomb test.
+--- l_t_melt | Quasicrystals: melt the glass | In the arc vat
+3 frit and 1 copper in the &b3x3 arc vat&r make 750 mB of Trinity Melt. Use a &bSpout&r to put 100 mB on each Shocked Grit to make a seed.
+Each seed needs another 250 mB to grow. Give the spout a small tank of its own so it doesn't use all of it.
+--- l_t_grow | Quasicrystals: grow them | Nearly three times as many
+In a &bsteel vat with 2 Copper Electrodes&r and no heat, 1 seed, 250 mB of melt and 100 mB of Cooling Fluid make a crystal in 10 seconds.
+With helium-3 it grows 3 at once and doesn't need coolant.
+--- l_t_film | Mirror Film | Twice as many solar sails
+1 crystal, 1 platinum nugget and 2 plastic in a &bheated press&r make 24 film. With six osmium nuggets instead of platinum you get 15.
+Four film and an aluminium sheet make 16 sails. The normal recipe makes 8.
+--- l_t_exotic | Exotic Matter | Needs antimatter
+Put a crystal in an &bAntiprotonic Nucleosynthesizer&r with 10 mB of antimatter.
+Eight of these and a crystal make a &6Sunshard&r. That's the only way to craft one.
+--- l_t_bloom | Grow your own crater glass | So you can stop digging
+Mix 1 Crater Rock, 1 Glass Bloom and 250 mB of Trinity Melt for &bSeeded Rock&r. Place it in the Crater under open sky and a new bloom grows on it every two and a half minutes.
+Each bloom crushes into 3 frit. Twenty in a row with a drill going past is plenty.
+--- l_f_boule | Chips, quick version: wafers | From quartz
+{image:bottledsun:textures/gui/lines/chips.png width:300 height:108 align:center}
+Melt quartz in the &bblast furnace&r for liquid silicon, 40 mB each. Put 432 mB and 1 redstone in a &bsuperheated basin under a press&r for a Silicon Boule, then cut it with a &bMechanical Saw&r for 8 wafers.
+Half the time you get a silicon ingot as well. Filter it out before the next step.
+--- l_f_saw | Chips, quick version: chips | Etch, dope, cut
+Put 4 wafers in a &bmixer vat&r with 200 mB of acid and no heat. Then mix 16 of those with 1 Flue Dust, or 8 with 1 gallium, over heat.
+Saw the Doped Wafers for 4 chips each. One in ten is grade A, half are grade B, and the rest are grade C.
+--- l_f_board | What each grade does | They're all useful
+Start with a blank &bEmpty Circuit Board&r, not an etched one, and use deployers to add a chip, a capacitor and a copper wire. Hard and Impossible also need a resistor.
+A grade A chip makes 2 circuit boards and a grade B makes 1. Put a grade C on an iron sheet for 2 electron tubes, or saw it into Printed Silicon for AE2.
+Sort them with filtered funnels right after the saw.
+--- l_f_bench | Clean Bench | Better chips
+Put it on a barrel with Doped Wafers inside. It cuts 8 every 10 seconds and puts the chips back in the barrel, so leave three slots empty.
+It works best with &ba roof, a Carbon Filter in the barrel, clean air and nobody within 3 blocks&r. Then 58% are grade A, or 70% with helium-3 in the barrel. Right-click it to see how it's doing.
+Build it its own little room and stay out of it. A filter lasts about 24 wafers.
+--- l_f_mud | Gallium and didymium | From Rare Mud
+You get &bRare Mud&r from Leach Residue, from leached uranium, and from the Red Mud an arc vat makes out of bauxite and fluoride. Mix 4 Red Mud and 1 coke dust over heat for 1 or 2 Rare Mud.
+4 Rare Mud and 250 mB of acid go in a &bsteel mixer vat at heat 2&r. Then 500 mB of that and 100 mB of kerosene go in a &bsteel centrifuge vat&r with no heat, for 2 gallium and 2 didymium. You get 90 mB of kerosene back.
+The first vat leaves a bit of &bcement&r each time. Take it out, or the vat stops when there's 64.
+--- l_f_magnet | Supermagnets | For the Collider and more
+2 didymium, 1 iron and 1 nickel in a &bheated press&r. You can saw one into 4 normal magnets for generators.
+--- l_f_faster | Speeding up the chips | With things from other places
+&bCinder&r with the silicon means normal heat is enough, and one boule in five comes out double. Add a &bTrinity Frit&r and it's every second one.
+&bSmoker Brine&r from the Deep etches three times faster than acid. It leaves copper nuggets, so filter them out. Get it with a Fluid Well Extractor on a Smoker Field and carry it home in a Mekanism &bBasic Fluid Tank&r.
+&bFrozen Lightning&r from the Storm Halls melts into silicon in a &bsuperheated mixer&r, 2 blocks for 432 mB.
+--- l_l_tank | Recycling, quick version | Keep it in a tank
+{image:bottledsun:textures/gui/lines/loops.png width:300 height:108 align:center}
+These lines give you Spent Acid, Warm Coolant, salt and kerosene back. Put it all in big tanks. You can use every bit of it in the next few quests.
+--- l_l_acid | Recycle acid | Nine tenths of it
+500 mB of Spent Acid and 1 sulfur dust in a &bheated mixer&r make 450 mB of new acid. Pump it back to the start and top it up.
+One mixer at 128 RPM keeps up with a Nodule Line doing 16 a minute.
+You can also get it from the Underworks. A Fluid Well Extractor on a &bBad Air Pocket&r gives Foul Condensate, and heating 500 mB of that in a mixer gives Spent Acid, sulfur and sometimes nitrate.
+--- l_l_cool | Recycle coolant | Just add water
+Mix 250 mB of Warm Coolant with 1,000 mB of water, no heat, for 200 mB of Cooling Fluid. With an ice or snow block instead of water you get 240. One mixer is enough for a whole factory.
+--- l_l_ooze | Living Ooze | It eats spent acid
+Press 2 Spore Lamps from the trench gardens in the Deep for 250 mB of &bLiving Ooze&r. 100 mB of it and 500 mB of Spent Acid make 475 mB of new acid, with no heat and no sulfur.
+To grow more, mix mud, a lamp and 500 mB of ooze for an &bOoze Bed&r and put it underwater. A lamp grows on it every two and a half minutes. Break the lamp, not the bed. Fourteen beds are enough for one Nodule Line.
+--- l_l_plat | Acid without nitrate | Platinum does the work
+In a &bmixer vat at heat 2&r, 3 sulfur dust, a bucket of water and 1 platinum nugget make 1,000 mB of acid. That's twice the normal recipe.
+You get the nugget back 19 times in 20, so filter it out and send it round again.
+
+=== small | The Small | Shrink down and wire up a chip
+--- n_start | The Reducer | Shrink onto a chip
+Build it, empty eight inventory slots and right-click it. You're now about four microns tall and standing on a silicon chip, and you get to wire it up.
+To go home, click the machine at the left end of the desk or type &b/small home&r.
+@ Visit the Small
+--- n_bell | Doorbell | Your first chip
+Connect Pad A to the Amp with Trace, then connect the Amp to Pad Q. Right-click with the Probe to test it, and watch the light go down the wire.
+You can fly here, and it's easier from above.
+@ Get the Doorbell working
+--- n_print | Print it | A working chip makes a Chip Mask
+Put the mask in the barrel under your Clean Bench and leave it there. Some of your chips will now come out Grade S. It never wears out.
+A better design gives you a better mask. Leave four slots empty in that barrel now, not three.
+--- n_nine | Nine stars | Make it smaller
+You get up to three stars each for speed, heat and size. Shorter wires make a faster chip. On the Doorbell, move Pad A and Pad Q right next to the Amp with one piece of Trace in each gap.
+You can do this on any chip, but the Doorbell is the easiest.
+@ Get nine stars on one design
+--- n_count | Counter | One wire, two places
+The Latch has to send its signal to Pad Q and back to the Adder. Split one wire, or run two.
+Leave a gap between wires with different signals. If they touch, they join.
+@ Get the Counter working
+--- n_sort | Sorter | Two wires have to cross
+Put a Via at the end of a wire and another one in line with it, up to six cells away. The signal goes underneath whatever is between them.
+When it works, try doing it without any Vias.
+@ Get the Sorter working
+--- n_heat | Six stars | Stop it overheating
+Gates heat each other up if they're less than seven cells apart. A Heat Sink next to a gate takes off 8 degrees. Two is the most that helps.
+Get six stars on the Sorter or a harder one. The board behind the chip shows how close you are.
+@ Get six stars on one design
+--- n_mem | Memory | Five gates
+Put the two Cells between the Driver and the Amp, then run the Clock round the outside. After each test the slowest wire glows red. Shorten that one.
+@ Get the Memory working
+--- n_mind | Mind | Seven gates
+The Worry gate gets hotter than anything else, so put it near the edge with two Heat Sinks. The desk has three save slots. Use them.
+Revision Four ran on a chip like this.
+@ Get the Mind working
+--- n_note | Tiny writing | Five of them
+Someone scratched five messages between the towers around the chip. Fly about and right-click them. You have to be high up to read one of them properly.
+@ Read all five engravings
+--- n_ten | Beat Halden | The tenth star
+Halden designed these chips too, and his scores show up on the board once you have three stars. Beat his speed, heat and size with one design and you get a tenth star and an even better mask.
+@ Beat all three of Halden's numbers at once
+
+=== bio | Living Computers | Grow a brain that does maths
+--- o_start | Books of Answers | Two ways to make them
+The big machines after this all need them. Press 8 Worked Solutions and a sheet of paper in a basin to make one. (4 on Easy, 12 on Hard, 16 on Impossible.)
+You get solutions from a &bNumber Cruncher&r, which eats chips and is slow but simple, or from a &bliving brain&r, which is more work and gives you a lot more.
+@ Okay
+--- o_crunch | Number Cruncher | Chips in, solutions out
+Put it on a barrel of chips. It makes one solution every two minutes and puts it in the same barrel. It eats the worst chips first, so give it your grade C.
+Each solution uses 24 grade C chips on Medium, or 6 grade A. You need 120 solutions for everything on Medium. One machine takes four hours, so build four.
+--- o_book | Book of Answers | You need 15
+The railguns, the Ray Receiver, the Star Gate, its docks and the Star Uplink all take one or two.
+--- o_jar | Find a culture | Use a Specimen Jar
+Right-click a composter or a brown mushroom with a jar and you get Canteen Mould. It's not very clever, but it's a start.
+There are better ones in the Deep, the Underworks, the Crater and on other planets. Point at a jar to see what it's good at.
+@ Take a sample
+--- o_tank | Culture tanks | Put two next to each other
+Put a barrel under one of them, pour a different culture into each, and put sugar or bone meal in the barrel. Tanks that touch share food and work together.
+If they run out of food they fall asleep. Feed them and they wake up.
+--- o_first | Your first solution | About ten minutes
+It turns up in the barrel with the food. So does Spent Jelly. Take that out with a filtered funnel, because more than a stack of it halves their speed.
+@ Get a solution from a brain
+--- o_young | Breed better ones | With a Culture Nursery
+Put it so it touches two tanks that are awake. In a minute or two you get a new culture with a mix of both, and sometimes a small change. Collect it with a jar.
+If it's better than one of its parents, pour it into that parent's tank. After about thirty rounds they're more than twice as good.
+@ Breed a culture
+--- o_bank | Seed Bank | Keeps your best ones
+It saves the best of every kind you've had, and twelve more that you pick. A copy costs one jar.
+If there are jars in a barrel under the Nursery, they fill by themselves. Sneak and right-click the Nursery to only keep new records.
+--- o_six | Where to put each tank | It matters
+A tank works faster next to a different kind, and a lot faster next to its friend. The jar says who that is. Two exact copies slow each other down.
+Each kind likes a certain warmth and light too. Lava or a campfire nearby warms a tank and ice cools it.
+@ Have six tanks awake in one brain
+--- o_kinds | New kinds | You can't find these outside
+Some pairs make a kind that doesn't exist anywhere else. Mould and Ooze sometimes make a Clerk. &b/cultures&r lists the others.
+Each extra kind makes the whole brain 5% faster.
+@ Breed a new kind
+--- o_job | Give it a job | Instead of solutions
+Right-click a tank and choose [change]. A brain can speed up the Intake and the dead suns in chapter 13, bring drones home sooner, or warn you about meteors, flares and raids.
+Only one brain can have a job, and it stops making solutions while it's working.
+@ Give a brain a job at home
+--- o_all | All nine kinds | The last one glows
+The ninth is a Little Sun. You sometimes get one from two different kinds that you bred yourself. It's friends with everyone, so put it in the middle.
+@ Find all nine kinds

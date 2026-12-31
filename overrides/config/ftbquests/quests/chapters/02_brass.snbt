@@ -164,7 +164,7 @@
 		{
 			id: "31677A5918985437"
 			x: 9.6d
-			y: -2.22d
+			y: -2.7d
 			dependencies: [
 				"17B148DBA33D0920"
 			]
@@ -208,6 +208,7 @@
 			dependencies: [
 				"386DCFB55B96860D"
 			]
+			shape: "hexagon"
 			tasks: [
 				{
 					id: "159B42924D698201"
@@ -243,10 +244,11 @@
 		{
 			id: "3FA5E4AEC98DEDDD"
 			x: 9.6d
-			y: -0.32d
+			y: -0.8d
 			dependencies: [
 				"3BC4A8324BC55EB9"
 			]
+			shape: "hexagon"
 			tasks: [
 				{
 					id: "1E71A99A17B21364"
@@ -282,7 +284,7 @@
 		{
 			id: "3564CBAA5069A119"
 			x: 12.0d
-			y: -2.22d
+			y: -3.18d
 			dependencies: [
 				"31677A5918985437"
 			]
@@ -354,6 +356,15 @@
 					}
 					count: 4
 				}
+				{
+					id: "38B5C037B3A92036"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					count: 8
+				}
 			]
 		}
 		{
@@ -363,6 +374,7 @@
 			dependencies: [
 				"1968106A231EC3C1"
 			]
+			shape: "hexagon"
 			tasks: [
 				{
 					id: "342F0B945733371D"
@@ -392,15 +404,26 @@
 					}
 					count: 8
 				}
+				{
+					id: "10141D6672CD4CE1"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:silicon"
+					}
+					count: 4
+				}
 			]
 		}
 		{
 			id: "1C966F80C35A366E"
 			x: 9.6d
-			y: 1.58d
+			y: 3.0d
 			dependencies: [
 				"1E68085B5BC75B7C"
 			]
+			optional: true
+			shape: "circle"
 			tasks: [
 				{
 					id: "16FAAD115601938A"
@@ -449,10 +472,10 @@
 		}
 		{
 			id: "19D7F2F812EDFA60"
-			x: 12.0d
-			y: 1.58d
+			x: 9.6d
+			y: 1.1d
 			dependencies: [
-				"1C966F80C35A366E"
+				"1E68085B5BC75B7C"
 			]
 			shape: "hexagon"
 			size: 1.5d
@@ -505,8 +528,8 @@
 		}
 		{
 			id: "153F73ABCB14DE77"
-			x: 14.399999999999999d
-			y: 2.85d
+			x: 12.0d
+			y: 2.52d
 			dependencies: [
 				"19D7F2F812EDFA60"
 			]
@@ -536,11 +559,12 @@
 		}
 		{
 			id: "1E5398390E1CAB61"
-			x: 14.399999999999999d
-			y: 0.95d
+			x: 12.0d
+			y: 0.63d
 			dependencies: [
 				"19D7F2F812EDFA60"
 			]
+			shape: "hexagon"
 			tasks: [
 				{
 					id: "162B2BB584633849"
@@ -564,8 +588,8 @@
 		}
 		{
 			id: "3AB80B82A17D312E"
-			x: 14.399999999999999d
-			y: -0.95d
+			x: 12.0d
+			y: -1.27d
 			dependencies: [
 				"31677A5918985437"
 				"19D7F2F812EDFA60"
@@ -602,8 +626,8 @@
 		}
 		{
 			id: "17D7B8F744DC9B90"
-			x: 16.8d
-			y: -0.95d
+			x: 14.399999999999999d
+			y: -1.27d
 			dependencies: [
 				"3AB80B82A17D312E"
 			]
@@ -650,4 +674,5 @@
 			]
 		}
 	]
+	autofocus_id: "1A6EDEEE5F58F17B"
 }

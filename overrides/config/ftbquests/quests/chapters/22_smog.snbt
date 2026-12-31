@@ -21,6 +21,7 @@
 			optional: true
 			shape: "hexagon"
 			size: 1.5d
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "386B4C3E15830DEA"
@@ -314,4 +315,5 @@
 			]
 		}
 	]
+	autofocus_id: "3CF91B87B62782D1"
 }

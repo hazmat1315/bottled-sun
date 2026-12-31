@@ -204,6 +204,7 @@
 			dependencies: [
 				"15D6626EE33C21B5"
 			]
+			shape: "hexagon"
 			tasks: [
 				{
 					id: "32967784C9DCBCC1"
@@ -238,7 +239,7 @@
 				"3D19297338CE852D"
 			]
 			optional: true
-			shape: "hexagon"
+			shape: "circle"
 			tasks: [
 				{
 					id: "36F4F9D36319B496"
@@ -442,6 +443,7 @@
 			dependencies: [
 				"15D6626EE33C21B5"
 			]
+			shape: "hexagon"
 			tasks: [
 				{
 					id: "3B860D9E02B6DD57"
@@ -472,6 +474,7 @@
 			dependencies: [
 				"15D6626EE33C21B5"
 			]
+			shape: "hexagon"
 			tasks: [
 				{
 					id: "302D7A1602748796"
@@ -535,4 +538,5 @@
 			]
 		}
 	]
+	autofocus_id: "3F75A4070996E727"
 }
