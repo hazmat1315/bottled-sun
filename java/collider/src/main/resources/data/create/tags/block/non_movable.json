@@ -1,8 +1,12 @@
 {
  "values": [
   "haldencollider:collider_controller",
-  "haldencollider:detector",
+  "haldencollider:beam_pipe",
+  "haldencollider:bending_magnet",
+  "haldencollider:accelerator_cavity",
   "haldencollider:injector",
-  "haldencollider:cryo_pump"
+  "haldencollider:cryo_pump",
+  "haldencollider:detector",
+  "haldencollider:ring_casing"
  ]
 }

@@ -8,8 +8,8 @@ ServerEvents.recipes(event => {
 
   // ---------------------------------------------------------------- the parts. The jar is only given out by the first ending, and it is never used up
   event.shaped(C + 'collider_controller', ['CKC', 'UPU', 'SOS'], { C: CHIP, K: JAR, U: '#c:circuits/ultimate', P: C + 'beam_pipe', S: '#c:plates/steel', O: B + 'plasma_core' }).keepIngredient(JAR).id(bqId('desk'))
-  event.shaped(bqBy(32, 16, 12, 8) + 'x ' + C + 'beam_pipe', ['SCS', 'GZG', 'SCS'], { S: '#c:plates/steel', C: '#c:plates/copper', G: '#c:glass_blocks/cheap', Z: '#c:ingots/zirconium' }).id(bqId('pipe'))
-  // four corners are enough for any ring, so magnets may cost something. A Supermagnet makes four, plain coils make two
+  event.shaped(bqBy(12, 6, 4, 3) + 'x ' + C + 'beam_pipe', ['SCS', 'GZG', 'SCS'], { S: '#c:plates/steel', C: '#c:plates/copper', G: '#c:glass_blocks/cheap', Z: '#c:ingots/zirconium' }).id(bqId('pipe'))
+  // four magnets are enough for any ring, one in each quarter, so they may cost something. A Supermagnet makes four, plain coils make two
   if (Item.exists(B + 'supermagnet')) event.shaped('4x ' + C + 'bending_magnet', ['SIS', 'PMP', 'SIS'], { S: '#c:plates/steel', I: 'tfmg:copper_wire', P: C + 'beam_pipe', M: B + 'supermagnet' }).id(bqId('magnet_super'))
   event.shaped('2x ' + C + 'bending_magnet', ['SES', 'PAP', 'SES'], { S: '#c:plates/steel', E: 'tfmg:electromagnetic_coil', P: C + 'beam_pipe', A: 'mekanism:alloy_atomic' }).id(bqId('magnet'))
   event.shaped(bqBy(4, 2, 2, 1) + 'x ' + C + 'accelerator_cavity', ['ZWZ', 'PLP', 'ZKZ'], { Z: '#c:ingots/zirconium', W: '#c:circuits/elite', P: C + 'beam_pipe', L: 'mekanism:laser_amplifier', K: JAR }).keepIngredient(JAR).id(bqId('cavity'))
@@ -18,7 +18,7 @@ ServerEvents.recipes(event => {
   event.shaped(C + 'detector', ['CKC', 'GPG', 'ALA'], { C: CHIP, K: JAR, G: 'ae2:quartz_vibrant_glass', P: C + 'beam_pipe', A: 'mekanism:alloy_atomic', L: B + 'plasma_core' }).keepIngredient(JAR).id(bqId('detector'))
   // a hall takes 40 shells and 80 yokes: five crafts of each on Medium
   event.shaped(bqBy(10, 8, 8, 5) + 'x ' + C + 'detector_tracker', ['SWS', 'WEW', 'SWS'], { S: ['ae2:silicon', 'tfmg:silicon_ingot'], W: '#c:wires/copper', E: '#c:circuits/elite' }).id(bqId('tracker'))
-  event.shaped(bqBy(20, 16, 16, 10) + 'x ' + C + 'detector_yoke', ['SSS', 'SRS', 'SSS'], { S: '#c:ingots/steel', R: 'minecraft:red_dye' }).id(bqId('yoke'))
+  event.shaped(bqBy(20, 16, 16, 10) + 'x ' + C + 'detector_yoke', ['SSS', 'SRS', 'SSS'], { S: '#c:ingots/steel', R: 'minecraft:white_dye' }).id(bqId('yoke'))
 
   // ---------------------------------------------------------------- collisions
   let bqTag = (tag, count) => ({ tag: tag, count: count || 1 }), bqItem = (item, count) => ({ item: item, count: count || 1 })

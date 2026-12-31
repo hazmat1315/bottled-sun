@@ -7,26 +7,33 @@ Goes into chapter 10 "The Quiet Kind" as a side branch after am0. Optional: anti
 A. FACTS
 ==================================================================
 WHAT IT IS
-- You build a ring of Beam Pipe, any closed loop on one level, 20 to 400 blocks long. Two things race round it in opposite directions and meet in the middle of a detector. Out comes something else.
-- It is the only machine in the book where the shape is up to you.
+- A real circle of white tube, 3 blocks thick. Two things race round it in opposite directions and meet in the middle of a detector. Out comes something else.
+- Six sizes, chosen on the desk while the ring is empty: 16, 24, 32, 48, 64 or 96 slots, which is 18, 26, 34, 49, 64 or 95 blocks across.
+
+BUILDING IT
+- Put the Collider Desk down first. The ring goes behind it. Click the desk to choose the size. A blue outline shows where the ring will be, red where something is in the way.
+- Hold a part, aim at the outline and click. Each part fills one slot, 3 blocks of tube. A Detector fills three. Sneak to put up eight pipes, magnets, cavities or pumps in a row.
+- Parts dig themselves into earth, stone and trees. Buildings and machines are left alone.
+- Other parts can take the place of a pipe, and the pipe comes back to you. Break any block of a part and the whole part comes off.
+- Break the desk and the whole ring comes down as items.
+- The tube hangs one block above the floor of the desk, on legs. The Detector just touches the floor. No digging.
 
 PARTS
-- Collider Desk: exactly one, part of the ring. Its screen has a map of the ring, the beam, the cold, the power and a list of what is wrong. Click a line of that list and the place is marked with a red light.
-- Beam Pipe: joins up by itself. A wrench turns it.
-- Bending Magnet: one in every corner. Click a corner pipe with a magnet to swap it.
-- Accelerator Cavity: makes the beam strong. Also takes cables, so power can come in anywhere.
-- Injector: exactly one. Two slots. Belts, funnels, hoppers and pipes work.
+- Collider Desk: one per ring. Its screen has a map of the ring, the beam, the cold, the power and a list of what is wrong. Click a line of that list and the place is marked with a red light.
+- Beam Pipe: fills up whatever is left.
+- Bending Magnet: at least one in every quarter. The map shows where the quarters are.
+- Accelerator Cavity: makes the beam strong. Also takes cables, so power can come in there.
+- Injector: exactly one. Two slots. Belts, funnels, hoppers and pipes work on any block of it.
 - Cryo Pump: at least one. Ice, packed ice, blue ice, Coolant Cells, cooling fluid, liquid oxygen.
-- Detector: at least one, with two straight pipes on each side. Then 40 Tracker Shells and 80 Iron Yokes round it, 5 x 5 x 5 in all. Hold the shells and click the Detector: it puts them in place, eight per click. An empty hand on it shows what is missing. The tube must be two blocks above the floor, or dig a pit.
-- Results come out of any block of the hall. Belts and hoppers welcome.
-- The barrel opens at the first collision and then every 8 seconds, layer by layer. Worth standing next to.
+- Detector: at least one. Click it with 40 Tracker Shells and 80 Iron Yokes, by the stack. An empty hand on it says what is missing.
+- Results come out of any block of the Detector. Belts and hoppers welcome.
+- The Detector slides open at the first collision and then every 8 seconds. Worth standing next to.
 
 ENERGY
-- Energy in TeV = 10 x square root of (cavities x voltage / sharpness).
-- Sharpness is added up over the corners: 1 / r each. r = (2 x shorter straight + longer straight) / 3, in blocks.
-- In plain words: four times as many cavities, or four times as long a ring, gives double. More than four corners hurts. A square is best. A long thin ring in a corridor loses about a sixth.
+- Energy in TeV = 10 x square root of (cavities x voltage x blocks of ring / 16). A slot is 3 blocks.
+- In plain words: four times as many cavities, or four times as big a ring, gives double.
 - Voltage on the desk goes from 50% to 150%. Energy follows its square root, power goes up with it, and cavity heat with its square.
-- More than a collision needs: up to 4 times as fast, and rare results up to 3 times as likely. Every extra detector hall gets its own chance at the rare ones.
+- More than a collision needs: up to 4 times as fast, and rare results up to 3 times as likely. Every extra Detector gets its own chance at the rare ones.
 
 COLD
 - Heat per tick: 10 for each cavity at 100%, 3 for each magnet, 0.1 for each block of ring.
@@ -37,13 +44,12 @@ COLD
 WHEN IT GOES WRONG
 - No coolant: about 5 seconds of warning beeps. No power for the ring itself: at once. Then the beam leaves, the run is lost and one part is scorched. Mend it with a wrench or a metal sheet. The goods stay in the Injector. It never explodes.
 - Too little power for the collision only makes it slower.
-- Redstone on the desk, the off button, or opening the ring by hand stop it without harm. If part of the ring is in a sleeping chunk it waits. A comparator reads the progress.
+- Redstone on the desk, the off button, or taking a part off stop it without harm. If part of the ring is in a sleeping chunk it waits. A comparator reads the progress.
 
-TWO LAYOUTS (computed with the mod's own code; halls need 40 shells and 80 yokes on top)
-- The first one, 12 x 12, 44 blocks: 1 desk, 1 injector, 1 detector, 4 magnets, 6 cavities, 2 pumps, 29 pipes. 38.7 TeV. 168,000 FE per tick. Heat 76, so two pumps on Blue Ice. Enough on Medium for gold and helium-3.
-- The proper one, 32 x 32, 124 blocks: 1 desk, 1 injector, 1 detector, 4 magnets, 16 cavities, 4 pumps, 97 pipes. 109.5 TeV. 420,000 FE per tick. Heat 184, so four pumps on Coolant Cells. Enough on Medium for antimatter.
-- For strange matter: 51 x 51, 200 blocks, 24 cavities, 5 pumps. 171.5 TeV, 621,000 FE per tick.
-- Other ways to the same place: 22 x 22 with 36 cavities reaches 134 TeV in a small room, but wants 923,000 FE per tick and 7 pumps. 101 x 101 with only 10 cavities reaches 157 TeV on 269,000 FE per tick.
+THREE LAYOUTS (every Detector needs 40 shells and 80 yokes on top)
+- The first one, 16 slots, 18 across: 1 Injector, 1 Detector, 4 magnets, 5 cavities, 2 pumps, 1 pipe. 38.7 TeV. 143,000 FE per tick. Heat 67, so two pumps on Blue Ice. Enough on Medium for gold and helium-3.
+- The proper one, 48 slots, 49 across: 1 Injector, 1 Detector, 4 magnets, 12 cavities, 3 pumps, 25 pipes. 103.9 TeV. 319,000 FE per tick. Heat 146, so three pumps on Coolant Cells. Enough on Medium for antimatter.
+- For strange matter: 96 slots, 95 across, 14 cavities, 4 pumps. 158.7 TeV, 370,000 FE per tick. Or 48 slots with 26 cavities and 5 pumps: 153 TeV on 671,000.
 
 COLLISIONS (TeV; FE on top of the ring; seconds at exactly that energy)
 - 8 lead: 6/4/3/2 gold, rarely 4 more. 25/30/35/40 TeV, 80 million FE, 15 s.
@@ -65,15 +71,14 @@ Tasks written ('adv', id, text) use silent advancements that the mod grants to t
 Also there: haldencollider:dump (lost a beam). Never use it as a requirement. That would be mean.
 
 co_ring | Going In Circles | On purpose, this time | needs am0
-Take two very small things. Throw them at each other. Look at what falls out. That is all of modern physics, and you are about to do it in a shed.
-Build a loop of Beam Pipe, any size from 20 blocks to 400. Put a Bending Magnet in each corner and a Collider Desk somewhere you would like to sit.
-The desk has opinions. If the ring is wrong it tells you what, and where. Click the complaint and it shines a red light on it.
-  TASKS ['haldencollider:collider_controller', '16 haldencollider:beam_pipe', '4 haldencollider:bending_magnet', ('adv','haldencollider:ring','Close the loop')]   REWARDS ['32 haldencollider:beam_pipe']
+Take two very small things. Throw them at each other. Look at what falls out. That is all of modern physics, and you are about to do it in a field.
+Put the desk down and it shows you where the ring goes.
+  TASKS ['haldencollider:collider_controller', '4 haldencollider:beam_pipe', '4 haldencollider:bending_magnet', ('adv','haldencollider:ring','Close the circle')]   REWARDS ['8 haldencollider:beam_pipe']
 
 co_hall | The Onion | Peeling it is the machine's job | needs co_ring
-The Detector goes in a straight, with two plain pipes on each side. It wants 40 Tracker Shells and 80 Iron Yokes round it. Don't count. Hold them, click the Detector, and it puts them where they go. Eight at a time.
-Leave two blocks of air under the pipe, or dig. Everybody forgets this. We forgot this.
-  TASKS ['haldencollider:detector', ('adv','haldencollider:hall','Finish a detector hall')]   REWARDS ['8 bottledsun:works_token']
+The Detector takes three slots, 40 Tracker Shells and 80 Iron Yokes. Click it with a stack of either.
+It helps itself.
+  TASKS ['haldencollider:detector', ('adv','haldencollider:hall','Finish a Detector')]   REWARDS ['8 bottledsun:works_token']
 
 co_cold | Colder Than Space | Bring a cardigan | needs co_ring
 Warm magnets do not magnet. A Cryo Pump drinks ice, Coolant Cells, cooling fluid or liquid oxygen. The desk shows heat on the left and cooling on the right. The right one should win.
@@ -81,12 +86,12 @@ If it runs dry, the desk beeps for five seconds. Then the beam goes home without
   TASKS ['2 haldencollider:cryo_pump', '6 haldencollider:accelerator_cavity']   REWARDS ['16 bottledsun:coolant_cell']
 
 co_first | Bang | Lead goes in | needs co_hall, co_cold
-Put 8 lead in the Injector and give the desk some power. Then listen. The hum goes up, the lights chase each other round the building, and the big red barrel opens like it has something to show you.
+Put 8 lead in the Injector and give the desk some power. Then listen. The hum goes up, rings of light chase each other round the tube, and the Detector slides open like it has something to show you.
 Inside is gold. Alchemists tried to make it from lead for two thousand years, and none of them had a ring this size.
   TASKS [('adv','haldencollider:collision','Collide something')]   REWARDS ['32 minecraft:gold_ingot', '6 bottledsun:works_token']
 
-co_big | The Long Way Round | Corners are where beams go to sulk | needs co_first
-Every corner costs the beam energy, and tight corners cost more. So: long straights, four corners, no wiggles. Four times the ring gives double the beam. So does four times the cavities, but the electricity bill will want a word.
+co_big | The Long Way Round | Bigger circle, gentler bend | needs co_first
+A tight bend costs the beam energy, and a big ring bends less. Four times the ring gives double the beam. So does four times the cavities, but the electricity bill will want a word.
 Got more than a recipe needs? It runs faster, and the rare results are less rare.
   TASKS [('adv','haldencollider:energy_100','Reach 100 TeV')]   REWARDS ['8 haldencollider:accelerator_cavity']
 

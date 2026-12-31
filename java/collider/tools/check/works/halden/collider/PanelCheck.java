@@ -73,24 +73,21 @@ public final class PanelCheck {
         };
     }
 
-    static byte[] ring(int w, int h, boolean burnt) {
-        List<Byte> l = new ArrayList<>();
-        int[] legs = {w - 1, h - 1, w - 1, h - 1}, dirs = {3, 0, 1, 2};
-        int n = 2 * (w + h) - 4;
-        for (int leg = 0; leg < 4; leg++) for (int i = 0; i < legs[leg]; i++) {
-            int k = i == 0 ? 1 : 0, at = l.size();
-            if (k == 0) {
-                if (at == 2) k = 4;
-                else if (at == w / 2) k = 3;
-                else if (at == w + h / 2) k = 5;
-                else if (leg == 2 && i > 2 && i < w - 3 && i % 2 == 0) k = 2;
-                else if (leg == 3 && i % 6 == 3) k = 6;
-            }
-            l.add((byte) (dirs[leg] | k << 2 | (burnt && at == n - 5 ? 32 : 0)));
+    /** letters as in ControllerBlockEntity.build; small letters are burnt, a space is a gap */
+    static void ring(DeskPanel p, int slots, String letters) {
+        p.slots = slots;
+        p.across = RingShape.across(slots);
+        p.start = Math.PI / 2;
+        p.track = new byte[slots];
+        p.filled = 0;
+        for (int i = 0; i < slots; i++) {
+            char ch = letters.charAt(i % letters.length());
+            int k = "PMAxIDC".indexOf(Character.toUpperCase(ch));
+            p.track[i] = ch == '.' ? 32 : k < 0 ? 0 : (byte) (k + 1 | (Character.isLowerCase(ch) ? 16 : 0));
+            if (p.track[i] != 0) p.filled++;
+            if (k == 1) p.magnets++;
+            if (k == 2) p.cavities++;
         }
-        byte[] b = new byte[l.size()];
-        for (int i = 0; i < b.length; i++) b[i] = l.get(i);
-        return b;
     }
 
     static String tr(String k, Object... a) {
@@ -108,20 +105,20 @@ public final class PanelCheck {
         g.fillRect(0, 0, img.getWidth(), img.getHeight());
         DeskPanel p = new DeskPanel();
         p.beam = 81.5F; p.top = 109.5F; p.need = 90; p.kelvin = 4; p.heat = 184; p.cooling = 240; p.progress = 0; p.stored = 212_000_000; p.buffer = 400_000_000; p.draw = 420_000; p.dial = 100;
-        p.corners = 4; p.cavities = 16; p.on = true; p.closed = true; p.status = 0x78F0FF; p.statusText = tr("status.haldencollider.ramp"); p.track = ring(32, 32, false); p.clock = 3; p.glow = 0.8F; p.beamColour = 0x8A78FF; p.inputs = 2; p.results = 2;
+        p.on = true; p.closed = true; p.status = 0x78F0FF; p.statusText = tr("status.haldencollider.ramp"); ring(p, 32, "PIPAMAAPCPAMAAC.D.AACAMAAPPAAMAAC"); p.clock = 3; p.glow = 0.8F; p.beamColour = 0x8A78FF; p.inputs = 2; p.results = 2;
         p.draw(canvas(g, img, 10, 10), 2);
         p = new DeskPanel();
         p.beam = 0; p.top = 0; p.need = 0; p.kelvin = 41; p.heat = 76; p.cooling = 60; p.stored = 3_100_000; p.buffer = 400_000_000; p.draw = 168_000; p.dial = 80;
-        p.corners = 4; p.cavities = 6; p.on = true; p.closed = true; p.status = 0xFF6A5A; p.statusText = tr("status.haldencollider.fault"); p.track = ring(18, 8, true);
+        p.on = true; p.closed = true; p.status = 0xFF6A5A; p.statusText = tr("status.haldencollider.fault"); ring(p, 16, "PIAMAC.D.CpMAMAM");
         p.notices = List.of(new DeskPanel.Line(tr("notice.haldencollider.no_power"), ""), new DeskPanel.Line(tr("fault.haldencollider.scorched"), "-1204 -58 30288"), new DeskPanel.Line(tr("fault.haldencollider.hall", 113), "-1204 -58 30288"));
         p.draw(canvas(g, img, DeskPanel.WIDTH + 20, 10), 11);
         p = new DeskPanel();
         p.beam = 210; p.top = 211; p.need = 110; p.kelvin = 28; p.heat = 452; p.cooling = 400; p.progress = 0.62F; p.stored = 390_000_000; p.buffer = 400_000_000; p.draw = 4_024_000; p.dial = 130;
-        p.corners = 4; p.cavities = 40; p.on = true; p.closed = true; p.status = 0xFFC850; p.statusText = tr("status.haldencollider.low_power", Beam.si(13_000_000)); p.track = ring(101, 101, false); p.glow = 1; p.clock = 40; p.beamColour = 0xD8A0FF; p.inputs = 1; p.results = 4;
+        p.on = true; p.closed = true; p.status = 0xFFC850; p.statusText = tr("status.haldencollider.low_power", Beam.si(13_000_000)); ring(p, 96, "PIPAMAAPCPAMAAC.D.AACAMAAPPAAMAACPPAAPAAMAAPCAAPP"); p.glow = 1; p.clock = 40; p.beamColour = 0xD8A0FF; p.inputs = 1; p.results = 4;
         p.draw(canvas(g, img, 10, DeskPanel.HEIGHT + 20), 0);
         p = new DeskPanel();
-        p.kelvin = 293; p.buffer = 400_000_000; p.dial = 100; p.on = false; p.status = 0xFF6A5A; p.statusText = tr("status.haldencollider.open"); p.track = new byte[] {3, 3, 3, 3, 4, 0, 0, 0, 8, 8};
-        p.notices = List.of(new DeskPanel.Line(tr("fault.haldencollider.turned"), "-1204 -58 30288"));
+        p.kelvin = 293; p.buffer = 400_000_000; p.dial = 100; p.on = false; p.status = 0xFF6A5A; p.statusText = tr("status.haldencollider.empty"); ring(p, 24, " ");
+        p.notices = List.of(new DeskPanel.Line(tr("fault.haldencollider.empty", 24), ""));
         p.draw(canvas(g, img, DeskPanel.WIDTH + 20, DeskPanel.HEIGHT + 20), -1);
         for (String k : lang.keySet()) { // every line that can appear in a narrow place
             int w = canvas(g, img, 0, 0).width(String.format(lang.get(k).getAsString(), 113, 113, 113));

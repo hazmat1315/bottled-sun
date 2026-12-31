@@ -1,1 +1,3 @@
-{"parent": "haldencollider:block/collider_controller_on"}
+{
+ "parent": "haldencollider:block/collider_controller_on"
+}

@@ -1,0 +1,124 @@
+{
+ "values": [
+  {
+   "id": "#minecraft:dirt",
+   "required": false
+  },
+  {
+   "id": "#minecraft:sand",
+   "required": false
+  },
+  {
+   "id": "#minecraft:base_stone_overworld",
+   "required": false
+  },
+  {
+   "id": "#minecraft:base_stone_nether",
+   "required": false
+  },
+  {
+   "id": "#minecraft:leaves",
+   "required": false
+  },
+  {
+   "id": "#minecraft:logs_that_burn",
+   "required": false
+  },
+  {
+   "id": "#minecraft:snow",
+   "required": false
+  },
+  {
+   "id": "#minecraft:ice",
+   "required": false
+  },
+  {
+   "id": "#minecraft:flowers",
+   "required": false
+  },
+  {
+   "id": "#minecraft:terracotta",
+   "required": false
+  },
+  {
+   "id": "#minecraft:nylium",
+   "required": false
+  },
+  {
+   "id": "#minecraft:saplings",
+   "required": false
+  },
+  {
+   "id": "#c:gravels",
+   "required": false
+  },
+  {
+   "id": "#c:sands",
+   "required": false
+  },
+  {
+   "id": "#c:sandstone/blocks",
+   "required": false
+  },
+  {
+   "id": "#c:end_stones",
+   "required": false
+  },
+  {
+   "id": "#c:cobblestones",
+   "required": false
+  },
+  {
+   "id": "minecraft:clay",
+   "required": false
+  },
+  {
+   "id": "minecraft:bamboo",
+   "required": false
+  },
+  {
+   "id": "minecraft:cactus",
+   "required": false
+  },
+  {
+   "id": "minecraft:sugar_cane",
+   "required": false
+  },
+  {
+   "id": "minecraft:pumpkin",
+   "required": false
+  },
+  {
+   "id": "minecraft:melon",
+   "required": false
+  },
+  {
+   "id": "minecraft:mushroom_stem",
+   "required": false
+  },
+  {
+   "id": "minecraft:red_mushroom_block",
+   "required": false
+  },
+  {
+   "id": "minecraft:brown_mushroom_block",
+   "required": false
+  },
+  {
+   "id": "minecraft:calcite",
+   "required": false
+  },
+  {
+   "id": "minecraft:dripstone_block",
+   "required": false
+  },
+  {
+   "id": "minecraft:pointed_dripstone",
+   "required": false
+  },
+  {
+   "id": "minecraft:magma_block",
+   "required": false
+  }
+ ]
+}

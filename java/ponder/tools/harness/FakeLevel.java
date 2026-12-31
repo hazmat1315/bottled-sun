@@ -29,6 +29,7 @@ public class FakeLevel extends Level {
   public LevelTickAccess<net.minecraft.world.level.block.Block> getBlockTicks() { return BlackholeTickAccess.emptyLevelList(); }
   public LevelTickAccess<Fluid> getFluidTicks() { return BlackholeTickAccess.emptyLevelList(); }
   public ChunkSource getChunkSource() { return null; }
+  public net.minecraft.world.level.lighting.LevelLightEngine getLightEngine() { if (light == null) { FakeLevel me = this; light = new net.minecraft.world.level.lighting.LevelLightEngine(new LightChunkGetter() { public LightChunk getChunkForLighting(int x, int z) { return null; } public BlockGetter getLevel() { return me; } }, false, false); } return light; } private net.minecraft.world.level.lighting.LevelLightEngine light;
   public void levelEvent(Player p, int t, BlockPos q, int d) { }
   public void gameEvent(Holder<GameEvent> e, Vec3 p, GameEvent.Context c) { }
   public List<? extends Player> players() { return List.of(); }

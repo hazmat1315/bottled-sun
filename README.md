@@ -9,12 +9,14 @@ A Minecraft 1.21.1 NeoForge factory modpack. Start with a wooden water wheel, pu
 - Create, TFMG, Create: Split the Atom, Applied Energistics 2, Mekanism, Northstar, Ballistix, ComputerCraft and more
 - Factory orders: every Core after the first needs a seal that only a real production line can earn
 - Our own places: the Underworks, the Deep, the Crater, the Small, the Long Dark, and thirteen wrecks and stations in space
-- Our own machines: a particle collider, submarines and ships, chip design, living computers, and a replay of your whole factory
+- Our own machines: a particle collider up to 95 blocks across, submarines and ships, chip design, living computers, and a replay of your whole factory
 
 | | |
 | --- | --- |
 | ![The Underworks](docs/underworks.png) | ![The Crater](docs/crater.png) |
 | ![The Small](docs/small.png) | ![Space](docs/space.png) |
+
+Hold W over an item to see it built. There are 95 of these guides, for our own machines and for Mekanism, Applied Energistics, ComputerCraft and Ballistix.
 
 ## Playing it
 

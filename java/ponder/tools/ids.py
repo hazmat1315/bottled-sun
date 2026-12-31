@@ -2,7 +2,7 @@
 """ids.py <out>: every block and item the pack has, for the stand-ins in the test world. Also checks that each id our scenes name is real."""
 import glob, json, pathlib, re, sys
 M = pathlib.Path(__file__).resolve().parent.parent; P = M.parent
-REAL = {"minecraft", "neoforge", "create", "voltaic", "ballistix", "dysoncubeproject", "ponder", "titanium", "haldencollider"}   # these mods are loaded for real
+REAL = {"minecraft", "neoforge", "create", "voltaic", "ballistix", "dysoncubeproject", "ponder", "titanium", "haldencollider", "mekanism", "mekanismgenerators", "mekanismadditions", "ae2", "guideme", "computercraft", "sophisticatedcore", "sophisticatedstorage", "createaddition"}   # these mods are loaded for real
 d = json.loads((P / "server/kubejs/dump_ids.json").read_text()); ids = {"block": set(d["block"]), "item": set(d["item"])}
 # our own blocks may be newer than the dump
 for f in glob.glob(str(P / "overrides/kubejs/startup_scripts/*.js")):

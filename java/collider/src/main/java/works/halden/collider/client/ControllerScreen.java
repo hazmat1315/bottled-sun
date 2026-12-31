@@ -41,7 +41,12 @@ final class ControllerScreen extends AbstractContainerScreen<ControllerMenu> {
         panel.buffer = ControllerBlockEntity.BUFFER;
         panel.draw = desk.draw;
         panel.dial = desk.dial;
-        panel.corners = desk.corners;
+        panel.magnets = desk.magnets;
+        panel.slots = desk.slots;
+        panel.filled = desk.filled;
+        panel.start = desk.shape().start;
+        panel.across = works.halden.collider.RingShape.across(desk.slots);
+        c.showUntil = desk.getLevel().getGameTime() + 600;
         panel.cavities = desk.cavities;
         panel.on = desk.on;
         panel.closed = desk.closed;
@@ -71,7 +76,7 @@ final class ControllerScreen extends AbstractContainerScreen<ControllerMenu> {
 
     private int hover(double mouseX, double mouseY) {
         double x = mouseX - leftPos, y = mouseY - topPos;
-        int b = DeskPanel.button(x, y);
+        int b = panel.button(x, y);
         if (b >= 0) return b;
         int n = DeskPanel.notice(x, y);
         return n >= 0 && n < panel.notices.size() ? 10 + n : -1;

@@ -6,7 +6,6 @@ import com.mojang.blaze3d.vertex.VertexConsumer;
 import com.mojang.blaze3d.vertex.VertexFormat;
 import net.minecraft.client.renderer.RenderStateShard;
 import net.minecraft.client.renderer.RenderType;
-import org.joml.Quaternionf;
 
 /** Light: coloured, added to what is behind it, hidden by walls but never hiding anything itself. */
 final class Glow extends RenderStateShard {
@@ -30,36 +29,13 @@ final class Glow extends RenderStateShard {
         out.addVertex(pose, p[9], p[10], p[11]).setColor(c3);
     }
 
-    private static final float[] RIM = new float[16];
-
-    static {
-        for (int i = 0; i < 8; i++) {
-            RIM[i * 2] = (float) Math.cos(i * Math.PI / 4);
-            RIM[i * 2 + 1] = (float) Math.sin(i * Math.PI / 4);
-        }
-    }
-
-    /** A soft round light that always faces the camera. */
-    static void ball(PoseStack.Pose pose, VertexConsumer out, Quaternionf camera, float x, float y, float z, float r, int rgb, float alpha) {
-        int mid = HallMesh.alpha(rgb, alpha), edge = rgb & 0xFFFFFF;
-        org.joml.Vector3f v = new org.joml.Vector3f();
-        for (int i = 0; i < 8; i += 2) {
-            out.addVertex(pose, x, y, z).setColor(mid);
-            for (int k = 0; k < 3; k++) {
-                int j = (i + k) % 8 * 2;
-                v.set(RIM[j] * r, RIM[j + 1] * r, 0).rotate(camera);
-                out.addVertex(pose, x + v.x, y + v.y, z + v.z).setColor(edge);
-            }
-        }
-    }
-
-    /** A thin line of light along a straight bit of tube. */
-    static void beam(PoseStack.Pose pose, VertexConsumer out, float x0, float z0, float x1, float z1, float y, float w, int rgb, float alpha) {
-        int mid = HallMesh.alpha(rgb, alpha), edge = rgb & 0xFFFFFF;
-        float dx = x1 - x0, dz = z1 - z0, l = (float) Math.sqrt(dx * dx + dz * dz), nx = -dz / l * w, nz = dx / l * w;
+    /** A soft line of light between two places, w wide, seen from every side. */
+    static void line(PoseStack.Pose pose, VertexConsumer out, float[] a, float[] b, float w, int c0, int c1) {
+        float dx = b[0] - a[0], dz = b[2] - a[2], l = Math.max(1e-5F, (float) Math.sqrt(dx * dx + dz * dz)), nx = -dz / l * w, nz = dx / l * w;
+        int e0 = c0 & 0xFFFFFF, e1 = c1 & 0xFFFFFF;
         for (int s = -1; s <= 1; s += 2) {
-            quad(pose, out, new float[] {x0, y, z0, x1, y, z1, x1, y + s * w, z1, x0, y + s * w, z0}, mid, mid, edge, edge);
-            quad(pose, out, new float[] {x0, y, z0, x1, y, z1, x1 + s * nx, y, z1 + s * nz, x0 + s * nx, y, z0 + s * nz}, mid, mid, edge, edge);
+            quad(pose, out, new float[] {a[0], a[1], a[2], b[0], b[1], b[2], b[0], b[1] + s * w, b[2], a[0], a[1] + s * w, a[2]}, c0, c1, e1, e0);
+            quad(pose, out, new float[] {a[0], a[1], a[2], b[0], b[1], b[2], b[0] + s * nx, b[1], b[2] + s * nz, a[0] + s * nx, a[1], a[2] + s * nz}, c0, c1, e1, e0);
         }
     }
 }

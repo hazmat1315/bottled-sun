@@ -847,11 +847,11 @@
 	quest.1705F8B059903F85.quest_subtitle: "It happens to the best of us"
 	quest.1705F8B059903F85.title: "Lost Your Crystal?"
 	quest.17067C778D6BF912.quest_desc: [
-		"Every corner costs the beam energy, and tight corners cost more, so build long straights and only four corners. Four times the ring gives double the beam, and so does four times the cavities."
+		"A tight bend costs the beam energy, and a big ring bends less. Four times the ring gives double the beam, and so does four times the cavities, but only one of those makes your lights go dim."
 		""
 		"Got more than a recipe needs? It runs faster, and the rare results are less rare."
 	]
-	quest.17067C778D6BF912.quest_subtitle: "Four corners and no wiggles"
+	quest.17067C778D6BF912.quest_subtitle: "Bigger circle, gentler bend"
 	quest.17067C778D6BF912.title: "The Long Way Round"
 	quest.1709C77752080A9F.quest_desc: [
 		"Every window in the valley lights up at once. The smog lifts and does not come back. The night shift puts down its axes, squints, and goes home."
@@ -1876,9 +1876,9 @@
 	quest.32B31BFAEB7522A6.quest_subtitle: "The magic is now on a belt"
 	quest.32B31BFAEB7522A6.title: "Enchanting, Industrialised"
 	quest.32E43E8B3ACE6832.quest_desc: [
-		"Build a loop of Beam Pipe, any size from 20 blocks to 400. Put a Bending Magnet in each corner and a Collider Desk where you would like to sit. The desk needs a Grade A Chip from the Clean Bench."
+		"Put a Collider Desk down and click it to choose how big the ring will be. A blue outline shows where it goes. Hold a part, aim at the outline and click: each one fills a slot, three blocks long and three thick. The desk needs a Grade A Chip from the Clean Bench."
 		""
-		"If the ring is wrong, the desk lists what and where. Click a line and a red light shows you the block."
+		"A ring needs a Bending Magnet in every quarter, an Injector, a Detector, a Cryo Pump and a few Accelerator Cavities. Beam Pipe fills the gaps, and sneaking puts up eight at a time. If something is wrong the desk lists it. Click the line and a red light shows you where."
 		""
 		"It throws two very small things at each other and sorts through what falls out. The planning application called it a bicycle shed."
 	]
@@ -2822,7 +2822,7 @@
 	quest.3D5A2BE1C11A85B4.quest_subtitle: "Start here"
 	quest.3D5A2BE1C11A85B4.title: "Line: The Whole Works"
 	quest.3D6F2856F347B058.quest_desc: [
-		"Put 8 lead in the Injector and give the desk some power. Then listen. The hum goes up, the lights chase each other round the building, and the big red barrel opens like it has something to show you."
+		"Put 8 lead in the Injector and give the desk some power. Then listen. The hum goes up, rings of light chase each other round the tube, and the Detector slides open like it has something to show you."
 		""
 		"Inside is gold. Alchemists tried to make it from lead for two thousand years, and none of them had a ring this size."
 	]
@@ -2910,9 +2910,9 @@
 	quest.3E3849FBC2B303CD.quest_subtitle: "20 zombies"
 	quest.3E3849FBC2B303CD.title: "Night Shift"
 	quest.3E4F21D4A4213292.quest_desc: [
-		"The Detector goes in a straight, with two plain pipes on each side and two blocks of air underneath. It wants 40 Tracker Shells and 80 Iron Yokes round it."
+		"The Detector takes up three slots of the ring. It wants 40 Tracker Shells and 80 Iron Yokes."
 		""
-		"Hold either one and click the Detector, or any part of the hall. It puts them in place eight at a time, so there is no need to count."
+		"Click it with a stack of either in your hand and it helps itself to as many as it needs. Click it with an empty hand to see what is missing. When it is whole it closes, and it only opens again when there is something to see."
 	]
 	quest.3E4F21D4A4213292.quest_subtitle: "Forty shells, eighty yokes"
 	quest.3E4F21D4A4213292.title: "The Onion"
@@ -3089,7 +3089,7 @@
 	task.123A279AD15AEEFD.title: "Get the Memory working"
 	task.1258D6B007466CC1.title: "I have read the bit about heat"
 	task.12A251E78B037A61.title: "My fingers are ready"
-	task.12C3BDAE551B8BE0.title: "Close the loop"
+	task.12C3BDAE551B8BE0.title: "Close the circle"
 	task.12D26967C6E797F4.title: "It was the pipes"
 	task.133FBBCA0B48BAC5.title: "Noted, will crush"
 	task.13DA4EDAF28BEB46.title: "The swarm is at 5%"
@@ -3177,7 +3177,7 @@
 	task.3B0ED5A6D095461F.title: "I looked up"
 	task.3B367046ED0C3BD5.title: "I have built one nice roof"
 	task.3B846179A65D6848.title: "Raw Iron"
-	task.3C11DB4F8D4B90F7.title: "Finish a detector hall"
+	task.3C11DB4F8D4B90F7.title: "Finish a Detector"
 	task.3C8AFE59346A30C3.title: "Rescue somebody"
 	task.3CE8263913B52682.title: "Get the Mind working"
 	task.3DCD11741D74777A.title: "I have read the safety manual (I have not)"

@@ -298,47 +298,17 @@ def _(p):
     p.put(4, 3, 4, B + "star_uplink")
     p.drive(0, 1, 4, "z", 5, p.belt(0, 4, 2, 4)); p.funnel(2, 2, 4, "west")
 
-# ------------------------------------------------------------------ the collider. Pipes know their own shape: the two sides that are open
+# ------------------------------------------------------------------ the collider. A ring of 16 slots behind the desk. The scene puts the pieces up, and the desk draws them
 C = "haldencollider:"
-def track(p, x0, z0, x1, z1, y, parts, corner="bending_magnet"):
-    """a closed ring of beam pipe. parts: what stands where instead of a straight pipe, as (x, z): name. The way it runs is worked out here"""
-    for x in range(x0, x1 + 1):
-        for z in range(z0, z1 + 1):
-            ew, ns = z in (z0, z1), x in (x0, x1)
-            if not (ew or ns): continue
-            if ew and ns: p.put(x, y, z, f"{C}{corner}[scorched=false,shape={'s' if z == z0 else 'n'}{'e' if x == x0 else 'w'}]"); continue
-            what = parts.get((x, z), "beam_pipe"); axis = "x" if ew else "z"
-            if what == "beam_pipe": p.put(x, y, z, f"{C}beam_pipe[scorched=false,shape={'ew' if ew else 'ns'}]")
-            elif what == "collider_controller": p.put(x, y, z, f"{C}{what}[active=false,facing={'north' if ew else 'west'}]")
-            elif what == "accelerator_cavity": p.put(x, y, z, f"{C}{what}[axis={axis},scorched=false]")
-            elif what.startswith("detector"): p.put(x, y, z, f"{C}detector[axis={axis},formed={'true' if what.endswith('!') else 'false'}]")
-            else: p.put(x, y, z, f"{C}{what}[axis={axis}]")
-def hall(p, cx, cy, cz, formed="false"):
-    """40 shells and 80 yokes round a detector whose tube runs along x"""
-    for x in range(cx - 2, cx + 3):
-        for y in range(-2, 3):
-            for z in range(-2, 3):
-                r = max(abs(y), abs(z))
-                if r: p.put(x, cy + y, cz + z, f"{C}detector_{'tracker' if r == 1 else 'yoke'}[formed={formed}]")
-def posts(p, *at):
-    for x, z in at: p.fill(x, 1, z, x, 2, z, B + "works_brick")
-@scene("collider/ring", 9, 6, 9, 0, 9)
+def desk(p): p.put(9, 1, 0, C + "collider_controller[active=false,facing=north]"); p.put(18, 6, 20, "light[level=15,waterlogged=false]")
+@scene("collider/ring", 19, 7, 21, 0, 19)
+def _(p): desk(p)
+@scene("collider/hall", 19, 7, 21, 0, 19)
+def _(p): desk(p)
+@scene("collider/cold", 19, 7, 21, 0, 19)
 def _(p):
-    posts(p, (0, 0), (8, 0), (0, 8), (8, 8))
-    track(p, 0, 0, 8, 8, 3, {(4, 0): "collider_controller", (0, 4): "injector", (2, 0): "accelerator_cavity", (6, 0): "accelerator_cavity", (8, 3): "accelerator_cavity", (8, 5): "accelerator_cavity", (0, 2): "cryo_pump", (0, 6): "cryo_pump", (4, 8): "detector"}, "beam_pipe")   # the scene swaps the corners
-@scene("collider/hall", 11, 7, 11, 0, 11)
-def _(p):
-    posts(p, (0, 5), (10, 5))
-    for x in range(11): p.put(x, 3, 5, C + ("detector[axis=x,formed=false]" if x == 5 else "beam_pipe[scorched=false,shape=ew]"))
-    hall(p, 5, 3, 5)
-@scene("collider/cold", 13, 7, 13, 0, 12)
-def _(p):
-    posts(p, (0, 5), (11, 5), (0, 11), (11, 11))
-    track(p, 0, 5, 11, 11, 3, {(1, 5): "cryo_pump", (2, 5): "cryo_pump", (3, 5): "accelerator_cavity", (4, 5): "accelerator_cavity", (8, 5): "detector!", (0, 7): "collider_controller", (0, 9): "injector"})
-    hall(p, 8, 3, 5, "true")
-    p.put(1, 4, 5, "hopper[facing=down,enabled=true]")
-    p.fill(4, 1, 5, 4, 2, 5, "waxed_copper_block"); p.fill(4, 1, 0, 4, 1, 4, "waxed_copper_block")
-    p.drive(8, 1, 2, "x", 9, p.belt(8, 2, 8, 1)); p.funnel(8, 2, 2, "north", "brass"); p.put(8, 1, 0, B + "works_brick"); p.barrel(8, 2, 0); p.funnel(8, 2, 1, "south")
+    desk(p); p.fill(5, 1, 0, 8, 1, 0, "waxed_copper_block")
+    p.put(4, 1, 1, B + "works_brick"); p.put(4, 2, 1, B + "works_brick"); p.put(4, 3, 1, "barrel[facing=up,open=false]"); p.put(4, 3, 2, "hopper[facing=south,enabled=true]")
 
 # ------------------------------------------------------------------ living computers. look: 0 empty, 1 to 9 a kind that is awake, 10 to 18 the same ones asleep
 def inout(p, top):
@@ -387,4 +357,5 @@ def main():
         if only and not any(o in name for o in only): continue
         p = Plan(w, h, d, off, plate); fn(p); total += p.save(OUT / (name + ".nbt"), known)
     print(f"{len(SCENES)} schematics, {total} blocks")
+import schematics_ae; schematics_ae.add(sys.modules[__name__])   # scenes about other mods
 if __name__ == "__main__": main()

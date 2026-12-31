@@ -12,7 +12,7 @@ This is a factory modpack about building real production lines. It starts small,
 - **A chip fab** with wafers, etching and sorting. Bad chips still get used.
 - **The Small.** A machine shrinks you onto your own chip and you lay out the wiring by hand. A better layout makes better chips for the rest of the game.
 - **Living computers.** Breed cultures in tanks, give them good neighbours, and they answer questions that a machine would need hours for.
-- **A particle collider** in any size you like, from 20 blocks to 400. The detector opens up when the beams meet.
+- **A particle collider**, a real ring of white tube up to 95 blocks across. Rings of light race round it, and the detector slides open when the beams meet.
 - **The world reacts to you.** Smoke builds up, people in the hills notice, and what they send at you depends on how you run the place.
 
 ## Where you go
@@ -29,7 +29,7 @@ This is a factory modpack about building real production lines. It starts small,
 - **Combat can be switched off** completely, also on the title screen. No raids, no monsters, and anything they used to drop can be made in the factory. The story and the ending stay the same.
 - **More than one route** for most things: several kinds of power, several ways to make steel, and storage from Create, AE2 or Mekanism.
 - **A full quest book** that explains each machine and each line, with drawings. It has jokes in it.
-- **39 animated Ponder guides** for the pack's own machines. Hold W over an item.
+- **95 animated Ponder guides**, for our own machines and for Mekanism, Applied Energistics, ComputerCraft and Ballistix turrets. Hold W over an item.
 - **A replay of your whole factory** in the pause menu, from bare grass to now. It records by itself.
 
 ## Before you start

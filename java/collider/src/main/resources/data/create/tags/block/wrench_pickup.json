@@ -7,7 +7,6 @@
   "haldencollider:injector",
   "haldencollider:cryo_pump",
   "haldencollider:detector",
-  "haldencollider:detector_tracker",
-  "haldencollider:detector_yoke"
+  "haldencollider:ring_casing"
  ]
 }

@@ -36,3 +36,21 @@ Neither one starts the game. `check.sh` loads the real Create, Ponder, Ballistix
 - Our own blocks with states (Culture Tank, Trace) are stand-ins with the same states. They are listed in `Harness.props`, so add new ones there.
 - The collider's barrel is drawn by the collider's own renderer, in the game and in `check.sh`. To make it, set `formed=true` on the Detector and all 120 shells at once, and call `triggerEvent(1, n)` on the Detector to open it. The mod's beam of light is only drawn near the player's real position, so `ColliderScenes.race` uses particles instead.
 - The pictures leave out particles, birds and most spinning parts.
+
+## Other people's mods
+
+- Scenes about AE2, ComputerCraft and Ballistix are listed in `OtherMods`, one page in the Ponder index for each mod. A new page is one line there. A mod that is not installed gets no page.
+- Their schematics are in `tools/schematics_ae.py`. AE2 cables, buses and terminals are one block, so use `cable(p, x, y, z, north="terminal")`, and call `wire(p)` at the end to join everything up.
+- To change an AE2 block in the middle of a scene, use `Wires`: power, channel lines, cells in a drive, what lies in an inscriber.
+- Ponder does not ask block entities what they look like, so cables would be invisible. `PonderLevelMixin` and `Looks` fix that for AE2 and Mekanism only.
+- `AeDraw` in the harness bakes AE2's real models, so the pictures show real cables. Drive lamps, items inside machines, turret heads and turtle tools are drawn by block entity renderers and are left out.
+- `MISSING=ae2 tools/check.sh` pretends the whole mod is not there.
+
+## Scenes about Mekanism
+
+They have their own shelves ("Mekanism: Machines" and "Mekanism: Reactors"), made in `MekPlugin`. Without Mekanism installed, none of them is registered.
+
+- Schematics are in `tools/schematics_mek.py`, scenes in `scenes/Mek*.java`. Show Mekanism blocks with `MekKit.show`, not with `Stage.show`: a plain Ponder section draws their pipes as loose cubes and lets their machines tick.
+- `ModSection` is the section that does it. There is nothing about Mekanism in it but two renderer names, so it can be used for other mods whose blocks look wrong in Ponder.
+- Pipes, tanks and reactors are filled by handing the block the same data the server would send (`fill`, `formed`). If a new version of Mekanism changes that, the log says "did not listen" or "Ponder leaves out", and the scene goes on without it.
+- `tools/mekcheck.sh form` asks Mekanism whether the reactors in the schematics would really form. `tools/mekcheck.sh lab` tries every Mekanism block in a ponder world.

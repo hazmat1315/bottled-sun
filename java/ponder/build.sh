@@ -19,7 +19,7 @@ unzip -qoj "$CREATE" 'META-INF/jarjar/*.jar' -d "$MOD/build/libs"
 CP="$(find "$LIBS/net/neoforged/neoforge" -name '*.jar' | LC_ALL=C sort | tr '\n' ':')$(find "$LIBS" -name '*.jar' ! -name '*-slim.jar' ! -path '*/net/neoforged/neoforge/*' | LC_ALL=C sort | tr '\n' ':')$(ls "$MOD"/build/libs/*.jar | tr '\n' ':')$CREATE"
 WORK="$(mktemp -d)"; trap 'rm -rf "$WORK"' EXIT
 mkdir -p "$WORK/classes" "$(dirname "$OUT")"
-python3 "$MOD/tools/schematics.py"
+python3 "$MOD/tools/schematics.py"; python3 "$MOD/tools/schematics_mek.py"
 find "$MOD/src/main/java" -name '*.java' | LC_ALL=C sort > "$WORK/sources"
 "$JAVAC" --release 21 -encoding UTF-8 -proc:none -Xlint:all,-classfile,-processing,-serial,-this-escape,-path -cp "$CP" -d "$WORK/classes" @"$WORK/sources"
 cp -r "$MOD/src/main/resources/." "$WORK/classes/"

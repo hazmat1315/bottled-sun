@@ -4,7 +4,7 @@
 
 ## After fusion
 - Chapters 10 to 13: antimatter, the Crater, a Dyson swarm around the real sun, and the Long Dark with its eight dead suns.
-- A particle collider you can build in any shape from 20 to 400 blocks.
+- A particle collider: a real ring of white tube, three blocks thick and 18 to 95 blocks across. You pick the size on the desk and it shows you where the parts go.
 
 ## New places
 - The Underworks, below your factory from chapter 3.
@@ -26,6 +26,6 @@
 
 ## Other
 - A Replay button in the pause menu shows your factory being built from bare grass. It records by itself and can save a GIF.
-- 39 Ponder guides for the pack's own blocks.
+- 95 Ponder guides: every machine we added, plus Mekanism, Applied Energistics, ComputerCraft and Ballistix turrets.
 - 405 quests, more building blocks, and clearer links between the chapters.
 - Fixed: on Easy, plastic could be made two chapters early.

@@ -29,7 +29,10 @@ public final class DeskPanel {
     // what to show
     public float beam, top, need, kelvin, heat, cooling, progress;
     public long stored, buffer, draw;
-    public int dial, corners, cavities, status, inputs, results;
+    public int dial, magnets, cavities, status, inputs, results;
+    /** The circle: how many slots, how many are filled, where slot 0 is, and how wide it is. */
+    public int slots = 24, filled, across;
+    public double start;
     public boolean on, closed;
     public String statusText = "";
     public List<Line> notices = List.of();
@@ -43,18 +46,23 @@ public final class DeskPanel {
     static final int NOTE_Y = 168;
     static final int BUTTON = 12;
     static final int DIAL_Y = 113;
+    private static final int SIZE_Y = MAP_Y + MAP - BUTTON - 2;
 
     private static final int FRAME = 0xFF2A3038, EDGE = 0xFF59636F, DARK = 0xFF14181E, SCREEN = 0xFF08191F, LINE = 0xFF10303A;
     private static final int INK = 0xD8E2E8, DIM = 0x8C9AA6, CYAN = 0x78F0FF, AMBER = 0xFFC24A, GREEN = 0x7CF09A, RED = 0xFF6A5A;
     /** pipe, magnet, cavity, desk, injector, detector, pump */
     private static final int[] PARTS = {0xFF5C7C88, 0xFF4A8CFF, 0xFFE2D8F4, 0xFFFFFFFF, 0xFF4CE0C8, 0xFFFF5A48, 0xFFA8E8FF};
 
-    /** Which button is under the mouse: 0 power, 1 less, 2 more, -1 none. */
-    public static int button(double x, double y) {
+    /** Which button is under the mouse: 0 power, 1 less, 2 more, 3 a smaller ring, 4 a bigger one, -1 none. */
+    public int button(double x, double y) {
         if (y >= 5 && y < 17 && x >= WIDTH - 42 && x < WIDTH - 8) return 0;
         if (y >= DIAL_Y && y < DIAL_Y + BUTTON) {
             if (x >= COL + 62 && x < COL + 62 + BUTTON) return 1;
             if (x >= COL + COL_W - BUTTON && x < COL + COL_W) return 2;
+        }
+        if (filled == 0 && y >= SIZE_Y && y < SIZE_Y + BUTTON) {
+            if (x >= MAP_X + 2 && x < MAP_X + 2 + BUTTON) return 3;
+            if (x >= MAP_X + MAP - 2 - BUTTON && x < MAP_X + MAP - 2) return 4;
         }
         return -1;
     }
@@ -80,10 +88,10 @@ public final class DeskPanel {
         c.text(c.tr("block.haldencollider.collider_controller"), 8, 6, INK);
         button(c, WIDTH - 42, 5, 34, c.tr(on ? "gui.haldencollider.on" : "gui.haldencollider.off"), on ? GREEN : RED, hover == 0);
 
-        map(c);
+        map(c, hover);
         int y = MAP_Y + MAP + 4;
-        c.text(c.tr("gui.haldencollider.length", track.length), 8, y, INK);
-        c.text(c.tr("gui.haldencollider.corners", corners), 8, y + 10, DIM);
+        c.text(c.tr("gui.haldencollider.pieces", filled, slots), 8, y, INK);
+        c.text(c.tr("gui.haldencollider.across", across, magnets), 8, y + 10, DIM);
         c.text(c.tr("gui.haldencollider.cavities", cavities), 8, y + 20, DIM);
         String heatLine = c.tr("gui.haldencollider.heat", Math.round(heat), Math.round(cooling));
         c.text(heatLine, 8, y + 30, heat > cooling ? AMBER : DIM);
@@ -151,47 +159,45 @@ public final class DeskPanel {
         if (tick >= 0) c.fill(COL + 1 + Math.round(tick * w), y0 - 1, COL + 3 + Math.round(tick * w), y1 + 1, 0xFFFFC24A);
     }
 
-    /** The ring from above, to scale, with the beads where they really are. */
-    private void map(Canvas c) {
+    /** The ring from above, with the light where it really is. */
+    private void map(Canvas c, int hover) {
         c.fill(MAP_X, MAP_Y, MAP_X + MAP, MAP_Y + MAP, 0xFF0A0C10);
         c.fill(MAP_X + 1, MAP_Y + 1, MAP_X + MAP - 1, MAP_Y + MAP - 1, SCREEN);
         for (int i = 1; i < 6; i++) {
             c.fill(MAP_X + i * 17, MAP_Y + 1, MAP_X + i * 17 + 1, MAP_Y + MAP - 1, LINE);
             c.fill(MAP_X + 1, MAP_Y + i * 17, MAP_X + MAP - 1, MAP_Y + i * 17 + 1, LINE);
         }
-        int n = track.length;
-        if (n == 0) return;
-        int[] xs = new int[n], zs = new int[n];
-        int x = 0, z = 0, x0 = 0, x1 = 0, z0 = 0, z1 = 0;
-        for (int i = 0; i < n; i++) {
-            xs[i] = x;
-            zs[i] = z;
-            x0 = Math.min(x0, x);
-            x1 = Math.max(x1, x);
-            z0 = Math.min(z0, z);
-            z1 = Math.max(z1, z);
-            int d = track[i] & 3; // south, west, north, east
-            x += d == 3 ? 1 : d == 1 ? -1 : 0;
-            z += d == 0 ? 1 : d == 2 ? -1 : 0;
+        float mx = MAP_X + MAP / 2F, my = MAP_Y + MAP / 2F, r = 26 + 16F * Math.min(1, (slots - 16) / 80F);
+        if (filled == 0) my -= 6;
+        double one = Math.PI * 2 / slots;
+        for (int q = 0; q < 4; q++) { // the lines between the quarters, each of which wants a magnet
+            double a = start + (q - 0.5) * Math.PI / 2 - one / 2;
+            for (int k = 0; k < 6; k++) spot(c, mx, my, a, r - 14 + k * 2, 0.5F, 0xFF1C5666);
         }
-        float room = MAP - 14, size = Math.min(8, room / Math.max(x1 - x0 + 1, z1 - z0 + 1));
-        float ox = MAP_X + MAP / 2F - (x0 + x1 + 1) * size / 2, oz = MAP_Y + MAP / 2F - (z0 + z1 + 1) * size / 2;
-        int[] order = {0, 1, 2, 6, 4, 5, 3};
-        for (int kind : order) for (int i = 0; i < n; i++) {
-            if ((track[i] >> 2 & 7) != kind) continue;
-            boolean burnt = (track[i] & 32) != 0;
-            float grow = kind == 5 ? Math.min(6, size * 2) : kind == 0 ? -size * 0.2F : size < 3 ? 0.6F : 0;
-            dot(c, ox + xs[i] * size - grow, oz + zs[i] * size - grow, ox + (xs[i] + 1) * size + grow, oz + (zs[i] + 1) * size + grow, burnt ? 0xFFFF6A2A : closed || kind != 0 ? PARTS[kind] : 0xFF7A5A54);
+        int steps = Math.max(1, Math.round((float) (one * r / 1.6)));
+        for (int i = 0; i < slots; i++) {
+            int t = i < track.length ? track[i] : 0;
+            boolean gap = t == 0, burnt = t > 0 && (t & 16) != 0;
+            if (t == 32) continue;
+            int kind = gap ? -1 : (t & 7) - 1;
+            double a = start + i * one, half = one * (kind == 5 ? 1.45 : 0.40);
+            int n = kind == 5 ? steps * 3 : steps;
+            for (int k = 0; k <= n; k++) spot(c, mx, my, a - half + 2 * half * k / n, r, gap ? 0.5F : kind == 5 ? 4.5F : Math.min((float) (one * r * 0.6), kind == 0 ? 1.8F : 2.6F), gap ? 0xFF2F6E80 : burnt ? 0xFFFF6A2A : PARTS[kind]);
         }
-        if (glow > 0.03F && closed) {
-            int beads = Math.max(2, Math.min(24, n / 7));
-            for (int b = 0; b < beads; b++) {
-                int i = (int) (((clock + (double) b * n / beads) % n + n) % n);
-                float mx = ox + (xs[i] + 0.5F) * size, mz = oz + (zs[i] + 0.5F) * size;
-                dot(c, mx - 2, mz - 2, mx + 2, mz + 2, 0x60000000 | beamColour);
-                dot(c, mx - 1, mz - 1, mx + 1, mz + 1, 0xFFFFFFFF);
-            }
+        if (glow > 0.03F && closed) for (int b = 0; b < 5; b++) {
+            double a = start + clock / 3 * one + b * Math.PI * 2 / 5;
+            for (int k = 3; k >= 0; k--) spot(c, mx, my, a - k * 0.07, r, k == 0 ? 2 : 1.5F, k == 0 ? 0xFFFFFFFF : (0xC0 - k * 0x30) << 24 | beamColour & 0xFFFFFF);
         }
+        if (filled > 0) return;
+        String s = c.tr("gui.haldencollider.size", slots);
+        c.text(s, MAP_X + (MAP - c.width(s)) / 2, SIZE_Y + 2, INK);
+        button(c, MAP_X + 2, SIZE_Y, BUTTON, "-", INK, hover == 3);
+        button(c, MAP_X + MAP - 2 - BUTTON, SIZE_Y, BUTTON, "+", INK, hover == 4);
+    }
+
+    private static void spot(Canvas c, float mx, float my, double a, float r, float w, int colour) {
+        float x = mx + (float) Math.cos(a) * r, y = my + (float) Math.sin(a) * r;
+        dot(c, x - w, y - w, x + w, y + w, colour);
     }
 
     private static void dot(Canvas c, float x0, float y0, float x1, float y1, int colour) {

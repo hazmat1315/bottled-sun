@@ -1,10 +1,10 @@
 package works.halden.collider;
 
+import it.unimi.dsi.fastutil.longs.LongOpenHashSet;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.UUID;
 import java.util.function.Consumer;
-import it.unimi.dsi.fastutil.longs.LongOpenHashSet;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.HolderLookup;
@@ -27,11 +27,13 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.RecipeHolder;
 import net.minecraft.world.level.ChunkPos;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.phys.AABB;
 import net.neoforged.neoforge.energy.IEnergyStorage;
 
-/** The desk, and the only thing in the ring that ticks. The ring is walked when something changes and remembered until then. */
+/** The desk, and the only thing in the ring that ticks. It says where the circle goes, puts pieces up and takes them down. */
 public final class ControllerBlockEntity extends BlockEntity {
     public enum Phase { IDLE, COOL, RAMP, COLLIDE }
 
@@ -43,6 +45,7 @@ public final class ControllerBlockEntity extends BlockEntity {
 
     /** Set by the client: hum, bead clock. */
     public static Consumer<ControllerBlockEntity> clientTicker = d -> {};
+    public static Consumer<ControllerBlockEntity> clientGone = d -> {};
     public Object clientState;
 
     // ---------------------------------------------------------------- saved
@@ -56,6 +59,7 @@ public final class ControllerBlockEntity extends BlockEntity {
     private ResourceLocation recipeId;
     private UUID owner;
     private int runs;
+    private boolean greeted;
 
     // ---------------------------------------------------------------- worked out
     private Ring ring;
@@ -64,7 +68,6 @@ public final class ControllerBlockEntity extends BlockEntity {
     private boolean held;
     private int retry;
     private int rest;
-    private final LongOpenHashSet watch = new LongOpenHashSet();
     private final List<BlockPos> pumps = new ArrayList<>();
     private final List<BlockPos> halls = new ArrayList<>();
     private BlockPos injector;
@@ -93,7 +96,12 @@ public final class ControllerBlockEntity extends BlockEntity {
     public byte[] track = new byte[0];
     public boolean closed;
     public int cavities;
-    public int corners;
+    public int magnets;
+    /** How many slots are filled. */
+    public int filled;
+    /** How many slots the circle has. Can only be changed while it is empty. */
+    public int slots = 24;
+    private RingShape shape;
     public ResourceLocation shownRecipe;
     /** Goes up when a new track arrives, so that the renderer can throw away its list. */
     public int trackVersion;
@@ -143,8 +151,8 @@ public final class ControllerBlockEntity extends BlockEntity {
     @Override
     public void onLoad() {
         super.onLoad();
+        if (level != null) Index.add(level, this);
         if (level != null && !level.isClientSide) {
-            Index.add(level, this);
             held = level.hasNeighborSignal(worldPosition);
             dirty = true;
         }
@@ -152,16 +160,13 @@ public final class ControllerBlockEntity extends BlockEntity {
 
     @Override
     public void setRemoved() {
-        if (level != null && !level.isClientSide) Index.remove(level, this);
+        if (level != null) Index.remove(level, this);
+        if (level != null && level.isClientSide) clientGone.accept(this);
         super.setRemoved();
     }
 
-    void touched(BlockPos pos) {
-        if (watch.contains(pos.asLong())) dirty = true;
-    }
-
-    boolean owns(BlockPos pos) {
-        return ring != null && ring.closed && watch.contains(pos.asLong());
+    void touched() {
+        dirty = true;
     }
 
     void setHeld(boolean signal) {
@@ -189,6 +194,9 @@ public final class ControllerBlockEntity extends BlockEntity {
             case 0 -> on = !on;
             case 1 -> dial = Math.max(Beam.MIN_DIAL, dial - 10);
             case 2 -> dial = Math.min(Beam.MAX_DIAL, dial + 10);
+            case 3, 4 -> {
+                if (!resize(button == 3 ? -1 : 1)) return false;
+            }
             default -> {
                 return false;
             }
@@ -422,7 +430,9 @@ public final class ControllerBlockEntity extends BlockEntity {
     private void idle() {
         if (ring == null) return;
         if (!ring.works()) {
-            say(ring.closed ? "fault" : "open", 0xFF6A5A);
+            if (ring.gaps == slots) say("empty", 0xC8D4DC);
+            else if (ring.closed) say("fault", 0xFF6A5A);
+            else say("open", 0xFFC850, slots - ring.gaps, slots);
         } else if (!on) {
             say("off", 0xAAAAAA);
         } else if (held) {
@@ -527,21 +537,21 @@ public final class ControllerBlockEntity extends BlockEntity {
         rest = 100;
         BlockPos hit = null;
         if (had) {
-            for (int tries = 0; tries < 40 && hit == null; tries++) {
-                int i = level.random.nextInt(ring.length());
-                BlockPos p = ring.path.get(i);
-                if (!ring.cells.get(i).kind().burns() || nearHall(p) || !level.isLoaded(p)) continue;
+            for (int tries = 0; tries < 60 && hit == null; tries++) {
+                int i = level.random.nextInt(slots);
+                BlockPos p = core(i);
+                if (ring.cells[i] == null || ring.cells[i].kind() == null || !ring.cells[i].kind().burns() || !level.isLoaded(p)) continue;
                 BlockState s = level.getBlockState(p);
-                if (!s.hasProperty(BeamBlock.SCORCHED)) continue;
-                level.setBlock(p, s.setValue(BeamBlock.SCORCHED, true), Block.UPDATE_CLIENTS | Block.UPDATE_KNOWN_SHAPE);
+                if (!s.hasProperty(RingBlock.SCORCHED)) continue;
+                level.setBlock(p, s.setValue(RingBlock.SCORCHED, true), Block.UPDATE_CLIENTS | Block.UPDATE_KNOWN_SHAPE);
                 hit = p;
             }
             BlockPos at = hit == null ? worldPosition : hit;
             level.playSound(null, at, HaldenCollider.S_DUMP.get(), SoundSource.BLOCKS, 3F, 1F);
             if (!at.closerThan(worldPosition, 32)) level.playSound(null, worldPosition, HaldenCollider.S_DUMP.get(), SoundSource.BLOCKS, 1.5F, 1F);
             if (level instanceof ServerLevel server) {
-                server.sendParticles(ParticleTypes.LARGE_SMOKE, at.getX() + 0.5, at.getY() + 0.7, at.getZ() + 0.5, 30, 0.4, 0.4, 0.4, 0.02);
-                server.sendParticles(ParticleTypes.ELECTRIC_SPARK, at.getX() + 0.5, at.getY() + 0.7, at.getZ() + 0.5, 40, 0.5, 0.5, 0.5, 0.4);
+                server.sendParticles(ParticleTypes.LARGE_SMOKE, at.getX() + 0.5, at.getY() + 1.8, at.getZ() + 0.5, 50, 0.9, 0.4, 0.9, 0.03);
+                server.sendParticles(ParticleTypes.ELECTRIC_SPARK, at.getX() + 0.5, at.getY() + 1.7, at.getZ() + 0.5, 70, 1, 0.5, 1, 0.5);
             }
             award("dump");
         }
@@ -566,62 +576,249 @@ public final class ControllerBlockEntity extends BlockEntity {
         sync(true);
     }
 
-    private boolean nearHall(BlockPos p) {
-        for (BlockPos h : halls) if (h.distManhattan(p) <= DetectorBlockEntity.REACH) return true;
-        return false;
+    // ================================================================ where the circle goes
+    static final byte COVERED = 32, BURNT = 16;
+
+    public RingShape shape() {
+        Direction back = getBlockState().getValue(ControllerBlock.FACING).getOpposite();
+        double start = Math.atan2(-back.getStepZ(), -back.getStepX()); // slot 0 looks back at the desk
+        if (shape == null || shape.slots != slots || shape.start != start) shape = new RingShape(slots, start);
+        return shape;
+    }
+
+    /** The middle of the ring: behind the desk, two blocks up, so that the detector just stands on the ground. */
+    public BlockPos centre() {
+        return worldPosition.relative(getBlockState().getValue(ControllerBlock.FACING).getOpposite(), RingShape.deskToMiddle(slots)).above(2);
+    }
+
+    /** The block that says what is in a slot. */
+    public BlockPos core(int slot) {
+        int[] c = shape().core(shape().wrap(slot));
+        return centre().offset(c[0], 0, c[1]);
+    }
+
+    /** What stands in a slot, straight from the world. Nothing for the two slots a detector covers. */
+    public Kind kindAt(int slot) {
+        BlockPos p = core(slot);
+        return level != null && level.isLoaded(p) && level.getBlockState(p).getBlock() instanceof RingBlock b ? b.kind : null;
+    }
+
+    /** The slot of the piece that fills this one: itself, or the detector next door. -1 when it is free. */
+    public int owner(int slot) {
+        int s = shape().wrap(slot);
+        if (kindAt(s) != null) return s;
+        for (int d = -1; d <= 1; d += 2) if (kindAt(shape().wrap(s + d)) == Kind.DETECTOR) return shape().wrap(s + d);
+        return -1;
+    }
+
+    private Ring.Cell look(int slot) {
+        BlockPos p = core(slot);
+        if (!level.isLoaded(p)) return Ring.UNLOADED;
+        BlockState s = level.getBlockState(p);
+        if (s.getBlock() instanceof RingBlock b && b.kind != null)
+            return new Ring.Cell(b.kind, s.hasProperty(RingBlock.SCORCHED) && s.getValue(RingBlock.SCORCHED), !s.hasProperty(RingBlock.FORMED) || s.getValue(RingBlock.FORMED));
+        return owner(slot) >= 0 ? Ring.COVERED : null;
+    }
+
+    /** Could this block belong to the ring? */
+    boolean reaches(BlockPos pos) {
+        BlockPos c = centre();
+        int y = pos.getY() - c.getY();
+        return Math.abs(y) <= 2 && shape().depth(pos.getX() - c.getX(), y, pos.getZ() - c.getZ()) <= RingShape.BARREL;
+    }
+
+    /** The slot of the piece that this block is a part of, or -1. */
+    public int pieceAt(BlockPos pos) {
+        if (!reaches(pos)) return -1;
+        BlockPos c = centre();
+        int x = pos.getX() - c.getX(), y = pos.getY() - c.getY(), z = pos.getZ() - c.getZ(), owner = owner(shape().slotAt(x, z));
+        if (owner < 0) return -1;
+        return kindAt(owner) == Kind.DETECTOR ? shape().barrel(owner, x, y, z) ? owner : -1 : shape().tube(x, y, z) ? owner : -1;
+    }
+
+    private List<BlockPos> blocks(int slot, boolean detector) {
+        BlockPos c = centre();
+        List<BlockPos> list = new ArrayList<>();
+        for (int[] p : shape().cells(slot, detector)) list.add(c.offset(p[0], p[1], p[2]));
+        return list;
+    }
+
+    /** Another size, one step up or down. Only without any pieces. */
+    private boolean resize(int step) {
+        if (filled > 0) return false;
+        int i = 0;
+        while (i < RingShape.SIZES.length - 1 && RingShape.SIZES[i] < slots) i++;
+        slots = RingShape.SIZES[Mth.clamp(i + step, 0, RingShape.SIZES.length - 1)];
+        greeted = false;
+        retrace();
+        return true;
+    }
+
+    // ================================================================ putting pieces up and taking them down
+    /** Why a piece can not go somewhere, or what happened. */
+    public enum Put { DONE, FULL, NEEDS_THREE, IN_THE_WAY, STANDING_IN_IT, NOT_YOURS, TOO_FAR }
+
+    /** The blocks that keep a piece out of a slot. Earth, stone and plants do not count: the piece digs itself in. */
+    public List<BlockPos> obstacles(int slot, Kind kind) {
+        List<BlockPos> list = new ArrayList<>();
+        for (BlockPos p : blocks(slot, kind == Kind.DETECTOR)) {
+            BlockState s = level.getBlockState(p);
+            if (s.canBeReplaced() || s.is(HaldenCollider.DIGS) && !s.hasBlockEntity()) continue;
+            if (s.getBlock() instanceof RingBlock && pieceAt(p) >= 0) continue; // one of ours, and it will be taken out first
+            list.add(p);
+        }
+        return list;
+    }
+
+    /** Can this kind go here? It may take the place of plain pipe. */
+    public boolean free(int slot, Kind kind) {
+        int reach = kind == Kind.DETECTOR ? 1 : 0;
+        for (int d = -reach; d <= reach; d++) {
+            int o = owner(slot + d);
+            if (o >= 0 && (kind == Kind.PIPE || kindAt(o) != Kind.PIPE)) return false;
+        }
+        return true;
+    }
+
+    /** Puts a piece up. The player pays outside of this. */
+    public Put put(Player player, int slot, Kind kind) {
+        slot = shape().wrap(slot);
+        if (!free(slot, kind)) return kind == Kind.DETECTOR ? Put.NEEDS_THREE : Put.FULL;
+        List<BlockPos> all = blocks(slot, kind == Kind.DETECTOR);
+        for (BlockPos p : all) {
+            if (!level.isLoaded(p)) return Put.TOO_FAR;
+            if (level.isOutsideBuildHeight(p) || player != null && (!player.mayBuild() || !level.mayInteract(player, p))) return Put.NOT_YOURS;
+        }
+        if (!obstacles(slot, kind).isEmpty()) return Put.IN_THE_WAY;
+        for (Player other : level.players()) if (!other.isSpectator()) for (BlockPos p : all) if (other.getBoundingBox().deflate(0.05).intersects(new AABB(p))) return Put.STANDING_IN_IT;
+        int reach = kind == Kind.DETECTOR ? 1 : 0;
+        for (int d = -reach; d <= reach; d++) { // the pipe that was here goes back in the bag
+            int s = shape().wrap(slot + d);
+            if (kindAt(s) != Kind.PIPE) continue;
+            clear(s, Kind.PIPE);
+            if (player != null && !player.hasInfiniteMaterials()) player.getInventory().placeItemBackInInventory(new ItemStack(HaldenCollider.part(Kind.PIPE)));
+        }
+        BlockPos middle = core(slot);
+        Index.busy = true;
+        try {
+            BlockState skin = HaldenCollider.CASING.get().defaultBlockState();
+            for (BlockPos p : all) if (!p.equals(middle)) level.setBlock(p, skin, Block.UPDATE_CLIENTS | Block.UPDATE_KNOWN_SHAPE);
+            level.setBlock(middle, HaldenCollider.part(kind).defaultBlockState(), Block.UPDATE_ALL);
+        } finally {
+            Index.busy = false;
+        }
+        if (kind != Kind.PIPE && kind != Kind.MAGNET) for (BlockPos p : all) level.invalidateCapabilities(p);
+        dirty = true;
+        retry = 0;
+        return Put.DONE;
+    }
+
+    /** Takes the blocks of a piece away. What is inside it falls out by itself. */
+    private void clear(int slot, Kind kind) {
+        Index.busy = true;
+        try {
+            for (BlockPos p : blocks(slot, kind == Kind.DETECTOR)) {
+                if (!(level.getBlockState(p).getBlock() instanceof RingBlock)) continue;
+                level.setBlock(p, Blocks.AIR.defaultBlockState(), Block.UPDATE_CLIENTS | Block.UPDATE_KNOWN_SHAPE);
+                level.invalidateCapabilities(p);
+            }
+        } finally {
+            Index.busy = false;
+        }
+        dirty = true;
+        retry = 0;
+    }
+
+    /** One block of the ring was broken, so the whole piece comes down. kind: what that block was, nothing for casing. */
+    void lost(BlockPos pos, Kind kind) {
+        boolean nothing = Index.keepNothing;
+        BlockPos c = centre();
+        int slot = shape().slotAt(pos.getX() - c.getX(), pos.getZ() - c.getZ());
+        if (kind == null) {
+            slot = owner(slot);
+            kind = slot < 0 ? null : kindAt(slot);
+        } else if (!core(slot).equals(pos)) return;
+        if (kind == null) return;
+        clear(slot, kind);
+        Index.keepNothing = false;
+        if (!nothing) Block.popResource(level, pos, new ItemStack(HaldenCollider.part(kind)));
+        level.playSound(null, pos, SoundEvents.NETHERITE_BLOCK_BREAK, SoundSource.BLOCKS, 1F, 0.8F);
+    }
+
+    /** The desk is gone, and the ring with it. Everything lands where the desk was. */
+    void scrap() {
+        boolean nothing = Index.keepNothing;
+        for (int i = 0; i < slots; i++) {
+            BlockPos p = core(i);
+            level.getChunk(p); // the far side may be asleep
+            Kind kind = kindAt(i);
+            if (kind == null) continue;
+            clear(i, kind);
+            if (!nothing) net.minecraft.world.Containers.dropItemStack(level, worldPosition.getX(), worldPosition.getY(), worldPosition.getZ(), new ItemStack(HaldenCollider.part(kind)));
+        }
+        Index.keepNothing = false;
+    }
+
+    /** Builds a whole ring at once, for tests: one letter per slot. P pipe, M magnet, A cavity, I injector, D detector (and two dots), C cryo pump. */
+    public String build(int size, String letters) {
+        slots = size;
+        shape = null;
+        StringBuilder out = new StringBuilder();
+        for (int i = 0; i < size; i++) {
+            int k = "PMAxIDC".indexOf(letters.charAt(i % letters.length()));
+            if (k < 0) continue;
+            Put r = put(null, i, Kind.ALL[k]);
+            if (r != Put.DONE) out.append(i).append(' ').append(r).append(' ');
+            if (level.getBlockEntity(core(i)) instanceof DetectorBlockEntity hall) hall.finish();
+        }
+        retrace();
+        return out.append(filled).append('/').append(slots).toString();
     }
 
     // ================================================================ the ring
     private void retrace() {
         Ring old = ring;
         dirty = false;
-        ring = Ring.trace(pos -> {
-            if (!level.isLoaded(pos)) return Ring.UNLOADED;
-            BlockState s = level.getBlockState(pos);
-            return s.getBlock() instanceof BeamBlock b ? b.cell(s) : null;
-        }, worldPosition);
+        ring = new Ring(slots, this::look);
         if (ring.waiting) { // come back when the chunk is there
             dirty = true;
             retry = 40;
         }
-        if (old != null && old.closed) for (int i = 0; i < old.length(); i++) if (old.cells.get(i).kind() == Kind.CAVITY) level.invalidateCapabilities(old.path.get(i));
-        watch.clear();
         pumps.clear();
         halls.clear();
         LongOpenHashSet near = new LongOpenHashSet();
-        track = new byte[ring.length()];
-        for (int i = 0; i < ring.length(); i++) {
-            BlockPos p = ring.path.get(i);
-            Kind k = ring.cells.get(i).kind();
-            watch.add(p.asLong());
+        track = new byte[slots];
+        for (int i = 0; i < slots; i++) {
+            Ring.Cell c = ring.cells[i];
+            if (c == null) continue;
+            BlockPos p = core(i);
             near.add(ChunkPos.asLong(p));
-            if (k == Kind.PUMP) pumps.add(p);
-            if (k == Kind.DETECTOR && ring.cells.get(i).ready()) halls.add(p);
-            BlockPos q = i + 1 < ring.length() ? ring.path.get(i + 1) : ring.closed ? worldPosition : null;
-            Direction d = q == null ? ring.cells.get(i).b() : Direction.fromDelta(q.getX() - p.getX(), 0, q.getZ() - p.getZ());
-            track[i] = (byte) ((d == null ? 0 : d.get2DDataValue()) | k.ordinal() << 2 | (ring.cells.get(i).scorched() ? 32 : 0));
+            if (c.kind() == Kind.PUMP) pumps.add(p);
+            if (c.kind() == Kind.DETECTOR && c.ready()) halls.add(p);
+            track[i] = c == Ring.COVERED ? COVERED : (byte) (c.kind().ordinal() + 1 | (c.scorched() ? BURNT : 0));
         }
-        injector = ring.first(Kind.INJECTOR);
+        int in = ring.first(Kind.INJECTOR);
+        injector = in < 0 ? null : core(in);
         chunks = ring.closed ? near.toLongArray() : new long[0];
         paused = false;
         List<Notice> list = new ArrayList<>();
         for (Ring.Fault f : ring.faults) {
-            watch.add(f.pos().asLong());
             int n = f.number();
-            if (f.key().equals("hall") && level.getBlockEntity(f.pos()) instanceof DetectorBlockEntity hall) n = hall.missingCount();
-            list.add(new Notice(Component.translatable("fault.haldencollider." + f.key(), n), f.key().startsWith("no_") || f.key().equals("too_short") ? null : f.pos()));
+            if (f.key().equals("hall") && level.getBlockEntity(core(f.slot())) instanceof DetectorBlockEntity hall) n = hall.missingCount();
+            list.add(new Notice(Component.translatable("fault.haldencollider." + f.key(), n), f.slot() < 0 ? null : core(f.slot())));
         }
         faults = list;
         notices = withReason(list);
         closed = ring.closed;
         cavities = ring.count(Kind.CAVITY);
-        corners = ring.corners;
+        magnets = ring.count(Kind.MAGNET);
+        filled = slots - ring.gaps;
         seenInjector = -1;
         recipe = null;
         if (recipeId != null) recipe = level.getRecipeManager().byKey(recipeId).filter(r -> r.value() instanceof CollidingRecipe).map(ControllerBlockEntity::cast).orElse(null);
-        if (ring.closed) {
-            for (int i = 0; i < ring.length(); i++) if (ring.cells.get(i).kind() == Kind.CAVITY) level.invalidateCapabilities(ring.path.get(i));
-            if (old == null || !old.closed) award("ring");
+        if (ring.closed && !greeted) {
+            greeted = true;
+            award("ring");
         }
         trackVersion++;
         if (ring.waiting) say("waiting", 0xAAAAAA);
@@ -662,6 +859,8 @@ public final class ControllerBlockEntity extends BlockEntity {
         super.saveAdditional(tag, lookup);
         tag.putInt("energy", energy);
         tag.putInt("runs", runs);
+        tag.putInt("slots", slots);
+        tag.putBoolean("greeted", greeted);
         if (owner != null) tag.putUUID("owner", owner);
         if (recipeId != null) tag.putString("recipe", recipeId.toString());
         live(tag);
@@ -672,6 +871,8 @@ public final class ControllerBlockEntity extends BlockEntity {
         super.loadAdditional(tag, lookup);
         energy = Mth.clamp(tag.getInt("energy"), 0, BUFFER);
         runs = tag.getInt("runs");
+        greeted = tag.getBoolean("greeted");
+        if (tag.contains("slots")) slots = size(tag.getInt("slots"));
         owner = tag.hasUUID("owner") ? tag.getUUID("owner") : null;
         recipeId = tag.contains("recipe") ? ResourceLocation.tryParse(tag.getString("recipe")) : null;
         readLive(tag);
@@ -711,7 +912,9 @@ public final class ControllerBlockEntity extends BlockEntity {
         if (!all) return;
         tag.putByteArray("track", track);
         tag.putBoolean("closed", closed);
-        tag.putInt("corners", corners);
+        tag.putInt("slots", slots);
+        tag.putInt("magnets", magnets);
+        tag.putInt("filled", filled);
         tag.putInt("cavities", cavities);
         ListTag list = new ListTag();
         for (Notice n : notices) {
@@ -738,7 +941,9 @@ public final class ControllerBlockEntity extends BlockEntity {
         if (!tag.contains("track")) return;
         track = tag.getByteArray("track");
         closed = tag.getBoolean("closed");
-        corners = tag.getInt("corners");
+        slots = size(tag.getInt("slots"));
+        magnets = tag.getInt("magnets");
+        filled = tag.getInt("filled");
         cavities = tag.getInt("cavities");
         List<Notice> list = new ArrayList<>();
         for (Tag t : tag.getList("notices", Tag.TAG_COMPOUND)) {
@@ -774,22 +979,35 @@ public final class ControllerBlockEntity extends BlockEntity {
         readShown(tag, lookup);
     }
 
-    /** The positions of the track, on the client. */
-    public List<BlockPos> positions() {
-        List<BlockPos> list = new ArrayList<>(track.length);
-        BlockPos p = worldPosition;
-        for (byte b : track) {
-            list.add(p);
-            p = p.relative(Direction.from2DDataValue(b & 3));
-        }
-        return list;
+    private static int size(int wanted) {
+        for (int s : RingShape.SIZES) if (s == wanted) return s;
+        return 24;
     }
 
-    /** For Ponder scenes: walks the ring in a pretend world on the client and lights it up with this much beam. 0 puts it out. */
-    public void demo(float tev) {
+    /** What the client thinks is in a slot: a kind, or nothing for a gap and for the slots next to a detector. */
+    public Kind shownKind(int slot) {
+        int t = slot < track.length ? track[slot] : 0;
+        return t == 0 || t == COVERED ? null : Kind.ALL[Math.max(0, (t & 7) - 1)];
+    }
+
+    public boolean shownGap(int slot) {
+        return slot >= track.length || track[slot] == 0;
+    }
+
+    public boolean shownBurnt(int slot) {
+        return slot < track.length && track[slot] > 0 && (track[slot] & BURNT) != 0;
+    }
+
+    /** For Ponder scenes, which can only talk to a block in this way. 11: this many slots. 10: look at the ring again and light it up with this much beam, 0 puts it out. */
+    @Override
+    public boolean triggerEvent(int id, int param) {
+        if (level == null || !level.isClientSide || id != 10 && id != 11) return super.triggerEvent(id, param);
+        if (id == 11) slots = size(param);
         retrace();
-        beam = top = tev;
+        if (id == 11) return true;
+        beam = top = param;
         stored = BUFFER / 2;
         kelvin = Beam.COLD;
+        return true;
     }
 }

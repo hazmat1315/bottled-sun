@@ -36,7 +36,7 @@
 						count: 1
 						id: "haldencollider:beam_pipe"
 					}
-					count: 16L
+					count: 4L
 				}
 				{
 					id: "325EA6248C12FDBA"
@@ -62,7 +62,7 @@
 						count: 1
 						id: "haldencollider:beam_pipe"
 					}
-					count: 32
+					count: 8
 				}
 			]
 		}

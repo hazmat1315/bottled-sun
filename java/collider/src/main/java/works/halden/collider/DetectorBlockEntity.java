@@ -1,12 +1,11 @@
 package works.halden.collider;
 
-import java.util.ArrayList;
 import java.util.List;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
-import net.minecraft.core.Direction;
-import net.minecraft.core.particles.DustParticleOptions;
+import net.minecraft.core.HolderLookup;
 import net.minecraft.core.particles.ParticleTypes;
+import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
@@ -14,21 +13,19 @@ import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.neoforged.neoforge.items.IItemHandler;
 import net.neoforged.neoforge.items.ItemHandlerHelper;
 import net.neoforged.neoforge.items.wrapper.RangedWrapper;
-import org.joml.Vector3f;
 
-/** The middle of the hall. Knows whether the hall is complete, and holds whatever fell out of the last collision. */
+/** The middle of the detector. Knows how much of it is built, and holds whatever fell out of the last collision. */
 public final class DetectorBlockEntity extends PartBlockEntity {
-    /** Two blocks in every direction: 5 x 5 x 5 with the tube running through the middle. */
-    static final int REACH = 2;
-    private static final int PER_CLICK = 8;
-    private static final Vector3f TEAL = new Vector3f(0.35F, 0.95F, 0.8F);
-    private static final Vector3f RED = new Vector3f(0.95F, 0.3F, 0.2F);
+    public static final int SHELLS = 40, YOKES = 80;
+
+    /** How many of each are in it. */
+    public int shells;
+    public int yokes;
 
     /** For the renderer: a number for the shape of the last spray of tracks, when it was, and whether it was the last of the run. */
     public int eventSeed;
@@ -36,7 +33,6 @@ public final class DetectorBlockEntity extends PartBlockEntity {
     public boolean eventFinal;
     public Object clientState;
 
-    private boolean busy;
     private final IItemHandler automation = new RangedWrapper(items, 0, 9) {
         @Override
         public ItemStack insertItem(int slot, ItemStack stack, boolean simulate) {
@@ -49,11 +45,7 @@ public final class DetectorBlockEntity extends PartBlockEntity {
     }
 
     public boolean isFormed() {
-        return getBlockState().getValue(BeamBlock.FORMED);
-    }
-
-    public Direction.Axis axis() {
-        return getBlockState().getValue(AxisBlock.AXIS);
+        return getBlockState().getValue(RingBlock.FORMED);
     }
 
     @Override
@@ -66,141 +58,83 @@ public final class DetectorBlockEntity extends PartBlockEntity {
         return automation;
     }
 
-    boolean reaches(BlockPos pos) {
-        return Math.abs(pos.getX() - worldPosition.getX()) <= REACH && Math.abs(pos.getY() - worldPosition.getY()) <= REACH && Math.abs(pos.getZ() - worldPosition.getZ()) <= REACH;
+    int missingCount() {
+        return SHELLS - shells + YOKES - yokes;
     }
 
-    @Override
-    public void onLoad() {
-        super.onLoad();
-        if (level != null && !level.isClientSide) {
-            Index.add(level, this);
-            checkSoon(20);
-        }
-    }
-
-    @Override
-    public void setRemoved() {
-        if (level != null && !level.isClientSide) Index.remove(level, this);
-        super.setRemoved();
-    }
-
-    void checkSoon(int ticks) {
-        if (!busy && level != null) level.scheduleTick(worldPosition, getBlockState().getBlock(), ticks);
-    }
-
-    /** Which block belongs at this place: r is the distance from the tube. */
-    private static Block wanted(int r) {
-        return r == 1 ? HaldenCollider.DETECTOR_TRACKER.get() : HaldenCollider.DETECTOR_YOKE.get();
-    }
-
-    private interface Visit {
-        void at(BlockPos pos, int r, int along);
-    }
-
-    private static void each(BlockPos middle, Direction.Axis axis, Visit visit) {
-        Direction out = DetectorBlock.along(axis), side = out.getClockWise();
-        for (int r = 0; r <= REACH; r++) // inside first, so that filling it by hand goes from the inside out
-            for (int along = -REACH; along <= REACH; along++)
-                for (int up = -REACH; up <= REACH; up++)
-                    for (int across = -REACH; across <= REACH; across++)
-                        if (Math.max(Math.abs(up), Math.abs(across)) == r) visit.at(middle.relative(out, along).relative(side, across).above(up), r, along);
-    }
-
-    private boolean missing(BlockPos pos, int r, int along) {
-        BlockState s = level.getBlockState(pos);
-        if (r > 0) return !s.is(wanted(r));
-        return along != 0 && !(s.is(HaldenCollider.BEAM_PIPE.get()) && s.getValue(TrackBlock.SHAPE) == BeamShape.straight(DetectorBlock.along(axis())));
-    }
-
-    /** Looks at the 124 blocks round it. Only after a change. */
-    void check(Level world) {
-        if (!world.isLoaded(worldPosition.offset(-REACH, 0, -REACH)) || !world.isLoaded(worldPosition.offset(REACH, 0, REACH))
-                || !world.isLoaded(worldPosition.offset(-REACH, 0, REACH)) || !world.isLoaded(worldPosition.offset(REACH, 0, -REACH))) {
-            checkSoon(100);
+    /** Puts in as many as fit from the hand. */
+    void fill(Player player, ItemStack stack) {
+        boolean shell = stack.is(HaldenCollider.DETECTOR_TRACKER.get());
+        int n = Math.min(stack.getCount(), shell ? SHELLS - shells : YOKES - yokes);
+        if (n <= 0) {
+            explain(player);
             return;
         }
-        boolean[] ok = {true};
-        each(worldPosition, axis(), (pos, r, along) -> ok[0] &= !missing(pos, r, along));
-        boolean was = isFormed();
-        if (!ok[0] && !was) return;
-        busy = true;
-        setShell(world, worldPosition, axis(), ok[0]);
-        if (was != ok[0]) {
-            world.setBlock(worldPosition, getBlockState().setValue(BeamBlock.FORMED, ok[0]), Block.UPDATE_ALL);
-            if (ok[0]) {
-                world.playSound(null, worldPosition, HaldenCollider.S_FORM.get(), SoundSource.BLOCKS, 2F, 1F);
-                if (world instanceof ServerLevel server) {
-                    server.sendParticles(ParticleTypes.CLOUD, worldPosition.getX() + 0.5, worldPosition.getY() - 1.5, worldPosition.getZ() + 0.5, 60, 2.4, 0.4, 2.4, 0.03);
-                    for (ServerPlayer p : server.players()) if (p.blockPosition().closerThan(worldPosition, 24)) {
-                        p.displayClientMessage(Component.translatable("message.haldencollider.formed").withStyle(ChatFormatting.AQUA), true);
-                        HaldenCollider.award(p, "hall");
-                    }
-                }
-            } else {
-                world.playSound(null, worldPosition, SoundEvents.IRON_DOOR_OPEN, SoundSource.BLOCKS, 1F, 0.6F);
+        if (shell) shells += n;
+        else yokes += n;
+        stack.consume(n, player);
+        level.playSound(null, worldPosition, SoundEvents.NETHERITE_BLOCK_PLACE, SoundSource.BLOCKS, 1F, shell ? 1.3F : 0.9F);
+        settle();
+        if (!isFormed()) explain(player);
+    }
+
+    /** All of it at once, for tests. */
+    void finish() {
+        shells = SHELLS;
+        yokes = YOKES;
+        settle();
+    }
+
+    private void settle() {
+        setChanged();
+        boolean whole = missingCount() == 0;
+        if (whole != isFormed()) level.setBlock(worldPosition, getBlockState().setValue(RingBlock.FORMED, whole), Block.UPDATE_ALL);
+        level.sendBlockUpdated(worldPosition, getBlockState(), getBlockState(), Block.UPDATE_CLIENTS);
+        Index.touched(level, worldPosition);
+        if (!whole) return;
+        level.playSound(null, worldPosition, HaldenCollider.S_FORM.get(), SoundSource.BLOCKS, 2F, 1F);
+        if (level instanceof ServerLevel server) {
+            server.sendParticles(ParticleTypes.CLOUD, worldPosition.getX() + 0.5, worldPosition.getY() - 1.5, worldPosition.getZ() + 0.5, 90, 3, 0.5, 3, 0.04);
+            for (ServerPlayer p : server.players()) if (p.blockPosition().closerThan(worldPosition, 24)) {
+                p.displayClientMessage(Component.translatable("message.haldencollider.formed").withStyle(ChatFormatting.AQUA), true);
+                HaldenCollider.award(p, "hall");
             }
         }
-        busy = false;
     }
 
-    /** Turns the shell blocks into the big barrel, or back. */
-    static void setShell(Level level, BlockPos middle, Direction.Axis axis, boolean formed) {
-        each(middle, axis, (pos, r, along) -> {
-            if (r == 0 || !level.isLoaded(pos)) return;
-            BlockState s = level.getBlockState(pos);
-            if (s.getBlock() instanceof HallBlock && s.getValue(BeamBlock.FORMED) != formed) {
-                level.setBlock(pos, s.setValue(BeamBlock.FORMED, formed), Block.UPDATE_ALL | Block.UPDATE_KNOWN_SHAPE);
-                level.invalidateCapabilities(pos);
-            }
-        });
-    }
-
-    /** Puts up to eight shell blocks from the hand where they belong. */
-    void fill(Player player, ItemStack stack) {
-        Block block = Block.byItem(stack.getItem());
-        int[] done = {0};
-        boolean[] blocked = {false};
-        each(worldPosition, axis(), (pos, r, along) -> {
-            if (r == 0 || wanted(r) != block || !missing(pos, r, along) || done[0] >= PER_CLICK || stack.isEmpty()) return;
-            if (!level.isLoaded(pos) || !level.getBlockState(pos).canBeReplaced() || !player.mayBuild() || !level.mayInteract(player, pos) || level.isOutsideBuildHeight(pos)) {
-                blocked[0] = true;
-                return;
-            }
-            level.setBlock(pos, block.defaultBlockState(), Block.UPDATE_ALL);
-            stack.consume(1, player);
-            done[0]++;
-        });
-        if (done[0] > 0) level.playSound(null, worldPosition, SoundEvents.NETHERITE_BLOCK_PLACE, SoundSource.BLOCKS, 0.9F, 1.1F);
-        else if (blocked[0]) player.displayClientMessage(Component.translatable("message.haldencollider.blocked").withStyle(ChatFormatting.YELLOW), true);
-        else explain(player);
-    }
-
-    /** Says what is missing, and marks the places with coloured dust. */
+    /** Says what is missing. */
     void explain(Player player) {
-        int[] n = new int[REACH + 1];
-        List<BlockPos> marks = new ArrayList<>();
-        List<Vector3f> colours = new ArrayList<>();
-        each(worldPosition, axis(), (pos, r, along) -> {
-            if (!missing(pos, r, along)) return;
-            n[r]++;
-            if (marks.size() < 60) {
-                marks.add(pos.immutable());
-                colours.add(r == 2 ? RED : TEAL);
-            }
-        });
-        if (player instanceof ServerPlayer sp && level instanceof ServerLevel server) for (int i = 0; i < marks.size(); i++) {
-            BlockPos p = marks.get(i);
-            server.sendParticles(sp, new DustParticleOptions(colours.get(i), 1.4F), true, p.getX() + 0.5, p.getY() + 0.5, p.getZ() + 0.5, 3, 0.12, 0.12, 0.12, 0);
-        }
-        player.displayClientMessage(n[0] > 0 ? Component.translatable("message.haldencollider.missing_pipe", n[0]).withStyle(ChatFormatting.YELLOW)
-                : Component.translatable("message.haldencollider.missing", n[1], n[2]).withStyle(ChatFormatting.YELLOW), true);
+        player.displayClientMessage(Component.translatable("message.haldencollider.missing", SHELLS - shells, YOKES - yokes).withStyle(ChatFormatting.YELLOW), true);
     }
 
-    int missingCount() {
-        int[] n = {0};
-        each(worldPosition, axis(), (pos, r, along) -> n[0] += level.isLoaded(pos) && missing(pos, r, along) ? 1 : 0);
-        return n[0];
+    @Override
+    void spill() {
+        super.spill();
+        if (level == null || Index.keepNothing) return;
+        for (ItemStack s : new ItemStack[] {new ItemStack(HaldenCollider.DETECTOR_TRACKER.get(), shells), new ItemStack(HaldenCollider.DETECTOR_YOKE.get(), yokes)})
+            if (!s.isEmpty()) net.minecraft.world.Containers.dropItemStack(level, worldPosition.getX(), worldPosition.getY(), worldPosition.getZ(), s);
+    }
+
+    @Override
+    protected void saveAdditional(CompoundTag tag, HolderLookup.Provider lookup) {
+        super.saveAdditional(tag, lookup);
+        tag.putInt("shells", shells);
+        tag.putInt("yokes", yokes);
+    }
+
+    @Override
+    protected void loadAdditional(CompoundTag tag, HolderLookup.Provider lookup) {
+        super.loadAdditional(tag, lookup);
+        shells = Math.clamp(tag.getInt("shells"), 0, SHELLS);
+        yokes = Math.clamp(tag.getInt("yokes"), 0, YOKES);
+    }
+
+    @Override
+    public CompoundTag getUpdateTag(HolderLookup.Provider lookup) {
+        CompoundTag tag = super.getUpdateTag(lookup);
+        tag.putInt("shells", shells);
+        tag.putInt("yokes", yokes);
+        return tag;
     }
 
     /** Is there room for everything this recipe could give? */
@@ -222,7 +156,7 @@ public final class DetectorBlockEntity extends PartBlockEntity {
             items.setStackInSlot(i, left.copyWithCount(in.getCount() + n));
             left.shrink(n);
         }
-        if (!left.isEmpty() && level != null) Block.popResource(level, worldPosition.above(REACH + 1), left);
+        if (!left.isEmpty() && level != null) Block.popResource(level, worldPosition.above(3), left);
     }
 
     /** Shows one collision to everybody near. */
@@ -232,6 +166,11 @@ public final class DetectorBlockEntity extends PartBlockEntity {
 
     @Override
     public boolean triggerEvent(int id, int param) {
+        if (level != null && level.isClientSide && (id == 3 || id == 4)) { // Ponder: this many shells or yokes
+            if (id == 3) shells = param;
+            else yokes = param;
+            return true;
+        }
         if (id != 1 && id != 2) return super.triggerEvent(id, param);
         if (level != null && level.isClientSide) {
             eventSeed = param;

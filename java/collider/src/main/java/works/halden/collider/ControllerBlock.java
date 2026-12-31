@@ -1,9 +1,15 @@
 package works.halden.collider;
 
 import com.mojang.serialization.MapCodec;
+import java.util.List;
 import net.minecraft.core.BlockPos;
+import net.minecraft.world.phys.shapes.VoxelShape;
+import net.minecraft.world.phys.shapes.CollisionContext;
+import net.minecraft.world.level.BlockGetter;
+import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.world.item.Item;
+import net.minecraft.network.chat.Component;
 import net.minecraft.core.Direction;
-import net.minecraft.util.Mth;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
@@ -24,13 +30,14 @@ import net.minecraft.world.level.block.state.properties.BooleanProperty;
 import net.minecraft.world.level.block.state.properties.DirectionProperty;
 import net.minecraft.world.phys.BlockHitResult;
 
-/** The control desk. It sits in the ring like every other piece, with the beam running left to right under the keys. */
-public final class ControllerBlock extends BeamBlock implements EntityBlock {
+/** The control desk. It stands in front of the ring, with its back to it, and says where the ring goes. */
+public final class ControllerBlock extends Block implements EntityBlock {
     public static final DirectionProperty FACING = BlockStateProperties.HORIZONTAL_FACING;
+    private static final VoxelShape SHAPE = box(0, 0, 0, 16, 14, 16);
     public static final BooleanProperty ACTIVE = BooleanProperty.create("active");
 
     public ControllerBlock(Properties properties) {
-        super(properties, Kind.CONTROLLER);
+        super(properties);
         registerDefaultState(defaultBlockState().setValue(FACING, Direction.NORTH).setValue(ACTIVE, false));
     }
 
@@ -45,22 +52,30 @@ public final class ControllerBlock extends BeamBlock implements EntityBlock {
     }
 
     @Override
-    public BeamShape shape(BlockState state) {
-        return BeamShape.straight(state.getValue(FACING).getClockWise());
+    protected VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
+        return SHAPE;
     }
 
     @Override
     public BlockState getStateForPlacement(BlockPlaceContext context) {
-        Level level = context.getLevel();
-        BlockPos pos = context.getClickedPos();
-        Direction look = context.getHorizontalDirection(), front = look.getOpposite(), clicked = context.getClickedFace().getOpposite();
-        boolean joins = clicked.getAxis().isHorizontal() && level.getBlockState(pos.relative(clicked)).getBlock() instanceof BeamBlock;
-        for (Direction d : Direction.Plane.HORIZONTAL) joins |= meets(level, pos, d);
-        // the desk faces you, unless that would put it across the tube: then it turns to the side you stand on
-        if (joins && AxisBlock.along(level, pos, context) == look.getAxis()) {
-            front = Mth.wrapDegrees(context.getRotation() - look.toYRot()) > 0 ? front.getClockWise() : front.getCounterClockWise();
-        }
-        return defaultBlockState().setValue(FACING, front);
+        return defaultBlockState().setValue(FACING, context.getHorizontalDirection().getOpposite());
+    }
+
+    @Override
+    public BlockState playerWillDestroy(Level level, BlockPos pos, BlockState state, Player player) {
+        Index.keepNothing = player.isCreative();
+        return super.playerWillDestroy(level, pos, state, player);
+    }
+
+    @Override
+    protected void onRemove(BlockState state, Level level, BlockPos pos, BlockState now, boolean moving) {
+        if (!state.is(now.getBlock()) && !level.isClientSide && level.getBlockEntity(pos) instanceof ControllerBlockEntity desk) desk.scrap();
+        super.onRemove(state, level, pos, now, moving);
+    }
+
+    @Override
+    public void appendHoverText(ItemStack stack, Item.TooltipContext context, List<Component> lines, TooltipFlag flag) {
+        RingBlock.tip(getDescriptionId(), lines);
     }
 
     @Override

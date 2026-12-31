@@ -42,6 +42,8 @@ public final class HaldenCollider {
 
     /** Sheets that can patch a scorched part. */
     public static final TagKey<Item> PATCHES = ItemTags.create(id("patches"));
+    /** What a piece of the ring pushes out of the way when it is put up: earth, stone, plants. */
+    public static final TagKey<Block> DIGS = net.minecraft.tags.BlockTags.create(id("ring_digs"));
 
     private static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(ID);
     private static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(ID);
@@ -52,15 +54,28 @@ public final class HaldenCollider {
     private static final DeferredRegister<SoundEvent> SOUNDS = DeferredRegister.create(BuiltInRegistries.SOUND_EVENT, ID);
     private static final DeferredRegister<CreativeModeTab> TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, ID);
 
-    public static final DeferredBlock<ControllerBlock> COLLIDER_CONTROLLER = block("collider_controller", () -> new ControllerBlock(metal(MapColor.COLOR_GRAY).lightLevel(s -> s.getValue(ControllerBlock.ACTIVE) ? 7 : 0)), Rarity.RARE);
-    public static final DeferredBlock<TrackBlock> BEAM_PIPE = block("beam_pipe", () -> new TrackBlock(metal(MapColor.METAL).strength(2F, 6F), Kind.PIPE), Rarity.COMMON);
-    public static final DeferredBlock<TrackBlock> BENDING_MAGNET = block("bending_magnet", () -> new TrackBlock(metal(MapColor.COLOR_BLUE), Kind.MAGNET), Rarity.UNCOMMON);
-    public static final DeferredBlock<AxisBlock> ACCELERATOR_CAVITY = block("accelerator_cavity", () -> new AxisBlock(metal(MapColor.TERRACOTTA_WHITE), Kind.CAVITY), Rarity.UNCOMMON);
-    public static final DeferredBlock<MachineBlock> INJECTOR = block("injector", () -> new MachineBlock(metal(MapColor.COLOR_CYAN), Kind.INJECTOR, InjectorBlockEntity::new), Rarity.UNCOMMON);
-    public static final DeferredBlock<MachineBlock> CRYO_PUMP = block("cryo_pump", () -> new MachineBlock(metal(MapColor.ICE), Kind.PUMP, PumpBlockEntity::new), Rarity.UNCOMMON);
-    public static final DeferredBlock<DetectorBlock> DETECTOR = block("detector", () -> new DetectorBlock(metal(MapColor.COLOR_RED)), Rarity.RARE);
-    public static final DeferredBlock<HallBlock> DETECTOR_TRACKER = block("detector_tracker", () -> new HallBlock(metal(MapColor.COLOR_GREEN)), Rarity.COMMON);
-    public static final DeferredBlock<HallBlock> DETECTOR_YOKE = block("detector_yoke", () -> new HallBlock(metal(MapColor.COLOR_RED)), Rarity.COMMON);
+    public static final DeferredBlock<ControllerBlock> COLLIDER_CONTROLLER = block("collider_controller", () -> new ControllerBlock(metal(MapColor.QUARTZ).lightLevel(s -> s.getValue(ControllerBlock.ACTIVE) ? 10 : 6)), Rarity.RARE);
+    public static final DeferredBlock<PartBlock> BEAM_PIPE = part("beam_pipe", () -> new PartBlock(hidden(MapColor.QUARTZ), Kind.PIPE), Rarity.COMMON);
+    public static final DeferredBlock<PartBlock> BENDING_MAGNET = part("bending_magnet", () -> new PartBlock(hidden(MapColor.QUARTZ), Kind.MAGNET), Rarity.UNCOMMON);
+    public static final DeferredBlock<PartBlock> ACCELERATOR_CAVITY = part("accelerator_cavity", () -> new PartBlock(hidden(MapColor.QUARTZ), Kind.CAVITY), Rarity.UNCOMMON);
+    public static final DeferredBlock<MachineBlock> INJECTOR = part("injector", () -> new MachineBlock(hidden(MapColor.QUARTZ), Kind.INJECTOR, InjectorBlockEntity::new), Rarity.UNCOMMON);
+    public static final DeferredBlock<MachineBlock> CRYO_PUMP = part("cryo_pump", () -> new MachineBlock(hidden(MapColor.QUARTZ), Kind.PUMP, PumpBlockEntity::new), Rarity.UNCOMMON);
+    public static final DeferredBlock<DetectorBlock> DETECTOR = part("detector", () -> new DetectorBlock(hidden(MapColor.QUARTZ)), Rarity.RARE);
+    public static final DeferredBlock<CasingBlock> CASING = BLOCKS.register("ring_casing", () -> new CasingBlock(hidden(MapColor.QUARTZ)));
+    public static final DeferredItem<ShellItem> DETECTOR_TRACKER = ITEMS.register("detector_tracker", () -> new ShellItem(new Item.Properties()));
+    public static final DeferredItem<ShellItem> DETECTOR_YOKE = ITEMS.register("detector_yoke", () -> new ShellItem(new Item.Properties()));
+
+    public static Block part(Kind kind) {
+        return switch (kind) {
+            case PIPE -> BEAM_PIPE.get();
+            case MAGNET -> BENDING_MAGNET.get();
+            case CAVITY -> ACCELERATOR_CAVITY.get();
+            case INJECTOR -> INJECTOR.get();
+            case DETECTOR -> DETECTOR.get();
+            case PUMP -> CRYO_PUMP.get();
+            case CONTROLLER -> COLLIDER_CONTROLLER.get();
+        };
+    }
 
     public static final DeferredItem<Item> STRANGE_MATTER = ITEMS.register("strange_matter", () -> new Item(new Item.Properties().rarity(Rarity.EPIC).fireResistant()) {
         @Override
@@ -91,7 +106,7 @@ public final class HaldenCollider {
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> TAB = TABS.register("main", () -> CreativeModeTab.builder()
             .title(Component.translatable("itemGroup.haldencollider")).icon(() -> new ItemStack(COLLIDER_CONTROLLER.get()))
             .displayItems((params, out) -> {
-                List.of(COLLIDER_CONTROLLER, BEAM_PIPE, BENDING_MAGNET, ACCELERATOR_CAVITY, INJECTOR, CRYO_PUMP, DETECTOR, DETECTOR_TRACKER, DETECTOR_YOKE).forEach(b -> out.accept(b.get()));
+                List.<Supplier<? extends net.minecraft.world.level.ItemLike>>of(COLLIDER_CONTROLLER, BEAM_PIPE, BENDING_MAGNET, ACCELERATOR_CAVITY, INJECTOR, CRYO_PUMP, DETECTOR, DETECTOR_TRACKER, DETECTOR_YOKE).forEach(b -> out.accept(new ItemStack(b.get())));
                 out.accept(STRANGE_MATTER.get());
             }).build());
 
@@ -113,6 +128,17 @@ public final class HaldenCollider {
                 .isSuffocating((s, l, p) -> false).isViewBlocking((s, l, p) -> false).isRedstoneConductor((s, l, p) -> false);
     }
 
+    /** The blocks inside the ring. They give off a little light, so that the white shows at night. */
+    private static BlockBehaviour.Properties hidden(MapColor colour) {
+        return metal(colour).noLootTable().lightLevel(s -> s.getBlock() instanceof CasingBlock ? 0 : 8).isValidSpawn((s, l, p, t) -> false).pushReaction(net.minecraft.world.level.material.PushReaction.BLOCK);
+    }
+
+    private static <T extends RingBlock> DeferredBlock<T> part(String name, Supplier<T> maker, Rarity rarity) {
+        DeferredBlock<T> b = BLOCKS.register(name, maker);
+        ITEMS.register(name, () -> new PartItem(b.get(), new Item.Properties().rarity(rarity)));
+        return b;
+    }
+
     private static <T extends Block> DeferredBlock<T> block(String name, Supplier<T> maker, Rarity rarity) {
         DeferredBlock<T> b = BLOCKS.register(name, maker);
         ITEMS.registerSimpleBlockItem(b, new Item.Properties().rarity(rarity));
@@ -129,19 +155,17 @@ public final class HaldenCollider {
 
     private static void capabilities(RegisterCapabilitiesEvent event) {
         event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, CONTROLLER_BE.get(), (desk, side) -> desk.energyIn);
-        event.registerBlockEntity(Capabilities.ItemHandler.BLOCK, INJECTOR_BE.get(), (part, side) -> part.automation());
-        event.registerBlockEntity(Capabilities.ItemHandler.BLOCK, PUMP_BE.get(), (part, side) -> part.automation());
-        event.registerBlockEntity(Capabilities.FluidHandler.BLOCK, PUMP_BE.get(), (part, side) -> part.fluidIn());
-        event.registerBlockEntity(Capabilities.ItemHandler.BLOCK, DETECTOR_BE.get(), (part, side) -> part.automation());
-        // a cavity passes power on to the desk, and any block of the hall passes on what the detector holds
-        event.registerBlock(Capabilities.EnergyStorage.BLOCK, (level, pos, state, be, side) -> {
-            ControllerBlockEntity desk = Index.deskOf(level, pos);
-            return desk == null ? null : desk.energyIn;
-        }, ACCELERATOR_CAVITY.get());
+        // every block of a piece passes things on: items to the injector, the pump and the detector, liquids to the pump, power through a cavity to the desk
+        Block[] ring = {CASING.get(), INJECTOR.get(), CRYO_PUMP.get(), DETECTOR.get(), ACCELERATOR_CAVITY.get()};
         event.registerBlock(Capabilities.ItemHandler.BLOCK, (level, pos, state, be, side) -> {
-            DetectorBlockEntity hall = Index.hallAt(level, pos);
-            return hall == null ? null : hall.automation();
-        }, DETECTOR_TRACKER.get(), DETECTOR_YOKE.get());
+            PartBlockEntity part = Index.partAt(level, pos);
+            return part == null ? null : part.automation();
+        }, ring);
+        event.registerBlock(Capabilities.FluidHandler.BLOCK, (level, pos, state, be, side) -> Index.partAt(level, pos) instanceof PumpBlockEntity pump ? pump.fluidIn() : null, ring);
+        event.registerBlock(Capabilities.EnergyStorage.BLOCK, (level, pos, state, be, side) -> {
+            Index.Found f = Index.find(level, pos);
+            return f != null && f.kind() == Kind.CAVITY ? f.desk().energyIn : null;
+        }, ring);
     }
 
     /** Silent advancements, for the quest book: haldencollider:ring, hall, collision, energy_100, energy_200, strange_matter, dump. */

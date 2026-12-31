@@ -3,13 +3,10 @@ package works.halden.collider;
 import java.util.Locale;
 
 /**
- * The physics, such as it is. Real rings lose energy in every bend and win it back in the cavities, so the beam settles
- * where the two are equal: energy = 10 x sqrt(cavities x voltage / sharpness). Sharpness is the sum of 1 / r over all
- * corners, where r is the length of the straights on both sides of it, the shorter one counted twice.
+ * The physics, such as it is. Real rings lose energy in the bend and win it back in the cavities, so the beam settles
+ * where the two are equal: energy = 10 x sqrt(cavities x voltage / sharpness), and a ring twice as long is half as sharp.
  */
 public final class Beam {
-    public static final int MIN_LENGTH = 20;
-    public static final int MAX_LENGTH = 400;
     public static final int MIN_DIAL = 50;
     public static final int MAX_DIAL = 150;
 
@@ -29,10 +26,9 @@ public final class Beam {
 
     private Beam() {}
 
-    /** r of one corner. */
-    public static double gentleness(int straightA, int straightB) {
-        double shorter = Math.max(0.5, Math.min(straightA, straightB)), longer = Math.max(0.5, Math.max(straightA, straightB));
-        return (2 * shorter + longer) / 3;
+    /** What a lap round a circle of this many blocks costs. */
+    public static double sharpness(int length) {
+        return 16.0 / length;
     }
 
     /** The energy the beam settles at, in TeV. */

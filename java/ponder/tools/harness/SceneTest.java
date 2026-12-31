@@ -15,7 +15,7 @@ public class SceneTest {
     Set<String> missing = System.getProperty("missing") == null ? Set.of() : Set.of(System.getProperty("missing").split(","));
     Harness.boot(Path.of(a[0]), missing);
     new works.halden.ponder.HaldenPonder(Harness.MODS.get("bottledsun").bus);
-    PonderIndex.addPlugin(new com.simibubi.create.foundation.ponder.CreatePonderPlugin()); PonderIndex.addPlugin(new works.halden.ponder.Plugin()); 
+    PonderIndex.addPlugin(new com.simibubi.create.foundation.ponder.CreatePonderPlugin()); PonderIndex.addPlugin(new works.halden.ponder.Plugin()); PonderIndex.addPlugin(new works.halden.ponder.OtherMods()); PonderIndex.addPlugin(new works.halden.ponder.MekPlugin()); if (!missing.contains("mekanism")) MekLook.world();
     TreeMap<String, String> lang = new TreeMap<>(); PonderIndex.getLangAccess().provideLang("haldenponder", lang::put);
     if (missing.isEmpty()) { Files.createDirectories(Path.of(a[2]).getParent()); Files.writeString(Path.of(a[2]), new GsonBuilder().setPrettyPrinting().disableHtmlEscaping().create().toJson(lang) + "\n"); }
     System.out.println("lang keys: " + lang.size());
@@ -36,7 +36,7 @@ public class SceneTest {
           for (Object el : (Collection<?>) get(s, "elements")) if (el instanceof TextWindowElement && seen.add(el)) { texts++; }
           boolean text = false; for (Object el : (Collection<?>) get(s, "elements")) if (el instanceof TextWindowElement x && x.isVisible()) text = true;
           int step = Integer.getInteger("every", 0); if (step > 0 ? tick % step == 0 : text && !lastText) wait = step > 0 ? 0 : 14; lastText = text;
-          if (wait >= 0 && wait-- == 0) frames.add(frame(s, w, tick)); }
+          if (wait >= 0 && wait-- == 0) { AeDraw.add(s, w, mesh); frames.add(frame(s, w, tick)); } }
         for (int k = 0; k < 40; k++) s.tick();
         s.begin(); for (int k = 0; k < 60; k++) s.tick(); s.seekToTime(Math.max(1, s.getTotalTime() / 2));   // the rewind button
         if (id.equals("launch_pad") && !loaded) throw new IllegalStateException("the platform never held a missile");
@@ -71,17 +71,18 @@ public class SceneTest {
   }
   static boolean loaded; static boolean lastText; static int wait = -1;
   static JsonObject frame(PonderScene s, PonderLevel w, int tick) throws Exception {
-    JsonObject o = new JsonObject(); o.addProperty("tick", tick); var tr = s.getTransform(); o.addProperty("yaw", tr.yRotation.getValue()); JsonArray bl = new JsonArray(), tx = new JsonArray(), it = new JsonArray();
+    JsonObject o = new JsonObject(); o.addProperty("tick", tick); var tr = s.getTransform(); o.addProperty("yaw", tr.yRotation.getValue()); JsonArray bl = new JsonArray(), tx = new JsonArray(), it = new JsonArray(), mk = new JsonArray();
     for (Object el : (Collection<?>) get(s, "elements")) {
+      if (el instanceof works.halden.ponder.ModSection x && x.isVisible()) MekLook.draw(x, w, bl, mk, tr.yRotation.getValue());
       if (el instanceof WorldSectionElementImpl x && x.isVisible()) { Object sel = get(x, "section"); if (sel == null) continue; Vec3 off = x.getAnimatedOffset();
         for (BlockPos p : (Iterable<BlockPos>) sel) { BlockState st = w.getBlockState(p); if (st.isAir()) continue; JsonArray q = new JsonArray(); q.add(p.getX() + off.x); q.add(p.getY() + off.y); q.add(p.getZ() + off.z); String nm = BlockStateParserText(st); if (nm.contains("em_railejector")) nm = "dysoncubeproject:em_railejector_controller[pitch=" + w.getBlockEntity(p).saveWithoutMetadata(w.registryAccess()).getFloat("currentPitch") + "]"; q.add(nm); bl.add(q); }
       }
       if (el instanceof TextWindowElement x && x.isVisible()) { JsonArray q = new JsonArray(); Object v = get(x, "vec"); Vec3 p = (Vec3) v; if (p != null) { q.add(p.x); q.add(p.y); q.add(p.z); } else { q.add(JsonNull.INSTANCE); q.add(0); q.add(0); }
         String said = String.valueOf(((java.util.function.Supplier<?>) get(x, "textGetter")).get()); if (said.contains(".ponder.") || said.startsWith("Format error") || said.contains("%")) throw new IllegalStateException("bad text: " + said); q.add(said); tx.add(q); }
     }
-    for (Entity e : w.getEntityList()) { JsonArray q = new JsonArray(); q.add(e.getX()); q.add(e.getY()); q.add(e.getZ()); q.add(e instanceof net.minecraft.world.entity.item.ItemEntity i ? BuiltInRegistries.ITEM.getKey(i.getItem().getItem()).toString() : e instanceof Display.ItemDisplay d ? String.valueOf(BuiltInRegistries.ITEM.getKey(d.getSlot(0).get().getItem())) : e.getType().toShortString()); q.add(e instanceof Display ? 1 : 0); it.add(q); }
+    for (Entity e : w.getEntityList()) { JsonArray q = new JsonArray(); q.add(e.getX()); q.add(e.getY()); q.add(e.getZ()); q.add(e instanceof net.minecraft.world.entity.item.ItemEntity i ? BuiltInRegistries.ITEM.getKey(i.getItem().getItem()).toString() : e instanceof Display.ItemDisplay d ? String.valueOf(BuiltInRegistries.ITEM.getKey(d.getSlot(0).get().getItem())) : e instanceof Display.TextDisplay d ? "text:" + d.saveWithoutId(new net.minecraft.nbt.CompoundTag()).getString("text") : e.getType().toShortString()); q.add(e instanceof Display ? 1 : 0); it.add(q); }
     for (BlockPos p : w.getAllPositions()) if (w.getBlockEntity(p) instanceof com.simibubi.create.content.kinetics.belt.BeltBlockEntity b && b.isController() && b.getInventory() != null) for (var ts : b.getInventory().getTransportedItems()) { Vec3 v = com.simibubi.create.content.kinetics.belt.BeltHelper.getVectorForOffset(b, ts.beltPosition); JsonArray q = new JsonArray(); q.add(v.x); q.add(v.y + .35); q.add(v.z); q.add(BuiltInRegistries.ITEM.getKey(ts.stack.getItem()).toString()); q.add(0); it.add(q); }
-    o.add("blocks", bl); o.add("text", tx); o.add("items", it); o.add("mesh", mesh); return o;
+    o.add("blocks", bl); o.add("text", tx); o.add("items", it); o.add("mesh", mesh); o.add("mek", mk); return o;
   }
 
   static String BlockStateParserText(BlockState s) { return net.minecraft.commands.arguments.blocks.BlockStateParser.serialize(s); }

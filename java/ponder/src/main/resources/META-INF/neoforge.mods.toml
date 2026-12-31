@@ -12,6 +12,9 @@ Little moving pictures for every machine Halden Works ever bolted together.
 Hold W on a block and somebody finally explains it.
 '''
 
+[[mixins]]
+config="haldenponder.mixins.json"
+
 [[dependencies.haldenponder]]
 modId = "neoforge"
 type = "required"

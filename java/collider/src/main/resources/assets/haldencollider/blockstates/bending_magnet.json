@@ -1,1 +1,7 @@
-{"variants":{"scorched=false,shape=ns":{"model":"haldencollider:block/bending_magnet_straight"},"scorched=false,shape=ew":{"model":"haldencollider:block/bending_magnet_straight","y":90},"scorched=false,shape=ne":{"model":"haldencollider:block/bending_magnet_corner"},"scorched=false,shape=se":{"model":"haldencollider:block/bending_magnet_corner","y":90},"scorched=false,shape=sw":{"model":"haldencollider:block/bending_magnet_corner","y":180},"scorched=false,shape=nw":{"model":"haldencollider:block/bending_magnet_corner","y":270},"scorched=true,shape=ns":{"model":"haldencollider:block/bending_magnet_straight_scorched"},"scorched=true,shape=ew":{"model":"haldencollider:block/bending_magnet_straight_scorched","y":90},"scorched=true,shape=ne":{"model":"haldencollider:block/bending_magnet_corner_scorched"},"scorched=true,shape=se":{"model":"haldencollider:block/bending_magnet_corner_scorched","y":90},"scorched=true,shape=sw":{"model":"haldencollider:block/bending_magnet_corner_scorched","y":180},"scorched=true,shape=nw":{"model":"haldencollider:block/bending_magnet_corner_scorched","y":270}}}
+{
+ "variants": {
+  "": {
+   "model": "haldencollider:block/ring_skin"
+  }
+ }
+}

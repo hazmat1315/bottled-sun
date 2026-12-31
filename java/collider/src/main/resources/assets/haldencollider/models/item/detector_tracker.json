@@ -1,1 +1,6 @@
-{"parent": "haldencollider:block/detector_tracker"}
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "haldencollider:item/detector_tracker"
+ }
+}
