@@ -1,7 +1,7 @@
 # Putting Bottled Sun on CurseForge
 
 1. **Upload our own mod first.** CurseForge does not accept mods inside a pack unless they are on CurseForge or on its approved list. Ours are all in one file, `haldenworks-1.0.0.jar`, and everything for its page is in `curseforge-mod/`. Wait for it to be approved.
-2. **Check CC: Tweaked.** It is not on CurseForge. Look for it on the approved Non-CurseForge mods list. If it is not there, delete the jar and the pack still works: only five optional ComputerCraft quests in "Moving Things" go unused.
+2. **Leave CC: Tweaked in.** It isn't published on CurseForge any more, but it's on their approved list, and the description lists and credits it as they ask.
 3. **Import the pack zip** into the CurseForge app. Remove `haldenworks` from the profile's mods folder and add it from CurseForge instead.
 4. **Export it from the app** (Export Profile). CurseForge wants packs that its own app made.
 5. **Create the project.** Name: `Bottled Sun` (no Minecraft version in the name). Summary: `SUMMARY.txt`. Description: `DESCRIPTION.md`. Avatar: `logo-400.png`. Main category: Tech, then Exploration, Quests and Hardcore if you like.

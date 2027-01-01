@@ -45,4 +45,6 @@ Made by hazmat, with help from Claude (AI) for scripts, art, structures and text
 
 Every mod belongs to its author, and they did the hard part. Create, Create Aeronautics, The Factory Must Grow, Create: Split the Atom, Create: Northstar, Applied Energistics 2, Mekanism, Ballistix, FTB Quests, KubeJS and Dyson Cube Project do most of the heavy lifting here. Music is C418's, from the game itself.
 
+**Included mod that isn't on CurseForge:** CC: Tweaked by SquidDev and contributors, based on ComputerCraft by Daniel Ratcliffe. It's on CurseForge's approved list. Source: https://github.com/cc-tweaked/CC-Tweaked
+
 Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
