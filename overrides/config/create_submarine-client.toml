@@ -1,0 +1,6 @@
+#Create: Deep Seas, on your screen.
+[client]
+	#No welcome or update pages when the game starts.
+	disableStartupScreens = true
+	photosensitiveMode = false
+	pressureEffects = true

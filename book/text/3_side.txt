@@ -461,18 +461,35 @@ Each nodule has several metals in it. The Long Lines book has a quick way to get
 --- d_hab | Habitat Core | A dry base
 Put it on a barrel with 96 iron sheets or 32 steel. It builds a dome 15 blocks wide and pumps the water out. Inside, you can breathe and there's no pressure.
 It uses a few more sheets every ten minutes. If it runs out it starts to leak, so feed it with a belt.
---- d_sub | Copper submarine | Down to 80 m
-It has two seats, a lamp and storage. Jump goes up and &bLeft Option&r goes down (Left Alt on Windows).
+--- d_sub | Copper submarine | A first look round, down to 80 m
+This one comes ready to use, with two seats, a lamp and storage. Jump goes up and &bLeft Option&r goes down (Left Alt on Windows).
 If you go too deep, it creaks, then leaks, then breaks. Right-click it with metal sheets to fix it. If it breaks you get it back as an item.
---- d_sub2 | Steel submarine | Down to 180 m
-Made from the copper one.
+--- d_air | Air supply | Keeps the sea out of a submarine you build
+An &bElectrolyzer&r turns water into oxygen. Pump that into an &bOxygen Diffuser&r and give the diffuser redstone, and a sealed hull is dry inside.
+Put a Shaft in the Electrolyzer's slot and turn it, or give it power. Then switch it on in its screen.
+Leave the space above both of them empty, or they pop off. &cWhen the oxygen runs out, the sea comes in.&r
+--- d_ballast | Ballast | Takes you down and brings you back up
+Ballast Tanks full of water take you down, and empty ones bring you up. Put a &bPump Controller&r between the tanks and a &bBallast Vent&r that touches the sea, and turn it.
+Click the &bOnboard Computer&r to pick a depth, and it goes there and stays. &cIt's set to 20 m when you place it.&r
+One tank moves about &b75 blocks&r of submarine.
+--- d_gauge | How deep it can go | As deep as its weakest block
+Copper and iron hold to &b80 m&r, and nothing ordinary does better. Wood goes at about 45 and plain glass at 28.
+A &bPressure Barometer&r shows your depth and what the hull can take. Pressure Goggles colour in the weak blocks.
+Too deep, and blocks crack, then burst and flood the room. Right-click a crack with a wrench to mend it. &cBelow 240 m, one burst block takes the whole submarine with it.&r
+--- d_sonar | Sonar | See the bottom before you hit it
+Put one on your submarine and the Onboard Computer gets a map of the sea floor, with ships and anything alive on it. The arrows on its screen change page.
+On the Autopilot page, it follows the bottom by itself, 4 m up.
+--- d_sub2 | Steel hull | Down to 180 m
+Cut steel into &bHull Plating&r in a Stonecutter. One ingot makes 4. Hull Glass is 8 glass round 1 steel.
+Swap every block on the outside, and the hatch too. Use an Iron Trapdoor with a button on each side. Iron doors, shafts and pipes are fine at any depth.
 --- d_alloy | Pressure Alloy | From titanium, steel and nodules
 Submarines, the Crater Gate and the railguns all need it.
 You'll want about 300 after fusion, on Medium. The full Nodule Line makes 5 a minute.
 --- d_liner | Pressure Liner | 140 m deeper
 Just carry it with you.
---- d_sub3 | Alloy submarine | Down to 400 m
-You can go anywhere in this one. It can still break if you drive it into a wall.
+--- d_sub3 | Pressure Alloy hull | Down to 400 m
+Make the plating and glass the same way, with Pressure Alloy where the steel went. A hull the size of &bstarter_sub&r takes about &b36 ingots&r.
+The deepest part of the Deep is 300 m, so you can go anywhere in this.
 --- d_notes | Revision Five's notes | In the big lab
 Follow the map to the &6laboratory&r. The lights are still on.
 Keep the notes for chapter 11.

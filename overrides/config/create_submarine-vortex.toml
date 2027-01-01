@@ -1,0 +1,35 @@
+#Coloured light and sun rays under water, from Create: Deep Seas. Set light here so a laptop can manage it.
+#To switch all of it off, set enabled to false below, or use Video Settings. Restart the game after.
+[vortex]
+	enabled = true
+[lights]
+	lights = true
+	brightness = 100
+	reach = 100
+	saturation = 100
+	animatedLights = true
+	lightDistance = 48
+	maxLights = 64
+	pixelLighting = true
+	lightResolution = "HALF"
+	temporalAccumulation = false
+	shadows = false
+	haze = true
+	autoGlow = true
+	allBlocks = false
+	bloom = false
+	bloomStrength = 100
+	haloStrength = 100
+	sunlight = 100
+[effects]
+	reflections = false
+[mist]
+	mist = false
+	maxPuffs = 1500
+[styles]
+	lightStyle = "FLOOD"
+	haloStyle = "GLOW_FOG"
+	waterStyle = "SUN_RAYS"
+	mistStyle = "VOXEL"
+	#Off. In the Deep they showed up as black specks.
+	motesStyle = "NONE"

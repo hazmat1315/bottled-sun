@@ -15,10 +15,24 @@ ServerEvents.recipes(event => {
   make('coolant_cell_kelp', 'mixing', [T('c:plates/copper'), I('minecraft:kelp'), I('minecraft:kelp'), I('minecraft:quartz'), W('minecraft:water', 500)], [O('bottledsun:coolant_cell')])
   event.shaped('bottledsun:pressure_liner', ['P P', 'PLP', 'PPP'], { P: 'bottledsun:pressure_alloy', L: 'minecraft:leather_chestplate' }).id(ID('pressure_liner'))
   event.shaped('bottledsun:sea_scooter', ['PB ', 'CMC', ' R '], { P: 'create:propeller', B: '#c:plates/brass', C: '#c:plates/copper', M: 'create:precision_mechanism', R: '#c:dusts/redstone' }).id(ID('sea_scooter'))
-  // submarines. Each hull is built from the last one
+  // the little two-seat submarine, for a first look round. The steel and alloy ones went in 2.5, when you could build proper ones: the items still work if you have them
   mech('sub_copper', [' CGC ', 'CCKCC', 'PCSCP', ' CCC '], { C: T('c:plates/copper'), G: T('c:glass_blocks'), K: I('bottledsun:pressure_core'), P: I('create:propeller'), S: I('create:precision_mechanism') }, 'haldensub:submarine_copper')
-  mech('sub_steel', ['SSS', 'SUS', 'SMS'], { S: I('tfmg:heavy_plate'), U: I('haldensub:submarine_copper'), M: I('tfmg:steel_mechanism') }, 'haldensub:submarine_steel')
-  mech('sub_alloy', ['AAA', 'AUA', 'ALA'], { A: I('bottledsun:pressure_alloy'), U: I('haldensub:submarine_steel'), L: I('bottledsun:logic_core') }, 'haldensub:submarine_alloy')
+  // submarines you build, with Create: Deep Seas. The parts that make one need a Pressure Core, and so does everything that needs those parts
+  let SEA = 'create_submarine:', CORE = 'bottledsun:pressure_core'
+  ;['ballast_tank', 'oxygen_diffuser', 'submarine_propeller', 'sonar', 'electrolyzer', 'water_thruster', 'decompression_chamber', 'barometer'].forEach(i => event.remove({ id: SEA + i }))
+  event.shaped('4x ' + SEA + 'ballast_tank', ['STS', 'TKT', 'STS'], { S: '#c:plates/steel', T: 'create:fluid_tank', K: CORE }).id(ID('ballast_tank'))
+  event.shaped('2x ' + SEA + 'oxygene_diffuser', [' P ', 'LKL', 'EDE'], { P: 'create:propeller', L: 'create:redstone_link', K: CORE, E: 'create:electron_tube', D: 'create:item_drain' }).id(ID('oxygen_diffuser'))
+  event.shaped('4x ' + SEA + 'submarine_propeller', ['PSP', 'SKS', 'PSP'], { P: 'create:propeller', S: 'create:shaft', K: CORE }).id(ID('submarine_propeller'))
+  event.shaped(SEA + 'sonar', ['ATA', 'SKS', 'CCC'], { A: 'minecraft:amethyst_shard', T: 'create:transmitter', S: '#c:plates/brass', K: CORE, C: '#c:plates/copper' }).id(ID('sonar'))
+  event.shaped(SEA + 'electrolyzer', ['GPG', 'CEC', 'SSS'], { G: '#c:glass_blocks/colorless', P: 'simulated:spring', C: '#c:plates/copper', E: 'create:electron_tube', S: '#c:plates/steel' }).id(ID('electrolyzer'))
+  event.shaped(SEA + 'water_thruster', [' P ', 'CWC', 'CCC'], { P: 'create:mechanical_pump', C: '#c:plates/copper', W: SEA + 'submarine_propeller' }).id(ID('water_thruster'))
+  event.shaped('2x ' + SEA + 'decompression_chamber', ['CGC', 'PTP', 'CGC'], { C: '#c:plates/copper', G: '#c:glass_blocks', P: 'create:mechanical_pump', T: SEA + 'ballast_tank' }).id(ID('decompression_chamber'))
+  event.shaped(SEA + 'barometer', ['GGG', 'GWG', 'SSS'], { G: 'bottledsun:hull_glass', W: 'minecraft:water_bucket', S: '#c:plates/steel' }).id(ID('barometer'))
+  // what we leave out. The Seaglide is our Sea Scooter, the suit pieces belong to a pressure rule we don't use, and Hull Glass does the job of their glass
+  ;['create_high_seas:seaglide', SEA + 'diving_chestplate', SEA + 'diving_leggings', SEA + 'iron_pressurizer', SEA + 'copper_pressurizer'].forEach(i => event.remove({ output: i }))
+  // boats can come as early as cars do
+  event.remove({ id: 'create_high_seas:boat_engine' })
+  event.shaped('2x create_high_seas:boat_engine', [' L ', 'PKP', ' B '], { L: 'minecraft:lever', P: 'create:propeller', K: 'bottledsun:andesite_core', B: 'minecraft:blast_furnace' }).id(ID('boat_engine'))
   // ships. The shuttle belongs to the first trip up, the hauler to the first trip that needed more boots
   mech('shuttle', [' GGG ', 'TPKPT', 'TSMST', 'T F T'], { G: T('c:glass_blocks'), T: T('c:plates/titanium'), P: I('tfmg:heavy_plate'), K: I('bottledsun:logic_core'), S: I('tfmg:steel_mechanism'), M: I('northstar:circuit'), F: I('northstar:rocket_thruster') }, 'haldensub:shuttle')
   mech('hauler', ['PCCCP', 'PCUCP', 'PHFHP'], { P: I('bottledsun:pressure_alloy'), C: T('c:chests'), U: I('haldensub:shuttle'), H: I('bottledsun:helium3'), F: I('northstar:rocket_thruster') }, 'haldensub:hauler')
@@ -27,6 +41,7 @@ ServerEvents.recipes(event => {
   make('pressure_alloy_hotwork', 'mixing', [T('c:ingots/titanium'), T('c:ingots/titanium'), T('c:ingots/hotwork_steel'), T('c:nuggets/benthium'), T('c:nuggets/benthium')], [O('bottledsun:pressure_alloy', BSD.n === 0 ? 5 : 4)], 'superheated', 200)
   // building blocks
   event.stonecutting('4x bottledsun:hull_plating', '#c:ingots/steel').id(ID('hull_plating')); event.shaped('8x bottledsun:hull_glass', ['GGG', 'GSG', 'GGG'], { G: '#c:glass_blocks', S: '#c:ingots/steel' }).id(ID('hull_glass'))
+  event.stonecutting('4x bottledsun:alloy_plating', 'bottledsun:pressure_alloy').id(ID('alloy_plating')); event.shaped('8x bottledsun:alloy_glass', ['GGG', 'GPG', 'GGG'], { G: '#c:glass_blocks', P: 'bottledsun:pressure_alloy' }).id(ID('alloy_glass'))
   event.shaped('4x bottledsun:hull_light', [' P ', 'PGP', ' P '], { P: 'bottledsun:hull_plating', G: 'minecraft:glowstone' }).id(ID('hull_light'))
   make('rust_plating', 'splashing', [I('bottledsun:works_plating')], [O('bottledsun:rust_plating')]); make('rust_grille', 'splashing', [I('bottledsun:works_grille')], [O('bottledsun:rust_grille')])
 })

@@ -18,13 +18,13 @@ These are the machines made for the **Bottled Sun** modpack, all in one file.
 
 **Two crash fixes.** One is for a Create 6.0.10 crash when something sits dead centre in a moving machine, such as a rope pulley with a drill quarry. The other is for cannon shells destroying a flying ship in Create Aeronautics.
 
-**Dry submarines.** If you build your own sub with Create Aeronautics and seal it, the inside stays dry.
+**A link to Create: Deep Seas.** If you have that mod, ours can tell a modpack when somebody's inside a dry hull and how deep it can go, and set how deep each block holds. It's our own code. It isn't made or endorsed by Maxenonyme, who makes Create: Deep Seas, and there's nothing of theirs in this file.
 
 ## What it needs
 
 - Minecraft 1.21.1 and NeoForge 21.1.200 or newer
 - Create 6.0.8 or newer
-- JEI and Create Aeronautics are optional
+- JEI, Create Aeronautics and Create: Deep Seas are optional
 
 ## Good to know
 

@@ -1,0 +1,42 @@
+#Create: Deep Seas, fitted to this pack. What blocks can take is set in kubejs/server_scripts/56_depths.js (BD.hulls), not here.
+[gameplay]
+	disableImplosion = false
+	#Above this, a wall that gives way floods the room. Below it, the whole submarine goes. Copper is good for 80, Hull Plating for 180, and the Deep is 300.
+	implosionDepth = 240
+	oxygenMaxFillBlocks = 500000
+[hullStrength]
+	#Ratings are worked out before the game reads this line, so 56_depths.js does the capping. Kept the same here so the two agree.
+	globalMaxDepthCap = 80
+	maxDepthMultiplier = 1.0
+	implosionChanceMultiplier = 1.0
+	#CLASSIC: a block is good for what its tooltip says, whatever shape the hull is.
+	pressureModel = "CLASSIC"
+	shapeReferenceSpan = 7
+	shapeFactorMin = 0.5
+	shapeFactorMax = 2.0
+	shapeMaxBlocks = 200000
+	realisticWallThickness = 0.46
+	realisticMaxBlocks = 30000
+	liquidDensities = ["#minecraft:lava=3.0"]
+	lavaBurnsHull = true
+	#Off. The pack has its own suit ratings in the Deep.
+	diverPressure = false
+	#High, so their depth warnings for swimmers never show up on top of ours.
+	baseDepthLimit = 1024.0
+	lethalMargin = 60.0
+	depthValues = []
+[mechanics]
+	ballastForceMultiplier = 1.0
+	ballastLiftPerTank = 75.0
+	floaterLift = 25.0
+	ballastVerticalSpeed = 2.0
+	ballastRighting = 1.0
+	ballastTransferRateMultiplier = 5.0
+	waterThrusterPowerMultiplier = 6.0
+	submarinePropellerPowerMultiplier = 40.0
+	pulleyMaxSlideSpeed = 24.0
+	steelCableMaxLength = 1000
+	alarmSteadyLight = false
+[experimental]
+	enableBoatWaterCulling = true
+	progressiveFlooding = false

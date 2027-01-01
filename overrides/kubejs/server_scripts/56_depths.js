@@ -7,6 +7,16 @@ const BD = {
   // how deep a suit is rated, best match wins
   suits: [[/mekasuit_helmet/, 320], [/martian_steel_space_suit_helmet/, 240], [/netherite_diving_helmet/, 190], [/scuba_mask|iron_space_suit_helmet/, 130], [/diving_helmet/, 80]],
   cool: { 'bottledsun:coolant_cell': 18, 'minecraft:blue_ice': 30, 'minecraft:packed_ice': 12, 'minecraft:ice': 3, 'minecraft:snow_block': 2 },   // rounds of 10 seconds
+  // how deep a block can go as part of a submarine, in blocks. Everything that isn't here stops at hullCap, and Create: Deep Seas' own machines at hullOwn.
+  // The sea finds the weakest block, so things that go through a wall hold as much as the best plating
+  hullCap: 80, hullOwn: 400,
+  hulls: {
+    180: ['bottledsun:hull_plating', 'bottledsun:hull_glass', 'bottledsun:hull_light'],
+    400: ['bottledsun:alloy_plating', 'bottledsun:alloy_glass', 'minecraft:iron_door', 'minecraft:iron_trapdoor', 'create:shaft', 'create:cogwheel', 'create:large_cogwheel', 'create:andesite_encased_shaft', 'create:brass_encased_shaft',
+      'create:andesite_encased_cogwheel', 'create:brass_encased_cogwheel', 'create:andesite_encased_large_cogwheel', 'create:brass_encased_large_cogwheel', 'create:gearbox', 'create:fluid_pipe', 'create:encased_fluid_pipe', 'create:glass_fluid_pipe',
+      'create:mechanical_pump', 'create:fluid_valve', 'simulated:docking_connector'],
+    80: ['create_submarine:iron_pressurizer', 'create_submarine:copper_pressurizer']   // their own pressurised glass would hold 700. Hull Glass does that job here
+  },
   plate: { 'create:iron_sheet': 1, 'sta:steel_sheet': 3, 'cgs:steel_sheet': 3, 'tfmg:heavy_plate': 4, 'bottledsun:pressure_alloy': 12 },
   hello: {
     'bottledsun:deep': ['THE DEEP', 'Revision Five was built down here, where the sea could cool it.', ['Pressure crushes you past your suit\'s rating. Watch the depth line in the corner.', 'Stay near the bell to breathe. A Habitat Core makes a dry place of your own.', 'The good ore is further down.']],
@@ -16,8 +26,24 @@ const BD = {
 }
 let bdRec = null, bdHeat = {}, bdRad = {}, bdFight = null, bdLast = {}
 const bdGet = server => { if (!bdRec) { try { bdRec = JSON.parse(String(server.persistentData.getString('bsdepth') || '{}')) } catch (x) { bdRec = {} } ;['m', 'homes', 'pads', 'seen', 'maps'].forEach(k => { if (!bdRec[k]) bdRec[k] = {} }); if (!bdRec.notes) bdRec.notes = [] } return bdRec }
-let bdShip = null
-const bdHull = p => { if (bdShip === null) { try { bdShip = Java.loadClass('works.halden.sub.DryHull') } catch (x) { bdShip = false } } return bdShip && bdShip.dry(p) && bdShip.carries(p, 'bottledsun:habitat_core', 8) }
+// submarines people build. Create: Deep Seas keeps them dry and breaks them; our own jar asks it about that (DeepSeas.java), and looks at the hulls it doesn't look after (DryHull.java)
+const bdLoad = name => { try { return Java.loadClass('works.halden.sub.' + name) } catch (x) { console.warn('Bottled Sun: no ' + name + ', ' + x); return null } }
+const bdShip = bdLoad('DryHull'), bdSea = bdLoad('DeepSeas')
+// dry: in a room with a running Oxygen Diffuser. core: shut in, with a Habitat Core on board. old: shut in, and nothing keeps the sea out, like a submarine from before 2.5
+const bdHull = p => bdSea && bdSea.dry(p) ? 'dry' : !bdShip || !bdShip.dry(p) ? '' : bdShip.carries(p, 'bottledsun:habitat_core', 8) ? 'core' : bdSea && bdSea.here() ? 'old' : ''
+const bdRateHulls = () => {
+  if (!bdSea || !bdSea.here() || bdSea.rated('minecraft:netherite_block') <= BD.hullCap && bdSea.rated('bottledsun:alloy_plating') === 400) return   // already done
+  let list = []; for (let d in BD.hulls) BD.hulls[d].forEach(id => list.push(id + '=' + d))
+  console.info('Bottled Sun: rated ' + bdSea.rateHulls(BD.hullCap, BD.hullOwn, list.join(',')) + ' blocks for submarine hulls')
+}
+ServerEvents.loaded(e => { bdOut = {}; bdWarn = {}; bdRateHulls() })
+// time to get out. Says its piece once, counts down in the corner, and doesn't start again until `rest` seconds later. Gives the seconds left
+let bdOut = {}, bdWarn = {}
+const bdTime = (p, key, t, secs, rest, lines) => {
+  let k = key + p.uuid, w = bdWarn[k]
+  if (!w || t >= w.again) { w = bdWarn[k] = { until: t + secs * 20, again: t + (secs + rest) * 20 }; lines.forEach((s, i) => p.tell(i ? Text.of(s).gold() : Text.of(s).red())) }
+  return Math.max(0, Math.ceil((w.until - t) / 20))
+}
 const bdSave = server => { if (bdRec) server.persistentData.putString('bsdepth', JSON.stringify(bdRec)) }
 ServerEvents.loaded(e => { bdRec = null; bdHeat = {}; bdRad = {}; bdFight = null; bdLast = {} })
 const bdDim = p => String(p.level.dimension)
@@ -109,11 +135,23 @@ const bdPlayers = (server, t) => server.players.forEach(p => {
   let calm = p.isCreative(), pad = bdNear(server, dim, p), atPad = pad && Math.hypot(pad[0] - p.x, pad[1] - p.y, pad[2] - p.z) < 9
   if (dim === BD.deep) {
     let depth = Math.max(0, Math.round(BD.sea - p.y)), v = p.vehicle, sub = v && String(v.type) === 'haldensub:submarine', dry = bdSafe(server, dim, 'bottledsun:habitat_core', p.x, p.y, p.z, 8.5), R = Math.max(30, bdRate(p))
-    // a submarine you built yourself: a sealed hull keeps you breathing, and a Habitat Core on board holds the pressure off
-    if (!sub && !dry && bdHull(p)) { bdMeter(p, 'Hull holding, ' + depth + ' m', 100, 0x7CE3E3); return }
+    // a submarine you built yourself
+    let hull = sub || dry ? '' : bdHull(p), left = 0
+    if (hull === 'dry') {
+      bdOut[p.uuid] = t; let hr = bdSea.rating(p), hk = hr > 0 ? depth / hr : 0
+      bdMeter(p, hr > 0 ? 'Hull ' + depth + ' / ' + hr + ' m' : 'Hull holding, ' + depth + ' m', hr > 0 ? Math.min(100, hk * 100) : 100, hk > 1 ? 0xFF4B4B : hk > 0.85 ? 0xFFB84D : 0x7CE3E3); return
+    }
+    if (hull === 'core') { bdFx(p, 'water_breathing', 12); bdMeter(p, 'Habitat Core holding, ' + depth + ' m', 100, 0x7CE3E3); return }
+    if (hull === 'old' && !calm && !atPad && (left = bdTime(p, 'old', t, 90, 1200, ['This submarine has no air supply, so the sea is coming in. You have 90 seconds.', 'Submarines need an Oxygen Diffuser with oxygen in it now. Go up, or put a Habitat Core on board to keep the pressure off.'])) > 0) {
+      bdFx(p, 'water_breathing', 12); bdMeter(p, 'No air supply: ' + left + ' s', left / 0.9, 0xFFB84D); return
+    }
     if (atPad || dry || sub) { bdFx(p, 'water_breathing', 12); if (!sub) bdMeter(p, dry ? 'Habitat ' + Math.round(dry.hp) + '%' : 'Depth ' + depth + ' m', dry ? dry.hp : 0, 0x7CE3E3); else bdMeter(p, '', 0, 0); return }
     let k = depth / R; bdMeter(p, 'Depth ' + depth + ' / ' + R + ' m', Math.min(100, k * 100), k > 1 ? 0xFF4B4B : k > 0.85 ? 0xFFB84D : 0x7CC8FF)
     if (calm) return
+    // out of a dry hull a moment ago and too deep for the suit: a hatch, or a wall that gave way
+    if (k > 1 && bdOut[p.uuid] !== undefined && t - bdOut[p.uuid] <= 600 && (left = bdTime(p, 'out', t, 20, 300, ['You are out of the hull at ' + depth + ' m, and your suit is rated to ' + R + ' m. You have 20 seconds.', 'Get back in a dry room or swim up.'])) > 0) {
+      bdFx(p, 'water_breathing', 4); bdMeter(p, 'Too deep: ' + left + ' s', left * 5, 0xFF4B4B); return
+    }
     if (k > 1) { bdHurt(server, p, Math.min(8, 1 + Math.floor((depth - R) / 20)), 'generic'); bdFx(p, 'mining_fatigue', 4); if (t % 80 === 0) server.runCommandSilent('execute at ' + p.username + ' run playsound minecraft:block.iron_door.close master ' + p.username + ' ~ ~ ~ 1 0.5') }
     else if (k > 0.85 && t % 120 === 0) p.setStatusMessage(Text.of('Your helmet creaks. It is rated to ' + R + ' metres.').gold())
   } else if (dim === BD.under) {
@@ -278,7 +316,7 @@ EntityEvents.spawned(e => { if (e.entity.persistentData && e.entity.persistentDa
 ServerEvents.tick(ev => {
   let s = ev.server, t = s.tickCount
   if (t % 40 === 20) { bdPlayers(s, t - t % 40); if (bdFight) bdCore(s, t) }
-  if (t % 200 === 60) bdMachines(s)
+  if (t % 200 === 60) { bdMachines(s); bdRateHulls() }
 })
 // one line for the HUD between the first ending and the swarm
 const bdGoal = server => {

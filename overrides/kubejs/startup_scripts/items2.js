@@ -41,6 +41,9 @@ StartupEvents.registry('block', e => {
   base('camp_banner', 'Night Shift Colours', 'They designed it themselves. It shows.', 'wood', 1)
   // building
   base('rust_plating', 'Rusted Plating'); base('rust_grille', 'Rusted Grille')
-  base('hull_plating', 'Hull Plating'); base('hull_light', 'Hull Lamp').lightLevel(1)
-  base('hull_glass', 'Hull Glass', null, 'glass', 1).notSolid().renderType('translucent').defaultTranslucent()
+  base('hull_plating', 'Hull Plating', 'Holds the sea out down to 180 m.'); base('hull_light', 'Hull Lamp', 'Holds the sea out down to 180 m.').lightLevel(1)
+  base('hull_glass', 'Hull Glass', 'Holds the sea out down to 180 m.', 'glass', 1).notSolid().renderType('translucent').defaultTranslucent()
+  // the deepest hulls. Full blocks, so Create: Deep Seas counts both as airtight. What they hold is set in 56_depths.js
+  base('alloy_plating', 'Pressure Alloy Plating', 'Holds the sea out down to 400 m.', 'netherite_block', 5).resistance(1200)
+  base('alloy_glass', 'Pressure Alloy Glass', 'Holds the sea out down to 400 m.', 'glass', 3).resistance(1200).notSolid().renderType('translucent').defaultTranslucent()
 })

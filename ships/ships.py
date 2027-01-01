@@ -65,36 +65,49 @@ def car():
     B[0,1,1]="create:red_seat"; B[-1,1,-3]="simulated:physics_assembler[face=floor,facing=north]"
     return finish(B)
 def sub():
-    """Glass and metal weigh the same as the water they push aside, so it hangs where you leave it. The roof propeller moves it up and down"""
-    B={}; H="minecraft:waxed_cut_copper"; G="minecraft:glass"
+    """Copper and Hull Glass weigh the same as the water they push aside, so it hangs where you leave it and the ballast tanks in the keel do the rest.
+    The middle engine turns one cog, and that works everything: the ballast pump under it, the sea water pump on the right, the oxygen pump on the left
+    and the Electrolyzer behind it. One propeller each side, with its own engine and lever, so stopping one steers it. sub_sums() checks the trim"""
+    B={}; H="minecraft:waxed_cut_copper"; G="bottledsun:hull_glass"; D="create_submarine:"
     for x in range(-2,3):
         for y in range(0,5):
             for z in range(-4,5):
                 n=(abs(x)==2)+(y in(0,4))+(abs(z)==4)
                 if not n or n==3: continue                       # inside, and the eight corners
                 if n==2 and abs(x)==2 and y in(0,4): continue    # rounded along its length
-                B[x,y,z]=G if z==4 or (abs(x)==2 and y in(2,3) and z in(-1,0,1,2,3)) else H
+                B[x,y,z]=G if z==4 and y>1 or (abs(x)==2 and y in(2,3) and z in(0,1,2,3)) else H
     # the long edges are gone, so close the gap just inside them
     for z in range(-4,5):
         for x in(-2,2):
             for y in(0,4): B[x,y,z]=H if abs(z)<4 else B.get((x,y,z),H)
+    pipe=lambda *on:"create:fluid_pipe["+",".join(f"{d}={str(d in on).lower()}" for d in("north","east","south","west","up","down"))+"]"
+    # the keel, back to front: two tanks, the pump that fills and empties them, and the vent it does it through
+    B[0,0,-3]=B[0,0,-2]=D+"ballast_tank"; B[0,0,-1]=D+"pump_controller[facing=north]"; B[0,0,0]=D+"ballast_vent"
+    B[0,1,0]="simulated:red_portable_engine[facing=north]"; B[0,1,-1]="create:cogwheel[axis=z]"; B[0,1,-2]=D+"electrolyzer[facing=north]"
+    B[2,1,0]=D+"ballast_vent"; B[1,1,0]=pipe("east","north"); B[1,1,-1]="create:mechanical_pump[facing=north]"; B[1,1,-2]=pipe("south","west")       # sea water in
+    B[-1,1,-2]=pipe("east","south"); B[-1,1,-1]="create:mechanical_pump[facing=south]"; B[-1,1,0]=D+"oxygene_diffuser"                                # oxygen out
+    B[-1,1,1]="minecraft:lever[face=floor,facing=south,powered=true]"    # the diffuser wants redstone
     for x in(-1,1):
-        B[x,1,-2]="simulated:red_portable_engine[facing=north]"; B[x,1,-3]="create:clutch[axis=z,powered=true]"; B[x,2,-3]="minecraft:lever[face=floor,facing=south,powered=true]"
-        B[x,1,-4]="aeronautics:propeller_bearing[facing=north]"
-        for y in(0,1,2): B[x,y,-5]="create:white_sail[facing=north]"
-    B[0,1,0]="simulated:red_portable_engine[facing=north]"; B[0,1,-1]="create:clutch[axis=z,powered=true]"; B[0,2,-1]="minecraft:lever[face=floor,facing=south,powered=true]"
-    B[0,1,-2]="create:gearshift[axis=z]"; B[0,2,-2]="minecraft:lever[face=floor,facing=south]"
-    B[0,1,-3]="create:gearbox[axis=x]"; B[0,2,-3]=B[0,3,-3]="create:shaft[axis=y]"; B[0,4,-3]="aeronautics:propeller_bearing[facing=up]"
-    for x in(-1,0,1): B[x,5,-3]="create:white_sail[facing=up]"
-    for x in(-1,0,1):
-        for z in range(-2,4): B[x,4,z]="minecraft:spruce_planks"     # a light deck on top and stone in the keel, equal and opposite, so it stays upright
-    for x in(-1,1):
-        for z in(-1,0): B[x,0,z]="minecraft:stone"
-    B[0,1,3]="simulated:red_portable_engine[facing=north]"; B[0,1,2]="create:gearbox[axis=x]"; B[0,2,2]="aeroworks:gyroscope[facing=down]"   # holds it level
-    B[1,4,2]="minecraft:spruce_trapdoor[facing=east,half=bottom,open=false]"
+        B[x,2,-1]="simulated:red_portable_engine[facing=north]"; B[x,2,-2]="create:clutch[axis=z,powered=true]"; B[x,3,-2]="minecraft:lever[face=floor,facing=south,powered=true]"
+        B[x,2,-3]=B[x,2,-4]="create:shaft[axis=z]"; B[x,2,-5]=D+"submarine_propeller[facing=north]"
+    B[0,1,3]=D+"command_sub[facing=north]"; B[-1,1,3]="simulated:physics_assembler[face=floor,facing=east]"; B[0,1,-3]="minecraft:barrel[facing=up]"
+    B[1,4,2]="minecraft:waxed_copper_trapdoor[facing=east,half=bottom,open=false]"
     for y in(1,2,3): B[1,y,2]="minecraft:ladder[facing=west]"
-    B[-1,1,1]="simulated:physics_assembler[face=floor,facing=east]"
     return finish(B)
+def sub_sums():
+    """Weight, lift and trim of the submarine, with the numbers Sable uses: a block weighs 1 and takes up 1 unless a sable: tag says otherwise"""
+    import json; root=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    f=[p for p in(root+"/server/kubejs/dump_tags.json",) if os.path.exists(p)]
+    if not f: return print("needs server/kubejs/dump_tags.json")
+    T=json.load(open(f[0]))["block"]; has=lambda i,t:i in T.get("sable:"+t,())
+    M=V=0; cm=[0,0,0]; cv=[0,0,0]
+    for p,i in sub().items():
+        i=re.split(r"[\[{]",i)[0]
+        m=4 if has(i,"super_heavy") else 2 if has(i,"heavy") else .25 if has(i,"super_light") else .5 if has(i,"light") else 1
+        v=.25 if has(i,"quarter_volume") else .5 if has(i,"half_volume") else 1
+        M+=m; V+=v; cm=[a+b*m for a,b in zip(cm,p)]; cv=[a+b*v for a,b in zip(cv,p)]
+    cm=[a/M for a in cm]; cv=[a/V for a in cv]
+    print(f"weight {M:.2f}, water pushed aside {V:.2f}, so {V-M:+.2f} of lift. Centre of weight {[round(a,2) for a in cm]}, of lift {[round(a,2) for a in cv]}")
 
 def wing(B,y,z0,z1,w,i,skip=()):
     for x in range(-w,w+1):
@@ -201,6 +214,7 @@ if __name__=="__main__":
     if sys.argv[1]=="nbt":
         root=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),"overrides","schematics")
         for n,f in SHIPS.items(): print(n,nbt(f(),f"{root}/starter_{n}.nbt"),dict(bill(f())))
+    if sys.argv[1]=="sums": sub_sums()
     if sys.argv[1]=="cmds":
         B=SHIPS[sys.argv[2]](); X,Y,Z=map(int,sys.argv[3:6])
         for (x,y,z),i in sorted(B.items(),key=lambda t:(t[0][1],t[0][0],t[0][2])): print(f"setblock {x+X} {y+Y} {z+Z} {i}")

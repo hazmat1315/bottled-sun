@@ -13,7 +13,7 @@
 	quests: [
 		{
 			id: "34F1CA1D2B0C833B"
-			x: -2.54d
+			x: -3.38d
 			y: -1.62d
 			dependencies: [
 				"160D3B03BA7A9D4D"
@@ -51,8 +51,8 @@
 		}
 		{
 			id: "19EE8BD12D9EBE82"
-			x: -0.85d
-			y: -1.62d
+			x: -1.69d
+			y: 0.0d
 			dependencies: [
 				"34F1CA1D2B0C833B"
 			]
@@ -84,7 +84,7 @@
 		}
 		{
 			id: "1B4C3561388566BB"
-			x: -2.54d
+			x: -3.38d
 			y: 0.0d
 			dependencies: [
 				"34F1CA1D2B0C833B"
@@ -114,7 +114,7 @@
 		}
 		{
 			id: "3F62541D6A2D714C"
-			x: 0.85d
+			x: 0.0d
 			y: 0.0d
 			dependencies: [
 				"19EE8BD12D9EBE82"
@@ -145,8 +145,8 @@
 		}
 		{
 			id: "1011D6760DDCC283"
-			x: -0.85d
-			y: 0.0d
+			x: -1.69d
+			y: 1.62d
 			dependencies: [
 				"19EE8BD12D9EBE82"
 			]
@@ -184,8 +184,8 @@
 		}
 		{
 			id: "1AA0B6151049EA16"
-			x: 0.85d
-			y: -1.62d
+			x: -3.38d
+			y: 1.62d
 			dependencies: [
 				"19EE8BD12D9EBE82"
 			]
@@ -218,26 +218,190 @@
 			]
 		}
 		{
-			id: "3080F83FDAA32B99"
-			x: 2.54d
+			id: "3BD8F3F479D973D6"
+			x: -1.69d
 			y: -1.62d
 			dependencies: [
-				"1AA0B6151049EA16"
+				"34F1CA1D2B0C833B"
 			]
 			optional: true
 			tasks: [
 				{
-					id: "1EE40BFDC79CB89B"
+					id: "3FECC47B5C1A7A8D"
 					type: "item"
 					item: {
 						count: 1
-						id: "haldensub:submarine_steel"
+						id: "create_submarine:electrolyzer"
+					}
+				}
+				{
+					id: "19CBD22E34071667"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_submarine:oxygene_diffuser"
 					}
 				}
 			]
 			rewards: [
 				{
-					id: "16E3C98456E9A6B8"
+					id: "146741865741808C"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					count: 4
+				}
+				{
+					id: "3D953C44921EE397"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:mechanical_pump"
+					}
+				}
+				{
+					id: "3B457FFB5E06F88E"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:shaft"
+					}
+				}
+			]
+		}
+		{
+			id: "339CBA8A2805BA8E"
+			x: 0.0d
+			y: -1.62d
+			dependencies: [
+				"3BD8F3F479D973D6"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "3E35BADD218AEB4D"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_submarine:ballast_tank"
+					}
+					count: 2L
+				}
+				{
+					id: "360D86363C2ACE56"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_submarine:ballast_vent"
+					}
+				}
+				{
+					id: "3E331C5E2EC29BE4"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_submarine:pump_controller"
+					}
+				}
+				{
+					id: "1C323BB2450BAB23"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_submarine:command_sub"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "157011CE33F5CABA"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					count: 4
+				}
+				{
+					id: "3F1E782A871B7380"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "39675C2E02BC4B2D"
+			x: 1.69d
+			y: -1.62d
+			dependencies: [
+				"339CBA8A2805BA8E"
+			]
+			optional: true
+			icon: {
+				count: 1
+				id: "create_submarine:barometer"
+			}
+			tasks: [
+				{
+					id: "3DF46BA8B80984F2"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(create_submarine:barometer)item(create_submarine:pressure_goggles))"
+						}
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "33D2DBCEA86218B8"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:wrench"
+					}
+				}
+				{
+					id: "1672D849889C3C15"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "3B89443DDEBA7BEF"
+			x: 1.69d
+			y: 0.0d
+			dependencies: [
+				"339CBA8A2805BA8E"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "19ABB96B4EDE322C"
+					type: "item"
+					item: {
+						count: 1
+						id: "create_submarine:sonar"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "388A2356527BBD35"
 					type: "item"
 					item: {
 						count: 1
@@ -248,8 +412,56 @@
 			]
 		}
 		{
+			id: "3080F83FDAA32B99"
+			x: 3.38d
+			y: -1.62d
+			dependencies: [
+				"39675C2E02BC4B2D"
+			]
+			optional: true
+			tasks: [
+				{
+					id: "1EE40BFDC79CB89B"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:hull_plating"
+					}
+					count: 64L
+				}
+				{
+					id: "19035E73311F970F"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:hull_glass"
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "16E3C98456E9A6B8"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:iron_trapdoor"
+					}
+				}
+				{
+					id: "37A811BCB2968D93"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 4
+				}
+			]
+		}
+		{
 			id: "39161A5AD2FB0B46"
-			x: 0.85d
+			x: 1.69d
 			y: 1.62d
 			dependencies: [
 				"3F62541D6A2D714C"
@@ -289,7 +501,7 @@
 		}
 		{
 			id: "39F93AA53D9D7B6A"
-			x: 2.54d
+			x: 3.38d
 			y: 1.62d
 			dependencies: [
 				"39161A5AD2FB0B46"
@@ -320,7 +532,7 @@
 		}
 		{
 			id: "3BA32F701D1E223C"
-			x: 2.54d
+			x: 3.38d
 			y: 0.0d
 			dependencies: [
 				"3080F83FDAA32B99"
@@ -334,8 +546,18 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "haldensub:submarine_alloy"
+						id: "bottledsun:alloy_plating"
 					}
+					count: 64L
+				}
+				{
+					id: "324D4820FB84AB15"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:alloy_glass"
+					}
+					count: 16L
 				}
 			]
 			rewards: [
@@ -351,7 +573,7 @@
 		}
 		{
 			id: "17E5169564AFE396"
-			x: -0.85d
+			x: 0.0d
 			y: 1.62d
 			dependencies: [
 				"1011D6760DDCC283"
