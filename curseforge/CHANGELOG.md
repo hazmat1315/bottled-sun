@@ -1,3 +1,24 @@
+# 2.5.0
+
+You can carry on with the world you've got. Back it up first, same as always.
+
+## Submarines you build yourself
+- Create: Deep Seas is in, by Maxenonyme and team. Build a hull out of blocks, pump it full of air, and dive in it. It has rooms, ballast tanks, propellers, sonar, and an Onboard Computer that holds the depth you pick.
+- What you build it from decides how deep it goes. Copper holds to 80 m, Hull Plating and Hull Glass to 180 m, and the new Pressure Alloy Plating and Pressure Alloy Glass to 400 m. The weakest block on the outside is the one that counts.
+- Too deep, and it creaks, cracks and floods. Below 240 m, a wall that bursts takes the whole submarine with it.
+- The main parts need a Pressure Core, so they open with the Deep.
+- There's a new submarine blueprint, `starter_sub`, with everything in it. If you printed the old one, print it again.
+- 4 new quests in The Deep, and 4 rewritten ones.
+- Boats came with it: sails, rudders, anchors and a coal engine.
+- Coloured light and sun rays under water. It's set for a laptop. To turn it off, go to Video Settings, find the Vortex Engine and switch it off, then restart. Or set `enabled = false` in `config/create_submarine-vortex.toml`.
+
+## Changed
+- **Submarines you built before this need an Oxygen Diffuser.** A sealed hull isn't enough any more. In the Deep you get a warning and 90 seconds the first time. A Habitat Core on board still keeps the pressure off, but you'll get wet.
+- The little copper submarine is still there. You can't make the steel and alloy ones any more, because you build those yourself now. Any you already have still work.
+- If you leave a dry hull deeper than your suit can take, you get 20 seconds to sort it out.
+- Fixed things you build floating far too well in the Deep. Gravity on ships was set low there but the water still pushed at full strength, so submarines couldn't dive. Other things you've built down there will be heavier than before.
+- Submarine propellers push a lot harder than the mod's default, and ballast tanks fill faster. The starter submarine goes under in well under a minute and does about 2 blocks a second.
+
 # 2.4.1
 
 You can carry on with the world you've got. Back it up first, same as always.

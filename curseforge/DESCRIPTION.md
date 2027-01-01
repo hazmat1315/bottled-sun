@@ -13,12 +13,12 @@ This is a factory modpack about building real production lines. It starts small,
 - **The Small.** A machine shrinks you onto your own chip and you lay out the wiring by hand. A better layout makes better chips for the rest of the game.
 - **Living computers.** Breed cultures in tanks, give them good neighbours, and they answer questions that a machine would need hours for.
 - **A particle collider**, a real ring of white tube up to 95 blocks across. Rings of light race round it, and the detector slides open when the beams meet.
-- **Ships you build yourself.** Airships, cars, submarines, cargo planes and jump jets, made of blocks with Create Aeronautics. Six blueprints to start from, and the parts unlock as you go. Draw a road and your cars will drive it without you.
+- **Ships you build yourself.** Airships, cars, submarines, cargo planes and jump jets, made of blocks with Create Aeronautics. Six blueprints to start from, and the parts unlock as you go. Draw a road and your cars will drive it without you. Submarines have rooms, ballast and sonar, and they go as deep as the metal you build them from.
 - **The world reacts to you.** Smoke builds up, people in the hills notice, and what they send at you depends on how you run the place.
 
 ## Where you go
 
-- **The Deep:** a glowing ocean trench where pressure is the enemy. Build a submarine and dry domes on the sea bed.
+- **The Deep:** a glowing ocean trench where pressure is the enemy. Build your own submarine, and dry domes on the sea bed.
 - **The Underworks:** Halden's sealed lower levels, hot and full of lost machines.
 - **The Crater:** broken, floating ground around the revision nobody talks about.
 - **Space:** the Moon, Mars, Venus, Mercury and orbit, with thirteen wrecks and stations built for this pack, rescue calls, meteor showers and paid jobs. You can fly a Shuttle or a Hauler.
@@ -43,7 +43,7 @@ This is a factory modpack about building real production lines. It starts small,
 
 Made by hazmat, with help from Claude (AI) for scripts, art, structures and text. The cover picture is drawn art and not a screenshot.
 
-Every mod belongs to its author, and they did the hard part. Create, Create Aeronautics, The Factory Must Grow, Create: Split the Atom, Create: Northstar, Applied Energistics 2, Mekanism, Ballistix, FTB Quests, KubeJS and Dyson Cube Project do most of the heavy lifting here. The cars that drive themselves are Create: Vehicle Path, by Fynne. Music is C418's, from the game itself.
+Every mod belongs to its author, and they did the hard part. Create, Create Aeronautics, The Factory Must Grow, Create: Split the Atom, Create: Northstar, Applied Energistics 2, Mekanism, Ballistix, FTB Quests, KubeJS and Dyson Cube Project do most of the heavy lifting here. The cars that drive themselves are Create: Vehicle Path, by Fynne. The submarines, boats and underwater light are Create: Deep Seas, by Maxenonyme, with Cogfly and Zinc Studios. It's included unchanged, and the code and settings that fit it to this pack are ours. They aren't made or endorsed by its author. Music is C418's, from the game itself.
 
 **Included mod that isn't on CurseForge:** CC: Tweaked by SquidDev and contributors, based on ComputerCraft by Daniel Ratcliffe. It's on CurseForge's approved list. Source: https://github.com/cc-tweaked/CC-Tweaked
 

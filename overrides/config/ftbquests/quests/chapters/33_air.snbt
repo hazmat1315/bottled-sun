@@ -55,7 +55,7 @@
 		{
 			id: "3976924F015449C8"
 			x: -4.0d
-			y: -1.54d
+			y: -3.08d
 			dependencies: [
 				"1555D5BA64DC5282"
 			]
@@ -84,7 +84,7 @@
 		}
 		{
 			id: "1AF6229F767A6290"
-			x: -2.4d
+			x: -4.0d
 			y: -1.54d
 			dependencies: [
 				"1555D5BA64DC5282"
@@ -114,8 +114,8 @@
 		}
 		{
 			id: "1A6DF26509A77287"
-			x: -4.0d
-			y: -3.08d
+			x: -2.4d
+			y: -1.54d
 			dependencies: [
 				"1555D5BA64DC5282"
 			]
@@ -148,8 +148,8 @@
 		}
 		{
 			id: "1BA7F8CCC1A82F9D"
-			x: -2.4d
-			y: -3.08d
+			x: -0.8d
+			y: -1.54d
 			dependencies: [
 				"1A6DF26509A77287"
 			]
@@ -186,7 +186,7 @@
 		}
 		{
 			id: "3CFDAEDE4742E8C3"
-			x: -0.8d
+			x: -2.4d
 			y: -3.08d
 			dependencies: [
 				"1BA7F8CCC1A82F9D"
@@ -268,7 +268,7 @@
 		}
 		{
 			id: "112096818A318F89"
-			x: 0.8d
+			x: -0.8d
 			y: -3.08d
 			dependencies: [
 				"3CFDAEDE4742E8C3"
@@ -310,7 +310,7 @@
 		}
 		{
 			id: "13CA28CA13127D3D"
-			x: 2.4d
+			x: 0.8d
 			y: -3.08d
 			dependencies: [
 				"112096818A318F89"
@@ -394,8 +394,8 @@
 		}
 		{
 			id: "16E35DA088BAACF4"
-			x: 4.0d
-			y: -3.08d
+			x: 0.8d
+			y: -1.54d
 			dependencies: [
 				"342DEB8ECB4C6F7B"
 			]
@@ -424,7 +424,7 @@
 		}
 		{
 			id: "3C03F87E4D3B1D93"
-			x: 5.6d
+			x: 4.0d
 			y: -3.08d
 			dependencies: [
 				"342DEB8ECB4C6F7B"
@@ -462,7 +462,7 @@
 		}
 		{
 			id: "39102204A7DA535E"
-			x: 5.6d
+			x: 4.0d
 			y: -1.54d
 			dependencies: [
 				"3C03F87E4D3B1D93"
@@ -492,8 +492,8 @@
 		}
 		{
 			id: "1D26D4CF7A8B7ADB"
-			x: 4.0d
-			y: -1.54d
+			x: 2.4d
+			y: -3.08d
 			dependencies: [
 				"342DEB8ECB4C6F7B"
 			]
@@ -542,7 +542,7 @@
 		}
 		{
 			id: "3379980489BD84E6"
-			x: 0.8d
+			x: 4.0d
 			y: 0.0d
 			dependencies: [
 				"342DEB8ECB4C6F7B"
@@ -629,7 +629,7 @@
 		}
 		{
 			id: "190D34AB5F30FD4F"
-			x: -5.6d
+			x: -2.4d
 			y: 0.0d
 			dependencies: [
 				"3F7D0AF42050257B"
@@ -670,7 +670,7 @@
 		}
 		{
 			id: "31DAD2FBA897BCA5"
-			x: -5.6d
+			x: -4.0d
 			y: 1.54d
 			dependencies: [
 				"190D34AB5F30FD4F"
@@ -709,7 +709,7 @@
 		{
 			id: "1DB9A30B39953BF5"
 			x: -5.6d
-			y: 3.08d
+			y: 1.54d
 			dependencies: [
 				"31DAD2FBA897BCA5"
 			]
@@ -747,7 +747,7 @@
 		}
 		{
 			id: "11563C204FBB3FB2"
-			x: -4.0d
+			x: -5.6d
 			y: 3.08d
 			dependencies: [
 				"1DB9A30B39953BF5"
@@ -805,7 +805,7 @@
 		}
 		{
 			id: "1EA860884C795370"
-			x: -2.4d
+			x: -4.0d
 			y: 3.08d
 			dependencies: [
 				"11563C204FBB3FB2"
@@ -855,7 +855,7 @@
 		}
 		{
 			id: "1AED4EAAD313B0CA"
-			x: -4.0d
+			x: -0.8d
 			y: 1.54d
 			dependencies: [
 				"190D34AB5F30FD4F"
@@ -905,7 +905,7 @@
 		}
 		{
 			id: "1016E27AE9FBB630"
-			x: 4.0d
+			x: 2.4d
 			y: 0.0d
 			dependencies: [
 				"342DEB8ECB4C6F7B"
@@ -1015,7 +1015,7 @@
 		{
 			id: "32470A0569DB5AD7"
 			x: 0.8d
-			y: 1.54d
+			y: 0.0d
 			dependencies: [
 				"342DEB8ECB4C6F7B"
 				"3AB80B82A17D312E"
@@ -1042,15 +1042,20 @@
 		}
 		{
 			id: "1F9C80A4369850C0"
-			x: 2.4d
-			y: 0.0d
+			x: 0.8d
+			y: 1.54d
 			dependencies: [
 				"342DEB8ECB4C6F7B"
+				"3BD8F3F479D973D6"
+				"339CBA8A2805BA8E"
 			]
 			optional: true
+			shape: "gear"
+			size: 1.25d
+			hide_until_deps_complete: true
 			icon: {
 				count: 1
-				id: "create:copper_diving_helmet"
+				id: "create_submarine:submarine_propeller"
 			}
 			tasks: [
 				{
@@ -1064,9 +1069,9 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "minecraft:glass"
+						id: "bottledsun:hull_glass"
 					}
-					count: 64
+					count: 16
 				}
 				{
 					id: "14F9904E922275AD"
@@ -1077,12 +1082,17 @@
 					}
 					count: 8
 				}
+				{
+					id: "3758C31592DA5B87"
+					type: "xp"
+					xp: 300
+				}
 			]
 		}
 		{
 			id: "30BEB3655BD9E3DE"
-			x: 0.8d
-			y: -1.54d
+			x: -0.8d
+			y: 0.0d
 			dependencies: [
 				"342DEB8ECB4C6F7B"
 			]
@@ -1120,7 +1130,7 @@
 		{
 			id: "1E9BB31C8C343D3F"
 			x: -2.4d
-			y: 0.0d
+			y: 1.54d
 			dependencies: [
 				"30BEB3655BD9E3DE"
 				"3F7D0AF42050257B"
@@ -1166,7 +1176,7 @@
 		{
 			id: "3B224E4D812EF093"
 			x: -2.4d
-			y: 1.54d
+			y: 3.08d
 			dependencies: [
 				"1E9BB31C8C343D3F"
 			]
@@ -1199,7 +1209,7 @@
 		{
 			id: "3DC67CEDD45B5F00"
 			x: -0.8d
-			y: 0.0d
+			y: 3.08d
 			dependencies: [
 				"1E9BB31C8C343D3F"
 				"11BA52E3C80318ED"
@@ -1249,8 +1259,8 @@
 		}
 		{
 			id: "31100811E4441E28"
-			x: -0.8d
-			y: 1.54d
+			x: 0.8d
+			y: 3.08d
 			dependencies: [
 				"3DC67CEDD45B5F00"
 			]
@@ -1295,8 +1305,8 @@
 		}
 		{
 			id: "39B5D5C0E9CF6EA4"
-			x: -0.8d
-			y: 3.08d
+			x: 2.4d
+			y: 1.54d
 			dependencies: [
 				"31100811E4441E28"
 			]
@@ -1334,7 +1344,7 @@
 		}
 		{
 			id: "13F0AEDA48F5B23C"
-			x: 0.8d
+			x: 2.4d
 			y: 3.08d
 			dependencies: [
 				"31100811E4441E28"
@@ -1378,7 +1388,7 @@
 		}
 		{
 			id: "18FD07C625E0F41E"
-			x: 2.4d
+			x: 4.0d
 			y: 3.08d
 			dependencies: [
 				"13F0AEDA48F5B23C"
@@ -1411,7 +1421,7 @@
 		}
 		{
 			id: "18B418573EBFAAA0"
-			x: 4.0d
+			x: 5.6d
 			y: 3.08d
 			dependencies: [
 				"18FD07C625E0F41E"

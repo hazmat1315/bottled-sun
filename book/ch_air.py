@@ -33,7 +33,7 @@ q("gun",[A+"mounted_potato_cannon"],["64 minecraft:potato"],["af_ship"],2)
 q("lev",[A+"levitite_blend_bucket",("adv",A+"unidentified_floating_object","Set Levitite Blend into Levitite")],["16 minecraft:end_stone","xp 500"],["af_ship","infuser"],8)
 q("where",[S+"altitude_sensor"],["xp 200"],["af_ship","core2"],3)
 P="createpropulsion:"; W="aeroworks:"
-q("sub",[("check","Mine floats and the inside is dry")],["64 minecraft:glass","8 minecraft:coal_block"],["af_ship"],2,icon="create:copper_diving_helmet")
+q("sub",[("check","Mine's under water and the inside is dry")],["16 bottledsun:hull_glass","8 minecraft:coal_block","xp 300"],["af_ship","d_air","d_ballast"],5,shape="gear",size=1.25,icon="create_submarine:submarine_propeller")   # the parts are in the Deep's book
 q("gyro",[W+"gyroscope"],["2 create:gearbox","create:large_cogwheel"],["af_ship"],2)
 q("cargo",[("check","The cargo plane is flying")],["create:item_vault","4 create:redstone_link","xp 300"],["af_gyro","af_wheel"],2,shape="gear",size=1.5,icon="create:item_vault")
 q("desk",[W+"control_desk|"+W+"joystick"],["4 create:redstone_link"],["af_cargo"],2)

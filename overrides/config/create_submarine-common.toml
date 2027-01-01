@@ -1,0 +1,6 @@
+#Create: Deep Seas. The oceans stay as Tectonic makes them.
+[gameplay]
+	enableDeeperOceans = false
+	deeperOceansDepth = 10
+[experimental]
+	experimentalAbyssWorldgen = false

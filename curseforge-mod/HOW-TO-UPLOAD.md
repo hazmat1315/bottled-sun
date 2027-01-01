@@ -25,7 +25,7 @@ Put the five in `pictures/` in the gallery, collider first. They're all real scr
 ## 3. Upload the file
 | Box | What to put |
 | --- | --- |
-| File | `haldenworks-1.0.0.jar` |
+| File | `haldenworks-1.1.0.jar` |
 | Display name | Halden Works 1.0.0 |
 | Release type | Release |
 | Game version | 1.21.1 |

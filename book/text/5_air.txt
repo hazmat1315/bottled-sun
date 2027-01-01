@@ -86,11 +86,12 @@ It holds a ship up but it won't lift it. You still need something to push you hi
 --- af_where | Flying somewhere else | It depends on the air
 No air, no lift: balloons, propellers and wings do nothing on the &bMoon&r, on &bMercury&r, in orbit or in the &bLong Dark&r, and next to nothing on &bMars&r. Rockets don't care.
 The &bCrater&r has half the air and a third of the weight. The &bUnderworks&r is hot and thin, so bring a bigger balloon. The &bSmall&r has thick air and everything's light.
-In the &bDeep&r you need a sub. Your own works if it's sealed and there's a &bHabitat Core&r on board to hold the pressure.
---- af_sub | Your own submarine | Glass and metal hang in the water
-Most blocks weigh the same as the water they push out of the way, so a hull of copper and glass stays where you leave it. Stone sinks and wood floats. Use those to trim it.
-Seal it and shut the hatch, and it's dry inside even under water. A gap leaks, and so does anything water can sit in, like a bare shaft through the wall.
-Build &bstarter_sub&r above the water and let it drop in. The levers wash off if you build it wet.
+In the &bDeep&r you need a submarine. The Deep's book has the parts, once you've got a Pressure Core.
+--- af_sub | Your own submarine | There's a blueprint
+Build &bstarter_sub&r above the water and let it drop in. Put coal in all 3 engines.
+Put a Shaft in the Electrolyzer's slot, switch it on and shut the hatch. It's dry after about 10 seconds. Then it dives to 20 m, unless you've changed that on the computer.
+The 2 levers at the back run the propellers. Stop one and it turns that way.
+For your own, copper and glass weigh the same as water, so a hull of them stays where you leave it. Stone sinks and wood floats.
 --- af_gyro | Gyroscope | Keeps you level
 Put it anywhere on the ship and turn it. It pushes back whenever the ship tips, so you can get away with a lopsided build.
 Faster is stronger, up to &b128 RPM&r. A big ship wants more than one.

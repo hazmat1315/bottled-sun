@@ -26,17 +26,16 @@ import java.util.Map;
 import java.util.WeakHashMap;
 
 /**
- * Keeps the water out of craft built from blocks. Sable draws a closed hull as dry, but the people in it still drown.
+ * Looks at craft built from blocks: is somebody shut inside one, and what is on board? Create: Deep Seas keeps hulls dry now, see DeepSeas.
+ * This is for craft it doesn't look after, such as a submarine from before it was in the pack.
  * Starting where somebody stands, this spreads out through the open blocks that are below the waterline. If that reaches
- * the outside, the hull leaks and they are as wet as they look. If it does not, they are dry. An open boat works too,
- * because air above the waterline is not a leak.
+ * the outside, the hull leaks. Only the server asks, about once every two seconds.
  */
 public final class DryHull {
     private static final boolean ON = ModList.get() != null && ModList.get().isLoaded("sable");
     private static final int BIGGEST = 12000;
     private static final int REMEMBER = 20;
-    private static final Map<SubLevel, List<Room>> SERVER = new WeakHashMap<>();
-    private static final Map<SubLevel, List<Room>> CLIENT = new WeakHashMap<>();
+    private static final Map<SubLevel, List<Room>> ROOMS = new WeakHashMap<>();
 
     private record Room(long until, boolean dry, LongOpenHashSet cells) {
     }
@@ -44,9 +43,9 @@ public final class DryHull {
     private DryHull() {
     }
 
-    /** Is this entity somewhere that would be under water, if it were not for the hull round it? */
+    /** Is this entity under water but shut inside a hull with no gaps in it? */
     public static boolean dry(Entity e) {
-        return ON && Inner.find(e, true) != null;
+        return ON && !e.level().isClientSide && Inner.find(e, true) != null;
     }
 
     /** Is this entity aboard a craft with this block within reach of it, in the craft's own space? */
@@ -74,7 +73,7 @@ public final class DryHull {
         }
 
         static Room room(Level level, SubLevel ship, Pose3dc pose, BlockPos start) {
-            List<Room> known = (level.isClientSide ? CLIENT : SERVER).computeIfAbsent(ship, s -> new ArrayList<>());
+            List<Room> known = ROOMS.computeIfAbsent(ship, s -> new ArrayList<>());
             long now = level.getGameTime(), key = start.asLong();
             known.removeIf(r -> r.until < now || r.until > now + REMEMBER);
             for (Room r : known) if (r.cells.contains(key)) return r;
