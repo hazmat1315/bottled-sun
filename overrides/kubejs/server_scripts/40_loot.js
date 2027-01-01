@@ -1,6 +1,6 @@
 // Bottled Sun: chests pay out factory goods, never someone else's chapter
 LootJS.modifiers(event => {
-  let LATE = [/^create:(brass|precision|electron|blaze_|deployer|mechanical_arm|crushing|railway|sturdy|steam_engine|rotation_speed)/, /^(tfmg|sta|mekanism|mekanismgenerators|ballistix|northstar|createbigcannons|cgs|tacz):/, /^ae2:.*(processor|press|drive|terminal|cell|sky_stone)/, /^minecraft:(netherite_|ancient_debris)/]
+  let LATE = [/^create:(brass|precision|electron|blaze_|deployer|mechanical_arm|crushing|railway|sturdy|steam_engine|rotation_speed)/, /^(tfmg|sta|mekanism|mekanismgenerators|ballistix|northstar|createbigcannons|cgs|tacz):/, /^ae2:.*(processor|press|drive|terminal|cell|sky_stone)/, /^minecraft:(netherite_(?!upgrade)|ancient_debris)/]
   let late = ItemFilter.custom(s => { let id = String(s.id); return LATE.some(r => r.test(id)) })
   let chests = event.addTableModifier(LootType.CHEST)
   chests.removeLoot(late)

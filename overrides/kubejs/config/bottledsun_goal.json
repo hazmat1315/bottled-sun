@@ -1,0 +1,1364 @@
+{
+ "list": [
+  {
+   "id": "31B99C548EA3040F",
+   "k": "welcome",
+   "t": "open the quest book"
+  },
+  {
+   "id": "11EF987042B2971C",
+   "k": "ultimine",
+   "t": "Get some wood"
+  },
+  {
+   "id": "386C5B9626D0985F",
+   "k": "+st_base",
+   "t": "Somewhere to live",
+   "n": "3"
+  },
+  {
+   "id": "12233F2EE43743D2",
+   "k": "+st_stone",
+   "t": "Stone and a furnace",
+   "n": "4"
+  },
+  {
+   "id": "3EF1DC308CB9DBEF",
+   "k": "+st_ore",
+   "t": "Iron, copper and zinc",
+   "n": "5"
+  },
+  {
+   "id": "1517E691569140C3",
+   "k": "+st_smelt",
+   "t": "Smelt it",
+   "n": "6"
+  },
+  {
+   "id": "1D7E501311DA25C1",
+   "k": "alloy",
+   "t": "Andesite alloy"
+  },
+  {
+   "id": "1907E47F12868304",
+   "k": "+g_shaft",
+   "t": "Shafts and cogs",
+   "n": "8"
+  },
+  {
+   "id": "1514EFCFFA66B3E5",
+   "k": "casing",
+   "t": "Andesite casing"
+  },
+  {
+   "id": "138B6F3C1698A0E4",
+   "k": "+g_wheel",
+   "t": "Build a water wheel",
+   "n": "10"
+  },
+  {
+   "id": "1BC78E8497578332",
+   "k": "wheel",
+   "t": "Water wheel"
+  },
+  {
+   "id": "1571D654CF7ADAA8",
+   "k": "+g_gearup",
+   "t": "Make it turn faster",
+   "n": "12"
+  },
+  {
+   "id": "31EAEE429415B85D",
+   "k": "press",
+   "t": "Mechanical press"
+  },
+  {
+   "id": "16E3C9B2AEBFF751",
+   "k": "+g_depot",
+   "t": "Your first sheet",
+   "n": "14"
+  },
+  {
+   "id": "3FFE550D1E37C46B",
+   "k": "sheets",
+   "t": "Iron and copper sheets"
+  },
+  {
+   "id": "331858A04E9AD9E9",
+   "k": "+g_whisk",
+   "t": "A whisk",
+   "n": "16"
+  },
+  {
+   "id": "3FBCDDA9960A2CB2",
+   "k": "mixer",
+   "t": "Basin and mixer"
+  },
+  {
+   "id": "3627E96490FB3583",
+   "k": "+g_firstmix",
+   "t": "Mix your first alloy",
+   "n": "18 20"
+  },
+  {
+   "id": "1935259E7495F34C",
+   "k": "belts",
+   "t": "Belts"
+  },
+  {
+   "id": "3FACBA3B3B7E597F",
+   "k": "+g_funnel",
+   "t": "Funnels",
+   "n": "22"
+  },
+  {
+   "id": "1C4B03EB06AC2192",
+   "k": "+g_parts",
+   "t": "Everything for a Core",
+   "n": "21"
+  },
+  {
+   "id": "14673C20CFC9B1E5",
+   "k": "core1",
+   "t": "Andesite Core"
+  },
+  {
+   "id": "3DB361C0F6D45F16",
+   "k": "+o1_lines",
+   "t": "Get a head start",
+   "n": "25"
+  },
+  {
+   "id": "18A1996C8F21AE00",
+   "k": "+o1_plating",
+   "t": "Works plating",
+   "n": "24"
+  },
+  {
+   "id": "358F96EF2EB7A952",
+   "k": "+o1_place",
+   "t": "Place the Works Intake",
+   "n": "25"
+  },
+  {
+   "id": "18C356BBBF27583D",
+   "k": "+o1_start",
+   "t": "The first delivery",
+   "n": "26"
+  },
+  {
+   "id": "1CBD76E44811EE1E",
+   "k": "+o1_half",
+   "t": "Halfway there",
+   "n": "27"
+  },
+  {
+   "id": "307AFC66454DFE8D",
+   "k": "order1",
+   "t": "The first order"
+  },
+  {
+   "id": "3FF5CDC43E4FC7C5",
+   "k": "+b_burner",
+   "t": "An empty burner",
+   "n": "29"
+  },
+  {
+   "id": "17FD562B815C72C5",
+   "k": "+b_portal",
+   "t": "Go to the Nether",
+   "n": "30 33"
+  },
+  {
+   "id": "1A6EDEEE5F58F17B",
+   "k": "nether",
+   "t": "Catch a Blaze"
+  },
+  {
+   "id": "3F270C5710FEF774",
+   "k": "brassingot",
+   "t": "Brass"
+  },
+  {
+   "id": "167131B70F1E1B22",
+   "k": "+b_sheet",
+   "t": "Brass sheets",
+   "n": "36 46"
+  },
+  {
+   "id": "186B9EE162699E22",
+   "k": "+b_quartz",
+   "t": "Quartz and glowstone",
+   "n": "34 45"
+  },
+  {
+   "id": "3ACC8B5E16D55162",
+   "k": "+b_rose",
+   "t": "Rose quartz",
+   "n": "35"
+  },
+  {
+   "id": "386DCFB55B96860D",
+   "k": "tubes",
+   "t": "Electron tubes"
+  },
+  {
+   "id": "1DF2D9E515301B4E",
+   "k": "+b_hand",
+   "t": "A brass hand",
+   "n": "37"
+  },
+  {
+   "id": "17B148DBA33D0920",
+   "k": "deployer",
+   "t": "Deployer"
+  },
+  {
+   "id": "3F12766287D660CF",
+   "k": "+b_depl",
+   "t": "Make a deployer work",
+   "n": "40"
+  },
+  {
+   "id": "35A0674C3D3FE203",
+   "k": "+b_gold",
+   "t": "Gold sheets",
+   "n": "40"
+  },
+  {
+   "id": "31677A5918985437",
+   "k": "precision",
+   "t": "Precision mechanism"
+  },
+  {
+   "id": "165D25C5CF9E15D5",
+   "k": "+b_bcase",
+   "t": "Brass casing",
+   "n": "42"
+  },
+  {
+   "id": "3BC4A8324BC55EB9",
+   "k": "crafter",
+   "t": "Mechanical crafters"
+  },
+  {
+   "id": "3FA1F246327B2210",
+   "k": "+b_crafton",
+   "t": "Test your crafters",
+   "n": "44"
+  },
+  {
+   "id": "3FA5E4AEC98DEDDD",
+   "k": "wheels",
+   "t": "Crushing wheels"
+  },
+  {
+   "id": "1968106A231EC3C1",
+   "k": "certus",
+   "t": "Certus quartz"
+  },
+  {
+   "id": "34043D3930AE4099",
+   "k": "+b_charged",
+   "t": "Charged certus",
+   "n": "47"
+  },
+  {
+   "id": "1E68085B5BC75B7C",
+   "k": "charger",
+   "t": "Fluix"
+  },
+  {
+   "id": "3E4C331FD8B3941B",
+   "k": "+b_cable",
+   "t": "Fluix cable",
+   "n": "54"
+  },
+  {
+   "id": "32E7AAAE89AA3CE8",
+   "k": "+b_silicon",
+   "t": "Silicon",
+   "n": "50"
+  },
+  {
+   "id": "342DD42BA6435370",
+   "k": "+b_logic",
+   "t": "Six processors",
+   "n": "52 53 54"
+  },
+  {
+   "id": "3F7D68600403F7C2",
+   "k": "+b_glass",
+   "t": "Quartz glass",
+   "n": "53"
+  },
+  {
+   "id": "14C7BFC18CAD087E",
+   "k": "+b_cores",
+   "t": "Two small cores",
+   "n": "55"
+  },
+  {
+   "id": "379C5D26EEBC6E48",
+   "k": "+b_cell",
+   "t": "A storage cell",
+   "n": "55"
+  },
+  {
+   "id": "14DC0B6D0F86E86A",
+   "k": "+b_drive",
+   "t": "A drive",
+   "n": "55"
+  },
+  {
+   "id": "19D7F2F812EDFA60",
+   "k": "network",
+   "t": "Your storage network"
+  },
+  {
+   "id": "1E5398390E1CAB61",
+   "k": "craftterm",
+   "t": "Crafting terminal"
+  },
+  {
+   "id": "3367C9366212BDA7",
+   "k": "+b_crushon",
+   "t": "Start crushing",
+   "n": "60"
+  },
+  {
+   "id": "3E0F58615FDACD8F",
+   "k": "+b_online",
+   "t": "Switch it on",
+   "n": "59"
+  },
+  {
+   "id": "12EF0F6F11EF1F42",
+   "k": "+b_parts",
+   "t": "Everything for a Brass Core",
+   "n": "60"
+  },
+  {
+   "id": "3AB80B82A17D312E",
+   "k": "core2",
+   "t": "Brass Core"
+  },
+  {
+   "id": "1F0446A6E38C1991",
+   "k": "+o2_rose",
+   "t": "A line for tubes",
+   "n": "62"
+  },
+  {
+   "id": "1BCFF2D53EB4A801",
+   "k": "+o2_half",
+   "t": "Halfway through the brass",
+   "n": "63"
+  },
+  {
+   "id": "17D7B8F744DC9B90",
+   "k": "order2",
+   "t": "The brass order"
+  },
+  {
+   "id": "1E570FC3776F388A",
+   "k": "finder",
+   "t": "Vein finder"
+  },
+  {
+   "id": "178BB5C6D8BBF5F1",
+   "k": "+dp_drill",
+   "t": "The drill",
+   "n": "67"
+  },
+  {
+   "id": "145D5E994BCF10E0",
+   "k": "+dp_parts",
+   "t": "Parts for the machine",
+   "n": "67"
+  },
+  {
+   "id": "1EC07841F9185913",
+   "k": "driller",
+   "t": "Drilling machine"
+  },
+  {
+   "id": "1EA5BCD3BAD12CF1",
+   "k": "+dp_vein",
+   "t": "Set it up on a vein",
+   "n": "69 70 74"
+  },
+  {
+   "id": "36526A295BB787AB",
+   "k": "+dp_dust",
+   "t": "Powdered obsidian",
+   "n": "75"
+  },
+  {
+   "id": "192C75F7D7BF38A4",
+   "k": "iron",
+   "t": "Iron without mining"
+  },
+  {
+   "id": "324C61D554E959F8",
+   "k": "+dp_tank",
+   "t": "Tanks and a pump",
+   "n": "72"
+  },
+  {
+   "id": "3CE89E4E85B4251E",
+   "k": "steam",
+   "t": "Steam engine"
+  },
+  {
+   "id": "1B30D9CFCC8CA15A",
+   "k": "+dp_boil",
+   "t": "Start the engine",
+   "n": "79"
+  },
+  {
+   "id": "1A44BFD5DD217392",
+   "k": "sample",
+   "t": "Core samples"
+  },
+  {
+   "id": "1F149802AC954DEA",
+   "k": "+dp_spout",
+   "t": "A spout",
+   "n": "76"
+  },
+  {
+   "id": "36CF630FC7A58F7A",
+   "k": "obsidian",
+   "t": "Sturdy sheets"
+  },
+  {
+   "id": "16548E4110B4FD47",
+   "k": "+dp_core",
+   "t": "Everything for a Deep Core",
+   "n": "78"
+  },
+  {
+   "id": "3399561B51E88A8B",
+   "k": "core3",
+   "t": "Deep Core"
+  },
+  {
+   "id": "18BF028EAC3A9F2A",
+   "k": "+o3_drill2",
+   "t": "Two more drills",
+   "n": "80"
+  },
+  {
+   "id": "1DECE599DB76EDE0",
+   "k": "+o3_crush",
+   "t": "Crush it on the way",
+   "n": "81"
+  },
+  {
+   "id": "16625924EE76BCA0",
+   "k": "+o3_half",
+   "t": "Halfway down",
+   "n": "82"
+  },
+  {
+   "id": "114A429E84DF4828",
+   "k": "order3",
+   "t": "The deep order"
+  },
+  {
+   "id": "113E015CE0BA9D92",
+   "k": "castiron",
+   "t": "Cast iron"
+  },
+  {
+   "id": "319A65346A4E281A",
+   "k": "+s_sheet",
+   "t": "Cast iron sheets and pipes",
+   "n": "85 93"
+  },
+  {
+   "id": "399C4A17B954CD72",
+   "k": "+s_oven",
+   "t": "Place a coke oven",
+   "n": "86"
+  },
+  {
+   "id": "3A909D8730269F03",
+   "k": "+s_gas",
+   "t": "Let the gas out",
+   "n": "87"
+  },
+  {
+   "id": "1F5A8B0EE715BCF3",
+   "k": "coke",
+   "t": "Coke ovens"
+  },
+  {
+   "id": "112DB2297FE9617E",
+   "k": "+s_clay",
+   "t": "Fireclay",
+   "n": "89"
+  },
+  {
+   "id": "3480B0FBDD1BC9F1",
+   "k": "fireclay",
+   "t": "Fireproof bricks"
+  },
+  {
+   "id": "1978B6B243200E25",
+   "k": "+s_creo",
+   "t": "A bucket of creosote",
+   "n": "94 102"
+  },
+  {
+   "id": "3F62D371AF34C08E",
+   "k": "+s_reinf",
+   "t": "The corners",
+   "n": "94"
+  },
+  {
+   "id": "1EE0A5BD60F9FB67",
+   "k": "+s_lime",
+   "t": "Limesand",
+   "n": "94"
+  },
+  {
+   "id": "3213761A70739116",
+   "k": "+s_stove",
+   "t": "Blast stoves",
+   "n": "94"
+  },
+  {
+   "id": "310EDB0EEDEC2DEE",
+   "k": "blast",
+   "t": "Blast furnace"
+  },
+  {
+   "id": "1195F58C93BA6E7A",
+   "k": "+s_build",
+   "t": "Put the furnace together",
+   "n": "96"
+  },
+  {
+   "id": "1B3B3F7F36E4474D",
+   "k": "+s_air",
+   "t": "Fresh air",
+   "n": "97"
+  },
+  {
+   "id": "175A423D7C57162C",
+   "k": "+s_hot",
+   "t": "Hot air",
+   "n": "98"
+  },
+  {
+   "id": "390E2A99A4868110",
+   "k": "+s_steel",
+   "t": "Liquid steel",
+   "n": "99"
+  },
+  {
+   "id": "162ED3995BB53FBA",
+   "k": "+s_cast",
+   "t": "Pour it",
+   "n": "111"
+  },
+  {
+   "id": "100D7D4C7C11777B",
+   "k": "steelq",
+   "t": "Steel"
+  },
+  {
+   "id": "3AAC55655303F561",
+   "k": "+s_ssheet",
+   "t": "Steel sheets",
+   "n": "103"
+  },
+  {
+   "id": "3EC88DD82F21BC09",
+   "k": "+s_plank",
+   "t": "Hardened planks",
+   "n": "103"
+  },
+  {
+   "id": "11BA52E3C80318ED",
+   "k": "hmc",
+   "t": "Heavy machinery casing"
+  },
+  {
+   "id": "355FA4FF42A57708",
+   "k": "+s_plate",
+   "t": "Heavy plate",
+   "n": "108"
+  },
+  {
+   "id": "17D3DF3B100375B2",
+   "k": "+s_cogs",
+   "t": "Steel cogs and screws",
+   "n": "108"
+  },
+  {
+   "id": "10D623A8594DB7E4",
+   "k": "+s_nickel",
+   "t": "Nickel and lead",
+   "n": "108"
+  },
+  {
+   "id": "105E8C3892E52269",
+   "k": "+s_driver",
+   "t": "A screwdriver",
+   "n": "108"
+  },
+  {
+   "id": "331725C006CF6E1C",
+   "k": "steelmech",
+   "t": "Steel mechanism"
+  },
+  {
+   "id": "3E3606DCBFBAFD49",
+   "k": "+s_core",
+   "t": "Everything for a Pressure Core",
+   "n": "110"
+  },
+  {
+   "id": "160D3B03BA7A9D4D",
+   "k": "core4",
+   "t": "Pressure Core"
+  },
+  {
+   "id": "19C5598868987257",
+   "k": "+o4_half",
+   "t": "Half of the steel",
+   "n": "112"
+  },
+  {
+   "id": "195CB54EE03B5EF1",
+   "k": "order4",
+   "t": "The steel order"
+  },
+  {
+   "id": "3F75A4070996E727",
+   "k": "scan",
+   "t": "Find some oil"
+  },
+  {
+   "id": "335E8B512D49F49C",
+   "k": "+i_pipe",
+   "t": "Industrial pipe",
+   "n": "115"
+  },
+  {
+   "id": "15AFE16377E4486F",
+   "k": "pumpjack",
+   "t": "Pumpjack"
+  },
+  {
+   "id": "1ED6FF20AC0A56F8",
+   "k": "+i_jack",
+   "t": "The rest of the pumpjack",
+   "n": "117"
+  },
+  {
+   "id": "32B308F7C64EABD0",
+   "k": "+i_crude",
+   "t": "A bucket of crude",
+   "n": "118"
+  },
+  {
+   "id": "3AFFF27C8144C3DA",
+   "k": "+i_ctrl",
+   "t": "The tower's controller",
+   "n": "119"
+  },
+  {
+   "id": "1AD4696C415CC131",
+   "k": "+i_outs",
+   "t": "Six outputs",
+   "n": "120"
+  },
+  {
+   "id": "1DAB33217438856F",
+   "k": "+i_tower",
+   "t": "Put the tower together",
+   "n": "121"
+  },
+  {
+   "id": "15D6626EE33C21B5",
+   "k": "distill",
+   "t": "Distillation tower"
+  },
+  {
+   "id": "34FD7F505F5EF46E",
+   "k": "+i_elec",
+   "t": "Electrodes",
+   "n": "136"
+  },
+  {
+   "id": "1F9B99E1D532FDD6",
+   "k": "+i_vat",
+   "t": "A chemical vat",
+   "n": "124"
+  },
+  {
+   "id": "1CC25842269C716E",
+   "k": "+i_mixer",
+   "t": "The mixer on top",
+   "n": "125"
+  },
+  {
+   "id": "1EA896F2012AACF2",
+   "k": "+i_ethyl",
+   "t": "Ethylene or propylene",
+   "n": "126"
+  },
+  {
+   "id": "3227F0D08AA6B8CF",
+   "k": "+i_melt",
+   "t": "Liquid plastic",
+   "n": "127"
+  },
+  {
+   "id": "1583E763513B9546",
+   "k": "plastic",
+   "t": "Plastic"
+  },
+  {
+   "id": "1F5C72B0731DFB25",
+   "k": "+i_quartz",
+   "t": "Melted quartz",
+   "n": "129"
+  },
+  {
+   "id": "11A5D5F1E46F4A4C",
+   "k": "silicon",
+   "t": "Silicon ingots"
+  },
+  {
+   "id": "12D303C1A1EDE80A",
+   "k": "+i_mag",
+   "t": "Magnets",
+   "n": "134"
+  },
+  {
+   "id": "1A37CE4D257EF2CA",
+   "k": "+i_nitr",
+   "t": "Sulfur and nitrate",
+   "n": "132"
+  },
+  {
+   "id": "3D19297338CE852D",
+   "k": "acid",
+   "t": "Sulfuric acid"
+  },
+  {
+   "id": "1D5A672C2DB64123",
+   "k": "+i_wind",
+   "t": "Winding machine",
+   "n": "134"
+  },
+  {
+   "id": "179B36A925205F1C",
+   "k": "+i_gen",
+   "t": "A generator",
+   "n": "136"
+  },
+  {
+   "id": "1DA1B0AFE44374EC",
+   "k": "+i_baux",
+   "t": "Crushed bauxite",
+   "n": "137"
+  },
+  {
+   "id": "10AB4FC099359AA9",
+   "k": "+i_volt",
+   "t": "Power to the electrodes",
+   "n": "137"
+  },
+  {
+   "id": "3F67649A8B3E577C",
+   "k": "alu",
+   "t": "Aluminium"
+  },
+  {
+   "id": "3E9CE8FBEF56819D",
+   "k": "+i_core",
+   "t": "Everything for a Logic Core",
+   "n": "139"
+  },
+  {
+   "id": "146763CD068FBDD2",
+   "k": "core5",
+   "t": "Logic Core"
+  },
+  {
+   "id": "3F6B2AF8867E415F",
+   "k": "+i_pat",
+   "t": "Writing recipes down",
+   "n": "141"
+  },
+  {
+   "id": "192333FB6D81B3F1",
+   "k": "+i_prov",
+   "t": "Somewhere to put them",
+   "n": "142"
+  },
+  {
+   "id": "124F53733D8D1828",
+   "k": "autocraft",
+   "t": "Autocrafting"
+  },
+  {
+   "id": "3BB0A55F8CE00638",
+   "k": "+i_test",
+   "t": "Order something",
+   "n": "144"
+  },
+  {
+   "id": "3A1CB6C6B8566BA9",
+   "k": "+o5_mech",
+   "t": "Mechanisms without you",
+   "n": "145"
+  },
+  {
+   "id": "1D4D4EFB91BC54B1",
+   "k": "+o5_half",
+   "t": "Half the plastics",
+   "n": "146"
+  },
+  {
+   "id": "3D87F5D474807808",
+   "k": "order5",
+   "t": "The plastics order"
+  },
+  {
+   "id": "1972C2DDD1619090",
+   "k": "geiger",
+   "t": "Geiger counter"
+  },
+  {
+   "id": "1586937D1F90E47E",
+   "k": "hazmat",
+   "t": "Hazmat suit"
+  },
+  {
+   "id": "388099BDE77FFF8C",
+   "k": "+y_wear",
+   "t": "Put the suit on",
+   "n": "150"
+  },
+  {
+   "id": "1DEE55D648E6B13F",
+   "k": "uranium",
+   "t": "Uranium, fluorite and zirconium"
+  },
+  {
+   "id": "3039A2DD6F81C26B",
+   "k": "+y_crush",
+   "t": "Crushed uranium",
+   "n": "152"
+  },
+  {
+   "id": "3CD7DA55253CAA4D",
+   "k": "+y_sol",
+   "t": "Uranium solution",
+   "n": "153"
+  },
+  {
+   "id": "3305F4A95C6BE3A2",
+   "k": "cake",
+   "t": "Yellowcake"
+  },
+  {
+   "id": "3D76521946A6DA6E",
+   "k": "+y_cf",
+   "t": "Crushed fluorite",
+   "n": "155"
+  },
+  {
+   "id": "11E2FD5964BF894F",
+   "k": "fluoride",
+   "t": "Fluoride"
+  },
+  {
+   "id": "3F08A7134716C590",
+   "k": "+y_shell",
+   "t": "Reactor steel casing",
+   "n": "157"
+  },
+  {
+   "id": "3251B532927E8F84",
+   "k": "centrifuge",
+   "t": "Centrifuge"
+  },
+  {
+   "id": "31929340AB933626",
+   "k": "+y_spin",
+   "t": "Spin it",
+   "n": "159 161"
+  },
+  {
+   "id": "1B8C729DD30AE2E4",
+   "k": "+y_hex",
+   "t": "Uranium hexafluoride",
+   "n": "160"
+  },
+  {
+   "id": "33C134464530754C",
+   "k": "cascade",
+   "t": "Enrichment"
+  },
+  {
+   "id": "36148A976923DA8B",
+   "k": "waste",
+   "t": "Nuclear waste"
+  },
+  {
+   "id": "1E42613CB08A3349",
+   "k": "+y_powder",
+   "t": "Oxide powder",
+   "n": "163"
+  },
+  {
+   "id": "123EA27247156586",
+   "k": "pellet",
+   "t": "Fuel pellets"
+  },
+  {
+   "id": "11A597F907BAEA89",
+   "k": "+y_zing",
+   "t": "Zirconium",
+   "n": "165"
+  },
+  {
+   "id": "3DD5F72D99F1A463",
+   "k": "rod",
+   "t": "Fuel rods"
+  },
+  {
+   "id": "38A57B93714A1DA0",
+   "k": "+y_core",
+   "t": "Everything for a Fissile Core",
+   "n": "167"
+  },
+  {
+   "id": "1CDABA8C0A42A361",
+   "k": "core6",
+   "t": "Fissile Core"
+  },
+  {
+   "id": "1001BF79D6925575",
+   "k": "+o6_cake",
+   "t": "Lots of yellowcake",
+   "n": "169"
+  },
+  {
+   "id": "1443C988D2BD6764",
+   "k": "+o6_half",
+   "t": "Half the yellow order",
+   "n": "170"
+  },
+  {
+   "id": "16A324CD10961041",
+   "k": "order6",
+   "t": "The yellow order"
+  },
+  {
+   "id": "13FCB9034BE75123",
+   "k": "plan",
+   "t": "How the reactor works"
+  },
+  {
+   "id": "1E33959A8C9F4354",
+   "k": "+a_sheet",
+   "t": "A stack of steel sheets",
+   "n": "173 174"
+  },
+  {
+   "id": "1370F8FD09020424",
+   "k": "+a_lp",
+   "t": "The low pressure turbine",
+   "n": "175"
+  },
+  {
+   "id": "3A10FCAFF9D379AA",
+   "k": "+a_cond",
+   "t": "Condensers",
+   "n": "175"
+  },
+  {
+   "id": "15A9D9E0E47BC7D0",
+   "k": "turbine",
+   "t": "Turbine"
+  },
+  {
+   "id": "3FEA3F5D4F4B282F",
+   "k": "generator",
+   "t": "Generators"
+  },
+  {
+   "id": "36486BF3040D4FD7",
+   "k": "+a_spin",
+   "t": "Test the turbine",
+   "n": "178"
+  },
+  {
+   "id": "1D389063B010AE08",
+   "k": "+a_floor",
+   "t": "Sixteen steel vats",
+   "n": "179"
+  },
+  {
+   "id": "3D2C1C730BA44157",
+   "k": "vat",
+   "t": "The reactor vessel"
+  },
+  {
+   "id": "3B2217631E175B8B",
+   "k": "+a_load",
+   "t": "Load the fuel",
+   "n": "181"
+  },
+  {
+   "id": "1C092C430FA33B81",
+   "k": "rods",
+   "t": "Control rods"
+  },
+  {
+   "id": "1DC74AF5D155D3AE",
+   "k": "press7",
+   "t": "Pressuriser"
+  },
+  {
+   "id": "1F63847E684DD6A7",
+   "k": "+a_pump",
+   "t": "Industrial pumps",
+   "n": "184"
+  },
+  {
+   "id": "36D3CDC938993368",
+   "k": "primary",
+   "t": "The hot loop"
+  },
+  {
+   "id": "3DD0B96988EE849E",
+   "k": "+a_safe",
+   "t": "A rod that never moves",
+   "n": ""
+  },
+  {
+   "id": "360712B0C512A659",
+   "k": "+a_loop1",
+   "t": "Check the hot loop",
+   "n": "189"
+  },
+  {
+   "id": "14561C2EC1F19307",
+   "k": "+a_loop2",
+   "t": "Check the steam loop",
+   "n": "189"
+  },
+  {
+   "id": "144BC2BB3ECC0767",
+   "k": "+a_loop3",
+   "t": "Check the cold loop",
+   "n": "189"
+  },
+  {
+   "id": "1358941FDF704DA0",
+   "k": "critical",
+   "t": "Turn it on"
+  },
+  {
+   "id": "3A1AF7B7B425FF40",
+   "k": "+a_core",
+   "t": "Everything for a Critical Core",
+   "n": "191"
+  },
+  {
+   "id": "38B5C6902017EDD2",
+   "k": "core7",
+   "t": "Critical Core"
+  },
+  {
+   "id": "1B1FD222AB845091",
+   "k": "+o7_dia",
+   "t": "A diamond vein",
+   "n": "193"
+  },
+  {
+   "id": "110E4F108F47D0D5",
+   "k": "+o7_case",
+   "t": "Steel casings by the stack",
+   "n": "194"
+  },
+  {
+   "id": "187A6A08597580C2",
+   "k": "+o7_half",
+   "t": "Half the casings",
+   "n": "195"
+  },
+  {
+   "id": "1A358DC24DE6F367",
+   "k": "order7",
+   "t": "The casing order"
+  },
+  {
+   "id": "1C632ABD20C41AC2",
+   "k": "+p_home",
+   "t": "Power at home",
+   "n": "198"
+  },
+  {
+   "id": "14E7C7EA59319563",
+   "k": "+p_osm",
+   "t": "Osmium",
+   "n": "198"
+  },
+  {
+   "id": "340989AF69A689A8",
+   "k": "infuser",
+   "t": "Metallurgic infuser"
+  },
+  {
+   "id": "3C80EAC6589438F0",
+   "k": "+p_alloy",
+   "t": "Infused alloy",
+   "n": "200"
+  },
+  {
+   "id": "3D28A81DDC6DFB30",
+   "k": "circuits",
+   "t": "Circuits and alloys"
+  },
+  {
+   "id": "358A5F2E55E144F2",
+   "k": "mekcasing",
+   "t": "Mekanism steel casing"
+  },
+  {
+   "id": "12DE351779265DE9",
+   "k": "enrich",
+   "t": "Enrichment chamber and crusher"
+  },
+  {
+   "id": "1431E37C02C036D5",
+   "k": "+p_edia",
+   "t": "Reinforced alloy",
+   "n": "204"
+  },
+  {
+   "id": "3E972B81FCE1F83C",
+   "k": "+p_robs",
+   "t": "Refined obsidian dust",
+   "n": "205"
+  },
+  {
+   "id": "1E8CCAE26386857A",
+   "k": "+p_elite",
+   "t": "Advanced, then elite",
+   "n": "206"
+  },
+  {
+   "id": "39D8EA6DECE43491",
+   "k": "ultimate",
+   "t": "Ultimate circuit"
+  },
+  {
+   "id": "180AF24B0071F4D6",
+   "k": "hdpe",
+   "t": "HDPE"
+  },
+  {
+   "id": "345EA94795360009",
+   "k": "+p_bronze",
+   "t": "Bronze",
+   "n": "209"
+  },
+  {
+   "id": "11B0F47FED8F5CA1",
+   "k": "sna",
+   "t": "Solar neutron activator"
+  },
+  {
+   "id": "111C52AF4DDBA497",
+   "k": "+p_sky",
+   "t": "Put them in the sun",
+   "n": "214"
+  },
+  {
+   "id": "34CFE4A49558A657",
+   "k": "+p_oxi",
+   "t": "Chemical oxidizer",
+   "n": "213"
+  },
+  {
+   "id": "35B4BD0211E278B5",
+   "k": "+p_flu",
+   "t": "Fluorite dust",
+   "n": "214"
+  },
+  {
+   "id": "1FECEBC53F41A258",
+   "k": "+p_barrel",
+   "t": "Somewhere for the bad stuff",
+   "n": "214"
+  },
+  {
+   "id": "12AFC2D7658D69AC",
+   "k": "polonium",
+   "t": "Polonium"
+  },
+  {
+   "id": "3CE36A290B425481",
+   "k": "+p_tab",
+   "t": "Tablets and cubes",
+   "n": "216"
+  },
+  {
+   "id": "18E4FF402A516245",
+   "k": "laser",
+   "t": "Lasers"
+  },
+  {
+   "id": "32435989F1C6297A",
+   "k": "+p_charge",
+   "t": "Charge an amplifier",
+   "n": "218"
+  },
+  {
+   "id": "39962017AD72F8A5",
+   "k": "+p_core",
+   "t": "Everything for a Plasma Core",
+   "n": "219"
+  },
+  {
+   "id": "3770EE82366DDFEC",
+   "k": "core8",
+   "t": "Plasma Core"
+  },
+  {
+   "id": "3743BFE2A30EBF54",
+   "k": "+o8_old",
+   "t": "Switch everything back on",
+   "n": "221"
+  },
+  {
+   "id": "125CF41659266E8A",
+   "k": "+o8_half",
+   "t": "Half of First Light",
+   "n": "222"
+  },
+  {
+   "id": "1AEF49390877EE0D",
+   "k": "order8",
+   "t": "First Light"
+  },
+  {
+   "id": "383DAF28D12D96D0",
+   "k": "+n_pump",
+   "t": "A pump with a filter",
+   "n": "224"
+  },
+  {
+   "id": "3D17B189EA9EDF4A",
+   "k": "deut",
+   "t": "Deuterium"
+  },
+  {
+   "id": "1202F3A645EB527E",
+   "k": "+n_sep",
+   "t": "Split the water",
+   "n": "226 227 229 232"
+  },
+  {
+   "id": "3786EC00AE07ADDA",
+   "k": "+n_pol",
+   "t": "Twenty pellets",
+   "n": "231"
+  },
+  {
+   "id": "373C31F3069ABB1A",
+   "k": "+n_li",
+   "t": "Lithium",
+   "n": "228"
+  },
+  {
+   "id": "34526FF19FEEB024",
+   "k": "trit",
+   "t": "Tritium"
+  },
+  {
+   "id": "33B67E6FEDFEDBDD",
+   "k": "+n_tank",
+   "t": "Two big tanks",
+   "n": "230"
+  },
+  {
+   "id": "3125FED2F0F8AE3D",
+   "k": "dt",
+   "t": "Fuel for the reactor"
+  },
+  {
+   "id": "164F73303704C4CF",
+   "k": "+n_frame",
+   "t": "The first eight frames",
+   "n": "233"
+  },
+  {
+   "id": "16CE9ACA778A3399",
+   "k": "+n_glass",
+   "t": "Reactor glass",
+   "n": "233"
+  },
+  {
+   "id": "1EA84691C7828679",
+   "k": "frames",
+   "t": "The reactor frame"
+  },
+  {
+   "id": "1D45CC188FD0EF8A",
+   "k": "+n_shape",
+   "t": "Check the shape",
+   "n": "235"
+  },
+  {
+   "id": "33AE64C21AAB0CA3",
+   "k": "+n_ctrl",
+   "t": "The controller",
+   "n": "236"
+  },
+  {
+   "id": "1117AB912D5EDC13",
+   "k": "ports",
+   "t": "Ports and controller"
+  },
+  {
+   "id": "3F21DF408CE44D6C",
+   "k": "+n_fill",
+   "t": "Fill a hohlraum",
+   "n": "239"
+  },
+  {
+   "id": "37F546AD684AC512",
+   "k": "+n_aim",
+   "t": "Line up the laser",
+   "n": "239"
+  },
+  {
+   "id": "1907DAC9B8BBCF06",
+   "k": "ignite",
+   "t": "Light it"
+  },
+  {
+   "id": "1F4B9C5BE92AF27C",
+   "k": "bottle",
+   "t": "Fill the jar"
+  },
+  {
+   "id": "1709C77752080A9F",
+   "k": "epilogue",
+   "t": "The lights come on"
+  }
+ ]
+}

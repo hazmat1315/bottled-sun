@@ -150,3 +150,37 @@ rep("u_up","Mars is the cautious first choice and Venus is the greedy one.","Mar
 add("l_start","&aOn Easy&r a heated mixer skips whole steps. Rutile and coke dust make titanium. Four Noble Sand and 250 mB of acid make platinum and benthium. Four Rare Mud and 250 mB of acid make gallium and didymium. Eight wafers, a gallium and 400 mB of acid make Doped Wafers. Tiles have one too, in a heated press: 2 slag, 2 fireclay and a Cinder.")
 rep("l_f_mud","smelting bauxite powder with fluoride.","smelting bauxite powder with fluoride. On Easy that vat gives Rare Mud straight away.")
 rep("sw_beam","On Medium the whole swarm takes 4,000 beams.","On Medium the whole swarm takes 4,000 beams, and on Easy half that.")
+
+# ---- 2.1: playtest round of 1 January
+deps("ultimine","welcome"); deps("network","charger"); E["presses"]["opt"]=True
+pay("charger",*E["charger"]["rewards"],"4 ae2:silicon"); pay("presses","4 ae2:silicon"); pay("certus",*E["certus"]["rewards"],"8 minecraft:amethyst_shard")
+pay("iron",*E["iron"]["rewards"],"create_power_loader:andesite_chunk_loader")
+E["am_cas"]["tasks"]=["60 mekanism:sps_casing"]
+# a reward should help with the next quest, not finish it before you have read it
+E["wheel"]["tasks"]=[("adv","create:water_wheel","Make a water wheel turn")]; E["belts"]["tasks"]=[("adv","create:belt","Place a belt")]
+for k,i in dict(howto="ftbquests:book",jei="minecraft:crafting_table",mac="minecraft:snow_block",music="minecraft:jukebox",keys="minecraft:oak_button",calm="minecraft:white_bed",wheel="create:water_wheel",belts="create:belt_connector").items(): E[k]["icon"]=i
+for k in("l0","pt0","b0","p0"): deps(k,"order1")   # seven new books at once is a lot
+pay("casing","8 create:shaft","8 create:cogwheel","2 create:large_cogwheel"); pay("sheets","24 minecraft:dried_kelp","16 minecraft:iron_ingot"); E["loader"]["tasks"]=["2 create_power_loader:andesite_chunk_loader"]
+deps("l_t_lazy","l_start","c11"); deps("n_start","l_f_bench","laser"); deps("k0","belts")
+
+E["trit"]["tasks"]=[("check","Tritium's coming out")]; E["trit"]["icon"]="mekanism:solar_neutron_activator"   # the oxidizer was already in your pocket from chapter 8
+
+pay("pumpjack","72 tfmg:steel_fluid_tank","16 create:fluid_pipe","2 create:mechanical_pump")
+
+# ---- the small steps, structure and words together, live in book/steps/*.txt
+import ch_steps; ch_steps.load(E)
+
+# ---- every other word a player reads in the book lives in book/text/*.txt
+import glob,os
+_seen=set(ch_steps.STEPS); _q=_c=None
+for _f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)),"text","*.txt"))):
+    for _l in open(_f,encoding="utf-8").read().split("\n"):
+        if _l.startswith("=== "): _k,_t,_s=_l[4:].split(" | "); _c=[c for c in CH if c["key"]==_k][0]; _c["title"],_c["sub"]=_t,_s
+        elif _l.startswith("--- "):
+            _k,_t,_s=[x.strip() for x in _l[4:].split("|",2)]; _q=E[_k]; assert _k not in _seen,_k; _seen.add(_k)
+            assert _q in _c["q"],(_k,_c["key"]); _q["title"],_q["sub"],_q["desc"]=_t,_s,[]
+        elif _l.startswith("@ "):
+            _i=[i for i,t in enumerate(_q["tasks"]) if isinstance(t,tuple) and t[0] in("check","adv")][0]; _o=_q["tasks"][_i]
+            _q["tasks"]=list(_q["tasks"]); _q["tasks"][_i]=(_o[0],_l[2:]) if _o[0]=="check" else (_o[0],_o[1],_l[2:])
+        elif _l.strip(): _q["desc"].append(_l)
+_all={q["key"] for c in CH for q in c["q"]}; assert _seen==_all,_seen^_all

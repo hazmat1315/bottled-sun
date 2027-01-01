@@ -12,7 +12,7 @@ const BK = {
       rule: 'It pulls, once every heartbeat. Sneak to hold on. Anything it wants that you throw off the edge counts one and a half times.',
       log: ['REVISION ONE. They tried to burn iron.', 'Iron is where stars go to die. Nobody had told them.', 'It got heavier and heavier, and then it was only heavy.', 'Last entry: "Lads have gone home. I will just sit with it a while."'],
       gift: 'Five more hearts, and nothing knocks you over.' },
-    { name: 'The Slick', rev: 'Revision Two', col: 'gold', rgb: '1.0 0.68 0.12', alt: 6, r: 15, y: 122, u: 180, kind: 'oil and plastic', tune: 0.6,
+    { name: 'The Slick', rev: 'Revision Two', col: 'gold', rgb: '1.0 0.68 0.12', alt: 6, r: 15, y: 122, u: 130, kind: 'oil and plastic', tune: 0.6,
       parts: [['tfmg:plastic_sheet', 4, 'Plastic'], ['tfmg:rubber_sheet', 3, 'Rubber'], ['tfmg:synthetic_string', 4, 'Synthetic String'], ['mekanism:hdpe_sheet', 1, 'HDPE']],
       rule: 'It is greedy. Click the dock to feed it faster. Every bite adds pressure, and at 100 it burps. Open the vents to let it out.',
       log: ['REVISION TWO. A sun made of petrol.', 'It started first time. That was the problem.', 'They had one speed, and the speed was more.', 'Last entry: "Has anyone seen the off switch? Has anyone seen Brian?"'],
@@ -270,15 +270,18 @@ BlockEvents.broken('bottledsun:star_gate', e => {
   BKG.ring(g.x, g.y, g.z, g.ax).forEach(q => { if (/^bottledsun:gate_(ring|veil)$/.test(bkIs(e.level, q[0], q[1], q[2]))) bkSet(e.level, q[0], q[1], q[2], 'minecraft:air', true) })
 })
 BlockEvents.rightClicked('bottledsun:star_gate', e => { if (String(e.hand) === 'MAIN_HAND' && e.server) { let b = e.block, g = bkGet(e.server).gates.filter(q => q.x === b.x && q.y === b.y && q.z === b.z)[0]; if (g || bkIn(e.player)) bkThrough(e.server, e.player, g); else e.player.tell(Text.of('The ring never formed. Break the gate and place it with room for 9 by 9.').red()) } })
+let bkWas = {}   // which side of a gate everybody was on at the last look. Five ticks is far enough to run right through
 const bkGates = server => {
   let S = bkGet(server), list = S.gates.concat([{ d: BK.dim, x: 0, y: BK.floor + 1, z: -7, ax: true }])
   server.players.forEach(p => {
-    if (p.isSpectator() || (bkCool[p.username] || 0) > server.tickCount) return
-    let d = String(p.level.dimension)
-    list.forEach(g => {
+    if (p.isSpectator() || (bkCool[p.username] || 0) > server.tickCount) { delete bkWas[p.username]; return }
+    let d = String(p.level.dimension), was = bkWas[p.username] || {}, now = bkWas[p.username] = {}
+    list.forEach((g, i) => {
       if (g.d !== d) return
       let a = (g.ax ? p.x - g.x : p.z - g.z) - 0.5, q = (g.ax ? p.z - g.z : p.x - g.x) - 0.5
-      if (Math.abs(q) < 0.55 && Math.hypot(a, p.y + 1 - g.y - 4) < 3.8) bkThrough(server, p, g)
+      if (Math.abs(q) > 6) return
+      now[i] = q
+      if ((Math.abs(q) < 0.55 || was[i] !== undefined && was[i] * q < 0) && Math.hypot(a, p.y + 1 - g.y - 4) < 3.8) bkThrough(server, p, g)
     })
   })
 }
@@ -327,6 +330,7 @@ const bkShut = (s, n) => n === 2 && s.shut > 0 ? 'letting off steam' : n === 3 &
 // eats up to k units. Everything has to be in the buffer already
 const bkEat = (server, n, k) => {
   let S = bkGet(server), s = S.s[n], D = BK.suns[n], U = bkU(n), cost = BK.fe[BSD.n], made = 0, miss = ''
+  if (s.st === 1 && s.u >= U) s.u = U - 1   // the difficulty was turned down half way: one last bite finishes it, or it would wait for ever
   while (made < k && s.st === 1 && !bkShut(s, n)) {
     miss = ''
     D.parts.forEach((p, i) => { if (!miss && (s.b[i] || 0) < bkNeed(p[1], s.u)) miss = p[2] })

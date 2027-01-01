@@ -217,12 +217,12 @@ def deep():
     A=fung("teal",st("stripped_warped_hyphae",axis="y"),"warped_wart_block",st("verdant_froglight",axis="y")); B=fung("violet",st("purpur_pillar",axis="y"),"purpur_block",st("pearlescent_froglight",axis="y")); C=fung("bone",st("bone_block",axis="y"),"dark_prismarine",st("sea_lantern"))
     glow=pf("deep/glow_forest",cf("deep/glow_forest","random_selector",{"features":[{"chance":.3,"feature":B},{"chance":.3,"feature":C}],"default":A}),cnt(2),SQ,hm(),BIO)
     lantern=pf("deep/lantern_stalks",patch("deep/lantern_stalks",20,6,3,inline("block_column",column("up","water",(bias(1,6),sp("prismarine_wall",waterlogged=True)),(1,wt(("ochre_froglight",1),("sea_lantern",2),("verdant_froglight",1)))),wet())),cnt(1/2),SQ,hm(),BIO)
-    pick=pf("deep/pickles",patch("deep/pickles",16,5,2,inline("simple_block",{"to_place":wt((st("sea_pickle",pickles=3,waterlogged=True),2),(st("sea_pickle",pickles=1,waterlogged=True),3))},wet())),cnt(1/3),SQ,hm(),BIO)
+    pick=pf("deep/pickles",patch("deep/pickles",16,5,2,inline("simple_block",{"to_place":wt((st("sea_pickle",pickles=3,waterlogged=True),2),(st("sea_pickle",pickles=1,waterlogged=True),3))},wet())),cnt(1),SQ,hm(),BIO)
     reef=pf("deep/reef",MC+"warm_ocean_vegetation",cnt(1),SQ,hm(),BIO); reefr=pf("deep/reef_rare",MC+"warm_ocean_vegetation",cnt(1/4),SQ,hm(),BIO)
     kelp=pf("deep/kelp",MC+"kelp",cnt(60),SQ,hm("OCEAN_FLOOR"),{"type":"minecraft:noise_threshold_count","noise_level":-.2,"below_noise":0,"above_noise":1},BIO)
     grass=pf("deep/seagrass",MC+"seagrass_tall",cnt(24),SQ,hm("OCEAN_FLOOR"),BIO)
     O=[(6,x) for x in ores("deep",SEA_ORES,"sea")]
-    F={"deep_shelf":[(9,grass),(9,pick),(9,reefr),(9,kelp)],"deep_slope":[(2,rock),(2,organ),(9,nodl),(9,pick)],"deep_garden":[(2,rock),(9,cryst),(9,glow),(9,lantern),(9,pick),(9,reef),(9,grass)],"deep_trench":[(4,smoker),(6,nodf),(6,bub),(9,nodl),(9,cryst)]}
+    F={"deep_shelf":[(9,grass),(9,pick),(9,reefr),(9,kelp)],"deep_slope":[(2,rock),(2,organ),(9,nodl),(9,lantern),(9,pick)],"deep_garden":[(2,rock),(9,cryst),(9,glow),(9,lantern),(9,pick),(9,reef),(9,grass)],"deep_trench":[(4,smoker),(6,nodf),(6,bub),(9,nodl),(9,cryst)]}
     order=[rock,organ,smoker,nodf,bub,nodl,cryst,glow,lantern,grass,pick,reef,reefr,kelp]
     snow={"type":"minecraft:white_ash"}
     col={"deep_shelf":("0a2f52","1c7fb0","0b3a5e",.004),"deep_slope":("061a33","1a5a96","061d38",.010),"deep_garden":("0b3a4a","2ec4b6","0a3f4a",.012),"deep_trench":("020a16","143a66","030d1c",.016)}
@@ -485,8 +485,8 @@ def deep_outpost(seed):
     for x,z in((-6,-3),(-6,-2),(-6,-1),(-3,-6),(-2,-6)): s.put(x,2,z,"minecraft:smooth_stone"); s.put(x,3,z,"minecraft:tinted_glass")
     s.box((5,2,4),(6,3,5),LM); s.put(5,4,5,"minecraft:lightning_rod",facing="up",powered=False,waterlogged=True)
     s.cyl((0,2,0),2,1,"minecraft:mud_bricks",1); s.put(0,2,0,"minecraft:moss_block"); s.line((0,3,0),(1,6,0),"minecraft:bone_block"); s.line((0,5,0),(-2,7,1),"minecraft:bone_block")
-    for q in((2,7,1),(-3,7,1),(0,7,-2)): s.put(*q,"minecraft:verdant_froglight")
-    s.loot(-4,2,5,"deep_outpost"); s.put(-5,2,4,"minecraft:barrel",facing="up",open=False); s.put(-3,2,6,HP)
+    for q in((1,7,0),(-3,7,1),(0,6,0)): s.put(*q,"minecraft:verdant_froglight")
+    s.loot(-4,2,5,"deep_outpost"); s.put(-5,2,4,"create:cardboard_block"); s.put(-3,2,6,HP)
     # the hole that ended the shift
     hx=s.r.choice((6,5)); hz=s.r.choice((-6,-5)); s.bite((hx,5,hz),4.6,WATER)
     # the dry cabin at the end of the tunnel
@@ -567,7 +567,7 @@ def deep_relay(seed):
         if y%10==6: s.put(o,y,0,HL)
     o=round((H-6)*lean); s.disc((o,H,0),4,lambda x,z,d:HP if d>3 or x==0 or z==0 else HG); s.put(o,H+1,0,HL); s.put(o,H+2,0,"minecraft:lightning_rod",facing="up",powered=False,waterlogged=True)
     for a in(1,-1):                                                 # the cables it was holding
-        P=[(o+a*4,H-1,0),(o+a*9,H-9,a*2),(a*14,H-16,a*3),(a*19,1,a*5)]
+        P=[(o+a*4,H-1,0),(o+a*9,H-9,a*2),(a*14,H-16,a*3),(a*18,1,a*5),(a*19,-3,a*5)]
         for u,v in zip(P,P[1:]): s.line(u,v,"minecraft:dried_kelp_block")
     s.loot(2,2,-2,"deep_wreck"); s.box((-2,2,1),(-1,3,2),LM); debris(s,(0,1,0),5,11,14,(HP,RP,"create:weathered_iron_block")); s.bite((-3,H//2,3),2.2)
     s.anchor(0,0,0,HP); return s
@@ -581,10 +581,11 @@ def bones(s,L,rib,curve,skull,gap,mat="minecraft:bone_block"):
         if i%3==0: s.put(P[i][0],P[i][1]+(2 if L>50 else 1),P[i][2],mat,axis="y")
     for i in range(int(L*.30),int(L*.86),gap):
         t=(i/L-.30)/.56; r=rib*(.45+.55*math.sin(math.pi*(t*.8+.12))); x,y,z=P[i]; br=s.r.random()<.22
+        m=max(26,int(r*4))                                          # points along a rib: enough that a big one has no gaps
         for sd in(-1,1):
             stop=s.r.uniform(.4,.7) if br and sd==s.r.choice((-1,1)) else 1
-            for k in range(int(26*stop)):
-                a=k/25*2.75; s.put(x-1.6*math.sin(a)*(1 if L>50 else .4),y-r*(1-math.cos(a))*.58,z+sd*r*math.sin(a)*.95,mat,axis="y" if .7<a<2.2 else "z")
+            for k in range(int(m*stop)):
+                a=k/(m-1)*2.75; s.put(x-1.6*math.sin(a)*(1 if L>50 else .4),y-r*(1-math.cos(a))*.58,z+sd*r*math.sin(a)*.95,mat,axis="y" if .7<a<2.2 else "z")
     n=P[-1]; sk=skull
     for x in range(0,int(sk*1.7)):
         f=x/(sk*1.7); h=sk*.52*(1-f)**.55+.6; wz=sk*.46*(1-f**1.8)+.8
@@ -603,9 +604,9 @@ def whale_fall(seed):
     glow=("minecraft:shroomlight","minecraft:ochre_froglight","minecraft:pearlescent_froglight")
     for _ in range(18):
         x,z=s.r.randint(-13,14),s.r.randint(-6,6); s.put(x,1,z,s.r.choice(("minecraft:sea_pickle","minecraft:tube_coral","minecraft:horn_coral")),waterlogged=True) if s.get(x,1,z) is None else None
-    for i in range(6): p=s.r.choice(P[6:26]); s.put(p[0],p[1]+1,p[2]+s.r.choice((-1,1)),glow)
+    for i in range(6): p=s.r.choice(P[6:26]); s.put(p[0],p[1]+1,p[2],glow)
     s.put(3,0,0,"nodule_ore"); s.put(4,0,1,"nodule_ore"); s.put(1,0,-2,VC); s.put(1,1,-2,VC)
-    if seed%2: s.box((-4,1,-8),(-3,1,-8),HP); s.loot(-3,2,-8,"deep_wreck"); s.put(-4,2,-8,HL)
+    s.box((-4,1,-8),(-3,1,-8),HP); s.loot(-3,2,-8,"deep_wreck"); s.put(-4,2,-8,HL)
     s.anchor(0,0,0,"minecraft:sand"); return s
 def smoker_garden(seed):
     s=S(seed); s.disc((0,0,0),13,lambda x,z,d:s.r.choice(("minecraft:blackstone","minecraft:basalt","minecraft:gilded_blackstone","minecraft:blackstone","nodule_ore")) if d<11+s.r.random()*2 else None)
@@ -884,7 +885,7 @@ def glass_storm(seed):
             t=k/63; a=arm*2.094+t*7.6; r=3+t*19; y=3+t*t*27+math.sin(k)*1.2; c=(math.cos(a)*r,y,math.sin(a)*r); L=s.r.uniform(1,2+3.2*t); dr=(-math.sin(a)*L,L*.35,math.cos(a)*L)
             s.line(c,[c[i]+dr[i] for i in range(3)],s.r.choice((CG,CG,"minecraft:white_stained_glass","minecraft:magenta_stained_glass","minecraft:light_blue_stained_glass")))
             if k%16==9: s.put(*c,"minecraft:end_rod",facing="up")
-    s.ball((0,6,0),2,lambda x,y,z,d:CG if d>1.2 else "minecraft:sea_lantern"); s.put(0,1,0,LM); s.loot(2,1,1,"crater_cache") if seed%2 else None; s.anchor(0,0,0,CR); return s
+    s.ball((0,6,0),2,lambda x,y,z,d:CG if d>1.2 else "minecraft:sea_lantern"); s.put(0,1,0,LM); s.loot(2,1,1,"crater_cache"); s.anchor(0,0,0,CR); return s
 def crater_lens(seed):
     """the lens: 53 across. Everything behind it is slightly to the left"""
     s=S(seed); R0=22
@@ -938,9 +939,13 @@ def structures():
         names=[]
         for j,sd in enumerate(seeds): nn=n if len(seeds)==1 else f"{n}_{j+1}"; build(sd).save(nn); names.append(nn)
         w(f"worldgen/template_pool/{n}.json",{"fallback":"minecraft:empty","elements":[{"weight":1,"element":{"element_type":"minecraft:single_pool_element","location":BS+m,"projection":"rigid","processors":"minecraft:empty"}} for m in names]})
-        o={"type":"minecraft:jigsaw","biomes":[BS+b for b in bio],"step":"surface_structures","spawn_overrides":{},"terrain_adaptation":adapt,"start_pool":BS+n,"start_jigsaw_name":BS+"anchor","size":1,"max_distance_from_center":80,"use_expansion_hack":False,"liquid_settings":"ignore_waterlogging"}
-        if y=="floor": o["project_start_to_heightmap"]="OCEAN_FLOOR_WG"; o["start_height"]={"absolute":LIFT.get(n,0)-max(INFO[m]["floor"] for m in names)}
-        else: o["start_height"]={"absolute":y[0]} if y[0]==y[1] else {"type":"minecraft:uniform","min_inclusive":{"absolute":y[0]},"max_inclusive":{"absolute":y[1]}}
+        if y=="floor":                                              # our own placer (mod/SitedStructure.java): level ground, and feet that reach it
+            o={"type":"haldensub:sited","biomes":[BS+b for b in bio],"step":"surface_structures","spawn_overrides":{},"terrain_adaptation":adapt,"start_pool":BS+n,"heightmap":"OCEAN_FLOOR_WG","sunk":max(INFO[m]["floor"] for m in names)-LIFT.get(n,0),"search":40 if n in("deep_lab","leviathan") else 32,"max_drop":DROP.get(n,6)}
+            if n=="deep_relay": o["feet"]=o["sunk"]
+            if n in("deep_lab","deep_outpost"): o["feet"]=max(INFO[m]["floor"] for m in names)+1; o["footing"]={"Name":BS+"hull_plating"}
+        else:
+            o={"type":"minecraft:jigsaw","biomes":[BS+b for b in bio],"step":"surface_structures","spawn_overrides":{},"terrain_adaptation":adapt,"start_pool":BS+n,"start_jigsaw_name":BS+"anchor","size":1,"max_distance_from_center":80,"use_expansion_hack":False,"liquid_settings":"ignore_waterlogging"}
+            o["start_height"]={"absolute":y[0]} if y[0]==y[1] else {"type":"minecraft:uniform","min_inclusive":{"absolute":y[0]},"max_inclusive":{"absolute":y[1]}}
         w(f"worldgen/structure/{n}.json",o)
         old=D+f"worldgen/structure_set/{n}.json"                    # the first version had one set per structure
         if n not in SETS and os.path.exists(old): os.remove(old)
@@ -950,8 +955,10 @@ def structures():
         pl={"type":"minecraft:concentric_rings","distance":0,"spread":1,"count":1,"preferred_biomes":[],"salt":0} if n=="rev8" else {"type":"minecraft:random_spread","spacing":sp_,"separation":sep,"salt":20260000+i*7919}
         if keep: pl["exclusion_zone"]={"other_set":BS+keep[0],"chunk_count":keep[1]}
         w(f"worldgen/structure_set/{n}.json",{"structures":[{"structure":BS+x,"weight":k} for x,k in who.items()],"placement":pl})
-# how far the floor plate (y = 0 in the builder) stands above the sea bed; the rest of the legs go into the mud
-LIFT={"deep_outpost":2,"deep_lab":2}
+# how far the floor plate (y = 0 in the builder) stands above the sea bed. Nothing: a gap under a building looks like a mistake
+LIFT={}
+# how far the ground may fall away under one before it looks for another place
+DROP={"deep_lab":12,"leviathan":12,"deep_outpost":8,"deep_relay":8,"whale_fall":8,"smoker_garden":6}
 # ============================================================ LOOT
 def it(n,a=1,b=None,wt_=1):
     n=n if ":" in n else BS+n; r={"type":"minecraft:item","name":n,"weight":wt_}

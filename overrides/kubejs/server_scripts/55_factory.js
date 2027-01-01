@@ -17,8 +17,8 @@ const BSF = {
   mult: [0.5, 1, 1.25, 1.5], free: [4, 2, 2, 2],
   names: ['The First Order', 'The Brass Order', 'The Deep Order', 'The Steel Order', 'The Plastics Order', 'The Yellow Order', 'The Casing Order', 'First Light', 'The Quiet Order', 'The Sky Order'],
   coreNames: ['Andesite Core', 'Brass Core', 'Deep Core', 'Pressure Core', 'Logic Core', 'Fissile Core', 'Critical Core', 'Plasma Core', 'Bottled Sun', 'Revision 10'],
-  perks: ['The Stamping Die: 8 ingots become 8 sheets by hand. Hand-pressing is over.', 'The Fitting Jig: pipes, funnels and belts by the armful.', 'Long arms: you can build and reach 3 blocks further.', 'The Heavy Mould: heavy plate, steel sheet and pipe in bulk.', 'Site boots: you step up full blocks and falling no longer hurts much.', 'Flight: you can fly freely within 160 blocks of the Bottle.', 'Site radio: you run faster, and prospector drones can fly.', 'First Light: you can fly anywhere in the Overworld, and the fusion controller can be built.', 'Quiet Hands: everything breaks half again as fast.', 'Sky Legs: you jump over full blocks and a bit. Seal X builds railguns.'],
-  gifts: ['bottledsun:stamping_die', 'bottledsun:pipe_jig', null, 'bottledsun:casting_mould', null, null, null, null, null, null],
+  perks: ['The Fitting Jig: pipes, funnels and belts, lots at a time.', 'The Stamping Die: 8 ingots become 8 sheets by hand.', 'Long arms: you can build and reach 3 blocks further.', 'The Heavy Mould: heavy plate, steel sheet and pipe in bulk.', 'Site boots: you step up full blocks and falling no longer hurts much.', 'Flight: you can fly freely within 160 blocks of the Bottle.', 'Site radio: you run faster, and prospector drones can fly.', 'First Light: you can fly anywhere in the Overworld, and the fusion controller can be built.', 'Quiet Hands: everything breaks half again as fast.', 'Sky Legs: you jump over full blocks and a bit. Seal X builds railguns.'],
+  gifts: ['bottledsun:pipe_jig', 'bottledsun:stamping_die', null, 'bottledsun:casting_mould', null, null, null, null, null, null],
   // surplus: points per item. 100 points make a token
   worth: { 'create:andesite_alloy': 0.2, 'create:iron_sheet': 1.5, 'create:copper_sheet': 1.5, 'create:golden_sheet': 2, 'minecraft:iron_ingot': 1, 'minecraft:copper_ingot': 1, 'minecraft:gold_ingot': 1.5, 'create:zinc_ingot': 1, 'create:brass_ingot': 2, 'create:brass_sheet': 2, 'create:electron_tube': 5, 'create:precision_mechanism': 12, 'create:crushed_raw_iron': 0.8, 'create:crushed_raw_copper': 0.8, 'create:crushed_raw_zinc': 0.8, 'create:crushed_raw_gold': 1, 'mekanism:ingot_steel': 3, 'tfmg:steel_ingot': 3, 'sta:steel_ingot': 3, 'tfmg:cast_iron_ingot': 1.5, 'tfmg:coal_coke': 1.5, 'tfmg:slag': 0.5, 'tfmg:plastic_sheet': 6, 'tfmg:circuit_board': 20, 'bottledsun:hotwork_ingot': 8, 'bottledsun:refractory_tile': 3, 'bottledsun:slag_wool': 0.5, 'bottledsun:manganese_dust': 2, 'bottledsun:platinum_nugget': 3, 'bottledsun:platinum_ingot': 27, 'bottledsun:benthium_nugget': 5, 'bottledsun:benthium_ingot': 45, 'bottledsun:chip_a': 16, 'bottledsun:chip_b': 8, 'bottledsun:chip_c': 3, 'bottledsun:supermagnet': 12, 'bottledsun:quasicrystal': 40, 'bottledsun:mirror_film': 2, 'bottledsun:exotic_matter': 150, 'tfmg:steel_mechanism': 15, 'sta:yellowcake': 5, 'sta:zirconium_ingot': 3, 'sta:steel_casing': 4, 'ae2:engineering_processor': 6, 'ae2:logic_processor': 5, 'ae2:calculation_processor': 5, 'mekanism:basic_control_circuit': 8, 'mekanism:hdpe_sheet': 10, 'bottledsun:salvage': 6, 'mekanism:ingot_osmium': 1.5, 'mekanism:ingot_tin': 1, 'mekanism:ingot_lead': 1, 'tfmg:nickel_ingot': 1.5, 'minecraft:quartz': 0.8, 'minecraft:redstone': 0.3, 'minecraft:lapis_lazuli': 0.2 },
   // town orders: [needs stage, item, name, amount, tokens]
@@ -26,7 +26,7 @@ const BSF = {
   who: ['Lower Halden Parish Council', 'The Greasy Sprocket (est. 1911)', 'A Mr. Pugh, of Wallsend', 'Upper Cinder Bowls Club', 'The Museum of Almost', 'Nether Wick Post Office', 'Widow Harrow and her nine sons', 'Coldpress Cricket Club', 'The Ministry (which one? yes)', 'Crater Lane Residents Association', 'St. Gasket\'s Primary School', 'A man called Terry'],
   // patents: [id, name, needs stage, what it does]
   patents: [['cold_alloy', 'Cold Alloy', 0, 'Andesite straight into andesite alloy. No iron.'], ['tube', 'Tube Stamping', 1, 'One polished rose quartz makes two electron tubes.'], ['one_pass', 'One-Pass Mechanism', 1, 'One gold sheet, one hit, a precision mechanism two times in three.'], ['assay', 'Deep Assay', 2, 'Core samples crack open into gold, some nickel and the odd diamond.'], ['direct_steel', 'Direct Reduction', 3, 'Cast iron into steel, one time in two. No coke, no smog.'], ['dry_coke', 'Dry Coking', 3, 'Coal into coke on a belt. No ovens, no creosote, no smog.'], ['bioplastic', 'Kelp Plastic', 4, 'Dried kelp blocks into plastic. No oil at all.'], ['printed', 'Printed Circuits', 4, 'An engineering processor becomes a circuit board, half the time.'], ['rich_ore', 'Rich Leach', 5, 'Crushed uranium straight into yellowcake, one and a bit each.'], ['fluor', 'Fluoride Bloom', 5, 'Raw fluorite into three fluoride.'], ['cast_vessel', 'Cast Vessel', 6, 'One steel casing makes two reactor vat blocks.'], ['cold_infuse', 'Cold Infusion', 7, 'Copper into infused alloy without redstone or an infuser.'], ['seeding', 'Polonium Seeding', 7, 'Nuclear waste becomes a polonium pellet, one time in eight.']],
-  drones: { 'northstar:moon': ['The Moon', [['northstar:raw_titanium_ore', 24], ['northstar:raw_glowstone_ore', 12], ['bottledsun:helium3', 2]]], 'northstar:earth_orbit': ['The Asteroids', [['minecraft:raw_iron', 48], ['mekanism:raw_osmium', 32], ['bottledsun:helium3', 1], ['minecraft:diamond', 3]]], 'northstar:mars': ['Mars', [['northstar:raw_martian_iron_ore', 32], ['minecraft:raw_gold', 24], ['minecraft:redstone', 48]]], 'northstar:venus': ['Venus', [['northstar:volcanic_ash_item', 32], ['minecraft:quartz', 48], ['northstar:raw_titanium_ore', 24]]], 'northstar:mercury': ['Mercury', [['northstar:raw_tungsten_ore', 24], ['minecraft:lapis_lazuli', 48], ['minecraft:raw_copper', 48]]] }
+  drones: { 'northstar:moon': ['The Moon', [['northstar:raw_titanium_ore', 24], ['northstar:raw_glowstone_ore', 12], ['bottledsun:helium3', 2]]], 'northstar:earth_orbit': ['The Asteroids', [['minecraft:raw_iron', 48], ['mekanism:raw_osmium', 32], ['bottledsun:helium3', 1], ['minecraft:diamond', 3]]], 'northstar:mars': ['Mars', [['northstar:raw_martian_iron_ore', 32], ['northstar:volcanic_ash_item', 24], ['minecraft:raw_gold', 24], ['minecraft:redstone', 48]]], 'northstar:venus': ['Venus', [['northstar:volcanic_ash_item', 32], ['minecraft:quartz', 48], ['northstar:raw_titanium_ore', 24]]], 'northstar:mercury': ['Mercury', [['northstar:raw_tungsten_ore', 24], ['minecraft:lapis_lazuli', 48], ['minecraft:raw_copper', 48]]] }
 }
 const BSF_MACH = ['bottledsun:intake', 'bottledsun:surplus_bin', 'bottledsun:dispatch_hatch', 'bottledsun:drone_pad']
 let bsMachRead = false, bsMach = {}, bsFac = null, bsWait = '', bsRate = 0
@@ -37,11 +37,13 @@ const bfGet = server => {
   let s = server.persistentData.getString('bsfactory')
   bsFac = s ? JSON.parse(s) : {}
   let def = { done: 0, prog: 0, stand: 0, standProg: 0, seal: 0, plinth: null, built: 0, up: {}, patents: [], offer: null, pts: 0, day: -1, dayTok: 0, towns: [], townDone: 0, seen: {}, pads: {}, t0: 0, times: [] }
+  if (s && !bsFac.v) bsFac.oldGifts = bsFac.done >= 1
+  bsFac.v = 2
   for (let k in def) if (bsFac[k] === undefined || bsFac[k] === null && def[k] !== null) bsFac[k] = def[k]
   return bsFac
 }
 const bfSave = server => server.persistentData.putString('bsfactory', JSON.stringify(bsFac))
-ServerEvents.loaded(e => { bsFac = null; bsMach = {}; bsMachRead = false; bfGet(e.server) })
+ServerEvents.loaded(e => { bsFac = null; bfBook = null; bsMach = {}; bsMachRead = false; bfGet(e.server) })
 
 // how many orders are open at this stage: one per Core, the ninth after the first ending, the tenth with the plans for Revision 10
 const bfCap = stage => Math.min(BSF.orders.length, stage < 9 ? Math.min(8, stage) : stage < 11 ? 9 : 10)
@@ -110,10 +112,11 @@ const bfDone = (server, over, pos, box, g) => {
   F.times.push(mins)
   bsTitle(server, 'ORDER FILLED', BSF.names[g - 1] + '. The Bottle grows.', 'gold')
   server.runCommandSilent('execute as @a at @s run playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 0.8 1')
-  bsSay(server, free + (free === 1 ? ' Works Seal is' : ' Works Seals are') + ' in the middle barrel. ' + (g < 8 ? 'The ' + BSF.coreNames[g] + ' needs one per run.' : ['The fusion controller needs one.', 'The Crater Gate needs one.', 'Every railgun needs one.'][g - 8]), 'gold')
+  bsSay(server, free + (free === 1 ? ' Works Seal is' : ' Works Seals are') + ' in the middle barrel. Right-click the Intake to take ' + (free === 1 ? 'it' : 'them') + '. ' + (g < 8 ? 'The ' + BSF.coreNames[g] + ' needs one per run.' : ['The fusion controller needs one.', 'The Crater Gate needs one.', 'Every railgun needs one.'][g - 8]), 'gold')
   bsSay(server, 'New perk. ' + BSF.perks[g - 1], 'aqua')
   bsSay(server, 'Run time ' + mins + ' min' + (last ? ' (last order: ' + last + ')' : '') + '. Air: ' + BSW.names[bsLevel(bsData(server).getDouble('smog'))] + '. The Intake now makes extra seals, one per 5 units. Right-click it to choose which, or stop it.', 'gray')
-  if (BSF.gifts[g - 1]) server.players.forEach(p => p.give(BSF.gifts[g - 1]))
+  let gift = g === 2 && F.oldGifts ? 'bottledsun:pipe_jig' : BSF.gifts[g - 1]   // worlds from 2.0.0 got these two the other way round
+  if (gift) server.players.forEach(p => p.give(gift))
   server.players.forEach(p => bfPerks(p, F))
   bfGrow(server, over); bfSave(server)
 }
@@ -172,8 +175,7 @@ BlockEvents.broken('bottledsun:bottle_plinth', e => {
   F.plinth = null; bfFold(e.level, P)
   bfSave(e.server)
 })
-BlockEvents.rightClicked('bottledsun:bottle_plinth', e => {
-  if (String(e.hand) !== 'MAIN_HAND' || !e.server) return
+const bfPlinthAsk = e => {
   let F = bfGet(e.server), id = String(e.item.id)
   if (!F.plinth && String(e.level.dimension) === 'minecraft:overworld') F.plinth = { x: e.block.x, y: e.block.y, z: e.block.z }
   if (id.startsWith('bottledsun:upgrade_')) {
@@ -184,6 +186,11 @@ BlockEvents.rightClicked('bottledsun:bottle_plinth', e => {
   }
   bfTell(e.server, e.player)
   F.built = 0; F.sunIn = false; bfGrow(e.server, e.level)   // repairs any gaps
+}
+BlockEvents.rightClicked('bottledsun:bottle_plinth', e => {
+  if (String(e.hand) !== 'MAIN_HAND' || !e.server) return
+  bfPlinthAsk(e)
+  if (!e.player.isShiftKeyDown()) e.cancel()
 })
 const bfTell = (server, p) => {
   let F = bfGet(server), stage = bsData(server).getInt('stage'), t = s => p.tell(s)
@@ -194,13 +201,21 @@ const bfTell = (server, p) => {
     o.parts.forEach(x => t(Text.of('  ' + x[2] + ': ' + (x[1] * (n - (open ? F.prog : 0))) + ' to go (' + (x[1] * 6 * (F.up.venus ? 2 : 1)) + ' a minute at full speed)').gray()))
   }
 }
-BlockEvents.rightClicked('bottledsun:intake', e => {
-  if (String(e.hand) !== 'MAIN_HAND' || !e.server) return
+const bfAsk = e => {
   let F = bfGet(e.server), stage = bsData(e.server).getInt('stage')
+  // finished seals sit in the middle barrel, walled in by the other eight. Hand them over
+  let mid = e.level.getBlockEntity(e.block.pos.below()), got = 0
+  if (mid && mid.getContainerSize) for (let i = 0; i < mid.getContainerSize(); i++) { let s = mid.getItem(i); if (!s.isEmpty() && /^bottledsun:seal_/.test(bfId(s))) { got += s.getCount(); e.player.give(s.copy()); mid.setItem(i, Item.empty); mid.setChanged() } }
+  if (got) { e.player.tell(Text.of(got === 1 ? 'One Works Seal.' : got + ' Works Seals.').gold()); return }
   if (F.done < bfCap(stage) || F.done === 0) { bfTell(e.server, e.player); return }
   F.stand = F.stand >= F.done ? 0 : F.stand + 1; F.standProg = 0; bfSave(e.server)
   if (F.stand) { e.player.tell(Text.of('Extra seals: Works Seal ' + ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'][F.stand - 1] + '. One per 5 units of:').gold()); BSF.orders[F.stand - 1].parts.forEach(x => e.player.tell(Text.of('  ' + x[1] + ' ' + x[2]).gray())) }
-  else e.player.tell(Text.of('Extra seals: off. The Intake is having a sit down.').gold())
+  else e.player.tell(Text.of('Extra seals: off. Right-click again to change it.').gold())
+}
+BlockEvents.rightClicked('bottledsun:intake', e => {
+  if (String(e.hand) !== 'MAIN_HAND' || !e.server) return
+  bfAsk(e)
+  if (!e.player.isShiftKeyDown()) e.cancel()   // or the block in your hand ends up on its side
 })
 
 // ------------------------------------------------------------------ perks
@@ -380,8 +395,48 @@ const bfRound = (server, over, dt) => {
       else bfPad(server, over, q)
     } catch (x) { console.error('Bottled Sun machine ' + m.id + ': ' + x) }
   }
+  bfTick(server, F)
   F.mach = Object.keys(bsMach).map(k => [bsMach[k].id, bsMach[k].pos.getX(), bsMach[k].pos.getY(), bsMach[k].pos.getZ()])
   bfSave(server)
+}
+// quest book: the first delivery of order 1, and the halfway mark of each order
+const bfTick = (server, F) => server.players.forEach(p => {
+  let half = F.done < BSF.orders.length && F.prog * 2 >= bfUnits(F.done + 1), now = F.done * 4 + (half ? 2 : F.prog > 0 ? 1 : 0)
+  if (p.persistentData.getInt('bsOrd') >= now) return
+  let give = k => { try { p.unlockAdvancement('bottledsun:order/' + k) } catch (x) { console.warn('advancement ' + k + ': ' + x) } }
+  if (now > 0) give('start_1')
+  for (let n = 1; n <= F.done + (half ? 1 : 0); n++) give('half_' + n)
+  p.persistentData.putInt('bsOrd', now)
+})
+// the first unfinished quest on the main path. The list comes from book/build.py
+let bfBook = null
+const bfNext = server => {
+  try {
+    let p = server.players[0], file = Java.loadClass('dev.ftb.mods.ftbquests.quest.ServerQuestFile').INSTANCE; if (!p || !file) return null
+    if (!bfBook) {
+      let by = {}; file.forAllQuests(q => { by[String(q.getCodeString())] = q })
+      // n: the places in this same list of whatever comes straight after a step
+      bfBook = (JsonIO.read('kubejs/config/bottledsun_goal.json') || { list: [] }).list.map(q => ({ id: String(q.id), k: String(q.k), t: String(q.t), step: q.n != null, after: q.n ? String(q.n).split(' ').map(x => parseInt(x)) : [], q: by[String(q.id)] }))
+    }
+    let team = file.getOrCreateTeamData(p.uuid), did = bfBook.map(q => q.q == null || !!team.isCompleted(q.q)), past = []
+    // the book only ticks a quest once everything before it is ticked, so one missed step would hold up the rest. Look at the tasks instead
+    let held = i => did[i] || bfBook[i].q != null && !!bfBook[i].q.allTasksCompleted(team)
+    // a step is behind you if something that comes after it is done. Worlds from before 2.2 have lots of these, so tick them off
+    let isPast = i => {
+      if (did[i] || !bfBook[i].step) return did[i]
+      if (past[i] === undefined) { past[i] = false; past[i] = bfBook[i].after.some(j => isPast(j) || held(j)) }
+      return past[i]
+    }
+    let next = null
+    for (let i = 0; i < bfBook.length; i++) {
+      if (did[i]) continue
+      // the book forgets to tick a finished quest when what came before it gets ticked this way, so do that too
+      if (isPast(i) || held(i) && team.areDependenciesComplete(bfBook[i].q)) server.runCommandSilent('ftbquests change_progress ' + p.username + ' complete ' + bfBook[i].id)
+      else if (!next) next = bfBook[i]
+    }
+    return next
+  } catch (x) { if (bfBook !== false) console.warn('Goal line: ' + x) }
+  return null
 }
 // the one line on screen that says what to do next
 const bfGoal = server => {
@@ -393,7 +448,10 @@ const bfGoal = server => {
     return ''
   }
   if (bsData(server).getBoolean('siege')) return 'Fill the jar!'
-  if (F.done < bfCap(stage)) return BSF.names[F.done] + ' ' + Math.floor(F.prog * 100 / bfUnits(F.done + 1)) + '%' + (bsWait ? ': needs ' + bsWait : F.prog ? '' : ': build a Works Intake')
+  let q = bfNext(server)
+  if (F.done < bfCap(stage) && (F.prog > 0 || !q || /^order/.test(q.k))) return BSF.names[F.done] + ' ' + Math.floor(F.prog * 100 / bfUnits(F.done + 1)) + '%' + (bsWait ? ': needs ' + bsWait : F.prog ? '' : ': build a Works Intake')
+  if (q && /^order/.test(q.k)) return 'Take your seals from the Works Intake'
+  if (q) return 'Next: ' + q.t + (stage < 1 ? '  (press L)' : '')
   if (stage < 8) return 'Next: ' + BSF.coreNames[stage]
   return 'Next: light the reactor'
 }

@@ -163,10 +163,24 @@ public final class ControllerBlockEntity extends BlockEntity {
         if (level != null) Index.remove(level, this);
         if (level != null && level.isClientSide) clientGone.accept(this);
         super.setRemoved();
+        if (level != null && !level.isClientSide) askAgain();
     }
 
     void touched() {
         dirty = true;
+    }
+
+    /** Pipes and cables remember what a block told them, also when it was nothing. Whenever the desk comes, goes or looks again, they have to ask again. */
+    private void askAgain() {
+        if (ring != null) for (int i = 0; i < ring.slots; i++) {
+            Kind k = ring.cells[i] == null ? null : ring.cells[i].kind();
+            if (k != null && k != Kind.PIPE && k != Kind.MAGNET) for (BlockPos p : blocks(i, k == Kind.DETECTOR)) level.invalidateCapabilities(p);
+        }
+    }
+
+    /** The comparators round a piece. The one block that knows its contents is in the middle, where no comparator can touch it. */
+    void tellComparators(int slot, Kind kind) {
+        for (BlockPos p : blocks(slot, kind == Kind.DETECTOR)) level.updateNeighbourForOutputSignal(p, level.getBlockState(p).getBlock());
     }
 
     void setHeld(boolean signal) {
@@ -226,6 +240,10 @@ public final class ControllerBlockEntity extends BlockEntity {
         }
         boolean thinking = Math.floorMod(now, THINK) == 0;
         if (thinking) think();
+        if (paused) {
+            sync(false);
+            return;
+        }
         if (rest > 0) rest--;
         switch (phase) {
             case COOL -> pay(Beam.idlePower(magnets(), pumps.size()));
@@ -357,6 +375,12 @@ public final class ControllerBlockEntity extends BlockEntity {
 
     /** Every half second: temperature, what the beam can reach, and whether to start or stop. */
     private void think() {
+        if (ring != null && ring.waiting) return;
+        if (!level.isClientSide) for (long c : chunks) if (!isLoaded(c)) { // before anything is judged by a part that is only asleep
+            if (!paused) say("paused", 0xAAAAAA);
+            paused = true;
+            return;
+        }
         boolean ready = ring != null && ring.works() && on && !held;
         int cav = ring == null ? 0 : ring.count(Kind.CAVITY);
         double h = ring == null ? 0 : Beam.heat(cav, magnets(), ring.length(), dial), can = 0;
@@ -627,6 +651,12 @@ public final class ControllerBlockEntity extends BlockEntity {
         return Math.abs(y) <= 2 && shape().depth(pos.getX() - c.getX(), y, pos.getZ() - c.getZ()) <= RingShape.BARREL;
     }
 
+    /** Is this exactly where the middle of a slot goes? */
+    boolean middle(BlockPos pos) {
+        BlockPos c = centre();
+        return core(shape().slotAt(pos.getX() - c.getX(), pos.getZ() - c.getZ())).equals(pos);
+    }
+
     /** The slot of the piece that this block is a part of, or -1. */
     public int pieceAt(BlockPos pos) {
         if (!reaches(pos)) return -1;
@@ -823,6 +853,7 @@ public final class ControllerBlockEntity extends BlockEntity {
         trackVersion++;
         if (ring.waiting) say("waiting", 0xAAAAAA);
         else think();
+        if (!level.isClientSide) askAgain();
         sync(true);
     }
 

@@ -3,7 +3,7 @@ ServerEvents.recipes(event => {
   let vein = (id, name, item, o) => {
     o = o || {}
     event.custom({ type: 'createoreexcavation:vein', name: JSON.stringify({ text: name }), icon: { id: item, count: 1 }, finite: 'never', amountMultiplierMin: 10.0, amountMultiplierMax: 30.0, priority: 0, biomeWhitelist: 'minecraft:is_overworld', placement: { spacing: o.spacing || 40, separation: 6, salt: o.salt } }).id('bottledsun:vein/' + id)
-    event.custom({ type: 'createoreexcavation:drilling', output: (o.out || [{ id: item }]), ticks: Math.round((o.ticks || 400) * BSD.drill), stress: o.stress || 128, veinId: 'bottledsun:vein/' + id, drill: o.drill ? { tag: o.drill } : { tag: 'createoreexcavation:drills' }, priority: 0 }).id('bottledsun:drilling/' + id)
+    event.custom({ type: 'createoreexcavation:drilling', output: (o.out || [{ id: item }]), ticks: Math.round((o.ticks || 400) * BSD.drill), stress: o.stress || 112, veinId: 'bottledsun:vein/' + id, drill: o.drill ? { tag: o.drill } : { tag: 'createoreexcavation:drills' }, priority: 0 }).id('bottledsun:drilling/' + id)
   }
   vein('deep', 'Deep Vein', 'bottledsun:core_sample', { salt: 70010001, spacing: 24, ticks: 600, stress: 64 })
   vein('certus', 'Certus Quartz', 'ae2:certus_quartz_crystal', { salt: 70010002 })
@@ -23,7 +23,7 @@ ServerEvents.recipes(event => {
   ;[['iron', 'minecraft:raw_iron', 400, 70020001], ['copper', 'minecraft:raw_copper', 400, 70020002], ['zinc', 'create:raw_zinc', 400, 70020003], ['coal', 'minecraft:coal', 200, 70020004], ['gold', 'minecraft:raw_gold', 500, 70020005], ['redstone', 'createoreexcavation:raw_redstone', 500, 70020006], ['lapis', 'minecraft:lapis_lazuli', 400, 70020007], ['diamond', 'createoreexcavation:raw_diamond', 1200, 70020008]].forEach(v => {
     event.remove({ id: 'createoreexcavation:ore_vein_type/' + v[0] }); event.remove({ id: 'createoreexcavation:drilling/' + v[0] })
     let nm = v[0].charAt(0).toUpperCase() + v[0].substring(1)
-    vein(v[0], nm, v[1], { salt: v[3], ticks: v[2], spacing: v[0] === 'diamond' ? 64 : 40, stress: v[0] === 'diamond' ? 256 : 128 })
+    vein(v[0], nm, v[1], { salt: v[3], ticks: v[2], spacing: v[0] === 'diamond' ? 64 : 40, stress: v[0] === 'diamond' ? 256 : 112 })
   })
 })
 ServerEvents.tags('item', e => {

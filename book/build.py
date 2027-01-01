@@ -2,6 +2,7 @@ import sys,os,json,hashlib,re,random
 HERE=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,HERE); os.chdir(os.path.dirname(HERE))
 import dsl,ch_a,ch_b,ch_c,ch_d,ch_e,ch_f,ch_k,ch_m,ch_z
 CH=dsl.CH
+from icons import ICON
 main=[c for c in CH if c["group"]=="main"]; side=[c for c in CH if c["group"]!="main"]
 CH[:]=main+side; OUT="overrides/config/ftbquests/quests/"
 def hid(s):
@@ -58,18 +59,22 @@ for c in CH:
     for k in by: dep(k)
     lay={}
     for k in by: lay.setdefault(depth[k],[]).append(k)
-    pos={}
+    pos={}; stepped=any(q.get("step") for q in qs); X=0; last=None
+    size=lambda k: float(by[k]["size"] or 1)
     for d in sorted(lay):
         ks=lay[d]
         def bary(k):
             ps=[pos[x][1] for x in by[k]["deps"] if x in pos]; return sum(ps)/len(ps) if ps else 0
         want={k:bary(k) for k in ks}
         ks.sort(key=lambda k:(want[k],by[k]["opt"]))
-        gap=1.9; n=len(ks)
+        gap=1.3 if c["key"]=="start" else 1.5 if stepped else 1.9; n=len(ks)
         ys=[]
-        for k in ks: ys.append(max(want[k],ys[-1]+gap) if ys else want[k])
+        for i,k in enumerate(ks): ys.append(max(want[k],ys[-1]+max(gap,(size(k)+size(ks[i-1]))/2+0.4)) if ys else want[k])
         sh=sum(ys)/n-sum(want.values())/n
-        for k,y in zip(ks,ys): pos[k]=(d*2.4,round(y-sh,2))
+        wide=max(size(k) for k in ks)
+        if last is not None: X+=max(1.7,(wide+last)/2+0.6) if stepped else 2.4
+        last=wide
+        for k,y in zip(ks,ys): pos[k]=(round(X,2),round(y-sh,2))
     # wrap wide side books: fan out roots with many children is fine
     qout=[]
     lang[f"chapter.{hid('ch/'+c['key'])}.title"]=c["title"]; lang[f"chapter.{hid('ch/'+c['key'])}.chapter_subtitle"]=[c["sub"]]
@@ -82,18 +87,30 @@ for c in CH:
         if deps: o["dependencies"]=[hid("q/"+d) for d in deps]
         if q["anydep"]: o["dependency_requirement"]="one_completed"
         if q["opt"] or c["group"]=="side": o["optional"]=True
-        if q["shape"]: o["shape"]=q["shape"]
+        # one shape, one meaning: gear = Core or milestone, diamond = factory order, hexagon = main path, circle = optional
+        if q["shape"] in("gear","diamond"): o["shape"]=q["shape"]
         elif q["opt"]: o["shape"]="circle"
+        elif c["group"]=="main": o["shape"]="hexagon"
+        elif q["shape"]: o["shape"]=q["shape"]
         if q["size"]: o["size"]=float(q["size"])
         if q["repeat"]: o["can_repeat"]=True
+        # side books, and the chapters after the first ending, turn up when you get to them
+        own={x["key"] for x in qs}
+        if any(d not in own for d in deps) and (c["group"]=="side" or c["key"] in("ch10","ch11","ch12","dark")): o["hide_until_deps_complete"]=True
+        q["icon"]=q["icon"] or ICON.get(q["key"])
+        if not q["icon"] and isinstance(q["tasks"][0],tuple) and q["tasks"][0][0]!="look": err.append(w+": no icon, it would show wheat or a grey tick")
+        if q["icon"] and q["icon"] not in ids: err.append(w+": no icon item "+q["icon"])
         if q["icon"]: o["icon"]=item(q["icon"]); 
         ts=[]
         for n,t in enumerate(q["tasks"]):
             tid=hid(f"t/{q['key']}/{n}")
             if isinstance(t,tuple):
                 if t[0]=="check": ts.append({"id":tid,"type":"checkmark"}); lang[f"task.{tid}.title"]=t[1]
-                elif t[0]=="adv": ts.append({"id":tid,"type":"advancement","advancement":t[1],"criterion":""}); lang[f"task.{tid}.title"]=t[2]
-                elif t[0]=="kill": ts.append({"id":tid,"type":"kill","entity":t[1],"value":L(t[2])})
+                elif t[0]=="adv": ts.append({"id":tid,"type":"advancement","advancement":t[1],"criterion":"","icon":item(q["icon"] or parse(next(x for x in q["tasks"] if isinstance(x,str)))[1][0])}); lang[f"task.{tid}.title"]=t[2]
+                elif t[0]=="look":
+                    if t[1] not in ids: err.append(f"{w}: no block {t[1]}")
+                    ts.append({"id":tid,"type":"observation","timer":L(0),"observation_type":"block","to_observe":t[1],"icon":item(t[1])}); lang[f"task.{tid}.title"]=t[2]
+                elif t[0]=="kill": ts.append({"id":tid,"type":"kill","icon":item(q["icon"]),"entity":t[1],"value":L(t[2])})
                 elif t[0]=="fe": ts.append({"id":tid,"type":"forge_energy","value":L(t[1]),"max_input":L(2000000000)}); TASKID[t[2]]=int(tid,16)
                 continue
             cnt,al,cons,_=parse(t)
@@ -140,9 +157,16 @@ if __name__=="__main__":
     open(OUT+"chapter_groups.snbt","w").write(snb({"chapter_groups":[{"id":groups["main"]},{"id":groups["side"]}]})+"\n")
     lang[f"chapter_group.{groups['main']}.title"]="&6The Works"; lang[f"chapter_group.{groups['side']}.title"]="&bSide Books"
     for n,c in enumerate(CH):
-        open(OUT+f"chapters/{n:02d}_{c['key']}.snbt","w").write(snb({"default_hide_dependency_lines":False,"default_quest_shape":"","filename":f"{n:02d}_{c['key']}","group":groups[c["group"]],"icon":item(c["icon"]),"id":hid("ch/"+c["key"]),"order_index":n,"quest_links":[],"quests":c["_out"]})+"\n")
+        open(OUT+f"chapters/{n:02d}_{c['key']}.snbt","w").write(snb({"default_hide_dependency_lines":False,"default_quest_shape":"","filename":f"{n:02d}_{c['key']}","group":groups[c["group"]],"icon":item(c["icon"]),"id":hid("ch/"+c["key"]),"order_index":n,"quest_links":[],"quests":c["_out"],"autofocus_id":hid("q/"+(min(c["_pos"],key=lambda k:abs(c["_pos"][k][0]-5)+abs(c["_pos"][k][1])*.5) if any(q.get("step") for q in c["q"]) else c["q"][0]["key"]))})+"\n")
     open(OUT+"lang/en_us.snbt","w").write(snb(dict(sorted(lang.items())))+"\n")
     os.makedirs("overrides/kubejs/config",exist_ok=True); json.dump({"quests":[hid("q/"+q["key"]) for c in CH for q in c["q"] if any(isinstance(t,tuple) and t[0]=="kill" for t in q["tasks"])]},open("overrides/kubejs/config/bottledsun_kills.json","w"),indent=1)
+    goal=[q for c in CH if c["group"]=="main" and c["key"] not in("ch10","ch11","ch12","dark") for q in c["q"] if not q["opt"] and q["key"] not in("howto","jei","bottle0")]
+    # n = what comes straight after a step. If any of that is done, the step is behind you
+    after={}
+    for i,q in enumerate(goal):
+        if not q["anydep"] and not (q.get("step") and all(isinstance(t,tuple) and t[0]=="check" for t in q["tasks"])):
+            for d in q["deps"]: after.setdefault(d,[]).append(str(i))
+    json.dump({"list":[dict({"id":hid("q/"+q["key"]),"k":q["key"],"t":{"welcome":"open the quest book"}.get(q["key"],q["title"])},**({"n":" ".join(after.get(q["key"],[]))} if q.get("step") else {})) for q in goal]},open("overrides/kubejs/config/bottledsun_goal.json","w"),indent=1)
     print("quests",sum(len(c["q"]) for c in CH)); print("ERRORS",len(err)); [print("  ",e) for e in err]; print("TIER WARNINGS",len(soft)); [print("  ",e) for e in soft]
 if __name__=="__main__":
   os.makedirs("reviews",exist_ok=True)

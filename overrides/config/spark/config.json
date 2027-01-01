@@ -1,0 +1,5 @@
+{
+  "_header": "spark configuration file - https://spark.lucko.me/docs/Configuration",
+  "_why": "The background profiler crashes the game on Macs. /spark tps still works.",
+  "backgroundProfiler": false
+}

@@ -17,6 +17,10 @@
 			y: 0.0d
 			optional: true
 			shape: "hexagon"
+			icon: {
+				count: 1
+				id: "create:wrench"
+			}
 			tasks: [
 				{
 					id: "3831EABDBDD2A823"
@@ -42,6 +46,10 @@
 				"396C339ACB7702A0"
 			]
 			optional: true
+			icon: {
+				count: 1
+				id: "create:stressometer"
+			}
 			tasks: [
 				{
 					id: "198FDDA311FCE123"
@@ -67,6 +75,10 @@
 				"339C172ED34A70B7"
 			]
 			optional: true
+			icon: {
+				count: 1
+				id: "create:cogwheel"
+			}
 			tasks: [
 				{
 					id: "3FCC424BC6295145"
@@ -96,12 +108,16 @@
 		}
 		{
 			id: "11244DFCC1716DC1"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: -3.8d
 			dependencies: [
 				"37144837BCC3FF9E"
 			]
 			optional: true
+			icon: {
+				count: 1
+				id: "create:precision_mechanism"
+			}
 			tasks: [
 				{
 					id: "16CB48BF76379E8C"
@@ -128,6 +144,10 @@
 				"396C339ACB7702A0"
 			]
 			optional: true
+			icon: {
+				count: 1
+				id: "ae2:fluix_glass_cable"
+			}
 			tasks: [
 				{
 					id: "1C453DDF57D23861"
@@ -154,6 +174,10 @@
 				"396C339ACB7702A0"
 			]
 			optional: true
+			icon: {
+				count: 1
+				id: "sta:geiger_counter"
+			}
 			tasks: [
 				{
 					id: "397DCF280C76C2CD"
@@ -189,6 +213,10 @@
 				"39C9CD12C906878B"
 			]
 			optional: true
+			icon: {
+				count: 1
+				id: "sta:control_rod"
+			}
 			tasks: [
 				{
 					id: "12D26967C6E797F4"
@@ -214,6 +242,10 @@
 				"396C339ACB7702A0"
 			]
 			optional: true
+			icon: {
+				count: 1
+				id: "minecraft:ice"
+			}
 			tasks: [
 				{
 					id: "1997BB86A30A01C5"
@@ -240,6 +272,10 @@
 				"396C339ACB7702A0"
 			]
 			optional: true
+			icon: {
+				count: 1
+				id: "tfmg:crude_oil_bucket"
+			}
 			tasks: [
 				{
 					id: "3ECDA84071F4381C"
@@ -259,4 +295,5 @@
 			]
 		}
 	]
+	autofocus_id: "396C339ACB7702A0"
 }

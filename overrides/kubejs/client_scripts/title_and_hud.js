@@ -74,10 +74,14 @@ const bsDrawHud = ev => {
   }
   if (!home || bsHud.sun && bsHud.calm) { if (bsHud.goal) bsText(g, f, bsHud.goal, 5, y, 0xFFD25A | 0); return }
   bsText(g, f, 'Air: ' + BSN[bsHud.smog], 5, y, BSL[bsHud.smog] | 0)
-  if (!bsHud.calm) g.fill(5, y + 10, 65, y + 13, 0x90000000 | 0)
-  if (!bsHud.calm) g.fill(5, y + 10, 5 + Math.round(60 * Math.min(100, bsHud.threat) / 100), y + 13, (bsHud.raid > 0 ? 0xFFFF3030 : 0xFFFF9A3D) | 0)
+  let near = !bsHud.calm && (bsHud.threat > 0 || bsHud.raid > 0 || bsHud.eta > 0 && bsHud.eta < 100)   // an empty bar with no name helps nobody
+  if (near) g.fill(5, y + 10, 65, y + 13, 0x90000000 | 0)
+  if (near) g.fill(5, y + 10, 5 + Math.round(60 * Math.min(100, bsHud.threat) / 100), y + 13, (bsHud.raid > 0 ? 0xFFFF3030 : 0xFFFF9A3D) | 0)
   let extra = bsHud.raid > 0 ? 'Raiders: ' + bsHud.raid : (bsHud.waste > 0 ? 'Waste: ' + bsHud.waste : '')
-  if (bsHud.raid < 1 && bsHud.eta > 0 && bsHud.eta < 100) bsText(g, f, '~' + bsHud.eta + 'm', 69, y + 7, 0xBBBBBB | 0)
+  if (bsHud.raid < 1 && bsHud.eta > 0 && bsHud.eta < 100) bsText(g, f, 'raid in ~' + bsHud.eta + ' min', 69, y + 7, 0xBBBBBB | 0)
   if (extra) bsText(g, f, extra, 5, y - 11, (bsHud.raid > 0 ? 0xFF6B4A : 0x9BE37C) | 0)
   if (bsHud.goal) bsText(g, f, bsHud.goal, 5, y - (extra ? 22 : 11), 0xFFD25A | 0)
 }
+
+// "New Recipes Unlocked" pops up for every item in a pack this size and covers what you are crafting
+NativeEvents.onEvent('net.neoforged.neoforge.client.event.ToastAddEvent', ev => { if (/RecipeToast/.test(String(ev.getToast()))) ev.setCanceled(true) })

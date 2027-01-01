@@ -1,0 +1,347 @@
+=== yellow | 6. Yellowcake | Uranium, and how not to get sick from it
+--- geiger | Geiger counter | Do this before you touch any uranium
+A &bGeiger counter&r tells you how much radiation there is where you're standing. A &bdosimeter&r tells you how much you've had in total.
+Slow clicks are fine. If it's one long buzz, walk away.
+To stay safe, keep your distance, put something thick between you and it, and don't keep fuel near your bed.
+If yours only goes up to 3.6, get a better one.
+--- hazmat | Hazmat suit | Stops dust, not rays
+The suit keeps radioactive dust off you and filters your air. It does &cnothing&r about radiation coming straight at you from fuel or waste. For that you need iron or concrete in between.
+--- uranium | Uranium, fluorite and zirconium | You need all three
+All three are in the ground as normal ore, and each has an endless vein that needs a &bdiamond drill&r.
+A chest doesn't block radiation, so don't store uranium where you sleep.
+--- cake | Yellowcake | Refined uranium
+Heat the uranium solution in a mixer until it turns to powder.
+The game lets you eat it, but don't. Feed it to a blaze burner instead and it gets as hot as it would on blaze cake.
+--- fluoride | Fluoride | Goes in the centrifuge with the yellowcake
+This is what's left when you wash crushed fluorite. You need one for each yellowcake.
+--- centrifuge | Centrifuge | Separates out the useful uranium
+Open the lid, put yellowcake and fluoride in, and close it. It won't run below &b32 RPM&r.
+You get &buranium hexafluoride&r and some &bnuclear waste&r. It stops if either one isn't taken out.
+--- cascade | Enrichment | Run it through again, three times
+A reactor wants about &b3%&r uranium-235, and the first run only gets you to 1.08%.
+Put the result through another centrifuge. Two go in and one better one comes out. After three more runs you're at &b3.54%&r.
+Different grades don't stack, so give each step its own belt.
+--- waste | Nuclear waste | Keep it, you'll need it later
+Store it in a &bwaste drum&r, which holds 2,048. Put concrete around it and keep it away from your house.
+Don't throw any out. In chapter 8 it turns into polonium.
+--- pellet | Fuel pellets | Press them from the enriched uranium
+Put the oxide powder under a press.
+A real one is about as big as the end of your finger, and has as much energy in it as a tonne of coal.
+--- rod | Fuel rods | Pellets inside zirconium
+A new rod is only slightly radioactive, so you can carry it. A used one will kill you.
+The next Core takes any grade of rod, so save the good ones for the reactor.
+--- core6 | Fissile Core | The end of chapter 6
+You get &bthree&r per run on Medium, because the reactor uses a few.
+--- order6 | The yellow order | Yellowcake, zirconium and plastic
+Most of this comes from drills, so if it's going slowly, add more drills.
+&aReward for finishing:&r you can &6fly&r anywhere within 160 blocks of the Bottle.
+
+=== atom | 7. Split the Atom | Build a nuclear reactor
+--- plan | How the reactor works | Please read this one
+The reactor has &bthree loops of water&r, and they must never touch each other.
+&61. Hot loop:&r the reactor heats water. Heat pipes carry it to a tank and back. That tank is your steam generator.
+&62. Steam loop:&r steam from the tank spins a turbine, turns back to water in the condensers, and gets pumped back to the tank.
+&63. Cooling loop:&r cold water keeps the condensers cool.
+Water only moves if a &bpump&r pushes it. Steam moves by itself.
+&cBuild it at least 80 blocks from your base&r and back up your world before you turn it on.
+@ I've backed up my world
+--- vat | The reactor vessel | A big steel pot
+Build a floor, walls and a lid out of steel vats. It's a square with the corners cut off, with a space inside that's &b1 to 5 blocks&r from middle to edge, and walls 4 to 32 tall. The smallest one is &b90 blocks&r, which is six Cores. Keep them all on you until this quest ticks, then build.
+Click a vat onto the top of a wall and it lays the whole ring for you. When the shape is right, red and blue nozzles show up on the sides.
+You can swap any wall block for &breactor glass&r.
+--- rods | Control rods | They turn the reactor down
+Only fuel rods and control rods can go inside the vessel. Stack them in columns.
+&cA control rod has to be touching the fuel before you add water.&r Without one the reactor blows up in about 45 seconds.
+Two rods beside a fuel rod turn it off. One halves it. Fix one in place for good, and hang the rest from a rope pulley through a &bcontrol rod guide&r in the lid. Lift those when you want more power. &cNever lift all of them.&r
+The first reactor, in 1942, had a man standing by the rope with an axe. You can use redstone.
+--- press7 | Pressuriser | Stops the hot water boiling
+Put it on the hot side of the first loop and run it at about &b170 RPM&r.
+At 155 it's barely enough. At 192 you get 15 MPa, and that's where the tanks burst.
+Power it from something that &nisn't&r the reactor. If the reactor powers it and something hiccups, you lose both.
+--- primary | The hot loop | Reactor to tank and back
+Run heat pipes from a &cred&r nozzle to a &breinforced tank&r, then back from the tank to a &9blue&r nozzle on a &bdifferent side&r. Put one pump in it, pointing the way round.
+The pipe going out and the pipe coming back can't touch each other, or no heat gets to the tank. This is the most common mistake.
+The tank also needs water pumped into it from the steam loop. Use &breinforced&r pipes everywhere, because normal ones burst.
+--- turbine | Turbine | Steam in, rotation out
+Put everything in one straight line: guide vanes, stage, guide vanes, stage. High pressure first, then low pressure. Right-click the line with &bsteel casing&r to cover it, one for each block.
+Steam goes in the top and leaves underneath, so the condensers go there. Pump the water they make back to the tank.
+--- tower | Cooling tower | Or use a lake
+Put basins on the floor with a spray above each, and build a tall open shell around them. What comes out of the top is only steam.
+If you're near a lake, just pump cold water from there. Either way the cold loop needs two pumps, one going in and one coming out.
+--- generator | Generators | Where your FE comes from
+A generator makes &bFE&r, at 0.125 for each SU. Bigger ones waste less. &bAccumulators&r store 2 million FE per block. Insulate your cables, because bare ones hurt.
+The next quest tries it on a low pressure stage. The high pressure parts need blaze cake heat to turn.
+--- control | Control room | Screens and alarms
+A System Link on the reactor sends its numbers to gauges and readout screens. Annunciator panels light up when something's wrong.
+Put a comparator on a gauge so the control rods drop when it gets too hot. It's worth doing before you need it.
+--- critical | Turn it on | Check these first
+Is a control rod touching the fuel? Is the lid on? Is the pressuriser running on its own power? Are the loops separate, with a pump in each and two in the cold one?
+Then pump water into a blue nozzle. When the water glows &bblue&r, it's running. The rewards include &bCherenkov Crystals&r, which the next Core needs.
+The quest counts if you're within &b48 blocks&r. Stand behind something thick.
+@ Be nearby when a reactor lights up
+--- respare | Lost your crystal? | Get another one here
+The next Core uses a Cherenkov Crystal and gives it back. If yours is gone, click for a new one as often as you like.
+@ I need another
+--- spent | Used fuel | Much worse than new fuel
+A rod lasts about 30 in-game days. When it comes out it's extremely radioactive, and a few minutes next to one will kill you.
+Move it with arms or contraptions, and leave it deep under water for half an hour.
+--- core7 | Critical Core | The end of chapter 7
+The Cherenkov Crystal goes in a deployer like everything else, and you &bget it back&r every time. You get two Cores per run on Medium.
+--- order7 | The casing order | Steel casings, processors and a lot of steel
+Diamonds from a drill come up raw, so cut them with a mechanical saw first. A &bGrade A Chip&r counts as a processor here, if you've built that line from the Long Lines book.
+&aReward for finishing:&r you run faster, and mining drones can fly.
+
+=== physics | 8. New Physics | Mekanism, polonium and lasers
+--- infuser | Metallurgic infuser | Welcome to Mekanism
+It puts redstone, carbon or diamond into metals. Every Mekanism machine starts from what this makes.
+These machines run on FE, so your base needs some first.
+--- circuits | Circuits and alloys | You'll need a lot of these
+A basic circuit is made in the infuser too, from osmium and redstone.
+Every better circuit and alloy is built on these two, so set them both up in autocrafting now.
+--- mekcasing | Mekanism steel casing | Check you've got the right one
+This is the grey one from Mekanism. One Core makes &beight&r.
+--- enrich | Enrichment chamber and crusher | You'll use both all the time
+The enrichment chamber gets more out of things. An ore block becomes two dusts, and a diamond becomes an enriched diamond that goes much further.
+The crusher grinds things to dust.
+--- ultimate | Ultimate circuit | The best one
+An elite circuit and two atomic alloy. If you're running out of diamonds, check you're &benriching&r them before they go in the infuser, because they go eight times as far.
+There's a shortcut in the Long Lines book. One &bGrade A Chip&r makes an elite circuit, and two make an ultimate.
+--- x5 | Five ingots from one ore | You don't need this
+Mekanism's longest ore line turns one &bore block&r into five ingots. Raw ore gets a bit over three, so mine with Silk Touch. It takes about nine machines and several acids.
+Your drills never run out, so this is just for fun.
+--- hdpe | HDPE | Mekanism's own plastic
+Put two of your plastic sheets in an enrichment chamber for one HDPE. That's the easy way.
+--- sna | Solar neutron activator | Slow, so build a few
+Waste goes in as a gas and comes out as &bpolonium&r. It also turns &blithium into tritium&r, which you'll need next chapter.
+It only works in daylight, under open sky.
+--- polonium | Polonium | From the waste you kept
+Pipe the polonium into the reaction chamber with fluorite dust and water.
+&cThe chamber makes spent waste too&r, and that goes to your &bradioactive waste barrel&r. If it fills up everything stops, and if you break a full pipe it leaks radiation.
+The Core only needs one pellet. The fusion reactor needs about &b44 more&r. Leave it running. A second oxidizer halves the wait.
+--- laser | Lasers | To start the fusion reactor
+A &blaser amplifier&r stores up power and fires it all at once. The fusion reactor needs &b1 GJ&r in one shot, which is &b400 million FE&r.
+Two lasers charge it in about 8 minutes. The next Core uses up an amplifier, so make &btwo&r.
+--- wind | Wind and solar | Quiet, but not much power
+They look good on a hill. Don't try to run a factory off them.
+--- suit | MekaSuit | The best armour in the pack
+It flies, blocks radiation and feeds you. It's expensive. Add modules to it at a Modification Station.
+--- core8 | Plasma Core | The end of chapter 8
+You need one now. You'll need more later, for the Collider and for the last chapter, and each one takes another Seal VII.
+When the Intake has no order to fill, right-click it until it says Seal VII, which is the casing order.
+--- order8 | First Light | A bit of everything you've ever made
+If you took an old line apart, you'll need it back. It wants steel casings as well, 240 on Medium. &bGrade A&r and &bGrade B&r chips count as basic circuits.
+When it's all running at once, take a screenshot.
+&aReward for finishing:&r you can fly anywhere in the Overworld. The seal also makes the fusion reactor's controller.
+
+=== sun | 9. A Small Sun | Build a fusion reactor and light it
+--- deut | Deuterium | You'll need a separator
+The pump brings up &bheavy water&r now it's got a filter. An &belectrolytic separator&r gets the deuterium out of it.
+--- trit | Tritium | Three ways to get it
+&bLithium from a vein&r is the easiest if you haven't been to the Moon. The line goes oxidizer, solar neutron activator, tank, with tubes in between. If you used that activator for waste, dump what's in it first.
+&bLithium from brine&r goes through the same line. You evaporate the brine to get it.
+&bHelium-3&r comes from crushing moon sand, and only needs an oxidizer. No activator.
+@ Tritium's coming out
+--- dt | Fuel for the reactor | And a little gold can to start it
+A &bhohlraum&r is the little gold can that gets the reactor started. You fill it from a &bchemical infuser&r. (The name's German for "hollow space".)
+To keep it running, &bpipe deuterium and tritium in separately&r. The reactor mixes them.
+Store about &b70,000 mB of each&r (a bucket is 1,000) before you light it. That's about 70 lithium ingots. If either runs out, the reactor goes out.
+--- frames | The reactor frame | A 5x5x5 box with the corners missing
+Each face is a diamond with rows of 1, 3, 5, 3 and 1. Frames go around the edge and the five blocks in the middle can be glass, ports or adapters. That's 36 frames and 30 middle blocks. Leave the inside empty.
+&bThe controller goes in the middle of the top face.&r Hold W on it to see the shape.
+&cBuild it in the Overworld&r, or the ending won't happen.
+--- ports | Ports and controller | Fuel in, power out
+Use two or three &bfusion ports&r. Sneak and right-click one with the configurator (it's in the rewards) to set it to output.
+Put a &blaser focus matrix&r in one side. That's the block the laser has to hit.
+--- ignite | Light it | Get ready first
+Is the fuel piped in? Is there a full hohlraum in the controller? Is the amplifier charged to 1 GJ and pointing at the focus matrix? Is the injection rate on 2? (It's on the controller's screen.)
+Then fire the laser. It has to get to &b100 million degrees&r, nearly seven times hotter than the middle of the Sun.
+A minute after it lights, everyone who ever worked here comes back. That's three waves of them, so &chave your guns loaded&r. With Combat off they just come to watch.
+Take the screen from this quest, right-click it, pick the one marked &bFill the jar&r and put it against the output port.
+@ Have a fusion reactor burning nearby
+--- bottle | Fill the jar | 25 billion FE
+Push &625 billion FE&r into the screen. It takes it as fast as you can send it.
+Turn the injection rate up to about &b20&r and it takes &babout six minutes&r. On 2 it takes ages.
+One water wheel could do it too, in a year and a half.
+--- epilogue | The lights come on | You did it
+Every window in the valley lights up. The smog clears, and the night shift goes home.
+You've got a star in a jar. It's a real block, so put it somewhere good.
+That's the end of the main story, and it's a fine place to stop. If you want more, chapter 10 is open, and it goes a long way. If you miss the fighting, type &b/encore&r.
+@ The end, for now
+
+=== ch10 | 10. The Quiet Kind | Antimatter
+--- am0 | What's next | Antimatter
+There are four more chapters. You'll make antimatter, visit the crater, put solar panels around the real sun, and then relight eight dead ones.
+Antimatter comes first, and you need a special machine to make it.
+Two side books open now. &bThe Collider&r is another way to make antimatter. &bLiving Computers&r makes the Books of Answers you'll need in chapter 12.
+--- o9 | The quiet order | For Seal IX
+HDPE, atomic alloy, steel, precision mechanisms, zirconium and electron tubes. The seal opens the way to the crater.
+While it fills, go looking for the lost notes in the next chapter. One set is in orbit, so if you've never built a rocket, start on that now.
+With Combat on, raids start again once you finish it, and they're better armed.
+&aReward for finishing:&r you break blocks 50% faster.
+--- am_cas | Phase Shifter casing | Made with your sun
+SPS casings (SPS is short for Supercritical Phase Shifter) are crafted with the Bottled Sun in the grid. You get it back every time.
+Make 72 in all. Twelve of them get used up in the ports, so the quest only asks for 60.
+If you lose your sun, &b/swarm jar&r sells you another for 10 tokens.
+--- am_sps | The Phase Shifter | Turns polonium into antimatter
+A hollow ball, 7 blocks wide. Casings go on the edges, structural glass and ports go in the faces, and the corners stay empty.
+Put a &bSupercharged Coil&r inside, touching a port, and send power to that port. Polonium goes into a second port and antimatter comes out of a third one set to output.
+Don't stand inside it.
+--- am_pel | An antimatter pellet | From either machine
+&aPick one:&r the Phase Shifter or the Collider.
+With the Phase Shifter, turn the gas into a pellet in a &bChemical Crystallizer&r. One oxidizer feeding it makes a pellet about every 20 minutes on Medium. Add more oxidizers or speed upgrades if you want them faster. It uses a huge amount of power.
+
+=== ch11 | 11. Revision Eight | Go to the crater
+--- c11 | The Crater Gate | To where the last one blew up
+Seal IX, 4 &bPressure Alloy&r, 2 titanium sheets and 2 netherite scrap, on mechanical crafters. The alloy starts as nodules from the Deep, and the Long Lines book shows how.
+Place the gate and right-click it.
+--- c_suit | Wear a full suit | All four pieces
+The purple &5dose&r bar goes up for every piece you're not wearing. Either mod's hazmat suit works, and so does a MekaSuit.
+It goes back down near the gate.
+--- c_grav | Low gravity | And sometimes none
+You're very light here. Every three minutes you weigh nothing at all for a bit, and you get ten seconds of warning.
+If you fall off the edge, something throws you back to the gate.
+@ I fell off
+--- c_glass | Crater glass | From the green seams
+This used to be sand, until the explosion. You'll turn it into parts for the next chapter with the &bTrinity line&r in the Long Lines book.
+--- c_n | Four sets of notes | Find what the others wrote down
+&bThree&r is in the Underworks. &bFive&r is in the Deep. &bSeven&r is on the orbital station. &bEight&r is here in the Crater, in the chest beside Revision Eight.
+&b/notes&r shows what you're missing and where to look. You need a rocket and a space suit for the station, and the &bUpwards&r book covers both.
+If you lose a set you've already found, a copy costs two tokens.
+--- c_core | Revision Eight | It's still trying to finish
+It's in the middle of the ring. Touch it.
+It pulses three times. With Combat on, each pulse wakes some Echoes, who used to work here, and they attack. With it off, just stay close until it's done.
+
+=== ch12 | 12. The Other Sun | Put solar panels around the sun
+--- sw0 | Revision Ten | One page and an arrow
+It's a drawing of the sun with an arrow pointing at it, and it says &6"just use that one"&r.
+So you're going to put solar panels around the sun. All of it.
+Start making &bBooks of Answers&r today. The guns, the receiver and the whole last chapter use them, 15 in total. The Living Computers book has two ways to make them, and both are slow.
+--- o10 | The sky order | For Seal X
+This one takes aluminium, silicon, titanium, plastic, steel and advanced circuits. Build these lines to last, because the swarm needs the same things for hours.
+Each gun uses up a Seal X, so let the Intake make some spares.
+&aReward for finishing:&r you jump higher.
+--- sw_beam | Beams | What the sails hang on
+Each &bbeam&r holds six sails. If there's no beam up there with space on it, the gun won't fire sails at all, so always send beams first.
+The whole swarm takes 4,000 beams on Medium and half that on Easy. That's 125 Pressure Alloy and 500 titanium sheets.
+--- sw_sail | Solar sails | Eight from one sheet of plastic
+One plastic sheet, two silicon, two aluminium sheets and two glass panes. AE2 can make these for you while you do something else.
+Pack them eight to a &bpackage&r. A package goes in the gun as one item, so it's eight times faster than loose ones.
+--- sw_gun | The railgun | Fires them at the sun
+Each one takes a Seal X, an antimatter pellet, a Pressure Alloy and a &bBook of Answers&r.
+Place the &bRail Ejector controller&r with a clear 3x3x3 around it and open sky above. It builds itself.
+Items go in from &bunderneath&r, with an AE2 export bus or a Mekanism transporter. Hoppers can't push up. Power goes in underneath too, up to 256,000 FE a tick.
+A gun fires beams or sails, not both, so build two. They need a &bchunk loader&r if you're going to leave.
+--- sw_wx | When it can't fire | Night, rain and noon
+It stops at night, in the rain, and for a while when the sun is straight overhead.
+Sleep through the nights and it goes nearly twice as fast. &b/swarm&r shows how far you are and what's holding it up.
+@ Okay
+--- sw_5 | 5 percent | Look up
+There's a strip of blue across the edge of the sun. You put that there.
+@ The swarm is at 5%
+--- sw_ray | Ray receiver | Power from the swarm
+It catches what the swarm sends down and gives it out of the bottom. It needs a clear 3x3, six blocks high, with open sky.
+Even at 1% you get 480,000 FE a tick.
+--- sw_25 | 25 percent | People have noticed
+Mornings are getting a bit darker, and the Lower Halden Parish Council has written to you about its tomatoes. It'll write again. &b/swarm letters&r turns off the letters and the dark mornings.
+&aYours to keep:&r you can fly in every world the swarm reaches.
+@ The swarm is at 25%
+--- sw_50 | 50 percent | Halfway
+With Combat on, two waves attack the next evening. With it off, spare parts fall out of the sky.
+At 75% something else falls out. You can start the next chapter with it while the rest goes up.
+@ The swarm is at 50%
+--- sw_100 | All of it | You own the sun
+Halden Works tried eight times to build a sun small enough to keep. You went and got the big one.
+@ The swarm is complete
+
+=== dark | 13. The Long Dark | Light eight dead suns
+--- ld_heart | The Swarm Heart | It fell off at 75 percent
+You need this to craft everything in this chapter, and you get it back each time.
+Don't put it in the Surplus Bin. If you lose it, type &b/stars heart&r.
+--- ld_gate | The Star Gate | Nine wide and nine tall
+All eight of the old suns went out, and they all ended up in the same place. This takes you there.
+It costs two Books of Answers and a Plasma Core. Put it somewhere with space, then walk through.
+--- ld_arrive | The Long Dark | Eight dead suns
+There's one island for each revision. The Sling Pads around the edge throw you to them.
+Each island has an old terminal. Read them.
+Work on two suns at once. Number Seven only eats when another one is eating, and it gives you flight here, so do it early.
+@ Step through the Star Gate
+--- ld_dock | Ignition dock | Wakes a sun up
+Right-click a Broken Dock with this and that sun tells you what it wants.
+You'll make nine in total, and each takes a Book of Answers.
+--- ld_uplink | Star Uplink | Sends items straight to the suns
+It works like the Intake. Put it on a 3x3 of barrels, run belts in, and give it a lot of power. Whatever you put in goes to the suns, even when you're not there.
+It needs a &bchunk loader&r, and so do the lines that feed it.
+--- ld_star | A star in a jar | One for each sun
+Put an Empty Star Jar under a Tesla Coil with plenty of power and wait a few minutes.
+When a sun's order is full, use one of these on it by hand to light it.
+--- ld_1 | Revision One: the Anchor | Iron
+They tried to burn iron, and it just got heavier. It pulls you in when you're close, so sneak when you feel it.
+It wants metal, and lots of it. Anything on its list that you throw off the edge counts one and a half times.
+&aYours to keep:&r five more hearts, and nothing knocks you back.
+--- ld_2 | Revision Two: the Slick | Oil and plastic
+Click the dock to feed it faster. Every bite adds pressure, so open the vents before it gets to 100.
+&aYours to keep:&r fire and lava don't hurt you.
+--- ld_3 | Revision Three: the Cold Furnace | Fuel
+This one gave all its heat to the Underworks. That's why it's so hot down there. It won't eat while it's cold, so keep sending it Cinder, Blaze Cakes or Coal Coke. When it's hot it eats three times as fast. What it really wants is chemicals.
+&aYours to keep:&r you never get hungry and never freeze.
+--- ld_4 | Revision Four: the Clerk | Circuits
+A computer ran this one. One day it asked what the light was for, and nobody could tell it.
+It wants circuits. Sometimes it crashes. To restart it, light all nine lamps on the floor. Each lamp also flips the ones next to it. Or just wait five minutes.
+&aYours to keep:&r you break blocks twice as fast and reach further.
+--- ld_5 | Revision Five: the Tide | Things from the sea
+The sea got in, and it's been going up and down ever since. Every other minute the ceiling becomes the floor.
+After each turn, open the valve at the end you landed on. It eats four times as fast.
+&aYours to keep:&r you can breathe underwater and swim fast.
+--- ld_6 | Revision Six: the Metronome | Click on the thump
+It goes tick, tick, tick, thump. Click the dock on the thump. Each one you hit in a row feeds it more, up to five. A redstone pulse on the thump works too.
+&aYours to keep:&r &b/stars dawn&r sets the time. So do noon, dusk and midnight.
+--- ld_7 | Revision Seven: the Lonely One | It won't eat alone
+Nothing went wrong with this one. Everyone went home, and it stopped.
+It only eats while another sun is being fed too, or while you're standing next to it. It wants Martian steel, and tungsten from Mercury or the Collider, so you need to have been to Mars.
+&aYours to keep:&r you can fly here, and &b/stars go&r takes you to any sun.
+--- ld_8 | Revision Eight: the Almost | It worked for eleven seconds
+This is the one that made the crater. The last crew keep coming back to finish it, and they don't know it's over.
+Stay close. It wants antimatter.
+&aYours to keep:&r once every ten minutes, you survive something that would have killed you.
+--- ld_all | All eight | Look up
+With eight suns lit you can see the whole place for the first time.
+Go back to the first island. There's a gap in the sky.
+--- ld_nine | The ninth | It hasn't got a number
+There are no plans for this one. There's a dock, and a line where the name should go.
+It wants a bit of everything you've built. Bring the last star yourself.
+--- ld_words | Leave the light on | Read the backs
+Every sun you lit gave you a keepsake. Put all eight in order and read what's written on the back of each.
+You never met any of the people who started this, and you finished it for them.
+&6LEAVE THE LIGHT ON FOR WHOEVER COMES NEXT.&r
+That's the end. Thanks for playing.
+@ I left it on
+--- ld_open | Keep going | If you want to
+The ninth dock keeps taking orders, and they get bigger. &b/stars&r has the details.
+There isn't a last one. Stop whenever you like.
+@ Okay
+
+=== power | Power Routes | Every way to make it, compared
+--- p0 | Ways to make power | Pick what suits you
+You don't have to build any of these. Find one that fits your base and ignore the rest.
+Create machines run on rotation, measured in &bSU&r. Everything else runs on electricity, &bFE&r. You can turn one into the other and lose a bit each time.
+A steam engine makes 16,384 SU. One block of 3% reactor fuel makes about 250,000.
+@ Okay
+--- p_water | Large water wheels | From chapter 1
+Free forever. Put a few on one shaft and they'll run most of chapter 1.
+--- p_wind | Big windmill | From chapter 1
+Full power takes 128 sails. You can see it from a long way off, so it helps you find your way home.
+--- p_bio | Biodiesel | From chapter 3
+Seeds make oil and crops make ethanol. Mix them for fuel. All you need is a field, two basins and a diesel engine.
+--- p_steam | Full steam boiler | From chapter 3
+A 3x3 tank, nine blaze burners, and an arm to feed them. Nine engines on normal fuel, eighteen on blaze cakes.
+--- p_alt | Alternator | From chapter 2
+Turns rotation into electricity. Wire it to an &bEnergy Acceptor&r and it runs your storage network without coal.
+The &belectric motor&r does the opposite.
+--- p_tesla | Tesla coil | Charges items
+Put things under it to charge them. With a &bredstone signal&r it zaps anything standing there, including you.
+--- p_diesel | Huge diesel engine | From chapter 5
+Runs on real diesel. You can join several together and add a turbocharger.
+--- p_tfmg | TFMG engines | From chapter 5
+Gasoline, LPG, diesel or a turbine. You build these from parts, so there's a bit to learn, but you get to pick the size.
+--- p_gas | Gas burning generator | From chapter 8
+Mekanism's ethylene burner. It makes a lot of power for one block, and it's much less work than a second reactor.

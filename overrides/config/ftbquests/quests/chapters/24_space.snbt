@@ -21,6 +21,11 @@
 			optional: true
 			shape: "hexagon"
 			size: 1.5d
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:firework_rocket"
+			}
 			tasks: [
 				{
 					id: "1BCC40497F280DAF"
@@ -165,7 +170,7 @@
 		}
 		{
 			id: "1468A58D12EC7A3C"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: -2.85d
 			dependencies: [
 				"3AF104915BBB35A8"
@@ -243,7 +248,7 @@
 		}
 		{
 			id: "3723F1C1A294E61F"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: -0.95d
 			dependencies: [
 				"3AF104915BBB35A8"
@@ -251,6 +256,7 @@
 			]
 			optional: true
 			shape: "hexagon"
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "33A60B933CD8FDD5"
@@ -283,7 +289,7 @@
 		}
 		{
 			id: "3A93871CA6C5B968"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: 0.95d
 			dependencies: [
 				"3AF104915BBB35A8"
@@ -318,7 +324,7 @@
 		}
 		{
 			id: "32FAFE8B2B3359E5"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: 2.85d
 			dependencies: [
 				"3AF104915BBB35A8"
@@ -356,12 +362,20 @@
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "minecraft:writable_book"
+			}
 			tasks: [
 				{
 					id: "38259E5F16EBC92E"
 					type: "advancement"
 					advancement: "bottledsun:space/job"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "minecraft:writable_book"
+					}
 				}
 			]
 			rewards: [
@@ -385,12 +399,20 @@
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "bottledsun:meteor_net"
+			}
 			tasks: [
 				{
 					id: "1E1435C9AC74B94E"
 					type: "advancement"
 					advancement: "bottledsun:space/fitting"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "bottledsun:meteor_net"
+					}
 				}
 			]
 			rewards: [
@@ -407,19 +429,27 @@
 		}
 		{
 			id: "1E1861BB4502F659"
-			x: 14.399999999999999d
+			x: 14.4d
 			y: -5.19d
 			dependencies: [
 				"37B83F6571BB7567"
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "minecraft:enchanted_book"
+			}
 			tasks: [
 				{
 					id: "33489DA90AA0AF64"
 					type: "advancement"
 					advancement: "bottledsun:space/jobs"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "minecraft:enchanted_book"
+					}
 				}
 			]
 			rewards: [
@@ -451,12 +481,20 @@
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "minecraft:bell"
+			}
 			tasks: [
 				{
 					id: "3C8AFE59346A30C3"
 					type: "advancement"
 					advancement: "bottledsun:space/rescue"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "minecraft:bell"
+					}
 				}
 			]
 			rewards: [
@@ -480,12 +518,20 @@
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "minecraft:red_bed"
+			}
 			tasks: [
 				{
 					id: "1501B17D7766D183"
 					type: "advancement"
 					advancement: "bottledsun:space/crew"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "minecraft:red_bed"
+					}
 				}
 			]
 			rewards: [
@@ -518,12 +564,20 @@
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "bottledsun:survey_beacon"
+			}
 			tasks: [
 				{
 					id: "10D59BD3CD2E9485"
 					type: "advancement"
 					advancement: "bottledsun:space/survey"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "bottledsun:survey_beacon"
+					}
 				}
 			]
 			rewards: [
@@ -576,13 +630,21 @@
 				"12B9626D741ABFCF"
 			]
 			optional: true
-			shape: "hexagon"
+			shape: "circle"
+			icon: {
+				count: 1
+				id: "bottledsun:upgrade_moon"
+			}
 			tasks: [
 				{
 					id: "3DE2DAD9F39016F0"
 					type: "advancement"
 					advancement: "bottledsun:space/charted_moon"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "bottledsun:upgrade_moon"
+					}
 				}
 			]
 			rewards: [
@@ -605,13 +667,21 @@
 				"12B9626D741ABFCF"
 			]
 			optional: true
-			shape: "hexagon"
+			shape: "circle"
+			icon: {
+				count: 1
+				id: "mekanism:raw_osmium"
+			}
 			tasks: [
 				{
 					id: "122579396654EE68"
 					type: "advancement"
 					advancement: "bottledsun:space/charted_orbit"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "mekanism:raw_osmium"
+					}
 				}
 			]
 			rewards: [
@@ -634,13 +704,21 @@
 				"12B9626D741ABFCF"
 			]
 			optional: true
-			shape: "hexagon"
+			shape: "circle"
+			icon: {
+				count: 1
+				id: "bottledsun:upgrade_mars"
+			}
 			tasks: [
 				{
 					id: "189FB7E9FCF81909"
 					type: "advancement"
 					advancement: "bottledsun:space/charted_mars"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "bottledsun:upgrade_mars"
+					}
 				}
 			]
 			rewards: [
@@ -663,13 +741,21 @@
 				"12B9626D741ABFCF"
 			]
 			optional: true
-			shape: "hexagon"
+			shape: "circle"
+			icon: {
+				count: 1
+				id: "bottledsun:upgrade_venus"
+			}
 			tasks: [
 				{
 					id: "34E5FAE90CCCD695"
 					type: "advancement"
 					advancement: "bottledsun:space/charted_venus"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "bottledsun:upgrade_venus"
+					}
 				}
 			]
 			rewards: [
@@ -692,13 +778,21 @@
 				"12B9626D741ABFCF"
 			]
 			optional: true
-			shape: "hexagon"
+			shape: "circle"
+			icon: {
+				count: 1
+				id: "bottledsun:upgrade_mercury"
+			}
 			tasks: [
 				{
 					id: "163B47EBFE847BA0"
 					type: "advancement"
 					advancement: "bottledsun:space/charted_mercury"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "bottledsun:upgrade_mercury"
+					}
 				}
 			]
 			rewards: [
@@ -715,7 +809,7 @@
 		}
 		{
 			id: "369B63D4DF0A9501"
-			x: 14.399999999999999d
+			x: 14.4d
 			y: 4.31d
 			dependencies: [
 				"3F870C9292BB59F6"
@@ -727,12 +821,20 @@
 			optional: true
 			shape: "gear"
 			size: 1.8d
+			icon: {
+				count: 1
+				id: "minecraft:spyglass"
+			}
 			tasks: [
 				{
 					id: "37C012503439EDB8"
 					type: "advancement"
 					advancement: "bottledsun:space/charted_all"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "minecraft:spyglass"
+					}
 				}
 			]
 			rewards: [
@@ -765,12 +867,20 @@
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "bottledsun:meteor_ore"
+			}
 			tasks: [
 				{
 					id: "16B7EC28BD08A7B2"
 					type: "advancement"
 					advancement: "bottledsun:space/meteor"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "bottledsun:meteor_ore"
+					}
 				}
 				{
 					id: "157E962D1F1123DE"
@@ -803,12 +913,20 @@
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "bottledsun:flare_flask_full"
+			}
 			tasks: [
 				{
 					id: "3EB353DB59C9926E"
 					type: "advancement"
 					advancement: "bottledsun:space/flare"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "bottledsun:flare_flask_full"
+					}
 				}
 			]
 			rewards: [
@@ -863,12 +981,20 @@
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "minecraft:barrel"
+			}
 			tasks: [
 				{
 					id: "18D54AC9CAAA4BB2"
 					type: "advancement"
 					advancement: "bottledsun:space/crate"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "minecraft:barrel"
+					}
 				}
 			]
 			rewards: [
@@ -946,4 +1072,5 @@
 			]
 		}
 	]
+	autofocus_id: "1D4ED7413615D991"
 }

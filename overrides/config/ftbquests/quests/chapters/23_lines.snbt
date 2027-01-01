@@ -20,6 +20,11 @@
 			]
 			optional: true
 			shape: "hexagon"
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:filled_map"
+			}
 			tasks: [
 				{
 					id: "1E0F3CF795B17DDF"
@@ -76,6 +81,10 @@
 			]
 			optional: true
 			shape: "hexagon"
+			icon: {
+				count: 1
+				id: "minecraft:raw_iron"
+			}
 			tasks: [
 				{
 					id: "376F10A6469C1DFC"
@@ -130,7 +139,7 @@
 		}
 		{
 			id: "3C510DA103E64006"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: -0.63d
 			dependencies: [
 				"146252DA1BB8D3B6"
@@ -160,7 +169,7 @@
 		}
 		{
 			id: "3C29E9135950BA5B"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: 1.27d
 			dependencies: [
 				"146252DA1BB8D3B6"
@@ -284,7 +293,7 @@
 		}
 		{
 			id: "13189236423C9AF4"
-			x: 14.399999999999999d
+			x: 14.4d
 			y: -1.1d
 			dependencies: [
 				"39836EFBA3BBE5C7"
@@ -377,7 +386,7 @@
 		}
 		{
 			id: "3DC2B7D79D333967"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: -2.53d
 			dependencies: [
 				"1003FA76A3BEE61E"
@@ -440,4 +449,5 @@
 			]
 		}
 	]
+	autofocus_id: "18EBC432960C880A"
 }

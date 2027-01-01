@@ -46,11 +46,58 @@
 			]
 		}
 		{
-			id: "15AFE16377E4486F"
-			x: 2.4d
+			id: "335E8B512D49F49C"
+			x: 1.85d
 			y: 0.0d
 			dependencies: [
 				"3F75A4070996E727"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1CE371C60752E623"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:industrial_pipe"
+					}
+					count: 32L
+				}
+			]
+			rewards: [
+				{
+					id: "33C883F1A1FC339E"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:bucket"
+					}
+				}
+				{
+					id: "10EC033BEDC67F19"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:ladder"
+					}
+					count: 16
+				}
+				{
+					id: "32CED920D7A92EFC"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:super_glue"
+					}
+				}
+			]
+		}
+		{
+			id: "15AFE16377E4486F"
+			x: 3.55d
+			y: 0.0d
+			dependencies: [
+				"335E8B512D49F49C"
 			]
 			shape: "hexagon"
 			tasks: [
@@ -74,7 +121,7 @@
 						count: 1
 						id: "tfmg:steel_fluid_tank"
 					}
-					count: 48
+					count: 72
 				}
 				{
 					id: "3B917B598D5BD272"
@@ -97,11 +144,196 @@
 			]
 		}
 		{
-			id: "15D6626EE33C21B5"
-			x: 4.8d
+			id: "1ED6FF20AC0A56F8"
+			x: 5.25d
 			y: 0.0d
 			dependencies: [
 				"15AFE16377E4486F"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1587C747F0CF2464"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(tfmg:pumpjack_crank)item(createdieselgenerators:pumpjack_crank))"
+						}
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "37123BB267E83369"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:shaft"
+					}
+					count: 8
+				}
+				{
+					id: "3C3AAF8B90F30F0D"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:large_cogwheel"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "32B308F7C64EABD0"
+			x: 6.95d
+			y: 0.0d
+			dependencies: [
+				"1ED6FF20AC0A56F8"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "16564CCAC21D9C1F"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(tfmg:crude_oil_bucket)item(createdieselgenerators:crude_oil_bucket))"
+						}
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "18B2269708ECFB17"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					count: 8
+				}
+				{
+					id: "304A84B482A4A8CE"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:mechanical_pump"
+					}
+				}
+			]
+		}
+		{
+			id: "3AFFF27C8144C3DA"
+			x: 8.65d
+			y: 0.0d
+			dependencies: [
+				"32B308F7C64EABD0"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "32BA270ADF10A354"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:steel_distillation_controller"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "19F7DCABFC81F3E3"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1AD4696C415CC131"
+			x: 10.35d
+			y: 0.0d
+			dependencies: [
+				"3AFFF27C8144C3DA"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "10EFC5C557C9B034"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:steel_distillation_output"
+					}
+					count: 6L
+				}
+			]
+			rewards: [
+				{
+					id: "119E189A82E1D99C"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:blaze_burner"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1DAB33217438856F"
+			x: 12.05d
+			y: 0.0d
+			dependencies: [
+				"1AD4696C415CC131"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "10AB37FA9B7C090C"
+					type: "observation"
+					timer: 0L
+					observation_type: "block"
+					to_observe: "tfmg:steel_distillation_controller"
+					icon: {
+						count: 1
+						id: "tfmg:steel_distillation_controller"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "16637F2276161B74"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:blaze_cake"
+					}
+				}
+				{
+					id: "3F9413BA3A1CC2E1"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:cast_iron_fluid_tank"
+					}
+					count: 6
+				}
+			]
+		}
+		{
+			id: "15D6626EE33C21B5"
+			x: 13.9d
+			y: 0.0d
+			dependencies: [
+				"1DAB33217438856F"
 			]
 			shape: "hexagon"
 			size: 1.5d
@@ -137,9 +369,152 @@
 			]
 		}
 		{
+			id: "34FD7F505F5EF46E"
+			x: 15.75d
+			y: -4.5d
+			dependencies: [
+				"15D6626EE33C21B5"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "158CA8BF60AE5B15"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:electrode_holder"
+					}
+					count: 2L
+				}
+				{
+					id: "1BBCC2A4C007CA69"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:copper_electrode"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "376E3319D235C027"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:exhaust"
+					}
+				}
+			]
+		}
+		{
+			id: "1F9B99E1D532FDD6"
+			x: 15.75d
+			y: -3.0d
+			dependencies: [
+				"15D6626EE33C21B5"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "150D1BF48F3F86AC"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(tfmg:steel_chemical_vat)item(tfmg:cast_iron_chemical_vat))"
+						}
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3F56EC8724AB1D71"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:heavy_plate"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "1CC25842269C716E"
+			x: 17.45d
+			y: -3.0d
+			dependencies: [
+				"1F9B99E1D532FDD6"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1E1B4E34C7861392"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:industrial_mixer"
+					}
+				}
+				{
+					id: "1552808C5F71C13B"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:mixer_blade"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "13B09558A9CF8DC6"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:blaze_burner"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "1EA896F2012AACF2"
+			x: 19.15d
+			y: -3.0d
+			dependencies: [
+				"1CC25842269C716E"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3537F514308E1E81"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "or(item(tfmg:ethylene_bucket)item(tfmg:propylene_bucket))"
+						}
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "10274CDDDF41BE35"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:blaze_cake"
+					}
+					count: 2
+				}
+			]
+		}
+		{
 			id: "18AAABA04400B7E9"
-			x: 7.199999999999999d
-			y: 3.8d
+			x: 15.75d
+			y: 4.5d
 			dependencies: [
 				"15D6626EE33C21B5"
 			]
@@ -167,11 +542,41 @@
 			]
 		}
 		{
-			id: "1583E763513B9546"
-			x: 7.199999999999999d
-			y: -3.8d
+			id: "3227F0D08AA6B8CF"
+			x: 20.85d
+			y: -3.0d
 			dependencies: [
-				"15D6626EE33C21B5"
+				"1EA896F2012AACF2"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "17A7B03CE1AEA7BA"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:molten_plastic_bucket"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1D10D62454C433B0"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:casting_basin"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1583E763513B9546"
+			x: 22.55d
+			y: -3.38d
+			dependencies: [
+				"3227F0D08AA6B8CF"
 			]
 			shape: "hexagon"
 			tasks: [
@@ -198,12 +603,74 @@
 			]
 		}
 		{
-			id: "11A5D5F1E46F4A4C"
-			x: 7.199999999999999d
-			y: -1.9d
+			id: "3CB68F00D05E9683"
+			x: 24.25d
+			y: -4.57d
+			dependencies: [
+				"1583E763513B9546"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "3A37F9A0F7905866"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:coated_circuit_board"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3F1BDC31B89127BB"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:green_dye"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1F5C72B0731DFB25"
+			x: 15.75d
+			y: -1.5d
 			dependencies: [
 				"15D6626EE33C21B5"
 			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3A04DF5ECBAC4DD0"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:liquid_silicon_bucket"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "378B49211499BEAE"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:quartz"
+					}
+					count: 32
+				}
+			]
+		}
+		{
+			id: "11A5D5F1E46F4A4C"
+			x: 17.45d
+			y: -1.5d
+			dependencies: [
+				"1F5C72B0731DFB25"
+			]
+			shape: "hexagon"
 			tasks: [
 				{
 					id: "32967784C9DCBCC1"
@@ -228,17 +695,489 @@
 			]
 		}
 		{
-			id: "375467EBE270CF72"
-			x: 9.6d
-			y: -0.95d
+			id: "12D303C1A1EDE80A"
+			x: 19.15d
+			y: -1.5d
 			dependencies: [
-				"1583E763513B9546"
 				"11A5D5F1E46F4A4C"
-				"3F67649A8B3E577C"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "346E190C7CCA98B8"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:magnet"
+					}
+					count: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "1F917F18590F01C6"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:redstone_block"
+					}
+					count: 2
+				}
+				{
+					id: "394DF0D4718B1F7D"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:ingot_steel"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1A37CE4D257EF2CA"
+			x: 15.75d
+			y: 0.0d
+			dependencies: [
+				"15D6626EE33C21B5"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "18D534063B6866E8"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:dust_sulfur"
+					}
+					count: 6L
+				}
+				{
+					id: "3C10997F7AFEF2B7"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:nitrate_dust"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "3748A2B7F69985F7"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:dirt"
+					}
+					count: 64
+				}
+			]
+		}
+		{
+			id: "3D19297338CE852D"
+			x: 17.45d
+			y: 0.0d
+			dependencies: [
+				"1A37CE4D257EF2CA"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "302D7A1602748796"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:sulfuric_acid_bucket"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3B83B01D1DD60E5B"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:dust_sulfur"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "1DF8D8380A39FAC7"
+			x: 26.35d
+			y: -2.29d
+			dependencies: [
+				"3CB68F00D05E9683"
 				"3D19297338CE852D"
 			]
 			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "1E12D0A5CF3E36F3"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:etched_circuit_board"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "36458FB2E2ED07AC"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:green_dye"
+					}
+					count: 4
+				}
+				{
+					id: "3CC380067FA492BF"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:golden_sheet"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1A14366DD0DAE4A1"
+			x: 24.25d
+			y: -3.07d
+			dependencies: [
+				"1583E763513B9546"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "1E5B452E8468CD1D"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:capacitor_item"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "3B7D0751445E4FD5"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:paper"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "1D5A672C2DB64123"
+			x: 15.75d
+			y: 1.5d
+			dependencies: [
+				"15D6626EE33C21B5"
+			]
 			shape: "hexagon"
+			tasks: [
+				{
+					id: "33A71269A3266AEC"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:winding_machine"
+					}
+				}
+				{
+					id: "3DDB16DBAA7E755C"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:copper_spool"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1E69786AF0B4DF07"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:steel_mechanism"
+					}
+				}
+			]
+		}
+		{
+			id: "179B36A925205F1C"
+			x: 20.85d
+			y: 0.0d
+			dependencies: [
+				"12D303C1A1EDE80A"
+				"1D5A672C2DB64123"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "35A66ADD149D5C24"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:generator"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1471C919883D5E05"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:steel_mechanism"
+					}
+				}
+				{
+					id: "1AD638CB92204671"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:capacitor_item"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "153F7C9622D048E8"
+			x: 24.25d
+			y: -0.07d
+			dependencies: [
+				"1583E763513B9546"
+				"1D5A672C2DB64123"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "38E0D189B45BDEFB"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:resistor"
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "158D98499FBBAAA7"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:hardened_planks"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1DA1B0AFE44374EC"
+			x: 15.75d
+			y: 3.0d
+			dependencies: [
+				"15D6626EE33C21B5"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3B4E0F5336FFF711"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:bauxite_powder"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "34B078F4FA3C4525"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:bauxite"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "10AB4FC099359AA9"
+			x: 22.55d
+			y: -1.88d
+			dependencies: [
+				"34FD7F505F5EF46E"
+				"179B36A925205F1C"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "11A209522320EAE6"
+					type: "observation"
+					timer: 0L
+					observation_type: "block"
+					to_observe: "tfmg:copper_cable_hub"
+					icon: {
+						count: 1
+						id: "tfmg:copper_cable_hub"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "190EC272DDAA41BD"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:copper_cable_hub"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "3F67649A8B3E577C"
+			x: 24.25d
+			y: 1.43d
+			dependencies: [
+				"1DA1B0AFE44374EC"
+				"10AB4FC099359AA9"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3B860D9E02B6DD57"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:aluminum_ingot"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "386E90D8ED7C45FE"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:aluminum_ingot"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3E14E4409A67D041"
+			x: 26.35d
+			y: 1.43d
+			dependencies: [
+				"3F67649A8B3E577C"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "103514B2550C2424"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:n_semiconductor"
+					}
+					count: 4L
+				}
+				{
+					id: "34345C11D81F60CF"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:p_semiconductor"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "1E5E86FD09910E7F"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:silicon_ingot"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "3DE38EC150B205FD"
+			x: 28.45d
+			y: 1.43d
+			dependencies: [
+				"3E14E4409A67D041"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "3700266E37870868"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:transistor_item"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "1B608E87E51BB9BC"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:n_semiconductor"
+					}
+					count: 4
+				}
+				{
+					id: "1272B7E9614718FC"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:p_semiconductor"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "375467EBE270CF72"
+			x: 30.15d
+			y: -1.0d
+			dependencies: [
+				"1DF8D8380A39FAC7"
+				"1A14366DD0DAE4A1"
+				"153F7C9622D048E8"
+				"3DE38EC150B205FD"
+			]
+			optional: true
+			shape: "circle"
 			tasks: [
 				{
 					id: "36F4F9D36319B496"
@@ -264,8 +1203,8 @@
 		}
 		{
 			id: "3B7229178A2A4B21"
-			x: 9.6d
-			y: -2.85d
+			x: 24.25d
+			y: -1.57d
 			dependencies: [
 				"1583E763513B9546"
 			]
@@ -313,12 +1252,58 @@
 			]
 		}
 		{
-			id: "146763CD068FBDD2"
-			x: 9.6d
-			y: -4.75d
+			id: "3E9CE8FBEF56819D"
+			x: 24.25d
+			y: -6.07d
 			dependencies: [
 				"1583E763513B9546"
 				"195CB54EE03B5EF1"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "19DBA3E53CE1D0D9"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:pressure_core"
+					}
+				}
+				{
+					id: "1436A1FC88B7DC79"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:plastic_sheet"
+					}
+				}
+				{
+					id: "1527A9B29AAE4BE1"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:seal_4"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3DB966DE6BECA87E"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "146763CD068FBDD2"
+			x: 26.35d
+			y: -6.07d
+			dependencies: [
+				"3E9CE8FBEF56819D"
 			]
 			shape: "gear"
 			size: 2.0d
@@ -350,11 +1335,80 @@
 			]
 		}
 		{
-			id: "124F53733D8D1828"
-			x: 12.0d
-			y: -5.7d
+			id: "3F6B2AF8867E415F"
+			x: 28.45d
+			y: -6.07d
 			dependencies: [
 				"146763CD068FBDD2"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "10CBE1753AB49B0C"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:pattern_encoding_terminal"
+					}
+				}
+				{
+					id: "3167C80A7AE32B3E"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:blank_pattern"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "30C9E3EC0642A051"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:glowstone_dust"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "192333FB6D81B3F1"
+			x: 30.15d
+			y: -6.07d
+			dependencies: [
+				"3F6B2AF8867E415F"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3B1E7F074E55DA62"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:pattern_provider"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "32C0CA604FF18F18"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:molecular_assembler"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "124F53733D8D1828"
+			x: 32.0d
+			y: -6.07d
+			dependencies: [
+				"192333FB6D81B3F1"
 			]
 			shape: "hexagon"
 			size: 1.5d
@@ -406,9 +1460,73 @@
 			]
 		}
 		{
+			id: "3BB0A55F8CE00638"
+			x: 33.85d
+			y: -6.82d
+			dependencies: [
+				"124F53733D8D1828"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3BC87C11886B3777"
+					type: "observation"
+					timer: 0L
+					observation_type: "block"
+					to_observe: "ae2:molecular_assembler"
+					icon: {
+						count: 1
+						id: "ae2:molecular_assembler"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1F4CF812D996D276"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:blank_pattern"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3A1CB6C6B8566BA9"
+			x: 35.55d
+			y: -6.82d
+			dependencies: [
+				"3BB0A55F8CE00638"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3A3A77E639BE2647"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					count: 32L
+				}
+			]
+			rewards: [
+				{
+					id: "3FB068F5A54B2729"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:golden_sheet"
+					}
+					count: 32
+				}
+			]
+		}
+		{
 			id: "15E164E4C7B13139"
-			x: 14.399999999999999d
-			y: -5.7d
+			x: 33.85d
+			y: -5.32d
 			dependencies: [
 				"124F53733D8D1828"
 			]
@@ -436,59 +1554,45 @@
 			]
 		}
 		{
-			id: "3F67649A8B3E577C"
-			x: 7.199999999999999d
-			y: 0.0d
+			id: "1D4D4EFB91BC54B1"
+			x: 37.25d
+			y: -6.82d
 			dependencies: [
-				"15D6626EE33C21B5"
+				"3A1CB6C6B8566BA9"
 			]
+			shape: "hexagon"
+			icon: {
+				count: 1
+				id: "minecraft:clock"
+			}
 			tasks: [
 				{
-					id: "3B860D9E02B6DD57"
-					type: "item"
-					item: {
+					id: "387260FDBB84CF66"
+					type: "advancement"
+					advancement: "bottledsun:order/half_5"
+					criterion: ""
+					icon: {
 						count: 1
-						id: "tfmg:aluminum_ingot"
-					}
-					count: 8L
-				}
-			]
-			rewards: [
-				{
-					id: "386E90D8ED7C45FE"
-					type: "item"
-					item: {
-						count: 1
-						id: "tfmg:aluminum_ingot"
-					}
-					count: 8
-				}
-			]
-		}
-		{
-			id: "3D19297338CE852D"
-			x: 7.199999999999999d
-			y: 1.9d
-			dependencies: [
-				"15D6626EE33C21B5"
-			]
-			tasks: [
-				{
-					id: "302D7A1602748796"
-					type: "item"
-					item: {
-						count: 1
-						id: "tfmg:sulfuric_acid_bucket"
+						id: "minecraft:clock"
 					}
 				}
 			]
 			rewards: [
 				{
-					id: "3B83B01D1DD60E5B"
+					id: "1C0E5D863782BB02"
 					type: "item"
 					item: {
 						count: 1
-						id: "mekanism:dust_sulfur"
+						id: "bottledsun:works_token"
+					}
+					count: 2
+				}
+				{
+					id: "3016A246EE24D41C"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:plastic_sheet"
 					}
 					count: 16
 				}
@@ -496,10 +1600,10 @@
 		}
 		{
 			id: "3D87F5D474807808"
-			x: 12.0d
-			y: -3.8d
+			x: 39.23d
+			y: -6.82d
 			dependencies: [
-				"146763CD068FBDD2"
+				"1D4D4EFB91BC54B1"
 			]
 			shape: "diamond"
 			size: 1.75d
@@ -535,4 +1639,5 @@
 			]
 		}
 	]
+	autofocus_id: "1ED6FF20AC0A56F8"
 }

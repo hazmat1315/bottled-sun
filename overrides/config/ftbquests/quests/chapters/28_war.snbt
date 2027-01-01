@@ -21,6 +21,11 @@
 			optional: true
 			shape: "gear"
 			size: 1.5d
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "bottledsun:camp_banner"
+			}
 			tasks: [
 				{
 					id: "3808D475336F0936"
@@ -239,7 +244,7 @@
 		}
 		{
 			id: "3979CD19BBDBCFF2"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: 1.9d
 			dependencies: [
 				"304D936EFBB0499C"
@@ -269,7 +274,7 @@
 		}
 		{
 			id: "3540189A68CE2DC9"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: 3.8d
 			dependencies: [
 				"304D936EFBB0499C"
@@ -379,7 +384,7 @@
 		}
 		{
 			id: "1D10261F4C673E58"
-			x: 14.399999999999999d
+			x: 14.4d
 			y: 1.9d
 			dependencies: [
 				"38C39F20A674FFBC"
@@ -446,4 +451,5 @@
 			]
 		}
 	]
+	autofocus_id: "1CE4C83976EED438"
 }

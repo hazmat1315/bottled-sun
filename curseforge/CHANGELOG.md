@@ -1,3 +1,50 @@
+# 2.2.0
+
+You can carry on with the world you've got.
+
+## The quest book, step by step
+- The main chapters are broken into small steps: gather this, place that, look at it, turn it on. There are over 170 new quests, and each gives you something for the next one.
+- Chapters 1 to 9 got the most. The blast furnace, the oil tower, plastic, the reactor and the fusion reactor now walk you through each part.
+- Every big order has a step for its halfway mark, with Works Tokens in it.
+- If you've already got past a step, it ticks itself off and you still get its rewards.
+- Quests that showed a picture of wheat have proper icons.
+- Lots of corrections. A terminal drive needs two engineering processors, the smallest reactor vessel is exactly 90 blocks, and the cold loop needs two pumps.
+
+## Changed
+- The Diesel Generators pumpjack bearing recipe makes two, because a pumpjack needs two.
+- The pumpjack quest gives 72 steel tanks, enough for the whole oil tower.
+
+## Fixed
+- A crash on Macs a few minutes into a game. It came from spark, the performance tool, watching the game in the background. That's switched off now. You can still run spark yourself.
+
+# 2.1.0
+
+**Start a new world to see the new landscape.** Old worlds still load, but new land won't line up with the old.
+
+## The Overworld
+- Bigger mountains, valleys and underground rivers, from the Tectonic mod.
+- Biomes O' Plenty shows up much more, and the rare biomes are less rare. Five of its bare, brown ones are switched off.
+- A new world now starts you on level ground near water, instead of wherever the game felt like.
+
+## Places
+- Our buildings pick level ground and stand on it. No more bases hanging off a cliff in the Deep.
+- The Deep's slopes have lights and plants on them. Whale skeletons have all of their ribs. Every wreck and glass storm has something to find.
+
+## The quest book
+- All 405 quests rewritten in plain words. They're shorter, they say what to do first, and they explain things as they come up.
+- Side books and late chapters appear when you get to them, so a new game starts with a short list.
+- The gold line on screen shows your actual next quest.
+
+## Fixed
+- Netherite gear and the MekaSuit could not be made. They can now.
+- Turning the difficulty down could leave a dead sun stuck for good.
+- Pipes and cables could stay cut off from the Collider after loading a world, and big rings could stop by themselves when you walked away.
+- Part of the Collider's ring could be invisible at certain heights.
+- Visiting other worlds slowly filled up memory if you had a Collider.
+- Running through the Star Gate sometimes did nothing.
+- The first drills need a bit less power, so one steam engine runs a drill and a chunk loader. The first chunk loader is a reward.
+- Mars drones bring volcanic ash.
+
 # 2.0.0
 
 **Start a new world.** The oceans and several dimensions generate differently now.

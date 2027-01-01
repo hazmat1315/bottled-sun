@@ -12,11 +12,49 @@
 	quest_links: [ ]
 	quests: [
 		{
-			id: "3D17B189EA9EDF4A"
+			id: "383DAF28D12D96D0"
 			x: 0.0d
 			y: 0.0d
 			dependencies: [
 				"3770EE82366DDFEC"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "19546850179697FE"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:electric_pump"
+					}
+				}
+				{
+					id: "19F1F2F999A895ED"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_filter"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "320FCADB7220BDB8"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:basic_mechanical_pipe"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3D17B189EA9EDF4A"
+			x: 1.85d
+			y: 0.0d
+			dependencies: [
+				"383DAF28D12D96D0"
 			]
 			shape: "hexagon"
 			size: 1.5d
@@ -59,21 +97,116 @@
 			]
 		}
 		{
-			id: "34526FF19FEEB024"
-			x: 2.4d
-			y: -0.95d
+			id: "1202F3A645EB527E"
+			x: 3.7d
+			y: 0.0d
 			dependencies: [
 				"3D17B189EA9EDF4A"
 			]
 			shape: "hexagon"
 			tasks: [
 				{
-					id: "19D8F6FB462788A4"
+					id: "3E9D88C9B59392C3"
+					type: "observation"
+					timer: 0L
+					observation_type: "block"
+					to_observe: "mekanism:electrolytic_separator"
+					icon: {
+						count: 1
+						id: "mekanism:electrolytic_separator"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "36B46992C86FC73E"
 					type: "item"
 					item: {
 						count: 1
-						id: "mekanism:chemical_oxidizer"
+						id: "mekanism:basic_pressurized_tube"
 					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3786EC00AE07ADDA"
+			x: 5.4d
+			y: -2.25d
+			dependencies: [
+				"1202F3A645EB527E"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "35A3D6EBB3099A20"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:pellet_polonium"
+					}
+					count: 20L
+				}
+			]
+			rewards: [
+				{
+					id: "3467AB0267AD3A1C"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:nuclear_waste"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "373C31F3069ABB1A"
+			x: 5.4d
+			y: -0.75d
+			dependencies: [
+				"1202F3A645EB527E"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1DE62F4E5E640B22"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:lithium_ingot"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "140FA7DB7B04F673"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "34526FF19FEEB024"
+			x: 7.1d
+			y: -0.75d
+			dependencies: [
+				"373C31F3069ABB1A"
+			]
+			shape: "hexagon"
+			icon: {
+				count: 1
+				id: "mekanism:solar_neutron_activator"
+			}
+			tasks: [
+				{
+					id: "19D8F6FB462788A4"
+					type: "checkmark"
 				}
 			]
 			rewards: [
@@ -89,11 +222,43 @@
 			]
 		}
 		{
+			id: "33B67E6FEDFEDBDD"
+			x: 5.4d
+			y: 0.75d
+			dependencies: [
+				"1202F3A645EB527E"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "16EF80B0A2DB2A50"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:advanced_chemical_tank"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "172E140ABD3A6C94"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:basic_pressurized_tube"
+					}
+					count: 8
+				}
+			]
+		}
+		{
 			id: "3125FED2F0F8AE3D"
-			x: 4.8d
-			y: -0.95d
+			x: 8.95d
+			y: -0.82d
 			dependencies: [
 				"34526FF19FEEB024"
+				"33B67E6FEDFEDBDD"
 			]
 			shape: "hexagon"
 			tasks: [
@@ -127,11 +292,74 @@
 			]
 		}
 		{
-			id: "1EA84691C7828679"
-			x: 2.4d
-			y: 0.95d
+			id: "164F73303704C4CF"
+			x: 7.1d
+			y: -2.25d
 			dependencies: [
-				"3D17B189EA9EDF4A"
+				"3786EC00AE07ADDA"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "31690A936FCEDA14"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fusion_reactor_frame"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "39FAC3F44D57D637"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "16CE9ACA778A3399"
+			x: 5.4d
+			y: 2.25d
+			dependencies: [
+				"1202F3A645EB527E"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1429F13A6D1CD75C"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:reactor_glass"
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "37321BB988EDE371"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:enriched_iron"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "1EA84691C7828679"
+			x: 8.95d
+			y: 0.82d
+			dependencies: [
+				"164F73303704C4CF"
+				"16CE9ACA778A3399"
 			]
 			shape: "hexagon"
 			size: 1.5d
@@ -176,12 +404,75 @@
 			]
 		}
 		{
-			id: "1117AB912D5EDC13"
-			x: 4.8d
-			y: 0.95d
+			id: "1D45CC188FD0EF8A"
+			x: 10.8d
+			y: 0.82d
 			dependencies: [
 				"1EA84691C7828679"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "30A2EAAEF87C6F91"
+					type: "observation"
+					timer: 0L
+					observation_type: "block"
+					to_observe: "mekanismgenerators:fusion_reactor_frame"
+					icon: {
+						count: 1
+						id: "mekanismgenerators:fusion_reactor_frame"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3EF2E9CAF70CF1CA"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:basic_universal_cable"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "33AE64C21AAB0CA3"
+			x: 12.5d
+			y: 0.82d
+			dependencies: [
+				"1D45CC188FD0EF8A"
 				"1AEF49390877EE0D"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3E99688825AB949B"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fusion_reactor_controller"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "397270A5502606AB"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:ultimate_control_circuit"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "1117AB912D5EDC13"
+			x: 14.2d
+			y: 0.82d
+			dependencies: [
+				"33AE64C21AAB0CA3"
 			]
 			shape: "hexagon"
 			tasks: [
@@ -223,12 +514,73 @@
 			]
 		}
 		{
-			id: "1907DAC9B8BBCF06"
-			x: 7.199999999999999d
-			y: 0.0d
+			id: "3F21DF408CE44D6C"
+			x: 10.8d
+			y: -0.82d
+			dependencies: [
+				"3125FED2F0F8AE3D"
+			]
+			shape: "hexagon"
+			icon: {
+				count: 1
+				id: "mekanismgenerators:hohlraum"
+			}
+			tasks: [
+				{
+					id: "32F1D9C4E41EDA1A"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1A1093BBE4062ABB"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanismgenerators:hohlraum"
+					}
+				}
+			]
+		}
+		{
+			id: "37F546AD684AC512"
+			x: 15.9d
+			y: 0.82d
 			dependencies: [
 				"1117AB912D5EDC13"
-				"3125FED2F0F8AE3D"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "317CDA6AAAF415D0"
+					type: "observation"
+					timer: 0L
+					observation_type: "block"
+					to_observe: "mekanismgenerators:laser_focus_matrix"
+					icon: {
+						count: 1
+						id: "mekanismgenerators:laser_focus_matrix"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "354422BDA6758C5C"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:spyglass"
+					}
+				}
+			]
+		}
+		{
+			id: "1907DAC9B8BBCF06"
+			x: 18.0d
+			y: 0.0d
+			dependencies: [
+				"3F21DF408CE44D6C"
+				"37F546AD684AC512"
 			]
 			shape: "gear"
 			size: 2.0d
@@ -242,6 +594,10 @@
 					type: "advancement"
 					advancement: "bottledsun:small_sun"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "mekanism:laser_amplifier"
+					}
 				}
 			]
 			rewards: [
@@ -279,7 +635,7 @@
 		}
 		{
 			id: "1F4B9C5BE92AF27C"
-			x: 9.6d
+			x: 21.1d
 			y: 0.0d
 			dependencies: [
 				"1907DAC9B8BBCF06"
@@ -316,7 +672,7 @@
 		}
 		{
 			id: "1709C77752080A9F"
-			x: 12.0d
+			x: 24.2d
 			y: 0.0d
 			dependencies: [
 				"1F4B9C5BE92AF27C"
@@ -355,4 +711,5 @@
 			]
 		}
 	]
+	autofocus_id: "373C31F3069ABB1A"
 }

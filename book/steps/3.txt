@@ -1,0 +1,508 @@
+=== yellow
+--- y_wear | Put the suit on | All four pieces
+< hazmat
+> uranium
+t adv:sta:radiation/say_my_name:Wear a full hazmat suit
+r 4 sta:potassium_iodide
+Put all four pieces on. They're for dust and leaks, like when a waste drum bursts, and they take the place of your armour.
+They &cwon't&r stop radiation from uranium you're carrying, so don't walk around with stacks of it.
+--- y_zing | Zirconium | Smelt it
+< uranium
+> rod core6
+t 16 sta:zirconium_ingot
+r 16 sta:raw_zirconium
+Smelt the raw ore. It lets the radiation in a fuel rod out without soaking it up, so the fuel rods, control rods and heat pipes are all made from it.
+A fan blowing through soul fire turns zinc into zirconium too.
+--- y_crush | Crushed uranium | It's radioactive
+< uranium
+> y_sol
+t 8 #sta:crushed_uranium
+r 4 sta:potassium_iodide
+Put raw uranium through the crushing wheels. Right-click your Geiger counter to turn it on, keep it with you, and back off if it speeds up.
+--- y_sol | Uranium solution | Crushed uranium and water
+> cake
+t sta:uranium_solution_bucket
+r 2 create:mechanical_mixer
+Mix one crushed uranium with 250 mB of water, no heat. Four of those fill a bucket.
+Pipe it to a second mixer with a fed blaze burner under it, and that one makes the yellowcake.
+--- y_cf | Crushed fluorite | Then wash it
+< uranium
+> fluoride
+t 8 sta:crushed_fluorite
+r create:encased_fan
+Crush the raw fluorite, then put it on a belt with a fan blowing through water at it. It isn't radioactive.
+--- y_shell | Reactor steel casing | There are three mods with a steel casing
+< cake
+> centrifuge
+t 2 sta:steel_casing
+r 8 create:industrial_iron_block
+Place an &bindustrial iron block&r and right-click it with a steel sheet. That gives you the one from Split the Atom.
+TFMG and Mekanism each have their own steel casing, and they don't swap.
+--- y_spin | Spin it | Faster is better
+< centrifuge
+> y_hex waste
+t look:sta:basic_centrifuge:Look at your centrifuge
+r create:rotation_speed_controller
+Get it up to 256 RPM if you can. A Rotation Speed Controller lets you type the number in.
+Put a funnel on it to take the results out, or it stops after a few.
+--- y_hex | Uranium hexafluoride | 1.08% uranium-235
+> cascade
+t 4 sta:uranium_hexafluoride
+r 4 sta:yellowcake + 4 sta:fluoride
+Hover over one and it tells you how enriched it is. Every time it goes through the centrifuge again, that number goes up.
+You need eight yellowcake for each piece that's good enough for the reactor.
+--- y_powder | Oxide powder | Crush it again
+< cascade
+> pellet
+t 6 sta:uranium_oxide_powder
+r create:brass_casing
+Put your best hexafluoride through the crushing wheels. The powder keeps its enrichment, so don't mix good and bad on one belt.
+--- y_core | Everything for a Fissile Core | Five things
+< rod waste order5 y_zing
+> core6
+t sta:fuel_rod + bottledsun:logic_core + sta:zirconium_ingot + sta:steel_casing + bottledsun:seal_5
+r 16 minecraft:cooked_beef
+Use your worst fuel rod for this. It goes on the belt, and the other four go in deployers in the order they're listed here. The press goes last.
+--- o6_cake | Lots of yellowcake | 64 to start with
+< core6
+> o6_half
+t 64 sta:yellowcake
+r 16 sta:zirconium_ingot
+On Medium the order takes 240, and 240 zirconium. A diamond drill on each vein keeps both coming.
+Later you can mix crushed uranium with sulfuric acid, over heat, which gives five yellowcake from four.
+--- o6_half | Half the yellow order | Nearly allowed to fly
+> order6
+t adv:bottledsun:order/half_6:Fill half the order
+r 2 bottledsun:works_token + 32 tfmg:plastic_sheet
+Plastic and steel are in this one too, 240 of each. Check those lines are still running, because it's been a while since you looked.
+
+=== atom
+--- a_sheet | A stack of steel sheets | The whole reactor is made of them
+< plan
+> a_lp a_cond
+t 64 #c:plates/steel
+r 32 mekanism:ingot_steel
+The turbine, the condensers, the pipes and the vessel all use steel sheets, and you'll need about 200 before you're done. Set a press going now and forget about it.
+--- a_lp | The low pressure turbine | Start with the easy half
+> turbine
+t sta:turbine_lp_stage + sta:turbine_lp_vanes
+r 3 create:propeller + 2 create:shaft
+The stage needs your mechanical crafters: eight steel sheets, three propellers, a sturdy sheet and a shaft. The vanes are eight steel sheets around a shaft.
+The vanes go right in front of the stage. Without them it only makes 30% of its power.
+--- a_cond | Condensers | Ten of them
+< a_sheet
+> turbine
+t 10 sta:condenser
+r 16 create:copper_sheet
+Copper sheets, steel sheets, two fluid pipes and a steel casing make two. They turn the used steam back into water.
+They have to fill a solid box, like 5 by 2, or they don't work at all. The two short ends are only for cooling water.
+--- a_spin | Test the turbine | Before there's a reactor
+< generator
+> vat
+t check:The generator's making power
+r 4 create:blaze_cake + 16 sta:insulated_cable
+Place the low pressure vanes, then the stage, and right-click them with 2 steel casings. That gives you a steam inlet on top at the front, and a shaft at the back for the generator.
+Put a reinforced tank of water over fed blaze burners and run &breinforced pipe&r from its top to the inlet. &cSteam comes out underneath and it burns&r, so stand clear.
+--- a_floor | Sixteen steel vats | Eight steel sheets and a Fissile Core
+< a_spin
+> vat
+t 16 sta:steel_vat
+r 32 mekanism:ingot_steel
+Don't place them yet. The next quest wants all 90 in your inventory at once, so that's six Cores.
+The smallest vessel is a 5x5 floor without its corners (21), three wall layers (16 each) and a lid like the floor (21). It has five places inside, in a plus shape.
+Pick a spot &c80 blocks from your house&r, next to water if you can.
+--- a_load | Load the fuel | Rods in the middle
+< vat
+> rods
+t look:sta:fuel_rod:Look at a fuel rod you've placed
+r 4 sta:zirconium_ingot
+Leave the lid off, and &ckeep water out&r. In the smallest vessel, put one fuel rod in each of the four outside places and leave the middle for a control rod.
+Four is plenty for a first reactor. If you want more, stack them now, because it isn't safe to open once it's been running.
+--- a_safe | A rod that never moves | Do this before anything else
+< rods
+> critical
+t look:sta:control_rod:Look at a control rod next to the fuel
+r 2 sta:control_rod
+Put a control rod right beside the fuel, as tall as the fuel, and leave it there for good. In the smallest vessel it goes in the middle, where it touches all four.
+Then put the lid on. Rods that move are extra, and they hang through a guide in the lid.
+&cDon't put any water in until this one's done.&r
+--- a_pump | Industrial pumps | Four of them
+< vat
+> primary
+t 4 sta:industrial_pump
+r 8 sta:reinforced_fluid_pipe
+Two mechanical pumps, a steel casing and a Pressure Core make two.
+The hot loop gets one, the steam loop gets one, and the cold loop gets two, one on each side of the condensers. Check the arrows, because one pointing backwards stops its loop.
+--- a_loop1 | Check the hot loop | Red to tank, tank to blue
+< primary a_safe
+> critical
+t check:The hot loop goes all the way round
+r 4 sta:reactor_heat_pipe
+Walk along it. Out of the &cred&r nozzle, under the pressuriser, into the tank, out again, through the pump and back in at a &9blue&r nozzle on another side.
+The heat pipes going out must never touch the ones coming back, or no heat moves.
+--- a_loop2 | Check the steam loop | Tank, turbine, condensers, tank
+< generator primary
+> critical
+t check:The steam loop goes all the way round
+r 4 sta:reinforced_fluid_pipe
+Steam leaves the top of the tank and goes into the top of the turbine. It comes out underneath into the condensers. Pump the water they make out of the bottom or a long side and back to the tank.
+Use reinforced pipe all the way. Fill the tank with water by hand the first time.
+--- a_loop3 | Check the cold loop | Lake or tower to condensers
+< turbine a_pump
+> critical
+t check:Cold water goes through the condensers
+r 2 create:mechanical_pump
+Pump it in at one short end of the condensers, and use a second pump to pull it out of the other. Send it back to the lake, or up to the sprays if you built a tower.
+If this loop stops, the steam backs up and the turbine stops.
+--- a_core | Everything for a Critical Core | You get the crystal back
+< critical order6
+> core7
+t bottledsun:fissile_core + bottledsun:cherenkov_crystal + sta:accumulator + sta:electric_generator + bottledsun:seal_6
+r 16 minecraft:cooked_beef
+The Fissile Core goes on the belt. The other four go in deployers in the order they're listed, then the press.
+--- o7_dia | A diamond vein | For the processors
+< core7
+> o7_case
+t 32 minecraft:diamond
+r 16 ae2:silicon
+Each engineering processor uses one diamond, and on Medium the order wants 120 processors. Put any drill on a diamond vein, then cut the raw diamonds with a mechanical saw.
+Look for one with the vein finder. They're further apart than the other veins.
+--- o7_case | Steel casings by the stack | Let a deployer click them
+> o7_half
+t 64 sta:steel_casing
+r 32 create:industrial_iron_block
+You need 240 on Medium, and your hand will hurt. A deployer holding steel sheets makes them from industrial iron blocks going past on a belt.
+Cut the iron blocks in a stonecutter. You get two from each ingot.
+--- o7_half | Half the casings | Steel is the slow one
+> order7
+t adv:bottledsun:order/half_7:Fill half the order
+r 2 bottledsun:works_token + 64 mekanism:ingot_steel
+On Medium that's 480 steel for this order, and the casings need more on top. If you've only got one blast furnace, make it taller. It'll go up to 10 blocks.
+
+=== physics
+--- p_home | Power at home | The reactor's a long way off
+< core7
+> infuser
+t 32 sta:insulated_cable
+r 8 sta:cable_connector + 4 sta:insulated_cable
+Everything in this chapter runs on FE. Run insulated cable from the reactor's accumulators to your base.
+In a hurry? Put an &balternator&r on a steam engine at home. That's plenty for the first few machines.
+--- p_osm | Osmium | A new metal
+< core7
+> infuser
+t 8 mekanism:ingot_osmium
+r 16 mekanism:raw_osmium
+Pale blue ore, and there's a vein of it. Nearly every Mekanism recipe has some in.
+--- p_alloy | Infused alloy | Copper with redstone in it
+< infuser
+> circuits
+t 4 mekanism:alloy_infused
+r 16 minecraft:redstone
+Give the infuser power, put redstone in the left slot and copper in the middle.
+Pick up a machine with a wrench or the configurator and it keeps what's inside it.
+--- p_edia | Reinforced alloy | Add diamond
+< enrich circuits
+> p_robs
+t 4 mekanism:alloy_reinforced
+r 4 minecraft:diamond
+Enrich a diamond, put that in the infuser's left slot, then infused alloy in the middle. One enriched diamond does four of them.
+If there's still redstone in the infuser, use it up or press the button that dumps it.
+--- p_robs | Refined obsidian dust | For atomic alloy
+> p_elite
+t 4 mekanism:dust_refined_obsidian
+r 8 create:powdered_obsidian
+Powdered obsidian and diamond in the infuser. Enrich the dust as well, because it goes much further that way. Reinforced alloy with that is &batomic alloy&r.
+--- p_elite | Advanced, then elite | Two steps up
+> ultimate
+t 2 mekanism:advanced_control_circuit + 2 mekanism:elite_control_circuit
+r 4 mekanism:alloy_reinforced
+A basic circuit and two infused alloy make an advanced one. That and two reinforced alloy make an elite one. Two atomic alloy make it an ultimate.
+Put all four in patterns while they're in front of you.
+--- p_bronze | Bronze | For the activator
+< enrich
+> sna
+t 6 mekanism:ingot_bronze
+r 8 mekanism:ingot_tin
+Copper and tin in a heated mixer give two at a time. Tin has its own vein. Zinc and cinder flour work in place of the tin.
+--- p_sky | Put them in the sun | Nothing above them
+< sna
+> polonium
+t look:mekanism:solar_neutron_activator:Look at an activator
+r 8 mekanism:basic_pressurized_tube
+They need daylight and a clear view of the sky, so they stop at night. Glass overhead is fine. Leaves aren't. A flat roof is ideal.
+The tubes in the rewards carry gases, which is what they take in and give out.
+--- p_oxi | Chemical oxidizer | Turns waste into gas
+< sna
+> polonium
+t mekanism:chemical_oxidizer
+r 4 mekanism:basic_pressurized_tube + 8 sta:nuclear_waste
+Infused alloy, basic circuits, a personal chest, a basic chemical tank and a dynamic tank. A funnel or hopper on your waste drum can keep it fed.
+The suit doesn't stop what comes off the waste, so don't hang around in here.
+--- p_flu | Fluorite dust | The other half of a pellet
+< sna
+> polonium
+t 4 mekanism:dust_fluorite
+r 8 sta:raw_fluorite
+Crush your fluorite in the crushing wheels, then in the Mekanism crusher. You get two from each.
+A pellet takes one of these, some polonium and a bucket of water.
+--- p_barrel | Somewhere for the bad stuff | Before you start the chamber
+< p_oxi
+> polonium
+t look:mekanism:radioactive_waste_barrel:Look at a waste barrel you've placed
+r mekanism:radioactive_waste_barrel
+Run a tube from the chamber's waste side to a barrel, and check it's joined at both ends. The barrel slowly gets rid of what's in it.
+&cDon't break it while there's something inside, or it all leaks out.&r
+--- p_tab | Tablets and cubes | They hold power
+< circuits mekcasing
+> laser
+t 4 mekanism:energy_tablet + 2 mekanism:basic_energy_cube
+r 8 minecraft:gold_ingot
+A tablet is redstone, gold and infused alloy. A cube has two more tablets and a Mekanism steel casing in it. The two lasers take four tablets, and each amplifier takes a cube.
+--- p_charge | Charge an amplifier | Set the minimum first
+< laser
+> core8
+t look:mekanism:laser_amplifier:Look at your amplifier
+r 2 mekanism:energy_tablet
+Point the front somewhere safe first, because it burns through blocks and people. Then open it and set the minimum to &b400000000&r. That's 1 GJ in FE, so it waits until it has that much and then fires by itself.
+Now point both lasers at it, on any side but the front.
+--- p_core | Everything for a Plasma Core | Six things
+< ultimate polonium p_charge order7
+> core8
+t bottledsun:critical_core + mekanism:ultimate_control_circuit + mekanism:alloy_atomic + mekanism:pellet_polonium + mekanism:laser_amplifier + bottledsun:seal_7
+r 16 minecraft:cooked_beef
+The Critical Core goes on the belt. The other five go in deployers in the order they're listed, then the press. You only get one, so check it twice.
+--- o8_old | Switch everything back on | Every line you've built
+< core8
+> o8_half
+t 64 create:iron_sheet + 64 create:brass_sheet + 64 #c:ingots/steel + 32 tfmg:plastic_sheet + 32 sta:yellowcake + 16 bottledsun:core_sample
+r 32 mekanism:basic_control_circuit
+Go round your old lines and check each one. A drill in a chunk that isn't loaded, or a burner that's run out, will hold up the whole order.
+The new part is 120 basic circuits on Medium, and there are some in the rewards.
+--- o8_half | Half of First Light | Two orders from the sun
+> order8
+t adv:bottledsun:order/half_8:Fill half the order
+r 3 bottledsun:works_token + 64 minecraft:firework_rocket
+On Medium the iron sheets are the biggest part, 960 of them. A second press is the cheapest fix there is.
+
+=== sun
+--- n_pump | A pump with a filter | Pulls out heavy water
+< core8
+> deut
+t mekanism:electric_pump + mekanism:upgrade_filter
+r 8 mekanism:basic_mechanical_pipe
+Put the pump on top of water, open its upgrade tab and put the filter in. Without the filter you only get ordinary water.
+--- n_sep | Split the water | Deuterium comes out of one side
+< deut
+> trit frames
+t look:mekanism:electrolytic_separator:Look at your separator
+r 8 mekanism:basic_pressurized_tube
+Pipe the heavy water in. You get deuterium and oxygen. Set the oxygen side to &bDumping&r, or it fills up and stops.
+--- n_li | Lithium | For the tritium
+< n_sep
+> trit
+t 8 tfmg:lithium_ingot
+r 8 minecraft:cooked_beef
+There's a lithium vein, and it's the easiest way. Smelt what the drill brings up. Each ingot makes about 1,000 mB of tritium in the end.
+--- n_tank | Two big tanks | One for each gas
+< n_sep
+> dt
+t 2 mekanism:advanced_chemical_tank
+r 8 mekanism:basic_pressurized_tube
+You want 70,000 mB of each before you light it. A basic tank holds 64,000, so go one better.
+Label them, because they look the same.
+--- n_fill | Fill a hohlraum | A little of each gas
+< dt
+> ignite
+t check:I've got a full hohlraum
+r mekanismgenerators:hohlraum
+Send deuterium in one side of the chemical infuser and tritium in the other. It uses the same amount of each. Put the hohlraum in its output slot and wait for the bar on it to fill. It has to be full or the reactor ignores it.
+Make a spare while you're here.
+--- n_pol | Twenty pellets | And then another 24
+< n_sep
+> n_frame
+t 20 mekanism:pellet_polonium
+r 8 sta:nuclear_waste
+The reactor takes 36 frames, and two ports and the controller use up 8 more. At one pellet each, that's 44.
+Make this lot, build part of the frame, and the rest will be done by the time you need them.
+--- n_frame | The first eight frames | Atomic alloy, polonium, a casing
+> frames
+t 8 mekanismgenerators:fusion_reactor_frame
+r 8 mekanism:alloy_atomic
+Four atomic alloy, four polonium pellets and a Mekanism steel casing make four.
+Keep them on you for now. The next quest wants all 36 in your inventory at once.
+--- n_glass | Reactor glass | So you can watch
+< n_sep
+> frames
+t 16 mekanismgenerators:reactor_glass
+r 16 mekanism:enriched_iron
+Lead, glass and enriched iron, which is iron with carbon put in it by the infuser. Coal works for the carbon.
+You need up to 30 for the faces. The next quest gives you 16.
+--- n_shape | Check the shape | All sides but the top
+< frames
+> ports
+t look:mekanismgenerators:fusion_reactor_frame:Look at the frame you've built
+r 8 mekanism:basic_universal_cable
+Count again: 1, 3, 5, 3, 1 on every face, nothing inside, and the middle of the top left open for the controller. Fill the other middle blocks with glass. You can swap some for ports afterwards.
+--- n_ctrl | The controller | Takes a Plasma Core and Seal VIII
+< n_shape order8
+> ports
+t mekanismgenerators:fusion_reactor_controller
+r 2 mekanism:ultimate_control_circuit
+This is what First Light was for. It also takes four frames, two ultimate circuits and a basic chemical tank.
+Put it in the hole on top. If the shape's right, red sparks run over the whole frame. No sparks means a block's missing or wrong.
+--- n_aim | Line up the laser | Dead straight
+< ports
+> ignite
+t look:mekanismgenerators:laser_focus_matrix:Look at the focus matrix
+r minecraft:spyglass
+The focus matrix goes in the middle of one side. The front of the amplifier has to face it in a straight line, with nothing in between. Stand behind it and look along it.
+Set the amplifier's redstone control to high, so you can fire it with a button.
+
+=== ch10
+--- o9_half | Half the quiet order | It's a long list
+< am0
+> o9
+t adv:bottledsun:order/half_9:Fill half the order
+r 4 bottledsun:works_token
+On Medium: 130 HDPE, 130 atomic alloy, 780 steel, 260 mechanisms, 390 zirconium and 260 tubes. Let autocrafting have the atomic alloy, because it's the slowest by hand.
+--- am_eight | The first eight casings | You need your sun for this
+< am0
+> am_cas
+t 8 mekanism:sps_casing
+r 8 mekanism:hdpe_sheet
+Four HDPE, two polonium pellets and two atomic alloy around the Bottled Sun. That makes eight, so you do it nine times. You get the sun back each time, even from a pattern.
+Keep them on you, because the next quest wants 60 at once.
+--- am_glass | Structural glass | For the faces
+< am0
+> am_sps
+t 123 mekanism:structural_glass
+r 32 mekanism:ingot_steel
+Four steel and a glass make four, and you need &b123&r. Hold W on an SPS casing to see where they go.
+--- am_coil | Supercharged Coil | Made with your sun as well
+< am_cas
+> am_sps
+t mekanism:supercharged_coil
+r mekanism:laser
+A laser, two ultimate circuits, two copper and three polonium pellets around the Bottled Sun. You get the sun back.
+One coil's enough. More of them make it faster, if you've got the power and the polonium.
+--- am_port | Three ports | Power, polonium, antimatter
+< am_cas
+> am_sps
+t 3 mekanism:sps_port
+r mekanism:configurator
+Four casings and an ultimate circuit each. When they're built in, sneak and right-click one with the configurator to make it the output.
+--- am_shape | Check the ball | Seven wide
+< am_sps
+> am_crys
+t look:mekanism:sps_port:Look at a port you've placed
+r 8 mekanism:basic_pressurized_tube
+Casings on the edges, glass and ports in the faces, corners empty. The coil goes inside, touching the port that has power. When it's right, sparks run over it like on the fusion reactor.
+Then pipe the polonium in as a gas, straight from your activators.
+--- am_press | Refined obsidian | From an osmium compressor
+< am0
+> am_crys
+t 4 mekanism:ingot_refined_obsidian
+r 4 mekanism:ingot_osmium
+Put refined obsidian dust in an osmium compressor, with osmium to go with it. It takes one osmium for each ingot.
+You'll use the same machine for refined glowstone in chapter 13.
+--- am_crys | Chemical crystallizer | Makes the gas solid
+< am_shape
+> am_pel
+t mekanism:chemical_crystallizer
+r mekanism:upgrade_speed
+Four refined obsidian, two fluorite, two ultimate circuits and a Mekanism steel casing. Put raw fluorite in the enrichment chamber to get the right kind.
+Pipe the antimatter in and leave it.
+
+=== ch11
+--- cr_nod | A benthium ingot | From the bottom of the sea
+< am0
+> cr_alloy
+t bottledsun:benthium_ingot
+r 4 northstar:titanium_ingot
+It's in Abyssal Nodules, and the easy way to get those is a drill on a Nodule Field vein in the Deep. The Long Lines book shows how to get the benthium out. The quick way gives you very little, so build the full one.
+Nine nuggets make an ingot.
+--- cr_alloy | Pressure Alloy | Superheated
+> c11
+t 4 bottledsun:pressure_alloy
+r create:blaze_cake
+One titanium, two steel and two benthium nuggets in a mixer over a burner on blaze cake give two. The same alloy goes in every railgun and all the beams.
+--- cr_scrap | Netherite scrap | Back to the Nether
+< am0
+> c11
+t 2 minecraft:netherite_scrap + 2 northstar:titanium_sheet
+r minecraft:fire_charge
+Ancient debris is deepest around Y 15. Tunnel along at that height with &b`&r held down and you'll clear a lot of netherrack.
+Press two titanium ingots while you're home.
+--- cn_3 | The notes from Three | In the Underworks
+< c_suit
+> c_n
+t bottledsun:notes_3
+r 2 bottledsun:works_token
+Take the Pit Cage down and follow the map to the boiler room. It gets hotter the longer you stay, so bring Coolant Cells. A netherite diving helmet or a space helmet helps a lot.
+--- cn_5 | The notes from Five | In the Deep
+< c_suit
+> c_n
+t bottledsun:notes_5
+r 2 bottledsun:works_token
+Take the Dive Bell down and follow the map to the laboratory. &cIt's too deep for a copper helmet&r, which is only good to 80 m. The Deep book lists better ones.
+--- cn_7 | The notes from Seven | On the orbital station
+< c_suit
+> c_n
+t bottledsun:notes_7
+r 4 bottledsun:works_token
+You need a rocket and a space suit, and the &bUpwards&r book takes you through both. It's the longest of the four, so start it first.
+--- cn_8 | The notes from Eight | In the chest
+< c_suit
+> c_n
+t bottledsun:notes_8
+r 2 bottledsun:works_token
+Walk to the middle of the Crater. It's in the chest beside Revision Eight. Don't touch the machine yet.
+
+=== ch12
+--- sw_book | Your first Book of Answers | Slow, so start now
+< sw0
+> sw_gun
+t bottledsun:answer_book
+r 8 minecraft:paper
+Eight Worked Solutions and a sheet of paper in a basin under a press. Either way of making solutions in the Living Computers book will do.
+--- sw_ti | Titanium sheets | 64 for now
+< sw0
+> sw_beam
+t 64 northstar:titanium_sheet
+r 4 bottledsun:pressure_alloy
+Four sheets, four steel and one Pressure Alloy make 32 beams. A full Nodule Line keeps titanium coming. You can also smelt it from ore on the Moon, or send a mining drone there.
+--- o10_half | Half the sky order | Aluminium, silicon and steel
+< sw0
+> o10
+t adv:bottledsun:order/half_10:Fill half the order
+r 6 bottledsun:works_token
+On Medium: 840 aluminium sheets, 840 silicon, 280 titanium, 420 plastic, 1,120 steel and 140 advanced circuits. Either kind of silicon is fine.
+--- sw_place | Two guns up | One for beams, one for sails
+< sw_gun
+> sw_5
+t look:dysoncubeproject:em_railejector_controller:Look at a gun you've placed
+r 4 dysoncubeproject:beam_package
+Send beams up first, then sails. The second gun needs its own Seal X, antimatter pellet and Book of Answers. The last quest gave you the pellet and the book.
+Watch the first one go. It's worth it.
+
+=== dark
+--- ld_books | Two more answers | And a teleportation core
+< ld_heart
+> ld_gate
+t 2 bottledsun:answer_book + mekanism:teleportation_core
+r 8 minecraft:ender_pearl
+The gate takes both books. The core is four ender pearls, two atomic alloy, two gold and a diamond.
+--- ld_core | Another Plasma Core | The gate uses one up
+< ld_heart
+> ld_gate
+t bottledsun:plasma_core
+r 2 mekanism:ingot_refined_obsidian
+You make it the same way as the first one, so you need another Seal VII. When the Intake has no order to fill, right-click it until it says Seal VII.
+The gate also takes two Pressure Alloy and two refined obsidian. The refined obsidian's in the rewards.
+--- ld_jar | An empty star jar | For the first sun
+< ld_dock
+> ld_star
+t bottledsun:star_jar
+r 4 mekanism:ingot_refined_glowstone
+Four refined glowstone, three solar sails, a hohlraum and the Swarm Heart. The heart comes back.
+Put glowstone dust and osmium in the osmium compressor to get refined glowstone.

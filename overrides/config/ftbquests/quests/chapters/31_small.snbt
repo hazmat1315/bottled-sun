@@ -17,9 +17,15 @@
 			y: 0.0d
 			dependencies: [
 				"3D867407E4EB312C"
+				"18E4FF402A516245"
 			]
 			optional: true
 			shape: "circle"
+			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "bottledsun:reducer"
+			}
 			tasks: [
 				{
 					id: "3B473DEE4C81EA66"
@@ -34,6 +40,10 @@
 					type: "advancement"
 					advancement: "bottledsun:small/there"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "bottledsun:reducer"
+					}
 				}
 			]
 			rewards: [
@@ -57,12 +67,20 @@
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "minecraft:bell"
+			}
 			tasks: [
 				{
 					id: "3DD83AA17B89DD9B"
 					type: "advancement"
 					advancement: "bottledsun:small/doorbell"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "minecraft:bell"
+					}
 				}
 			]
 			rewards: [
@@ -125,12 +143,20 @@
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "minecraft:nether_star"
+			}
 			tasks: [
 				{
 					id: "30B08CDB97523731"
 					type: "advancement"
 					advancement: "bottledsun:small/nine"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
 				}
 			]
 			rewards: [
@@ -154,12 +180,20 @@
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "minecraft:repeater"
+			}
 			tasks: [
 				{
 					id: "36F744D2C7429BEE"
 					type: "advancement"
 					advancement: "bottledsun:small/counter"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "minecraft:repeater"
+					}
 				}
 			]
 			rewards: [
@@ -176,19 +210,27 @@
 		}
 		{
 			id: "1BD61579138FF027"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: 0.95d
 			dependencies: [
 				"14FB997611AF40E3"
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "minecraft:hopper"
+			}
 			tasks: [
 				{
 					id: "1F60B1EC8D6C9AEC"
 					type: "advancement"
 					advancement: "bottledsun:small/sorter"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "minecraft:hopper"
+					}
 				}
 			]
 			rewards: [
@@ -212,12 +254,20 @@
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "minecraft:glowstone_dust"
+			}
 			tasks: [
 				{
 					id: "1DC602EA1B50C315"
 					type: "advancement"
 					advancement: "bottledsun:small/six"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "minecraft:glowstone_dust"
+					}
 				}
 			]
 			rewards: [
@@ -241,12 +291,20 @@
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "bottledsun:sm_gate_latch"
+			}
 			tasks: [
 				{
 					id: "123A279AD15AEEFD"
 					type: "advancement"
 					advancement: "bottledsun:small/memory"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "bottledsun:sm_gate_latch"
+					}
 				}
 			]
 			rewards: [
@@ -270,12 +328,20 @@
 			optional: true
 			shape: "gear"
 			size: 1.6d
+			icon: {
+				count: 1
+				id: "bottledsun:sm_gate_decide"
+			}
 			tasks: [
 				{
 					id: "3CE8263913B52682"
 					type: "advancement"
 					advancement: "bottledsun:small/mind"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "bottledsun:sm_gate_decide"
+					}
 				}
 			]
 			rewards: [
@@ -308,12 +374,20 @@
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "bottledsun:sm_probe"
+			}
 			tasks: [
 				{
 					id: "325D158989301D45"
 					type: "advancement"
 					advancement: "bottledsun:small/notes"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "bottledsun:sm_probe"
+					}
 				}
 			]
 			rewards: [
@@ -338,12 +412,20 @@
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
 			tasks: [
 				{
 					id: "1CC7920F61D89C58"
 					type: "advancement"
 					advancement: "bottledsun:small/halden"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
 				}
 			]
 			rewards: [
@@ -367,4 +449,5 @@
 			]
 		}
 	]
+	autofocus_id: "3E1542743F590BA9"
 }

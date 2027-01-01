@@ -21,6 +21,7 @@
 			optional: true
 			shape: "gear"
 			size: 1.5d
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "17D19228DC449C5B"
@@ -218,7 +219,7 @@
 		}
 		{
 			id: "3080F83FDAA32B99"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: 0.63d
 			dependencies: [
 				"1AA0B6151049EA16"
@@ -248,7 +249,7 @@
 		}
 		{
 			id: "39161A5AD2FB0B46"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: -3.17d
 			dependencies: [
 				"3F62541D6A2D714C"
@@ -350,7 +351,7 @@
 		}
 		{
 			id: "17E5169564AFE396"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: -1.27d
 			dependencies: [
 				"1011D6760DDCC283"
@@ -395,4 +396,5 @@
 			]
 		}
 	]
+	autofocus_id: "34F1CA1D2B0C833B"
 }

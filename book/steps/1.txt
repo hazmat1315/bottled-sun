@@ -1,0 +1,339 @@
+=== start
+--- st_base | Somewhere to live | A crafting table and a chest
+< ultimine
+> st_stone
+t minecraft:crafting_table + minecraft:chest
+r 4 minecraft:chest + minecraft:red_bed
+Pick a spot next to a river, because your first power comes from water. Leave plenty of flat ground around it. A factory takes up more room than you'd think.
+Put down a crafting table and a chest. Your bed's in the rewards.
+--- st_stone | Stone and a furnace | You've got a pickaxe already
+> st_ore
+t 32 minecraft:cobblestone + minecraft:furnace
+r minecraft:shield + 16 minecraft:torch
+Dig down in steps, never straight down. Eight cobblestone makes a furnace, and it's worth making two or three.
+--- st_ore | Iron, copper and zinc | Your first trip underground
+> st_smelt
+t 16 minecraft:raw_iron + 16 minecraft:raw_copper + 8 create:raw_zinc
+r 16 minecraft:coal + 8 minecraft:cooked_beef
+Look for caves. Iron is speckled orange, copper is orange and green, and zinc is pale with a green tint. Zinc's only used a little now, and then in everything from chapter 2 on.
+Hold &b`&r while you mine to take the whole vein.
+--- st_smelt | Smelt it | Iron and copper ingots
+> alloy
+t 16 minecraft:iron_ingot + 16 minecraft:copper_ingot
+r 16 minecraft:andesite
+Put the raw ore in your furnaces, with coal underneath. Once this quest ticks, craft two of the iron ingots into nuggets. The next recipe uses those.
+
+=== gears
+--- g_shaft | Shafts and cogs | How power gets around
+< alloy
+> casing
+t 8 create:shaft + create:cogwheel + create:large_cogwheel
+r 8 create:andesite_alloy
+Two alloy make eight shafts. Add a plank to a shaft for a small cog, or two planks for a large one.
+A shaft carries turning in a straight line. Cogs carry it sideways and change its speed.
+--- g_wheel | Build a water wheel | Eight planks and a shaft
+< casing
+> wheel
+t 1 create:water_wheel|create:large_water_wheel
+r 8 create:shaft
+Craft the wheel. It only turns in &bmoving&r water, and most of a river is standing still. Put the wheel down, then empty a water bucket so the water runs past one side of it.
+A bucket is three iron.
+--- g_gearup | Make it turn faster | A large cog driving a small one
+< wheel
+> press
+t adv:create:shifting_gears:Join a large cog to a small one
+r 2 create:gearbox + 4 create:cogwheel
+Your wheel turns at 8 RPM, which is slow for machines. Put a large cog on its shaft, then a small cog touching it at the corner. The small one spins at 16.
+Do the same again from there and you're at 32. A large wheel starts at 4, so it needs one more pair.
+--- g_depot | Your first sheet | A depot under the press
+< press
+> sheets
+t create:depot + adv:create:mechanical_press:Press a sheet
+r 8 minecraft:copper_ingot
+A depot is a small table for items. It's one alloy and one casing. Put it two blocks below the press, so there's one empty block between them, and click an ingot onto it.
+If the press doesn't move, it isn't getting power. Follow the shafts back to the wheel.
+--- g_whisk | A whisk | The part that stirs
+< sheets
+> mixer
+t create:whisk + create:basin
+r 4 create:andesite_alloy
+Five iron sheets and two alloy. The basin is five more alloy. Then put the whisk on a casing with a small cog and you've got a mixer.
+--- g_firstmix | Mix your first alloy | Half the price of doing it by hand
+< mixer
+> belts
+t adv:create:mechanical_mixer:Mix something in the mixer
+r 16 minecraft:andesite + 8 minecraft:iron_ingot
+Throw an andesite and an iron nugget in the basin. If the mixer's arm stays up, it's either too slow or something else is in the basin.
+From now on, make all your alloy this way.
+--- g_funnel | Funnels | Get items on and off a belt
+< belts
+> o1_lines
+t adv:create:funnel:Move something with a funnel
+r 2 minecraft:hopper + 4 create:andesite_funnel
+Stick a funnel on a chest above the end of a belt. If it's taking items out when you want them in, click it with a wrench.
+A funnel on a basin pulls out what the mixer made, so nobody has to stand there.
+--- g_parts | Everything for a Core | Seven things in one basin
+< sheets g_firstmix
+> core1
+t create:andesite_casing + create:cogwheel + create:large_cogwheel + 2 create:iron_sheet + 2 create:copper_sheet
+r minecraft:clock
+Get these together and move the press so it sits over a basin instead of the depot, with one empty block between them. Then drop them all in at once.
+--- o1_plating | Works plating | What the Intake is made of
+< core1
+> o1_place
+t 16 bottledsun:works_plating + minecraft:hopper
+r 4 bottledsun:works_lamp
+Four iron sheets make sixteen. Seven of them, a hopper and an Andesite Core make the &6Works Intake&r. There are hoppers in the funnel quest's rewards.
+Keep the rest, because the Bottle takes five.
+--- o1_place | Place the Works Intake | On nine barrels
+> o1_start
+t 9 minecraft:barrel + look:bottledsun:intake:Look at the Intake once it's placed
+r 4 create:andesite_funnel + 8 minecraft:cooked_beef
+Put the barrels down in a 3x3, one block higher than your belts will be. Hold Shift and click the top of the middle barrel to put the Intake on it.
+Anything that lands in any of the nine barrels counts.
+--- o1_lines | Get a head start | 64 of each, by machine
+< g_funnel core1
+> o1_start
+t 64 create:iron_sheet + 64 create:copper_sheet + 64 create:andesite_alloy
+r 2 create:mechanical_press
+Set up a press for iron, another for copper and the mixer for alloy. Run a belt under each press so they work without you.
+You need a second press and about three water wheels for that. With two wheels everything stops. The presses in the rewards are for speeding it up afterwards.
+--- o1_start | The first delivery | Run a belt to the barrels
+> order1
+t adv:bottledsun:order/start_1:The Intake takes something
+r 16 create:belt_connector
+Hold Shift and put an andesite funnel on an outer barrel, right where the belt ends. Every ten seconds the Intake takes what it needs, and the gold line on your screen counts up.
+If it doesn't, right-click the Intake and it'll say what's missing.
+--- o1_half | Halfway there | Leave it running
+< o1_start
+> order1
+t adv:bottledsun:order/half_1:Fill half the order
+r 2 bottledsun:works_token + 2 create:water_wheel
+Go and do something else for a bit. Mine some more iron, or put a roof on.
+Works Tokens are money. You spend them in the &6Contracts&r book.
+
+=== brass
+--- b_burner | An empty burner | A cage for a Blaze
+< core1
+> nether
+t create:empty_blaze_burner
+r 4 minecraft:golden_carrot + minecraft:flint_and_steel
+Four iron sheets around an Andesite Core. Make this before you go, because you catch the Blaze with it.
+--- b_portal | Go to the Nether | Ten obsidian and a light
+< b_burner
+> nether
+t adv:minecraft:story/enter_the_nether:Step through a portal
+r minecraft:golden_helmet + 32 minecraft:cobblestone
+A portal takes 10 obsidian if you skip the corners. No diamond pick? Pour lava into the shape and put water on it. Light it with the flint and steel from the last quest.
+Wear the gold helmet from the rewards. Piglins leave you alone then, unless you mine gold or open their chests. Write down where the portal is on the other side.
+--- b_quartz | Quartz and glowstone | Get lots while you're here
+< b_portal
+> tubes certus
+t 64 minecraft:quartz + 16 minecraft:glowstone_dust
+r 8 minecraft:gold_ingot
+Quartz is the white ore in the netherrack. Mine whole veins with &b`&r. Glowstone hangs from the ceiling.
+You need about &b200&r for this chapter, for tubes and for the storage network.
+--- b_sheet | Brass sheets | The press again
+< brassingot
+> b_hand b_charged
+t 16 create:brass_sheet
+r 2 create:brass_casing
+Put the brass through your press. You'll use these for the deployer, the charger and the next Core.
+--- b_rose | Rose quartz | Quartz with redstone in it
+< brassingot b_quartz
+> tubes
+t create:sand_paper + adv:create:rose_quartz:Polish some rose quartz
+r 16 minecraft:redstone
+Put one quartz and three redstone on a crafting table. Then hold the rose quartz with sandpaper in your other hand, and hold right-click until it shines.
+Sandpaper is paper and sand.
+--- b_hand | A brass hand | One for each deployer
+< tubes b_sheet
+> deployer
+t create:brass_hand
+r 4 create:andesite_casing
+Four brass sheets and an alloy. Add an andesite casing and an electron tube and you have a deployer. The next quest wants two deployers, so make two hands.
+--- b_depl | Make a deployer work | Try it on a depot
+< deployer
+> precision
+t adv:create:deployer:Place a deployer and power it
+r 2 create:depot + 4 create:shaft
+Point it down at a depot with one empty block between them, like the press. Click it to give it an item, then put something on the depot.
+Try a gold sheet on the depot and a small cog in its hand. That's step one of the next quest.
+--- b_gold | Gold sheets | Four is plenty
+< deployer
+> precision
+t 4 create:golden_sheet
+r 8 create:cogwheel + 8 create:large_cogwheel
+Press some gold. Each one becomes a precision mechanism, and each of those takes two small cogs, two large cogs and two iron nuggets.
+--- b_bcase | Brass casing | Brass on a stripped log
+< brassingot
+> crafter
+t 3 create:brass_casing
+r 3 minecraft:crafting_table
+Same trick as andesite casing. Strip a log and right-click it with a brass ingot.
+One casing, one tube and a crafting table make three mechanical crafters.
+--- b_crafton | Test your crafters | Nine in a square
+< crafter
+> wheels
+t adv:create:mechanical_crafter:Place some crafters and power them
+r 32 create:andesite_alloy
+Put them up as a wall, facing you. Use a wrench on each one so the arrows all lead to one corner. Turn them with a small cog that touches the edge of the wall, because crafters work like cogs themselves.
+Give them the items in the shape of the recipe and they pass everything along to the last one.
+--- b_crushon | Start crushing | They have to turn towards each other
+< wheels
+> core2
+t adv:create:crushing_wheel:Place two crushing wheels and power them
+r 32 minecraft:raw_copper + 4 create:chute
+Leave one block between them. If items bounce off the top, they're turning the wrong way, so put one extra cog on one side.
+Put a chute or a belt underneath to catch what comes out.
+--- b_charged | Charged certus | Turn the crank
+< certus b_sheet
+> charger
+t ae2:charger + 4 ae2:charged_certus_quartz_crystal
+r 8 minecraft:redstone
+Five brass sheets and two copper sheets make a charger. Put the &bcrank&r from your last reward on top, click a certus into the charger, and hold right-click on the crank.
+When it's done, click the charger to take the crystal out.
+--- b_silicon | Silicon | From ground-up certus
+< charger
+> b_logic
+t 8 ae2:silicon
+r 8 minecraft:gold_ingot
+Put certus in a millstone to get certus dust, then smelt the dust. A millstone is a casing, a small cog and a stone.
+You need six silicon for the first processors, and the rest go into later ones.
+--- b_logic | Six processors | Four logic, two engineering
+> b_cores b_cell b_drive
+t 4 ae2:logic_processor + 2 ae2:engineering_processor
+r 4 minecraft:glowstone_dust + 8 minecraft:glass
+Mix these over a hot burner. &bLogic&r is gold, silicon and redstone. &bEngineering&r is a diamond, silicon and redstone.
+You got four diamonds with the certus quest.
+--- b_cable | Fluix cable | Joins the network up
+< charger
+> b_drive
+t 8 ae2:fluix_glass_cable
+r 8 ae2:fluix_crystal
+Three certus dust and six glass make three quartz fibre. One fibre and two fluix make four cables.
+Two of these go in the drive, and the rest join everything up.
+--- b_glass | Quartz glass | Twelve of it, for three things
+< charger
+> b_cell network
+t 12 ae2:quartz_glass
+r 8 minecraft:redstone
+Five certus dust and four glass make four. Two go in the storage cell, three in the terminal's screen and four in the thing that powers it all.
+If you're short of certus, make more. You get through about 32 by the end of the chapter.
+--- b_cores | Two small cores | One puts items in, one takes them out
+< b_logic
+> network
+t ae2:formation_core + ae2:annihilation_core
+r 4 minecraft:glowstone_dust
+A logic processor and fluix dust in both. Add certus for the formation core and nether quartz for the annihilation core. Grind fluix in a millstone for the dust.
+Both go in the terminal, with a screen and your last logic processor.
+--- b_cell | A storage cell | Holds the items
+< b_logic
+> network
+t ae2:item_storage_cell_1k
+r 2 minecraft:redstone_block
+First make a 1k component: four redstone, four certus and a logic processor. The housing goes around it, and that's two quartz glass, three redstone, two iron and a copper.
+One of these holds up to 8,128 items if they're all the same, and up to 63 different kinds.
+--- b_drive | A drive | The cell goes in here
+< b_logic b_cable
+> network
+t ae2:drive
+r 32 minecraft:coal
+Two engineering processors, two cables and four iron. Click it to open it and put your cell in a slot.
+--- b_online | Switch it on | Look for the green light
+< network
+> core2
+t look:ae2:drive:Look at your drive
+r 8 ae2:fluix_glass_cable + 8 minecraft:cooked_beef
+Join the drive, the terminal and some power with cable. The light on an empty cell is green, and it goes blue when there's something in it. If it's dark, there's no power.
+A &bvibration chamber&r with coal in it is the quickest power. You need an Energy Acceptor to make one, which takes four quartz glass.
+Now empty all your chests into it.
+--- b_parts | Everything for a Brass Core | Five things
+< precision b_online order1
+> core2
+t create:brass_sheet + create:precision_mechanism + create:electron_tube + bottledsun:andesite_core + bottledsun:seal_1
+r 2 create:deployer
+The brass sheet goes on the depot or belt. The other four go in deployers, in the order listed here, with a press at the end.
+--- o2_rose | A line for tubes | It's the slow part
+< core2
+> o2_half
+t 32 create:electron_tube
+r 16 minecraft:quartz + 32 minecraft:redstone + 4 create:sand_paper
+Build it in three bits and test each one: crafters for the rose quartz, a deployer with sandpaper, then crafters again to add the iron sheet.
+Put a chest at the end for now, and move the belt to the Intake when it's working. On Medium the order wants 140 tubes, 210 brass sheets and 280 alloy.
+--- o2_half | Halfway through the brass | Check what's slow
+> order2
+t adv:bottledsun:order/half_2:Fill half the order
+r 2 bottledsun:works_token + 16 create:brass_ingot
+Look at the gold line. If it always asks for the same thing, build a second machine for that one and leave the others alone.
+
+=== deep
+--- dp_drill | The drill | It goes inside the machine
+< finder
+> driller
+t createoreexcavation:drill
+r 8 minecraft:iron_ingot
+Two blocks of iron and five ingots, so 23 iron in all. It works on nearly every vein. Uranium needs a diamond one later.
+--- dp_parts | Parts for the machine | Your crafters get used again
+< finder
+> driller
+t create:brass_casing + 4 create:brass_sheet + create:mechanical_drill + bottledsun:brass_core
+r 2 create:shaft + create:large_cogwheel
+Those four, and two shafts, go in your mechanical crafters. (A mechanical drill is an andesite casing, three alloy and an iron ingot.) Press R on the drilling machine to see where each one goes.
+You got four Brass Cores last chapter. This takes one.
+--- dp_vein | Set it up on a vein | Then give it power
+< driller
+> iron dp_dust sample
+t look:createoreexcavation:drilling_machine:Look at your machine on the vein
+r 8 create:cogwheel + 4 create:large_cogwheel
+Stand where the finder told you, place the machine and click it with the drill. It has to turn at &b32 RPM&r or faster.
+It takes up 3x3 blocks. Put a funnel on the output hole in its side, with a belt or a chest to catch the ore. Hold W on it to see where that is.
+A few water wheels won't turn it. A windmill with 64 sails will on most veins, and a Deep Vein needs half that.
+--- dp_tank | Tanks and a pump | The start of a boiler
+< finder
+> steam
+t 4 create:fluid_tank + create:mechanical_pump + 8 create:fluid_pipe
+r 8 minecraft:gold_ingot
+A tank is a barrel and two copper sheets. A pump is a cog on a pipe, and its arrow shows which way the water goes. Click it with a wrench to flip it.
+--- dp_boil | Start the engine | Water, fire, steam
+< steam
+> o3_drill2
+t adv:create:steam_engine:Get power out of a steam engine
+r 32 minecraft:charcoal + create:stressometer
+Stack the tanks, light a burner under them and pump water in. The engine goes on the side of the tank. Click it with a shaft and the shaft goes in the right place.
+Put on your goggles and look at the tank. It shows bars for size, water and heat, and the shortest one is what's holding you back.
+--- dp_dust | Powdered obsidian | Crush it a few times
+< dp_vein
+> dp_spout
+t 4 create:powdered_obsidian
+r 2 minecraft:lava_bucket
+Drop obsidian in the crushing wheels. You get dust, and three times in four you get the obsidian back too.
+No obsidian? Washing magma blocks with a fan makes it.
+--- dp_spout | A spout | Pours things onto things
+> obsidian
+t create:spout
+r create:item_drain + 4 create:fluid_pipe
+A copper casing and a dried kelp. Copper casing is made like the others, by clicking a stripped log with copper.
+Put it over a depot with one empty block between them, and pump lava into it. Each sheet takes half a bucket.
+--- dp_core | Everything for a Deep Core | Five things
+< sample obsidian order2
+> core3
+t bottledsun:core_sample + bottledsun:brass_core + create:sturdy_sheet + create:electron_tube + bottledsun:seal_2
+r 16 minecraft:cooked_beef
+The core sample goes on the belt. The rest go in deployers in this order. It's the same line as the Brass Core with different things in its hands.
+--- o3_drill2 | Two more drills | One for iron, one for copper
+< core3 dp_boil
+> o3_crush
+t 2 createoreexcavation:drilling_machine
+r createoreexcavation:drill + create_power_loader:andesite_chunk_loader
+The order wants iron, copper and core samples. On Medium that's 540 crushed iron, 360 crushed copper and 90 samples. Leave your first drill on the Deep Vein and make two more, one for each metal.
+--- o3_crush | Crush it on the way | Straight from drill to wheels
+> o3_half
+t 64 create:crushed_raw_iron + 64 create:crushed_raw_copper
+r 32 create:brass_sheet
+Put the crushing wheels at the drill and send the crushed ore home, or bring the raw ore home first. Either works. One pair of wheels handles both ores.
+--- o3_half | Halfway down | Iron takes the longest
+> order3
+t adv:bottledsun:order/half_3:Fill half the order
+r 2 bottledsun:works_token + 2 create:steam_engine
+Iron is the slow part. The whole order takes about 310 raw iron, 205 raw copper and 90 samples. Turn the iron drill faster, or put a second one on another iron vein.

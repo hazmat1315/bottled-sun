@@ -20,6 +20,7 @@
 			]
 			optional: true
 			shape: "circle"
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					id: "14D0C749AA71C6E4"
@@ -52,6 +53,10 @@
 					type: "advancement"
 					advancement: "haldencollider:ring"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "haldencollider:collider_controller"
+					}
 				}
 			]
 			rewards: [
@@ -89,6 +94,10 @@
 					type: "advancement"
 					advancement: "haldencollider:hall"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "haldencollider:detector"
+					}
 				}
 			]
 			rewards: [
@@ -154,12 +163,20 @@
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "mekanism:ingot_lead"
+			}
 			tasks: [
 				{
 					id: "1004F21CBC68D1A3"
 					type: "advancement"
 					advancement: "haldencollider:collision"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "mekanism:ingot_lead"
+					}
 				}
 			]
 			rewards: [
@@ -185,19 +202,27 @@
 		}
 		{
 			id: "17067C778D6BF912"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: -1.9d
 			dependencies: [
 				"3D6F2856F347B058"
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "haldencollider:beam_pipe"
+			}
 			tasks: [
 				{
 					id: "39791FF264DC9145"
 					type: "advancement"
 					advancement: "haldencollider:energy_100"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "haldencollider:beam_pipe"
+					}
 				}
 			]
 			rewards: [
@@ -214,7 +239,7 @@
 		}
 		{
 			id: "3E611D525A739975"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: 0.0d
 			dependencies: [
 				"3D6F2856F347B058"
@@ -254,7 +279,7 @@
 		}
 		{
 			id: "17F83917F3C1B0EC"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: 1.9d
 			dependencies: [
 				"3D6F2856F347B058"
@@ -294,12 +319,20 @@
 			optional: true
 			shape: "gear"
 			size: 1.6d
+			icon: {
+				count: 1
+				id: "haldencollider:strange_matter"
+			}
 			tasks: [
 				{
 					id: "1BC0BA34DA5EA3B2"
 					type: "advancement"
 					advancement: "haldencollider:strange_matter"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "haldencollider:strange_matter"
+					}
 				}
 				{
 					id: "324397A70976288C"
@@ -332,4 +365,5 @@
 			]
 		}
 	]
+	autofocus_id: "32E43E8B3ACE6832"
 }

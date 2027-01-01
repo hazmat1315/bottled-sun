@@ -60,11 +60,12 @@
 		}
 		{
 			id: "1586937D1F90E47E"
-			x: 2.4d
-			y: -0.95d
+			x: 1.85d
+			y: 0.0d
 			dependencies: [
 				"1972C2DDD1619090"
 			]
+			shape: "hexagon"
 			tasks: [
 				{
 					id: "1A163F14ED45240C"
@@ -112,11 +113,47 @@
 			]
 		}
 		{
-			id: "1DEE55D648E6B13F"
-			x: 2.4d
-			y: 0.95d
+			id: "388099BDE77FFF8C"
+			x: 3.55d
+			y: 0.0d
 			dependencies: [
-				"1972C2DDD1619090"
+				"1586937D1F90E47E"
+			]
+			shape: "hexagon"
+			icon: {
+				count: 1
+				id: "sta:hazmat_hood"
+			}
+			tasks: [
+				{
+					id: "1C6039DC92BF6FA2"
+					type: "advancement"
+					advancement: "sta:radiation/say_my_name"
+					criterion: ""
+					icon: {
+						count: 1
+						id: "sta:hazmat_hood"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3FF7C74317565A80"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:potassium_iodide"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1DEE55D648E6B13F"
+			x: 5.25d
+			y: 0.0d
+			dependencies: [
+				"388099BDE77FFF8C"
 			]
 			shape: "hexagon"
 			tasks: [
@@ -168,11 +205,75 @@
 			]
 		}
 		{
-			id: "3305F4A95C6BE3A2"
-			x: 4.8d
-			y: 0.0d
+			id: "3039A2DD6F81C26B"
+			x: 6.95d
+			y: -1.5d
 			dependencies: [
 				"1DEE55D648E6B13F"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "363BB2ACD87F48FB"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "item_tag(sta:crushed_uranium)"
+						}
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "3F1C35DD38E8A877"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:potassium_iodide"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "3CD7DA55253CAA4D"
+			x: 8.65d
+			y: -1.5d
+			dependencies: [
+				"3039A2DD6F81C26B"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1905FB36679EDB1C"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:uranium_solution_bucket"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "33631D3D7C062D0B"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:mechanical_mixer"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "3305F4A95C6BE3A2"
+			x: 10.35d
+			y: -1.5d
+			dependencies: [
+				"3CD7DA55253CAA4D"
 			]
 			shape: "hexagon"
 			tasks: [
@@ -199,12 +300,43 @@
 			]
 		}
 		{
-			id: "11E2FD5964BF894F"
-			x: 4.8d
-			y: 1.9d
+			id: "3D76521946A6DA6E"
+			x: 6.95d
+			y: 0.0d
 			dependencies: [
 				"1DEE55D648E6B13F"
 			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1D161AA692740682"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:crushed_fluorite"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "13D060A8F71C8809"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:encased_fan"
+					}
+				}
+			]
+		}
+		{
+			id: "11E2FD5964BF894F"
+			x: 8.65d
+			y: 0.0d
+			dependencies: [
+				"3D76521946A6DA6E"
+			]
+			shape: "hexagon"
 			tasks: [
 				{
 					id: "313E2841D21880AC"
@@ -229,12 +361,43 @@
 			]
 		}
 		{
-			id: "3251B532927E8F84"
-			x: 7.199999999999999d
-			y: 0.95d
+			id: "3F08A7134716C590"
+			x: 12.05d
+			y: -1.5d
 			dependencies: [
 				"3305F4A95C6BE3A2"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "154D0483E2F7B96D"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:steel_casing"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "10002281D559DF3E"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:industrial_iron_block"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3251B532927E8F84"
+			x: 13.9d
+			y: -0.75d
+			dependencies: [
 				"11E2FD5964BF894F"
+				"3F08A7134716C590"
 			]
 			shape: "hexagon"
 			size: 1.5d
@@ -270,12 +433,85 @@
 			]
 		}
 		{
-			id: "33C134464530754C"
-			x: 9.6d
-			y: 0.0d
+			id: "31929340AB933626"
+			x: 15.75d
+			y: -0.75d
 			dependencies: [
 				"3251B532927E8F84"
 			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3B66FAE66C05EB6B"
+					type: "observation"
+					timer: 0L
+					observation_type: "block"
+					to_observe: "sta:basic_centrifuge"
+					icon: {
+						count: 1
+						id: "sta:basic_centrifuge"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "136CCFCEAE44B25C"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:rotation_speed_controller"
+					}
+				}
+			]
+		}
+		{
+			id: "1B8C729DD30AE2E4"
+			x: 17.45d
+			y: -1.5d
+			dependencies: [
+				"31929340AB933626"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "36244B7778101982"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:uranium_hexafluoride"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "1A44268CB6430AA0"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:yellowcake"
+					}
+					count: 4
+				}
+				{
+					id: "3FC418BCD3A48BAD"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:fluoride"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "33C134464530754C"
+			x: 19.15d
+			y: -1.5d
+			dependencies: [
+				"1B8C729DD30AE2E4"
+			]
+			shape: "hexagon"
 			tasks: [
 				{
 					id: "39BC5D8F0F8EAE99"
@@ -318,10 +554,10 @@
 		}
 		{
 			id: "36148A976923DA8B"
-			x: 9.6d
-			y: 1.9d
+			x: 17.45d
+			y: 0.0d
 			dependencies: [
-				"3251B532927E8F84"
+				"31929340AB933626"
 			]
 			shape: "hexagon"
 			tasks: [
@@ -346,12 +582,43 @@
 			]
 		}
 		{
-			id: "123EA27247156586"
-			x: 12.0d
-			y: 0.0d
+			id: "1E42613CB08A3349"
+			x: 20.85d
+			y: -1.5d
 			dependencies: [
 				"33C134464530754C"
 			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "17F76CD613E28D6E"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:uranium_oxide_powder"
+					}
+					count: 6L
+				}
+			]
+			rewards: [
+				{
+					id: "1C4F6F453B12C16F"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_casing"
+					}
+				}
+			]
+		}
+		{
+			id: "123EA27247156586"
+			x: 22.55d
+			y: -1.5d
+			dependencies: [
+				"1E42613CB08A3349"
+			]
+			shape: "hexagon"
 			tasks: [
 				{
 					id: "114AC6EC565DB2A4"
@@ -376,11 +643,43 @@
 			]
 		}
 		{
+			id: "11A597F907BAEA89"
+			x: 6.95d
+			y: 1.5d
+			dependencies: [
+				"1DEE55D648E6B13F"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "37F9B98C8D6411BF"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:zirconium_ingot"
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "3F744B1DABE3B502"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:raw_zirconium"
+					}
+					count: 16
+				}
+			]
+		}
+		{
 			id: "3DD5F72D99F1A463"
-			x: 14.399999999999999d
+			x: 24.4d
 			y: 0.0d
 			dependencies: [
 				"123EA27247156586"
+				"11A597F907BAEA89"
 			]
 			shape: "hexagon"
 			size: 1.5d
@@ -408,13 +707,75 @@
 			]
 		}
 		{
-			id: "1CDABA8C0A42A361"
-			x: 16.8d
-			y: 0.95d
+			id: "38A57B93714A1DA0"
+			x: 26.25d
+			y: 0.0d
 			dependencies: [
 				"3DD5F72D99F1A463"
 				"36148A976923DA8B"
 				"3D87F5D474807808"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1FCFDFEABB43DC5B"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:fuel_rod"
+					}
+				}
+				{
+					id: "1B8EF295CD2E9AE2"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:logic_core"
+					}
+				}
+				{
+					id: "1FFDD5F9B70F8C7F"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:zirconium_ingot"
+					}
+				}
+				{
+					id: "3C1652E9C2AAB9D9"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:steel_casing"
+					}
+				}
+				{
+					id: "34325D3A4C490B32"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:seal_5"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3E411F042AE2F16B"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "1CDABA8C0A42A361"
+			x: 28.35d
+			y: 0.0d
+			dependencies: [
+				"38A57B93714A1DA0"
 			]
 			shape: "gear"
 			size: 2.0d
@@ -454,11 +815,87 @@
 			]
 		}
 		{
-			id: "16A324CD10961041"
-			x: 19.2d
-			y: 0.95d
+			id: "1001BF79D6925575"
+			x: 30.45d
+			y: 0.0d
 			dependencies: [
 				"1CDABA8C0A42A361"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "17F229962CF40E3C"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:yellowcake"
+					}
+					count: 64L
+				}
+			]
+			rewards: [
+				{
+					id: "32F42C0AFAC8CA1A"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:zirconium_ingot"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "1443C988D2BD6764"
+			x: 32.15d
+			y: 0.0d
+			dependencies: [
+				"1001BF79D6925575"
+			]
+			shape: "hexagon"
+			icon: {
+				count: 1
+				id: "minecraft:clock"
+			}
+			tasks: [
+				{
+					id: "32C5325ADFC9CD03"
+					type: "advancement"
+					advancement: "bottledsun:order/half_6"
+					criterion: ""
+					icon: {
+						count: 1
+						id: "minecraft:clock"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "33B05D6CE6E3C4F2"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 2
+				}
+				{
+					id: "377672E51FB9930C"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:plastic_sheet"
+					}
+					count: 32
+				}
+			]
+		}
+		{
+			id: "16A324CD10961041"
+			x: 34.13d
+			y: 0.0d
+			dependencies: [
+				"1443C988D2BD6764"
 			]
 			shape: "diamond"
 			size: 1.75d
@@ -494,4 +931,5 @@
 			]
 		}
 	]
+	autofocus_id: "1DEE55D648E6B13F"
 }
