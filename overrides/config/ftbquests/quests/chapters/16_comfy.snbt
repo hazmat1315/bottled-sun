@@ -13,8 +13,8 @@
 	quests: [
 		{
 			id: "36668A2B7F5A7970"
-			x: 0.0d
-			y: 0.0d
+			x: -2.54d
+			y: -0.81d
 			optional: true
 			shape: "hexagon"
 			tasks: [
@@ -40,8 +40,8 @@
 		}
 		{
 			id: "3418A6F3657EAAB4"
-			x: 2.4d
-			y: -1.9d
+			x: -0.85d
+			y: -0.81d
 			dependencies: [
 				"36668A2B7F5A7970"
 			]
@@ -96,8 +96,8 @@
 		}
 		{
 			id: "3B1F33BC33D68ADD"
-			x: 2.4d
-			y: 0.0d
+			x: 0.85d
+			y: 0.81d
 			dependencies: [
 				"36668A2B7F5A7970"
 			]
@@ -126,8 +126,8 @@
 		}
 		{
 			id: "14F30BAAAB130AF5"
-			x: 2.4d
-			y: 1.9d
+			x: -2.54d
+			y: 0.81d
 			dependencies: [
 				"36668A2B7F5A7970"
 			]
@@ -159,8 +159,8 @@
 		}
 		{
 			id: "38DA8D899CBDF623"
-			x: 4.8d
-			y: -0.63d
+			x: 2.54d
+			y: 0.81d
 			dependencies: [
 				"3B1F33BC33D68ADD"
 			]
@@ -188,8 +188,8 @@
 		}
 		{
 			id: "30EF9BB44CAE4012"
-			x: 4.8d
-			y: 1.27d
+			x: -0.85d
+			y: 0.81d
 			dependencies: [
 				"3B1F33BC33D68ADD"
 			]
@@ -220,8 +220,8 @@
 		}
 		{
 			id: "32B31BFAEB7522A6"
-			x: 4.8d
-			y: -2.53d
+			x: 0.85d
+			y: -0.81d
 			dependencies: [
 				"3418A6F3657EAAB4"
 			]
@@ -252,5 +252,4 @@
 			]
 		}
 	]
-	autofocus_id: "36668A2B7F5A7970"
 }

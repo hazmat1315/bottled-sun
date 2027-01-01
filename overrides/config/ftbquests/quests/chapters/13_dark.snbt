@@ -13,8 +13,8 @@
 	quests: [
 		{
 			id: "151DC7808D385966"
-			x: 0.0d
-			y: 0.0d
+			x: -4.23d
+			y: -2.44d
 			dependencies: [
 				"34EA6B2F9D4671E8"
 			]
@@ -49,12 +49,13 @@
 		}
 		{
 			id: "16AB5285C210693D"
-			x: 1.7d
-			y: -0.75d
+			x: -2.54d
+			y: -2.44d
 			dependencies: [
 				"151DC7808D385966"
 			]
 			shape: "hexagon"
+			size: 0.85d
 			tasks: [
 				{
 					id: "3023C92BAF8DA061"
@@ -88,12 +89,13 @@
 		}
 		{
 			id: "1EF4878DF4C5BE4C"
-			x: 1.7d
-			y: 0.75d
+			x: -2.54d
+			y: -0.81d
 			dependencies: [
 				"151DC7808D385966"
 			]
 			shape: "hexagon"
+			size: 0.85d
 			tasks: [
 				{
 					id: "1A13E0A0DFB47CFB"
@@ -118,14 +120,14 @@
 		}
 		{
 			id: "1945892DE4398748"
-			x: 3.6d
-			y: 0.0d
+			x: -0.85d
+			y: -2.44d
 			dependencies: [
 				"16AB5285C210693D"
 				"1EF4878DF4C5BE4C"
 			]
 			shape: "gear"
-			size: 1.6d
+			size: 1.25d
 			tasks: [
 				{
 					id: "3C54E7BE7B29DA7C"
@@ -159,8 +161,8 @@
 		}
 		{
 			id: "3FA1D71691DBA231"
-			x: 5.5d
-			y: 0.0d
+			x: 0.85d
+			y: -2.44d
 			dependencies: [
 				"1945892DE4398748"
 				"37935FF3AEAD12AC"
@@ -197,8 +199,8 @@
 		}
 		{
 			id: "1C7A354E60526549"
-			x: 7.2d
-			y: 0.0d
+			x: 2.54d
+			y: -2.44d
 			dependencies: [
 				"3FA1D71691DBA231"
 			]
@@ -232,8 +234,8 @@
 		}
 		{
 			id: "3536B88667EAB44B"
-			x: 8.9d
-			y: -0.75d
+			x: 0.85d
+			y: -0.81d
 			dependencies: [
 				"1C7A354E60526549"
 			]
@@ -271,12 +273,13 @@
 		}
 		{
 			id: "35A9635D4C7462E3"
-			x: 8.9d
-			y: 0.75d
+			x: 4.23d
+			y: -0.81d
 			dependencies: [
 				"1C7A354E60526549"
 			]
 			shape: "hexagon"
+			size: 0.85d
 			tasks: [
 				{
 					id: "3646DA1ECED2DD0E"
@@ -301,8 +304,8 @@
 		}
 		{
 			id: "30BA4A0F5BD4073D"
-			x: 10.6d
-			y: 0.75d
+			x: 2.54d
+			y: 0.81d
 			dependencies: [
 				"35A9635D4C7462E3"
 			]
@@ -331,14 +334,14 @@
 		}
 		{
 			id: "3C3D51AD4EF7CD48"
-			x: 12.35d
-			y: -5.95d
+			x: -0.85d
+			y: -0.81d
 			dependencies: [
 				"3536B88667EAB44B"
 				"30BA4A0F5BD4073D"
 			]
 			shape: "hexagon"
-			size: 1.3d
+			size: 1.25d
 			icon: {
 				count: 1
 				id: "bottledsun:sun_1"
@@ -376,14 +379,14 @@
 		}
 		{
 			id: "1B4C1426D7230D57"
-			x: 12.35d
-			y: -4.25d
+			x: 2.54d
+			y: -0.81d
 			dependencies: [
 				"3536B88667EAB44B"
 				"30BA4A0F5BD4073D"
 			]
 			shape: "hexagon"
-			size: 1.3d
+			size: 1.25d
 			icon: {
 				count: 1
 				id: "bottledsun:sun_2"
@@ -421,14 +424,14 @@
 		}
 		{
 			id: "17909BF382523D18"
-			x: 12.35d
-			y: -2.55d
+			x: 0.85d
+			y: 0.81d
 			dependencies: [
 				"3536B88667EAB44B"
 				"30BA4A0F5BD4073D"
 			]
 			shape: "hexagon"
-			size: 1.3d
+			size: 1.25d
 			icon: {
 				count: 1
 				id: "bottledsun:sun_3"
@@ -466,14 +469,14 @@
 		}
 		{
 			id: "1914E41EBB1E1AA5"
-			x: 12.35d
-			y: -0.85d
+			x: -0.85d
+			y: 0.81d
 			dependencies: [
 				"3536B88667EAB44B"
 				"30BA4A0F5BD4073D"
 			]
 			shape: "hexagon"
-			size: 1.3d
+			size: 1.25d
 			icon: {
 				count: 1
 				id: "bottledsun:sun_4"
@@ -511,14 +514,14 @@
 		}
 		{
 			id: "3395889D030E8266"
-			x: 12.35d
-			y: 0.85d
+			x: 4.23d
+			y: 2.44d
 			dependencies: [
 				"3536B88667EAB44B"
 				"30BA4A0F5BD4073D"
 			]
 			shape: "hexagon"
-			size: 1.3d
+			size: 1.25d
 			icon: {
 				count: 1
 				id: "bottledsun:sun_5"
@@ -556,14 +559,14 @@
 		}
 		{
 			id: "355968F5227DDAD2"
-			x: 12.35d
-			y: 2.55d
+			x: 4.23d
+			y: 0.81d
 			dependencies: [
 				"3536B88667EAB44B"
 				"30BA4A0F5BD4073D"
 			]
 			shape: "hexagon"
-			size: 1.3d
+			size: 1.25d
 			icon: {
 				count: 1
 				id: "bottledsun:sun_6"
@@ -601,14 +604,14 @@
 		}
 		{
 			id: "1E4D7F6A21680327"
-			x: 12.35d
-			y: 4.25d
+			x: -0.85d
+			y: 2.44d
 			dependencies: [
 				"3536B88667EAB44B"
 				"30BA4A0F5BD4073D"
 			]
 			shape: "hexagon"
-			size: 1.3d
+			size: 1.25d
 			icon: {
 				count: 1
 				id: "bottledsun:sun_7"
@@ -646,14 +649,14 @@
 		}
 		{
 			id: "11CB72030EF7F89D"
-			x: 12.35d
-			y: 5.95d
+			x: 2.54d
+			y: 2.44d
 			dependencies: [
 				"3536B88667EAB44B"
 				"30BA4A0F5BD4073D"
 			]
 			shape: "hexagon"
-			size: 1.3d
+			size: 1.25d
 			icon: {
 				count: 1
 				id: "bottledsun:sun_8"
@@ -691,8 +694,8 @@
 		}
 		{
 			id: "3267754DEFFBBE8C"
-			x: 14.1d
-			y: 0.0d
+			x: 0.85d
+			y: 2.44d
 			dependencies: [
 				"3C3D51AD4EF7CD48"
 				"1B4C1426D7230D57"
@@ -793,13 +796,13 @@
 		}
 		{
 			id: "13843530B4B704A0"
-			x: 16.5d
-			y: 0.0d
+			x: -2.54d
+			y: 0.81d
 			dependencies: [
 				"3267754DEFFBBE8C"
 			]
 			shape: "gear"
-			size: 2.6d
+			size: 1.5d
 			tasks: [
 				{
 					id: "341BF359BF8ECF6C"
@@ -838,13 +841,13 @@
 		}
 		{
 			id: "3363872A47969328"
-			x: 19.2d
-			y: -0.85d
+			x: -4.23d
+			y: 2.44d
 			dependencies: [
 				"13843530B4B704A0"
 			]
 			shape: "hexagon"
-			size: 1.6d
+			size: 1.25d
 			icon: {
 				count: 1
 				id: "bottledsun:works_lamp"
@@ -858,8 +861,8 @@
 		}
 		{
 			id: "15F92D87FE750E83"
-			x: 19.2d
-			y: 0.85d
+			x: -2.54d
+			y: 2.44d
 			dependencies: [
 				"13843530B4B704A0"
 			]
@@ -888,5 +891,4 @@
 			]
 		}
 	]
-	autofocus_id: "3FA1D71691DBA231"
 }

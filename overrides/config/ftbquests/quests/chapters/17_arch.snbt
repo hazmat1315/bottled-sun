@@ -13,8 +13,8 @@
 	quests: [
 		{
 			id: "30F5DDBE19A4999E"
-			x: 0.0d
-			y: 0.0d
+			x: -3.38d
+			y: -1.62d
 			optional: true
 			shape: "hexagon"
 			icon: {
@@ -50,8 +50,8 @@
 		}
 		{
 			id: "3541B0FD2D478138"
-			x: 2.4d
-			y: -6.65d
+			x: -1.69d
+			y: -1.62d
 			dependencies: [
 				"30F5DDBE19A4999E"
 			]
@@ -80,8 +80,8 @@
 		}
 		{
 			id: "10BAF32044D8177C"
-			x: 2.4d
-			y: -4.75d
+			x: 0.0d
+			y: -1.62d
 			dependencies: [
 				"30F5DDBE19A4999E"
 			]
@@ -109,8 +109,8 @@
 		}
 		{
 			id: "32A651CA2DD7106D"
-			x: 4.8d
-			y: -6.65d
+			x: 1.69d
+			y: -1.62d
 			dependencies: [
 				"10BAF32044D8177C"
 			]
@@ -138,8 +138,8 @@
 		}
 		{
 			id: "339E2AB0419D813C"
-			x: 2.4d
-			y: -2.85d
+			x: 0.0d
+			y: 0.0d
 			dependencies: [
 				"30F5DDBE19A4999E"
 			]
@@ -172,8 +172,8 @@
 		}
 		{
 			id: "1316751470696135"
-			x: 4.8d
-			y: -2.85d
+			x: 1.69d
+			y: 0.0d
 			dependencies: [
 				"339E2AB0419D813C"
 			]
@@ -215,8 +215,8 @@
 		}
 		{
 			id: "127CACE21CC69760"
-			x: 2.4d
-			y: -0.95d
+			x: -1.69d
+			y: 0.0d
 			dependencies: [
 				"30F5DDBE19A4999E"
 			]
@@ -245,8 +245,8 @@
 		}
 		{
 			id: "180250CEC4A522E1"
-			x: 4.8d
-			y: -0.95d
+			x: 3.38d
+			y: 1.62d
 			dependencies: [
 				"339E2AB0419D813C"
 			]
@@ -279,8 +279,8 @@
 		}
 		{
 			id: "3D04554922269828"
-			x: 4.8d
-			y: -4.75d
+			x: 3.38d
+			y: 0.0d
 			dependencies: [
 				"10BAF32044D8177C"
 			]
@@ -326,8 +326,8 @@
 		}
 		{
 			id: "30531F58992DAF91"
-			x: 2.4d
-			y: 0.95d
+			x: 0.0d
+			y: 1.62d
 			dependencies: [
 				"30F5DDBE19A4999E"
 			]
@@ -361,8 +361,8 @@
 		}
 		{
 			id: "1D7751DDE0B10B52"
-			x: 4.8d
-			y: 0.95d
+			x: 1.69d
+			y: 1.62d
 			dependencies: [
 				"30531F58992DAF91"
 			]
@@ -395,8 +395,8 @@
 		}
 		{
 			id: "14536F985E5A2A4B"
-			x: 2.4d
-			y: 2.85d
+			x: -3.38d
+			y: 0.0d
 			dependencies: [
 				"30F5DDBE19A4999E"
 			]
@@ -430,8 +430,8 @@
 		}
 		{
 			id: "126C5C08B9B5B462"
-			x: 2.4d
-			y: 4.75d
+			x: -3.38d
+			y: 1.62d
 			dependencies: [
 				"30F5DDBE19A4999E"
 			]
@@ -462,8 +462,8 @@
 		}
 		{
 			id: "34B3624BE64822F9"
-			x: 2.4d
-			y: 6.65d
+			x: -1.69d
+			y: 1.62d
 			dependencies: [
 				"30F5DDBE19A4999E"
 			]
@@ -492,5 +492,4 @@
 			]
 		}
 	]
-	autofocus_id: "30F5DDBE19A4999E"
 }

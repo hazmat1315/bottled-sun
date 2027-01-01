@@ -13,8 +13,8 @@
 	quests: [
 		{
 			id: "3B6EA7B5F400A17B"
-			x: 0.0d
-			y: 0.0d
+			x: -2.54d
+			y: -1.62d
 			dependencies: [
 				"307AFC66454DFE8D"
 			]
@@ -45,8 +45,8 @@
 		}
 		{
 			id: "3E3849FBC2B303CD"
-			x: 2.4d
-			y: -1.9d
+			x: -2.54d
+			y: 0.0d
 			dependencies: [
 				"3B6EA7B5F400A17B"
 			]
@@ -82,7 +82,7 @@
 		}
 		{
 			id: "1335B51276175CFE"
-			x: 2.4d
+			x: -0.85d
 			y: 0.0d
 			dependencies: [
 				"3B6EA7B5F400A17B"
@@ -128,8 +128,8 @@
 		}
 		{
 			id: "36D2A412D2D23818"
-			x: 2.4d
-			y: 1.9d
+			x: -0.85d
+			y: -1.62d
 			dependencies: [
 				"3B6EA7B5F400A17B"
 			]
@@ -165,8 +165,8 @@
 		}
 		{
 			id: "12B23E0E80725BA0"
-			x: 4.8d
-			y: -1.9d
+			x: -2.54d
+			y: 1.62d
 			dependencies: [
 				"3E3849FBC2B303CD"
 			]
@@ -210,8 +210,8 @@
 		}
 		{
 			id: "3D30AA34C282360F"
-			x: 7.2d
-			y: -2.53d
+			x: -0.85d
+			y: 1.62d
 			dependencies: [
 				"12B23E0E80725BA0"
 			]
@@ -246,8 +246,8 @@
 		}
 		{
 			id: "3A9DFFE2D35DB58F"
-			x: 4.8d
-			y: 1.9d
+			x: 0.85d
+			y: -1.62d
 			dependencies: [
 				"36D2A412D2D23818"
 			]
@@ -292,8 +292,8 @@
 		}
 		{
 			id: "3C384AD6CA11C08A"
-			x: 7.2d
-			y: 1.27d
+			x: 2.54d
+			y: -1.62d
 			dependencies: [
 				"3A9DFFE2D35DB58F"
 			]
@@ -328,8 +328,8 @@
 		}
 		{
 			id: "1C54D08559102255"
-			x: 7.2d
-			y: 3.17d
+			x: 0.85d
+			y: 0.0d
 			dependencies: [
 				"3A9DFFE2D35DB58F"
 			]
@@ -373,8 +373,8 @@
 		}
 		{
 			id: "1FA91D696E7F5B88"
-			x: 9.6d
-			y: 2.22d
+			x: 0.85d
+			y: 1.62d
 			dependencies: [
 				"1C54D08559102255"
 			]
@@ -418,14 +418,14 @@
 		}
 		{
 			id: "307C16F1BEF40C33"
-			x: 9.6d
-			y: 4.12d
+			x: 2.54d
+			y: 1.62d
 			dependencies: [
 				"1C54D08559102255"
 			]
 			optional: true
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.25d
 			icon: {
 				count: 1
 				id: "minecraft:dragon_head"
@@ -463,5 +463,4 @@
 			]
 		}
 	]
-	autofocus_id: "3B6EA7B5F400A17B"
 }

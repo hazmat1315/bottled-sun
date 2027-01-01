@@ -6,7 +6,7 @@ A Minecraft 1.21.1 NeoForge factory modpack. Start with a wooden water wheel, pu
 
 - Thirteen chapters, 583 quests and four difficulties, picked from the title screen
 - Combat can be switched off completely, also from the title screen
-- A big Overworld: Biomes O' Plenty on Tectonic's mountains and valleys, and you start on level ground near water
+- A big Overworld: Terralith and Biomes O' Plenty on Tectonic's mountains and valleys, and you start on level ground near water
 - Create, TFMG, Create: Split the Atom, Applied Energistics 2, Mekanism, Northstar, Ballistix, ComputerCraft and more
 - Factory orders: every Core after the first needs a seal that only a real production line can earn
 - Our own places: the Underworks, the Deep, the Crater, the Small, the Long Dark, and thirteen wrecks and stations in space
@@ -30,7 +30,7 @@ You need Python 3.11 or newer and Node.js (used by the build checks).
 ```
 python3 fetch_mods.py     # downloads the mods, about 400 MB
 python3 book/build.py     # rebuilds the quest book
-python3 package.py        # makes dist/Bottled-Sun-2.2.0.zip
+python3 package.py        # makes dist/Bottled-Sun-2.3.0.zip
 ```
 
 ## What is where

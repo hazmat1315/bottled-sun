@@ -13,14 +13,14 @@
 	quests: [
 		{
 			id: "1CE4C83976EED438"
-			x: 0.0d
-			y: 0.0d
+			x: -3.38d
+			y: -1.62d
 			dependencies: [
 				"3AB80B82A17D312E"
 			]
 			optional: true
 			shape: "gear"
-			size: 1.5d
+			size: 1.25d
 			hide_until_deps_complete: true
 			icon: {
 				count: 1
@@ -46,8 +46,8 @@
 		}
 		{
 			id: "1BC1FD3050719770"
-			x: 2.4d
-			y: -1.9d
+			x: -3.38d
+			y: 0.0d
 			dependencies: [
 				"1CE4C83976EED438"
 			]
@@ -79,8 +79,8 @@
 		}
 		{
 			id: "3A667406A11C98CB"
-			x: 2.4d
-			y: 0.0d
+			x: -1.69d
+			y: 1.62d
 			dependencies: [
 				"1CE4C83976EED438"
 			]
@@ -109,14 +109,14 @@
 		}
 		{
 			id: "187458FC2812A2EE"
-			x: 2.4d
-			y: 1.9d
+			x: -1.69d
+			y: -1.62d
 			dependencies: [
 				"1CE4C83976EED438"
 			]
 			optional: true
 			shape: "hexagon"
-			size: 1.3d
+			size: 1.25d
 			tasks: [
 				{
 					id: "3C0BA9ACA3C86FA8"
@@ -166,8 +166,8 @@
 		}
 		{
 			id: "15ACF5A5E2C9CC7E"
-			x: 4.8d
-			y: 0.95d
+			x: -1.69d
+			y: 0.0d
 			dependencies: [
 				"187458FC2812A2EE"
 			]
@@ -206,8 +206,8 @@
 		}
 		{
 			id: "304D936EFBB0499C"
-			x: 4.8d
-			y: 2.85d
+			x: 0.0d
+			y: -1.62d
 			dependencies: [
 				"187458FC2812A2EE"
 			]
@@ -244,8 +244,8 @@
 		}
 		{
 			id: "3979CD19BBDBCFF2"
-			x: 7.2d
-			y: 1.9d
+			x: 1.69d
+			y: -1.62d
 			dependencies: [
 				"304D936EFBB0499C"
 			]
@@ -274,8 +274,8 @@
 		}
 		{
 			id: "3540189A68CE2DC9"
-			x: 7.2d
-			y: 3.8d
+			x: 0.0d
+			y: 0.0d
 			dependencies: [
 				"304D936EFBB0499C"
 			]
@@ -323,8 +323,8 @@
 		}
 		{
 			id: "1E6CAB27323D1531"
-			x: 9.6d
-			y: 1.9d
+			x: 3.38d
+			y: -1.62d
 			dependencies: [
 				"3979CD19BBDBCFF2"
 			]
@@ -354,8 +354,8 @@
 		}
 		{
 			id: "38C39F20A674FFBC"
-			x: 12.0d
-			y: 1.9d
+			x: 3.38d
+			y: 0.0d
 			dependencies: [
 				"1E6CAB27323D1531"
 			]
@@ -384,8 +384,8 @@
 		}
 		{
 			id: "1D10261F4C673E58"
-			x: 14.4d
-			y: 1.9d
+			x: 1.69d
+			y: 0.0d
 			dependencies: [
 				"38C39F20A674FFBC"
 			]
@@ -415,14 +415,14 @@
 		}
 		{
 			id: "32A5880F1694A82C"
-			x: 16.8d
-			y: 1.9d
+			x: 1.69d
+			y: 1.62d
 			dependencies: [
 				"1D10261F4C673E58"
 			]
 			optional: true
 			shape: "gear"
-			size: 1.6d
+			size: 1.25d
 			tasks: [
 				{
 					id: "1EE4F2F8B67757B5"
@@ -451,5 +451,4 @@
 			]
 		}
 	]
-	autofocus_id: "1CE4C83976EED438"
 }

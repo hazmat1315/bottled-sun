@@ -13,14 +13,14 @@
 	quests: [
 		{
 			id: "3CF91B87B62782D1"
-			x: 0.0d
-			y: 0.0d
+			x: -1.69d
+			y: -1.62d
 			dependencies: [
 				"14673C20CFC9B1E5"
 			]
 			optional: true
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.25d
 			hide_until_deps_complete: true
 			icon: {
 				count: 1
@@ -54,8 +54,8 @@
 		}
 		{
 			id: "3A9DEDC51F7984F9"
-			x: 2.4d
-			y: -1.9d
+			x: 0.0d
+			y: 0.0d
 			dependencies: [
 				"3CF91B87B62782D1"
 			]
@@ -84,8 +84,8 @@
 		}
 		{
 			id: "389AB0B66676C7E8"
-			x: 2.4d
-			y: 0.0d
+			x: 0.0d
+			y: -1.62d
 			dependencies: [
 				"3CF91B87B62782D1"
 			]
@@ -127,8 +127,8 @@
 		}
 		{
 			id: "11E213456D409D4A"
-			x: 4.8d
-			y: -0.63d
+			x: 1.69d
+			y: -1.62d
 			dependencies: [
 				"389AB0B66676C7E8"
 			]
@@ -158,8 +158,8 @@
 		}
 		{
 			id: "1C89A8E6FE2FBF49"
-			x: 2.4d
-			y: 1.9d
+			x: -1.69d
+			y: 0.0d
 			dependencies: [
 				"3CF91B87B62782D1"
 			]
@@ -198,8 +198,8 @@
 		}
 		{
 			id: "378166FE96638913"
-			x: 4.8d
-			y: 1.27d
+			x: -1.69d
+			y: 1.62d
 			dependencies: [
 				"1C89A8E6FE2FBF49"
 			]
@@ -231,8 +231,8 @@
 		}
 		{
 			id: "3F9654A4084B908F"
-			x: 4.8d
-			y: 3.17d
+			x: 0.0d
+			y: 1.62d
 			dependencies: [
 				"1C89A8E6FE2FBF49"
 			]
@@ -261,8 +261,8 @@
 		}
 		{
 			id: "3E26478ABE71BD72"
-			x: 7.2d
-			y: -0.63d
+			x: 1.69d
+			y: 0.0d
 			dependencies: [
 				"11E213456D409D4A"
 			]
@@ -291,8 +291,8 @@
 		}
 		{
 			id: "1314BAEE634BE9FC"
-			x: 9.6d
-			y: -0.63d
+			x: 1.69d
+			y: 1.62d
 			dependencies: [
 				"3E26478ABE71BD72"
 			]
@@ -323,5 +323,4 @@
 			]
 		}
 	]
-	autofocus_id: "3CF91B87B62782D1"
 }

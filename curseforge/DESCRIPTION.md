@@ -35,7 +35,7 @@ This is a factory modpack about building real production lines. It starts small,
 ## Before you start
 
 - Give Minecraft **8 GB of memory**, or 6 GB if your computer has less than 16. The pack was tuned with laptops in mind, and it keeps render distance and particles sensible by default.
-- Start a **new world**. The pack changes how the world generates, and it puts you on level ground near water. Mountains and valleys come from Tectonic, and most of the biomes from Biomes O' Plenty.
+- Start a **new world**. The pack changes how the world generates, and it puts you on level ground near water. Mountains and valleys come from Tectonic, and the biomes from Terralith and Biomes O' Plenty.
 - Back up before you test anything with the word *nuclear* in it.
 
 ## Credits
