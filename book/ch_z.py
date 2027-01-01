@@ -163,9 +163,16 @@ for k in("l0","pt0","b0","p0"): deps(k,"order1")   # seven new books at once is 
 pay("casing","8 create:shaft","8 create:cogwheel","2 create:large_cogwheel"); pay("sheets","24 minecraft:dried_kelp","16 minecraft:iron_ingot"); E["loader"]["tasks"]=["2 create_power_loader:andesite_chunk_loader"]
 deps("l_t_lazy","l_start","c11"); deps("n_start","l_f_bench","laser"); deps("k0","belts")
 
-# ---- every word a player reads in the book lives in book/text/*.txt
+E["trit"]["tasks"]=[("check","Tritium's coming out")]; E["trit"]["icon"]="mekanism:solar_neutron_activator"   # the oxidizer was already in your pocket from chapter 8
+
+pay("pumpjack","72 tfmg:steel_fluid_tank","16 create:fluid_pipe","2 create:mechanical_pump")
+
+# ---- the small steps, structure and words together, live in book/steps/*.txt
+import ch_steps; ch_steps.load(E)
+
+# ---- every other word a player reads in the book lives in book/text/*.txt
 import glob,os
-_seen=set(); _q=_c=None
+_seen=set(ch_steps.STEPS); _q=_c=None
 for _f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)),"text","*.txt"))):
     for _l in open(_f,encoding="utf-8").read().split("\n"):
         if _l.startswith("=== "): _k,_t,_s=_l[4:].split(" | "); _c=[c for c in CH if c["key"]==_k][0]; _c["title"],_c["sub"]=_t,_s

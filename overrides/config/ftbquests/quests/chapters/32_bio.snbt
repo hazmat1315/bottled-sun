@@ -21,6 +21,10 @@
 			optional: true
 			shape: "circle"
 			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "bottledsun:answer_book"
+			}
 			tasks: [
 				{
 					id: "367EE5EC1C32FCAA"
@@ -110,12 +114,20 @@
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "bottledsun:culture_jar"
+			}
 			tasks: [
 				{
 					id: "10701B5F21918099"
 					type: "advancement"
 					advancement: "bottledsun:bio/culture"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "bottledsun:culture_jar"
+					}
 				}
 			]
 			rewards: [
@@ -164,19 +176,27 @@
 		}
 		{
 			id: "10EE330C6CCF676B"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: 1.9d
 			dependencies: [
 				"1366B42006061C9A"
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "bottledsun:solution"
+			}
 			tasks: [
 				{
 					id: "31738B03E084B840"
 					type: "advancement"
 					advancement: "bottledsun:bio/solution"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "bottledsun:solution"
+					}
 				}
 			]
 			rewards: [
@@ -200,12 +220,20 @@
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "bottledsun:culture_nursery"
+			}
 			tasks: [
 				{
 					id: "3FDD12D3A91BCA77"
 					type: "advancement"
 					advancement: "bottledsun:bio/young"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "bottledsun:culture_nursery"
+					}
 				}
 			]
 			rewards: [
@@ -260,12 +288,20 @@
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "bottledsun:culture_tank"
+			}
 			tasks: [
 				{
 					id: "1505672EBF8DAF1E"
 					type: "advancement"
 					advancement: "bottledsun:bio/brain6"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "bottledsun:culture_tank"
+					}
 				}
 			]
 			rewards: [
@@ -282,19 +318,27 @@
 		}
 		{
 			id: "384505A5601CD628"
-			x: 14.399999999999999d
+			x: 14.4d
 			y: 1.9d
 			dependencies: [
 				"166BC68DC5D77D1F"
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "bottledsun:culture"
+			}
 			tasks: [
 				{
 					id: "11267D3F509AC7F4"
 					type: "advancement"
 					advancement: "bottledsun:bio/newkind"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "bottledsun:culture"
+					}
 				}
 			]
 			rewards: [
@@ -311,19 +355,27 @@
 		}
 		{
 			id: "3479819F559C70A9"
-			x: 14.399999999999999d
+			x: 14.4d
 			y: 3.8d
 			dependencies: [
 				"166BC68DC5D77D1F"
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "minecraft:iron_pickaxe"
+			}
 			tasks: [
 				{
 					id: "11AD51D78A5D1416"
 					type: "advancement"
 					advancement: "bottledsun:bio/job"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "minecraft:iron_pickaxe"
+					}
 				}
 			]
 			rewards: [
@@ -347,12 +399,20 @@
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "bottledsun:seed_bank"
+			}
 			tasks: [
 				{
 					id: "1120C4E5BEBA6A5E"
 					type: "advancement"
 					advancement: "bottledsun:bio/kinds9"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "bottledsun:seed_bank"
+					}
 				}
 			]
 			rewards: [

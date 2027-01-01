@@ -1,0 +1,336 @@
+=== steel
+--- s_sheet | Cast iron sheets and pipes | You need a pile of pipes
+< castiron
+> s_oven s_stove
+t 8 tfmg:cast_iron_sheet + 8 tfmg:cast_iron_pipe
+r 8 tfmg:cast_iron_ingot
+Press the ingots into sheets. Two sheets and an ingot make four pipes.
+The stove, the furnace and its hatches all have pipes in the recipe, and you'll lay plenty more, so keep the press going.
+--- s_oven | Place a coke oven | One Core makes four
+< s_sheet
+> coke
+t look:tfmg:coke_oven:Look at a coke oven you've placed
+r 32 minecraft:coal + 2 tfmg:cast_iron_mechanical_pump
+Four cast iron around a Deep Core. Put the ovens in a row and feed them coal with a belt or funnels.
+Leave room above them and behind them for pipes.
+--- s_gas | Let the gas out | A pipe, a pump and an exhaust
+< s_oven
+> coke
+t look:tfmg:exhaust:Look at an exhaust that's connected
+r 8 tfmg:cast_iron_pipe
+Carbon dioxide has to be pumped out of the top of an oven. Run pipe from there to an exhaust, with a mechanical pump in the middle pointing at the exhaust. An oven that fills up stops.
+You've got two exhausts from the cast iron quest. Use one for every two or three ovens.
+--- s_creo | A bucket of creosote | Don't let it fill up
+< coke
+> blast hmc
+t tfmg:creosote_bucket
+r 2 tfmg:cast_iron_fluid_tank
+Put a pipe and a pump on the side of an oven and lead it into a tank. Every coal makes about a bucket. Take one out to check it's working.
+The blast stove burns this, and it hardens planks too.
+--- s_clay | Fireclay | Clay and sand
+< castiron
+> fireclay
+t 32 tfmg:fireclay_ball
+r 32 minecraft:clay_ball
+Two clay balls and one sand in the mixer make four. Clay is the smooth grey stuff at the bottom of rivers and lakes.
+You need 128 of these for the next quest, so 64 clay balls. There are 32 more in the rewards.
+--- s_reinf | The corners | Reinforced fireproof bricks
+< fireclay
+> blast
+t 12 tfmg:fireproof_brick_reinforcement
+r 8 tfmg:fireproof_bricks
+Craft six fireproof brick blocks into six of these. A furnace 3 blocks tall needs 12, four on each layer.
+--- s_lime | Limesand | Crushed limestone
+< castiron
+> blast
+t 16 tfmg:limesand
+r 32 create:limestone
+Put limestone in the crushing wheels. It's the pale stone in big patches underground. Limesand soaks up the dirt in the iron, and that's where slag comes from.
+--- s_stove | Blast stoves | They heat the air
+< s_sheet fireclay
+> blast
+t 3 tfmg:blast_stove
+r 3 create:propeller
+Two fireproof bricks, two pipes and two cast iron tanks make two, so craft it twice. Stack three to make one working stove.
+--- s_build | Put the furnace together | Three blocks tall is enough
+< blast
+> s_air
+t look:tfmg:blast_furnace_output:Look at your blast furnace
+r 4 tfmg:cast_iron_pipe
+You need 11 fireproof bricks, 12 reinforcement and both hatches. The output block goes in the front of the bottom layer, with a brick behind it in the middle. Above that the middle stays empty.
+One hatch replaces a wall brick, for the hot air. Only one can go in the wall. The other goes on top, over the hole. Look at the output block with your goggles on, and the height should say 3.
+--- s_air | Fresh air | Nine intakes in a square
+> s_hot
+t look:tfmg:air_intake:Look at your air intakes
+r 8 tfmg:cast_iron_pipe + create:rotation_speed_controller + tfmg:exhaust
+Put the nine air intakes from the blast furnace quest in a 3x3, all facing the same way. They join into one big fan. It has to turn at &b128 RPM&r, and the speed controller in the rewards can do that.
+--- s_hot | Hot air | Four pipes on one stove
+< s_air
+> s_steel
+t look:tfmg:blast_stove:Look at your stove
+r 4 tfmg:cast_iron_mechanical_pump
+Stand the stove one block off the floor. Pump air into a side of its bottom block. Carbon dioxide comes out of another side of that block, and needs an exhaust or the stove stops.
+Pump creosote in at the top. Hot air comes out underneath, and you pump it to the hatch in the furnace wall. A stove burns creosote as fast as five ovens make it, so start with a full tank.
+--- s_steel | Liquid steel | A bucket of it
+> s_cast
+t tfmg:molten_steel_bucket
+r 4 create:smart_fluid_pipe + 4 tfmg:casting_basin
+Drop in coke, limesand and &bcrushed&r iron. Raw iron wants a second stove. Seven crushed iron make about a bucket, so pump it into a tank and take one.
+If nothing's happening, look at the output block with your goggles on. It's usually the hot air.
+Once it runs, the gas from the top hatch can go to the stove in place of creosote.
+--- s_cast | Pour it | Basins turn it into ingots
+> o4_half
+t look:tfmg:casting_basin:Look at a casting basin
+r 2 tfmg:cast_iron_fluid_tank + 16 tfmg:coal_coke
+Pump the steel to your basins and let it cool. Each one makes 6 ingots a minute, and a funnel takes them out.
+Give the slag its own pipe and its own basins, or the furnace stops. Keep the slag blocks. Crush them, then crush what you get, and some of it turns back into limesand.
+--- s_ssheet | Steel sheets | Straight from the press
+< steelq
+> hmc
+t 8 #c:plates/steel
+r 8 mekanism:ingot_steel
+Press some steel. Casings, pipes and most of the reactor are made from these.
+--- s_plank | Hardened planks | Planks soaked in creosote
+< steelq s_creo
+> hmc
+t 2 tfmg:hardened_planks
+r 8 minecraft:oak_planks
+Put the spout from last chapter over a depot, fill it with creosote and put a plank underneath. Each one takes a quarter of a bucket.
+--- s_plate | Heavy plate | Pressed three times
+< steelq
+> steelmech
+t 2 tfmg:heavy_plate
+r 8 mekanism:ingot_steel
+Leave a steel ingot under the press and let it get hit three times. Each one becomes a steel mechanism.
+--- s_cogs | Steel cogs and screws | From a shaft, and from a stonecutter
+< steelq
+> steelmech
+t 4 tfmg:steel_cogwheel + 4 tfmg:large_steel_cogwheel + 4 tfmg:screw
+r 8 create:shaft
+One steel and a shaft make four small cogs. Two steel and a shaft make two large ones. Cut a steel ingot in a stonecutter to get four screws.
+--- s_nickel | Nickel and lead | A vein for each
+< steelq
+> steelmech
+t 4 tfmg:nickel_sheet + 4 tfmg:lead_sheet
+r 8 minecraft:cooked_beef
+Both are normal ores, and both have endless veins. Smelt them and press them. The first two mechanisms use four of each.
+--- s_driver | A screwdriver | For the last deployer
+< steelq
+> steelmech
+t tfmg:screwdriver
+r 2 create:deployer
+Cut steel into rebar with a stonecutter, then craft one with a brass ingot. Give it to the last deployer in the line.
+It wears out slowly. Make two.
+--- s_core | Everything for a Pressure Core | Five things
+< hmc steelmech order3
+> core4
+t tfmg:heavy_machinery_casing + bottledsun:deep_core + tfmg:steel_mechanism + #c:plates/steel + bottledsun:seal_3
+r 16 minecraft:cooked_beef
+The casing goes on the belt. The other four go in deployers, in this order, then the press.
+--- o4_half | Half of the steel | Steel is most of it
+< core4
+> order4
+t adv:bottledsun:order/half_4:Fill half the order
+r 2 bottledsun:works_token + 32 tfmg:cast_iron_ingot
+On Medium it's 400 steel, 200 cast iron, 100 electron tubes and 300 copper sheets. The old tube line and copper press can do the last two while the furnace does the first.
+
+=== oil
+--- i_pipe | Industrial pipe | It goes all the way down
+< scan
+> pumpjack
+t 32 tfmg:industrial_pipe
+r minecraft:bucket + 16 minecraft:ladder + create:super_glue
+Put steel in a stonecutter for eight each. These 32 are a start. The pipe has to reach from the surface to the bottom of the world, which is about 16 steel.
+Dig the hole and put a ladder in it before you start on the pipe.
+--- i_jack | The rest of the pumpjack | Hold W to see it
+< pumpjack
+> i_crude
+t 1 tfmg:pumpjack_crank|createdieselgenerators:pumpjack_crank
+r 8 create:shaft + 2 create:large_cogwheel
+The base or bearing is only one part. &bTFMG&r also needs a hammer holder, hammer parts, a head, a connector, a crank and a machine input to power it.
+&bDiesel Generators&r needs a second bearing, a head, a crank and a Pumpjack Hole. One craft makes both bearings and takes two Pressure Cores. Keep two Cores back, for the tower and for the next Core.
+Glue the moving parts together with super glue.
+--- i_crude | A bucket of crude | It's working
+> i_ctrl
+t 1 tfmg:crude_oil_bucket|createdieselgenerators:crude_oil_bucket
+r 8 create:fluid_pipe + create:mechanical_pump
+Give the pumpjack power and wait. Pump the oil out of the Pumpjack Base or the Pumpjack Hole into a tank, and fill a bucket to check.
+Nothing coming? There's probably a gap in the pipe.
+--- i_ctrl | The tower's controller | It goes at the bottom
+< i_crude
+> i_outs
+t tfmg:steel_distillation_controller
+r 4 create:electron_tube
+Two steel mechanisms, two lead sheets, two tubes, a heavy machinery casing, an industrial pipe and a Pressure Core. It goes against the side of a steel tank and turns it into a distillation tower.
+--- i_outs | Six outputs | One for each fuel
+> i_tower
+t 6 tfmg:steel_distillation_output
+r 4 create:blaze_burner
+Four steel pipes, four steel tanks and a heavy machinery casing each. That's 24 tanks here, and the tower itself takes 48. The pumpjack quest gave you enough for both.
+--- i_tower | Put the tower together | Tank, controller, outputs
+> distill
+t look:tfmg:steel_distillation_controller:Look at your controller
+r create:blaze_cake + 6 tfmg:cast_iron_fluid_tank
+Build the tank &b2 wide and 12 tall&r on top of fed blaze burners. The controller goes on the side at the bottom, with the first output right on top of it. Then it's pipe, output, pipe, output, all the way up. Pump crude into the controller.
+From the bottom you get heavy oil, diesel, kerosene, naphtha, gasoline and LPG. Your goggles tell you which is which.
+--- i_vat | A chemical vat | Where plastic starts
+< distill
+> i_mixer
+t 1 tfmg:steel_chemical_vat|tfmg:cast_iron_chemical_vat
+r 2 tfmg:heavy_plate
+Six heavy plates, two nickel sheets and a steel tank make two. Vats join up like tanks do. Steel does everything, and cast iron does some of it.
+--- i_mixer | The mixer on top | And its blade
+> i_ethyl
+t tfmg:industrial_mixer + tfmg:mixer_blade
+r 2 create:blaze_burner
+Put the mixer on top of the vat, in the middle if the vat is 3 wide. Click the blade into it and turn it with a shaft from above. Faster turning means faster mixing.
+The mixer takes two steel mechanisms.
+--- i_ethyl | Ethylene or propylene | Halfway to plastic
+> i_melt
+t 1 tfmg:ethylene_bucket|tfmg:propylene_bucket
+r 2 create:blaze_cake
+Pump naphtha or LPG into the vat with the mixer turning. It needs heat level 2, which is two fed blaze burners under a wide vat, or one on blaze cake.
+Naphtha gives you half of each, and LPG gives you just propylene. Take a bucket of either and keep it in its own tank.
+--- i_melt | Liquid plastic | Through a vat again
+> plastic
+t tfmg:molten_plastic_bucket
+r 4 tfmg:casting_basin
+Put the ethylene or propylene in a vat with a mixer and heat level 2, same as before, and liquid plastic comes out. A second vat makes this easier. Then pour it in casting basins.
+--- i_quartz | Melted quartz | In the blast furnace
+< distill
+> silicon
+t tfmg:liquid_silicon_bucket
+r 32 minecraft:quartz
+Empty the steel out first, then drop in quartz and coke. It doesn't need limesand. A bucket takes 25 quartz.
+A second furnace saves you swapping back and forth.
+--- i_board | A blank board | Plastic and green dye
+°
+< plastic
+> i_etch
+t tfmg:coated_circuit_board
+r 4 minecraft:green_dye
+Three plastic sheets and a green dye (that's smelted cactus) make an empty board. A deployer puts a gold sheet on it.
+--- i_etch | Etch the board | A bath in acid
+°
+< i_board acid
+> circuit
+t 2 tfmg:etched_circuit_board
+r 4 minecraft:green_dye + 4 create:golden_sheet
+Put the coated board in a vat with a quarter of a bucket of sulfuric acid. No heat and no mixer. The acid eats the gold you don't want.
+Every Logic Core run uses a board, so do a few at once.
+--- i_cap | Capacitors | Sheet, sheet, paper, sheet
+°
+< plastic
+> circuit
+t 8 tfmg:capacitor_item
+r 8 minecraft:paper
+Start with a steel sheet. Deployers add copper sheet, paper and another copper sheet. You get four each time.
+--- i_res | Resistors | Wind some wire
+°
+< plastic
+> circuit
+t 16 tfmg:resistor
+r 4 tfmg:hardened_planks
+Two copper wires and a plastic sheet make an unfinished one. Click it into a &bWinding Machine&r, then click in a constantan spool.
+Constantan is copper and nickel mixed over heat. Cut it into wire and put eight round an empty spool, which is a hardened plank in a stonecutter. Each board takes eight resistors.
+--- i_semi | Two kinds of silicon | N and P
+°
+< silicon alu
+> i_trans
+t 4 tfmg:n_semiconductor + 2 tfmg:p_semiconductor
+r 2 tfmg:silicon_ingot
+Mix a silicon ingot with sulfur for the N kind and with aluminium for the P kind. No heat needed. Four and two make eight transistors, which is enough for two boards.
+--- i_trans | Transistors | A sandwich
+°
+> circuit
+t 8 tfmg:transistor_item
+r 4 tfmg:n_semiconductor + 2 tfmg:p_semiconductor
+Start with a plastic sheet. Deployers add copper wire, N, P and N, in that order. You get four each time.
+--- i_core | Everything for a Logic Core | Whichever way you went
+< plastic order4
+> core5
+t bottledsun:pressure_core + tfmg:plastic_sheet + bottledsun:seal_4
+r 16 minecraft:cooked_beef
+The Pressure Core goes on the belt.
+&aWith circuit boards:&r plastic, circuit board, precision mechanism, seal.
+&aWith processors:&r logic, calculation, engineering, plastic, seal.
+Then the press.
+--- i_pat | Writing recipes down | Patterns
+T 6
+< core5
+> i_prov
+t ae2:pattern_encoding_terminal + 4 ae2:blank_pattern
+r 8 minecraft:glowstone_dust
+Turn a crafting terminal into a pattern terminal with a Logic Core and an engineering processor. It uses the crafting terminal up, so make a spare. Set out a recipe in it, press the arrow, and it prints on a blank pattern.
+Start with something you make all the time, like mechanical bearings or fluid pipe.
+--- i_prov | Somewhere to put them | A pattern provider
+T 6
+> autocraft
+t ae2:pattern_provider
+r 2 ae2:molecular_assembler
+Join it to your cables and put the pattern in it. A molecular assembler has to touch it, because that's what does the crafting.
+--- i_test | Order something | Let the network make it
+< autocraft
+> o5_mech
+t look:ae2:molecular_assembler:Look at an assembler you've placed
+r 8 ae2:blank_pattern
+In your terminal, things it can make are listed even when you've got none. Click one with the middle mouse button, say how many, and press Start.
+If it says there are no crafting CPUs, the crafting storage isn't connected.
+--- i_baux | Crushed bauxite | Aluminium ore
+< distill
+> alu
+t 8 tfmg:bauxite_powder
+r 8 tfmg:bauxite
+Put a drill on a bauxite vein and crush what comes up. Each ingot takes about three powder.
+--- i_mag | Magnets | For a generator
+< silicon
+> i_gen
+t 3 tfmg:magnet
+r 2 minecraft:redstone_block + 4 mekanism:ingot_steel
+Mix 2 nickel, 2 steel and a silicon ingot over heat for 2 magnetic alloy. Then press each one with a redstone block in a basin over heat.
+A generator takes three magnets, so do the mix twice.
+--- i_wind | Winding machine | Wraps wire round things
+< distill
+> i_gen i_res
+t tfmg:winding_machine + tfmg:copper_spool
+r tfmg:steel_mechanism
+It's two steel, a shaft, a heavy plate, a heavy machinery casing and a steel mechanism.
+For the spool, cut a hardened plank in a stonecutter and put eight copper wire round it. Wire is copper in a stonecutter too. Right-click the machine with the spool.
+--- i_gen | A generator | The aluminium needs electricity
+< i_mag i_wind
+> i_volt
+t tfmg:generator
+r tfmg:steel_mechanism + 2 tfmg:capacitor_item
+Start with a shaft, and go round &b3 times&r: capacitor, steel sheet, copper spool, magnet, steel mechanism, screwdriver. It's the spool's turn in the Winding Machine and the rest are deployers.
+A capacitor is a steel sheet with a copper sheet, paper and another copper sheet on it, which makes four. About one generator in six comes out as scrap, so keep spare parts.
+--- i_elec | Electrodes | They stand on top of the vat
+< distill
+> i_volt
+t 2 tfmg:electrode_holder + 2 tfmg:copper_electrode
+r tfmg:exhaust
+Cut a copper block in a stonecutter for an electrode. A holder is steel, lead sheets, copper wire and a heavy machinery casing.
+Stand two holders side by side on top of a steel vat that's 2 wide, and click an electrode into each. This vat can't have a mixer on it as well.
+--- i_volt | Power to the electrodes | They only need to touch
+> alu
+t look:tfmg:copper_cable_hub:Look at a Copper Cable Hub on an electrode holder
+r 4 tfmg:copper_cable_hub
+Put a Copper Cable Hub on top of each holder and the generator against one of the hubs.
+Turn the generator at &b128 RPM&r. Below 76 is too weak, and above 182 it's overloaded and stops. Look at the vat with your goggles on, and it says if an electrode isn't working.
+--- i_nitr | Sulfur and nitrate | One's easy
+< distill
+> acid
+t 6 mekanism:dust_sulfur + 2 tfmg:nitrate_dust
+r 64 minecraft:dirt
+Drill a sulfur vein and crush what comes up. Crush dirt for the nitrate. You get about one from twenty dirt, so bring lots and leave it on a belt.
+--- o5_mech | Mechanisms without you | 32 of them
+< i_test
+> o5_half
+t 32 create:precision_mechanism
+r 32 create:golden_sheet
+On Medium the order wants 110. Put a pattern provider against the belt of your old mechanism line so it sends in gold sheets by itself, or build the line a second time.
+--- o5_half | Half the plastics | Find the slow part
+< o5_mech
+> order5
+t adv:bottledsun:order/half_5:Fill half the order
+r 2 bottledsun:works_token + 16 tfmg:plastic_sheet
+On Medium: 220 plastic, 330 steel, 110 mechanisms and 220 brass sheets. If plastic's slow, look at your naphtha tank. If it's empty you need more crude, and if it's full you need another vat.

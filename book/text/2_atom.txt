@@ -6,34 +6,32 @@ To stay safe, keep your distance, put something thick between you and it, and do
 If yours only goes up to 3.6, get a better one.
 --- hazmat | Hazmat suit | Stops dust, not rays
 The suit keeps radioactive dust off you and filters your air. It does &cnothing&r about radiation coming straight at you from fuel or waste. For that you need iron or concrete in between.
-A crowbar would finish the look.
 --- uranium | Uranium, fluorite and zirconium | You need all three
 All three are in the ground as normal ore, and each has an endless vein that needs a &bdiamond drill&r.
 A chest doesn't block radiation, so don't store uranium where you sleep.
 --- cake | Yellowcake | Refined uranium
-Crush the ore, mix it with water to get &buranium solution&r, then heat that in a mixer until it turns to powder.
+Heat the uranium solution in a mixer until it turns to powder.
 The game lets you eat it, but don't. Feed it to a blaze burner instead and it gets as hot as it would on blaze cake.
 --- fluoride | Fluoride | Goes in the centrifuge with the yellowcake
-Crush fluorite, then wash it with a fan. You need one for each yellowcake.
+This is what's left when you wash crushed fluorite. You need one for each yellowcake.
 --- centrifuge | Centrifuge | Separates out the useful uranium
-Open the lid, put yellowcake and fluoride in, and close it. It needs at least &b32 RPM&r and works best at &b256&r.
+Open the lid, put yellowcake and fluoride in, and close it. It won't run below &b32 RPM&r.
 You get &buranium hexafluoride&r and some &bnuclear waste&r. It stops if either one isn't taken out.
-Don't plug in a USB stick you found in the car park. (Look it up. It's a great story.)
 --- cascade | Enrichment | Run it through again, three times
-The first run gives 1.08% uranium-235. A reactor wants about &b3%&r.
-Put the result through another centrifuge. Two go in and one better one comes out. After three more runs you're at &b3.54%&r, and it has cost eight yellowcake.
+A reactor wants about &b3%&r uranium-235, and the first run only gets you to 1.08%.
+Put the result through another centrifuge. Two go in and one better one comes out. After three more runs you're at &b3.54%&r.
 Different grades don't stack, so give each step its own belt.
 --- waste | Nuclear waste | Keep it, you'll need it later
 Store it in a &bwaste drum&r, which holds 2,048. Put concrete around it and keep it away from your house.
 Don't throw any out. In chapter 8 it turns into polonium.
 --- pellet | Fuel pellets | Press them from the enriched uranium
-Crush the hexafluoride to powder and press it.
+Put the oxide powder under a press.
 A real one is about as big as the end of your finger, and has as much energy in it as a tonne of coal.
 --- rod | Fuel rods | Pellets inside zirconium
 A new rod is only slightly radioactive, so you can carry it. A used one will kill you.
 The next Core takes any grade of rod, so save the good ones for the reactor.
 --- core6 | Fissile Core | The end of chapter 6
-Start with a fuel rod. Add a Logic Core, zirconium, a steel casing and a seal, then press it. You get &bthree&r per run on Medium, because the reactor uses a few.
+You get &bthree&r per run on Medium, because the reactor uses a few.
 --- order6 | The yellow order | Yellowcake, zirconium and plastic
 Most of this comes from drills, so if it's going slowly, add more drills.
 &aReward for finishing:&r you can &6fly&r anywhere within 160 blocks of the Bottle.
@@ -48,13 +46,13 @@ Water only moves if a &bpump&r pushes it. Steam moves by itself.
 &cBuild it at least 80 blocks from your base&r and back up your world before you turn it on.
 @ I've backed up my world
 --- vat | The reactor vessel | A big steel pot
-Build a floor, walls and a lid out of steel vats. It's a square with the corners cut off, with a space inside that's &b1 to 5 blocks&r from middle to edge, and walls 4 to 32 tall. The smallest useful one is about &b96 blocks&r. One Core makes 16.
+Build a floor, walls and a lid out of steel vats. It's a square with the corners cut off, with a space inside that's &b1 to 5 blocks&r from middle to edge, and walls 4 to 32 tall. The smallest one is &b90 blocks&r, which is six Cores. Keep them all on you until this quest ticks, then build.
 Click a vat onto the top of a wall and it lays the whole ring for you. When the shape is right, red and blue nozzles show up on the sides.
 You can swap any wall block for &breactor glass&r.
---- rods | Control rods | Before any water goes in
-Stand your fuel rods inside the vessel, stacked in columns. Only fuel rods and control rods can go in there.
+--- rods | Control rods | They turn the reactor down
+Only fuel rods and control rods can go inside the vessel. Stack them in columns.
 &cA control rod has to be touching the fuel before you add water.&r Without one the reactor blows up in about 45 seconds.
-Two rods beside a fuel rod turn it off. One halves it. &bFit at least one that never moves.&r Hang the rest from a rope pulley through a &bcontrol rod guide&r in the lid, and lift those when you want more power. &cNever lift all of them.&r
+Two rods beside a fuel rod turn it off. One halves it. Fix one in place for good, and hang the rest from a rope pulley through a &bcontrol rod guide&r in the lid. Lift those when you want more power. &cNever lift all of them.&r
 The first reactor, in 1942, had a man standing by the rope with an axe. You can use redstone.
 --- press7 | Pressuriser | Stops the hot water boiling
 Put it on the hot side of the first loop and run it at about &b170 RPM&r.
@@ -65,20 +63,19 @@ Run heat pipes from a &cred&r nozzle to a &breinforced tank&r, then back from th
 The pipe going out and the pipe coming back can't touch each other, or no heat gets to the tank. This is the most common mistake.
 The tank also needs water pumped into it from the steam loop. Use &breinforced&r pipes everywhere, because normal ones burst.
 --- turbine | Turbine | Steam in, rotation out
-Put them in a line: guide vanes, stage, guide vanes, stage. High pressure first, then low pressure. Right-click the line with &bsteel casing&r to cover it, one for each block.
-Steam goes in the top. It leaves underneath into about &bten condensers&r, stacked in one solid block. Pump the water they make back to the tank.
+Put everything in one straight line: guide vanes, stage, guide vanes, stage. High pressure first, then low pressure. Right-click the line with &bsteel casing&r to cover it, one for each block.
+Steam goes in the top and leaves underneath, so the condensers go there. Pump the water they make back to the tank.
 --- tower | Cooling tower | Or use a lake
 Put basins on the floor with a spray above each, and build a tall open shell around them. What comes out of the top is only steam.
-If you're near a lake, just pump cold water from there.
-Pump the cold water in at one short end of the condensers and out at the other, up to the sprays. The turbine stops without it.
---- generator | Generators | Rotation into electricity
+If you're near a lake, just pump cold water from there. Either way the cold loop needs two pumps, one going in and one coming out.
+--- generator | Generators | Where your FE comes from
 A generator makes &bFE&r, at 0.125 for each SU. Bigger ones waste less. &bAccumulators&r store 2 million FE per block. Insulate your cables, because bare ones hurt.
-Test your turbine before the reactor's running. Build a small low pressure one over a tank and some blaze burners. The high pressure parts need blaze cake heat to turn.
+The next quest tries it on a low pressure stage. The high pressure parts need blaze cake heat to turn.
 --- control | Control room | Screens and alarms
 A System Link on the reactor sends its numbers to gauges and readout screens. Annunciator panels light up when something's wrong.
 Put a comparator on a gauge so the control rods drop when it gets too hot. It's worth doing before you need it.
 --- critical | Turn it on | Check these first
-Is a control rod touching the fuel? Is the lid on? Is the pressuriser running on its own power? Are the loops separate, with a pump in each?
+Is a control rod touching the fuel? Is the lid on? Is the pressuriser running on its own power? Are the loops separate, with a pump in each and two in the cold one?
 Then pump water into a blue nozzle. When the water glows &bblue&r, it's running. The rewards include &bCherenkov Crystals&r, which the next Core needs.
 The quest counts if you're within &b48 blocks&r. Stand behind something thick.
 @ Be nearby when a reactor lights up
@@ -89,75 +86,74 @@ The next Core uses a Cherenkov Crystal and gives it back. If yours is gone, clic
 A rod lasts about 30 in-game days. When it comes out it's extremely radioactive, and a few minutes next to one will kill you.
 Move it with arms or contraptions, and leave it deep under water for half an hour.
 --- core7 | Critical Core | The end of chapter 7
-Start with a Fissile Core. Use the Cherenkov Crystal on it (you &bget it back&r), add an accumulator, a generator and a seal, then press it. You get two per run on Medium.
+The Cherenkov Crystal goes in a deployer like everything else, and you &bget it back&r every time. You get two Cores per run on Medium.
 --- order7 | The casing order | Steel casings, processors and a lot of steel
-Each engineering processor uses a diamond, so put a drill on a &bdiamond vein&r first. A &bGrade A Chip&r counts as a processor too. Those come from the Long Lines book.
+Diamonds from a drill come up raw, so cut them with a mechanical saw first. A &bGrade A Chip&r counts as a processor here, if you've built that line from the Long Lines book.
 &aReward for finishing:&r you run faster, and mining drones can fly.
 
 === physics | 8. New Physics | Mekanism, polonium and lasers
 --- infuser | Metallurgic infuser | Welcome to Mekanism
 It puts redstone, carbon or diamond into metals. Every Mekanism machine starts from what this makes.
-These machines run on FE, and you've got a reactor.
+These machines run on FE, so your base needs some first.
 --- circuits | Circuits and alloys | You'll need a lot of these
-Osmium and redstone make a basic circuit. Copper and redstone make infused alloy. The better ones build on those with diamond, then refined obsidian.
-Set these up in autocrafting now.
+A basic circuit is made in the infuser too, from osmium and redstone.
+Every better circuit and alloy is built on these two, so set them both up in autocrafting now.
 --- mekcasing | Mekanism steel casing | Check you've got the right one
 This is the grey one from Mekanism. One Core makes &beight&r.
 --- enrich | Enrichment chamber and crusher | You'll use both all the time
 The enrichment chamber gets more out of things. An ore block becomes two dusts, and a diamond becomes an enriched diamond that goes much further.
 The crusher grinds things to dust.
 --- ultimate | Ultimate circuit | The best one
-You need reinforced alloy (with diamond) and atomic alloy (with refined obsidian). Refined obsidian is obsidian dust and diamond in the infuser. &bEnrich&r the diamond first, because it goes eight times as far.
-Make one by hand, then let autocrafting do the rest.
+An elite circuit and two atomic alloy. If you're running out of diamonds, check you're &benriching&r them before they go in the infuser, because they go eight times as far.
 There's a shortcut in the Long Lines book. One &bGrade A Chip&r makes an elite circuit, and two make an ultimate.
 --- x5 | Five ingots from one ore | You don't need this
 Mekanism's longest ore line turns one &bore block&r into five ingots. Raw ore gets a bit over three, so mine with Silk Touch. It takes about nine machines and several acids.
 Your drills never run out, so this is just for fun.
 --- hdpe | HDPE | Mekanism's own plastic
 Put two of your plastic sheets in an enrichment chamber for one HDPE. That's the easy way.
---- sna | Solar neutron activator | Turns waste into polonium
-It needs open sky and daylight. Pipe waste in and you get &bpolonium&r. It also turns &blithium into tritium&r, which you'll need next chapter.
-One is slow. Build a few.
+--- sna | Solar neutron activator | Slow, so build a few
+Waste goes in as a gas and comes out as &bpolonium&r. It also turns &blithium into tritium&r, which you'll need next chapter.
+It only works in daylight, under open sky.
 --- polonium | Polonium | From the waste you kept
-Put your nuclear waste in a &bchemical oxidizer&r, pipe that to the activator, then combine the polonium with fluorite and water in the reaction chamber.
-&cThe chamber makes spent waste too.&r Pipe that into the &bradioactive waste barrel&r from the rewards. If it fills up everything stops, and if you break a full pipe it leaks radiation.
+Pipe the polonium into the reaction chamber with fluorite dust and water.
+&cThe chamber makes spent waste too&r, and that goes to your &bradioactive waste barrel&r. If it fills up everything stops, and if you break a full pipe it leaks radiation.
 The Core only needs one pellet. The fusion reactor needs about &b44 more&r. Leave it running. A second oxidizer halves the wait.
 --- laser | Lasers | To start the fusion reactor
-A &blaser amplifier&r stores up power and fires it all at once. You need &b1 GJ&r in one shot, which is &b400 million FE&r. Set its minimum to 1 GJ so it waits until it's full.
+A &blaser amplifier&r stores up power and fires it all at once. The fusion reactor needs &b1 GJ&r in one shot, which is &b400 million FE&r.
 Two lasers charge it in about 8 minutes. The next Core uses up an amplifier, so make &btwo&r.
 --- wind | Wind and solar | Quiet, but not much power
 They look good on a hill. Don't try to run a factory off them.
 --- suit | MekaSuit | The best armour in the pack
 It flies, blocks radiation and feeds you. It's expensive. Add modules to it at a Modification Station.
 --- core8 | Plasma Core | The end of chapter 8
-Start with a Critical Core. Add an ultimate circuit, atomic alloy, a polonium pellet, a laser amplifier and a seal, then press it. You get one per run.
-You need one now. You'll need more later, for the Collider and for the last chapter, so when the Intake has no order to fill, right-click it until it says Seal VII, which is the casing order.
+You need one now. You'll need more later, for the Collider and for the last chapter, and each one takes another Seal VII.
+When the Intake has no order to fill, right-click it until it says Seal VII, which is the casing order.
 --- order8 | First Light | A bit of everything you've ever made
-Iron and brass, core samples, steel, plastic, yellowcake, casings and circuits. If you took an old line apart, you'll need it back. &bGrade A&r and &bGrade B&r chips count as basic circuits.
+If you took an old line apart, you'll need it back. It wants steel casings as well, 240 on Medium. &bGrade A&r and &bGrade B&r chips count as basic circuits.
 When it's all running at once, take a screenshot.
 &aReward for finishing:&r you can fly anywhere in the Overworld. The seal also makes the fusion reactor's controller.
 
-=== sun | 9. A Small Sun | Fusion has been 30 years away since 1955. Not here
---- deut | Deuterium | From water
-An &belectric pump&r with a &bfilter upgrade&r pulls heavy water out of normal water. An electrolytic separator splits it into deuterium.
+=== sun | 9. A Small Sun | Build a fusion reactor and light it
+--- deut | Deuterium | You'll need a separator
+The pump brings up &bheavy water&r now it's got a filter. An &belectrolytic separator&r gets the deuterium out of it.
 --- trit | Tritium | Three ways to get it
-&bLithium in the solar neutron activator.&r There are two ways to get lithium: drill for it and oxidise the ingots, or evaporate brine.
-&bHelium-3 from moon sand&r, in an oxidizer. You don't need the activator for this one.
-Drilling is the easiest if you haven't been to the Moon.
---- dt | Fuel for the reactor | Both gases, and a starter
-Mix equal parts of both gases in a &bchemical infuser&r and fill a &bhohlraum&r with it. That's the little gold can that gets it started.
+&bLithium from a vein&r is the easiest if you haven't been to the Moon. The line goes oxidizer, solar neutron activator, tank, with tubes in between. If you used that activator for waste, dump what's in it first.
+&bLithium from brine&r goes through the same line. You evaporate the brine to get it.
+&bHelium-3&r comes from crushing moon sand, and only needs an oxidizer. No activator.
+@ Tritium's coming out
+--- dt | Fuel for the reactor | And a little gold can to start it
+A &bhohlraum&r is the little gold can that gets the reactor started. You fill it from a &bchemical infuser&r. (The name's German for "hollow space".)
 To keep it running, &bpipe deuterium and tritium in separately&r. The reactor mixes them.
-Hohlraum is German for "hollow space". It's also just fun to say.
 Store about &b70,000 mB of each&r (a bucket is 1,000) before you light it. That's about 70 lithium ingots. If either runs out, the reactor goes out.
 --- frames | The reactor frame | A 5x5x5 box with the corners missing
 Each face is a diamond with rows of 1, 3, 5, 3 and 1. Frames go around the edge and the five blocks in the middle can be glass, ports or adapters. That's 36 frames and 30 middle blocks. Leave the inside empty.
 &bThe controller goes in the middle of the top face.&r Hold W on it to see the shape.
-The frames use about 44 polonium pellets. &cBuild it in the Overworld&r, or the ending won't happen.
+&cBuild it in the Overworld&r, or the ending won't happen.
 --- ports | Ports and controller | Fuel in, power out
 Use two or three &bfusion ports&r. Sneak and right-click one with the configurator (it's in the rewards) to set it to output.
-Put a &blaser focus matrix&r in one side and line the amplifier up with it exactly.
+Put a &blaser focus matrix&r in one side. That's the block the laser has to hit.
 --- ignite | Light it | Get ready first
-Is the fuel piped in? Is there a full hohlraum in the controller? Is the amplifier charged to 1 GJ and pointing at the focus matrix? Is the injection rate on 2?
+Is the fuel piped in? Is there a full hohlraum in the controller? Is the amplifier charged to 1 GJ and pointing at the focus matrix? Is the injection rate on 2? (It's on the controller's screen.)
 Then fire the laser. It has to get to &b100 million degrees&r, nearly seven times hotter than the middle of the Sun.
 A minute after it lights, everyone who ever worked here comes back. That's three waves of them, so &chave your guns loaded&r. With Combat off they just come to watch.
 Take the screen from this quest, right-click it, pick the one marked &bFill the jar&r and put it against the output port.

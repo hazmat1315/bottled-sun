@@ -21,6 +21,10 @@
 			optional: true
 			shape: "hexagon"
 			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "createaddition:alternator"
+			}
 			tasks: [
 				{
 					id: "3013881523303F83"
@@ -243,7 +247,7 @@
 		}
 		{
 			id: "3A2CCBBF2A578546"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: 0.0d
 			dependencies: [
 				"19DAFB4FA1D1776C"

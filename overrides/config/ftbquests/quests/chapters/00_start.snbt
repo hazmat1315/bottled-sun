@@ -82,8 +82,8 @@
 		}
 		{
 			id: "195974293D38B4EA"
-			x: 2.4d
-			y: -0.65d
+			x: 2.1d
+			y: -0.7d
 			dependencies: [
 				"31B99C548EA3040F"
 			]
@@ -111,8 +111,8 @@
 		}
 		{
 			id: "1EB19C109C123B6A"
-			x: 4.8d
-			y: -3.25d
+			x: 3.8d
+			y: -3.97d
 			dependencies: [
 				"195974293D38B4EA"
 			]
@@ -141,8 +141,8 @@
 		}
 		{
 			id: "11EF987042B2971C"
-			x: 2.4d
-			y: 0.65d
+			x: 2.1d
+			y: 0.7d
 			dependencies: [
 				"31B99C548EA3040F"
 			]
@@ -182,9 +182,200 @@
 			]
 		}
 		{
+			id: "386C5B9626D0985F"
+			x: 3.8d
+			y: 3.03d
+			dependencies: [
+				"11EF987042B2971C"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "16800FFD24001EEB"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:crafting_table"
+					}
+				}
+				{
+					id: "1407D25259FA9ACA"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:chest"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "37E917E655E6C662"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:chest"
+					}
+					count: 4
+				}
+				{
+					id: "16145873F3A839A3"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:red_bed"
+					}
+				}
+			]
+		}
+		{
+			id: "12233F2EE43743D2"
+			x: 5.5d
+			y: 3.03d
+			dependencies: [
+				"386C5B9626D0985F"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "35BADA956ABD68E7"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cobblestone"
+					}
+					count: 32L
+				}
+				{
+					id: "1E9DF47ADAA9306E"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:furnace"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "148EC4241FBBD71D"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:shield"
+					}
+				}
+				{
+					id: "1FA88026C40F47F7"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "3EF1DC308CB9DBEF"
+			x: 7.2d
+			y: 3.03d
+			dependencies: [
+				"12233F2EE43743D2"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "33A5CACF65B00D09"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:raw_iron"
+					}
+					count: 16L
+				}
+				{
+					id: "3BF9B2152DAFF334"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:raw_copper"
+					}
+					count: 16L
+				}
+				{
+					id: "1825FC21A9DBE79F"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:raw_zinc"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "36CEE3A564E5D12B"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					count: 16
+				}
+				{
+					id: "3DB7DD176B20E1DC"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "1517E691569140C3"
+			x: 8.9d
+			y: 3.03d
+			dependencies: [
+				"3EF1DC308CB9DBEF"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1575FE6D48D5FD2E"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					count: 16L
+				}
+				{
+					id: "35B10E599F48F023"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "30D6033C55ACCF8A"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:andesite"
+					}
+					count: 16
+				}
+			]
+		}
+		{
 			id: "1D5AF0142391487A"
-			x: 4.8d
-			y: -1.95d
+			x: 3.8d
+			y: -2.57d
 			dependencies: [
 				"195974293D38B4EA"
 			]
@@ -214,8 +405,8 @@
 		}
 		{
 			id: "1CCF27C098EA902F"
-			x: 4.8d
-			y: -0.65d
+			x: 3.8d
+			y: -1.17d
 			dependencies: [
 				"195974293D38B4EA"
 			]
@@ -244,8 +435,8 @@
 		}
 		{
 			id: "15CAA7D874E76AA0"
-			x: 4.8d
-			y: 0.65d
+			x: 3.8d
+			y: 0.23d
 			dependencies: [
 				"195974293D38B4EA"
 			]
@@ -275,8 +466,8 @@
 		}
 		{
 			id: "159D07F854399A8E"
-			x: 4.8d
-			y: 1.95d
+			x: 3.8d
+			y: 1.63d
 			dependencies: [
 				"195974293D38B4EA"
 			]
@@ -305,5 +496,5 @@
 			]
 		}
 	]
-	autofocus_id: "31B99C548EA3040F"
+	autofocus_id: "15CAA7D874E76AA0"
 }

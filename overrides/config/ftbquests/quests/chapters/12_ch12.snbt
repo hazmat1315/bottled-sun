@@ -44,11 +44,47 @@
 			]
 		}
 		{
-			id: "3BF59563E66430EC"
-			x: 2.4d
-			y: -1.9d
+			id: "3F871A21A82DE762"
+			x: 1.9d
+			y: -2.25d
 			dependencies: [
 				"349BECE9B95C0E04"
+			]
+			shape: "hexagon"
+			icon: {
+				count: 1
+				id: "minecraft:clock"
+			}
+			tasks: [
+				{
+					id: "35268A72B4C1DA3C"
+					type: "advancement"
+					advancement: "bottledsun:order/half_10"
+					criterion: ""
+					icon: {
+						count: 1
+						id: "minecraft:clock"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "374CF10BDB85D9AC"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 6
+				}
+			]
+		}
+		{
+			id: "3BF59563E66430EC"
+			x: 3.75d
+			y: -2.33d
+			dependencies: [
+				"3F871A21A82DE762"
 			]
 			shape: "hexagon"
 			size: 1.5d
@@ -84,11 +120,42 @@
 			]
 		}
 		{
-			id: "33577A3165427537"
-			x: 2.4d
-			y: 0.0d
+			id: "396AF3238572E279"
+			x: 1.9d
+			y: -0.75d
 			dependencies: [
 				"349BECE9B95C0E04"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "315AAB0C45BF2F73"
+					type: "item"
+					item: {
+						count: 1
+						id: "northstar:titanium_sheet"
+					}
+					count: 64L
+				}
+			]
+			rewards: [
+				{
+					id: "346A37355FFBB97B"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:pressure_alloy"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "33577A3165427537"
+			x: 3.75d
+			y: -0.68d
+			dependencies: [
+				"396AF3238572E279"
 			]
 			shape: "hexagon"
 			tasks: [
@@ -116,8 +183,8 @@
 		}
 		{
 			id: "109C5D451205AEC1"
-			x: 2.4d
-			y: 1.9d
+			x: 1.9d
+			y: 0.75d
 			dependencies: [
 				"349BECE9B95C0E04"
 			]
@@ -146,14 +213,45 @@
 			]
 		}
 		{
+			id: "14B88C928C291B0A"
+			x: 1.9d
+			y: 2.25d
+			dependencies: [
+				"349BECE9B95C0E04"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1EB19A410D7522E4"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:answer_book"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "31262AD93F351C0A"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:paper"
+					}
+					count: 8
+				}
+			]
+		}
+		{
 			id: "300562AFF2A826E9"
-			x: 4.8d
-			y: 0.0d
+			x: 5.8d
+			y: -0.0d
 			dependencies: [
 				"3BF59563E66430EC"
 				"33577A3165427537"
 				"109C5D451205AEC1"
 				"349B766236A70163"
+				"14B88C928C291B0A"
 			]
 			shape: "diamond"
 			size: 1.4d
@@ -194,12 +292,16 @@
 		}
 		{
 			id: "1DF100A4F397C6E3"
-			x: 7.199999999999999d
-			y: -0.95d
+			x: 7.6d
+			y: -0.75d
 			dependencies: [
 				"300562AFF2A826E9"
 			]
 			shape: "hexagon"
+			icon: {
+				count: 1
+				id: "minecraft:sunflower"
+			}
 			tasks: [
 				{
 					id: "3B0ED5A6D095461F"
@@ -219,19 +321,60 @@
 			]
 		}
 		{
-			id: "3FCA621DBEA6BECA"
-			x: 7.199999999999999d
-			y: 0.95d
+			id: "11A9270248F10257"
+			x: 7.6d
+			y: 0.75d
 			dependencies: [
 				"300562AFF2A826E9"
 			]
 			shape: "hexagon"
 			tasks: [
 				{
+					id: "31B7DD5F8E20518A"
+					type: "observation"
+					timer: 0L
+					observation_type: "block"
+					to_observe: "dysoncubeproject:em_railejector_controller"
+					icon: {
+						count: 1
+						id: "dysoncubeproject:em_railejector_controller"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "134EAA4B8ED2FF0B"
+					type: "item"
+					item: {
+						count: 1
+						id: "dysoncubeproject:beam_package"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "3FCA621DBEA6BECA"
+			x: 9.3d
+			y: 0.75d
+			dependencies: [
+				"11A9270248F10257"
+			]
+			shape: "hexagon"
+			icon: {
+				count: 1
+				id: "dysoncubeproject:solar_sail"
+			}
+			tasks: [
+				{
 					id: "13DA4EDAF28BEB46"
 					type: "advancement"
 					advancement: "dysoncubeproject:main/em_railejector_controller/5"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "dysoncubeproject:solar_sail"
+					}
 				}
 			]
 			rewards: [
@@ -248,7 +391,7 @@
 		}
 		{
 			id: "3F524359927F3E1F"
-			x: 9.6d
+			x: 11.0d
 			y: 0.0d
 			dependencies: [
 				"3FCA621DBEA6BECA"
@@ -278,18 +421,26 @@
 		}
 		{
 			id: "1E86986347CC88D4"
-			x: 9.6d
-			y: 1.9d
+			x: 11.0d
+			y: 1.5d
 			dependencies: [
 				"3FCA621DBEA6BECA"
 			]
 			shape: "hexagon"
+			icon: {
+				count: 1
+				id: "dysoncubeproject:solar_sail_package"
+			}
 			tasks: [
 				{
 					id: "17CD6D18CA957A0C"
 					type: "advancement"
 					advancement: "dysoncubeproject:main/em_railejector_controller/25"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "dysoncubeproject:solar_sail_package"
+					}
 				}
 			]
 			rewards: [
@@ -306,18 +457,26 @@
 		}
 		{
 			id: "34EA6B2F9D4671E8"
-			x: 12.0d
-			y: 1.9d
+			x: 12.7d
+			y: 1.5d
 			dependencies: [
 				"1E86986347CC88D4"
 			]
 			shape: "hexagon"
+			icon: {
+				count: 1
+				id: "dysoncubeproject:beam_package"
+			}
 			tasks: [
 				{
 					id: "1160433CA806DD67"
 					type: "advancement"
 					advancement: "dysoncubeproject:main/em_railejector_controller/50"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "dysoncubeproject:beam_package"
+					}
 				}
 			]
 			rewards: [
@@ -342,20 +501,28 @@
 		}
 		{
 			id: "37935FF3AEAD12AC"
-			x: 14.399999999999999d
-			y: 0.95d
+			x: 15.1d
+			y: 0.75d
 			dependencies: [
 				"34EA6B2F9D4671E8"
 				"3F524359927F3E1F"
 			]
 			shape: "gear"
 			size: 2.6d
+			icon: {
+				count: 1
+				id: "minecraft:sunflower"
+			}
 			tasks: [
 				{
 					id: "387D632DAC8090FC"
 					type: "advancement"
 					advancement: "dysoncubeproject:main/em_railejector_controller/100"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "minecraft:sunflower"
+					}
 				}
 			]
 			rewards: [
@@ -385,5 +552,5 @@
 			]
 		}
 	]
-	autofocus_id: "349BECE9B95C0E04"
+	autofocus_id: "300562AFF2A826E9"
 }

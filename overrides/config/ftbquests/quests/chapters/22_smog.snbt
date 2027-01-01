@@ -22,6 +22,10 @@
 			shape: "hexagon"
 			size: 1.5d
 			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "minecraft:campfire"
+			}
 			tasks: [
 				{
 					id: "386B4C3E15830DEA"
@@ -56,6 +60,10 @@
 				"3CF91B87B62782D1"
 			]
 			optional: true
+			icon: {
+				count: 1
+				id: "minecraft:comparator"
+			}
 			tasks: [
 				{
 					id: "11168DCC8E45A9CF"
@@ -253,7 +261,7 @@
 		}
 		{
 			id: "3E26478ABE71BD72"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: -0.63d
 			dependencies: [
 				"11E213456D409D4A"

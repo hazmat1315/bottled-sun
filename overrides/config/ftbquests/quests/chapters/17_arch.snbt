@@ -17,6 +17,10 @@
 			y: 0.0d
 			optional: true
 			shape: "hexagon"
+			icon: {
+				count: 1
+				id: "bottledsun:works_brick"
+			}
 			tasks: [
 				{
 					id: "388238D873A0F051"
@@ -217,6 +221,10 @@
 				"30F5DDBE19A4999E"
 			]
 			optional: true
+			icon: {
+				count: 1
+				id: "minecraft:oak_stairs"
+			}
 			tasks: [
 				{
 					id: "3B367046ED0C3BD5"

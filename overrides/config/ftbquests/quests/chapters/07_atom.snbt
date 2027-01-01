@@ -20,6 +20,10 @@
 			]
 			shape: "hexagon"
 			size: 1.5d
+			icon: {
+				count: 1
+				id: "sta:reactor_glass_casing"
+			}
 			tasks: [
 				{
 					id: "3E4698B28DFD3E89"
@@ -38,192 +42,124 @@
 			]
 		}
 		{
-			id: "3D2C1C730BA44157"
-			x: 7.199999999999999d
-			y: 0.24d
+			id: "1E33959A8C9F4354"
+			x: 1.85d
+			y: 0.0d
 			dependencies: [
 				"13FCB9034BE75123"
-				"3FEA3F5D4F4B282F"
 			]
 			shape: "hexagon"
 			tasks: [
 				{
-					id: "35B66AF376F7E462"
+					id: "34DE533E91A1E533"
 					type: "item"
 					item: {
 						count: 1
-						id: "sta:steel_vat"
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:plates/steel)"
+						}
 					}
-					count: 90L
+					count: 64L
 				}
 			]
 			rewards: [
 				{
-					id: "397E7D3DF8A3BE94"
+					id: "343D4F8DD48D07AD"
 					type: "item"
 					item: {
 						count: 1
-						id: "sta:steel_vat"
+						id: "mekanism:ingot_steel"
 					}
-					count: 16
-				}
-				{
-					id: "1B04053A1D03DE98"
-					type: "item"
-					item: {
-						count: 1
-						id: "sta:reactor_glass_casing"
-					}
-					count: 8
-				}
-				{
-					id: "323577FB604B2D2C"
-					type: "item"
-					item: {
-						count: 1
-						id: "bottledsun:sealed_patent"
-					}
+					count: 32
 				}
 			]
 		}
 		{
-			id: "1C092C430FA33B81"
-			x: 9.6d
-			y: -0.71d
+			id: "1370F8FD09020424"
+			x: 3.55d
+			y: -0.75d
 			dependencies: [
-				"3D2C1C730BA44157"
+				"1E33959A8C9F4354"
 			]
 			shape: "hexagon"
 			tasks: [
 				{
-					id: "35CB2C0BB4498E00"
+					id: "32FF41A252A9B187"
 					type: "item"
 					item: {
 						count: 1
-						id: "sta:control_rod"
+						id: "sta:turbine_lp_stage"
 					}
-					count: 4L
 				}
 				{
-					id: "339BA53302789D43"
+					id: "1F8CE02D73897616"
 					type: "item"
 					item: {
 						count: 1
-						id: "sta:control_rod_guide"
+						id: "sta:turbine_lp_vanes"
 					}
 				}
 			]
 			rewards: [
 				{
-					id: "1AE1E77159D663CB"
+					id: "3F75E722F62AD28B"
 					type: "item"
 					item: {
 						count: 1
-						id: "create:rope_pulley"
+						id: "create:propeller"
 					}
+					count: 3
 				}
 				{
-					id: "38C7D8CC219F84C7"
+					id: "31C532533A990BED"
 					type: "item"
 					item: {
 						count: 1
-						id: "create:gearshift"
+						id: "create:shaft"
 					}
+					count: 2
 				}
 			]
 		}
 		{
-			id: "1DC74AF5D155D3AE"
-			x: 9.6d
-			y: 1.19d
+			id: "3A10FCAFF9D379AA"
+			x: 3.55d
+			y: 0.75d
 			dependencies: [
-				"3D2C1C730BA44157"
+				"1E33959A8C9F4354"
 			]
 			shape: "hexagon"
 			tasks: [
 				{
-					id: "390A9C3D1AB160C0"
+					id: "334733D280675981"
 					type: "item"
 					item: {
 						count: 1
-						id: "sta:pressuriser"
+						id: "sta:condenser"
 					}
+					count: 10L
 				}
 			]
 			rewards: [
 				{
-					id: "1A4A2565D520D931"
+					id: "3F7E17F7D7E5CA20"
 					type: "item"
 					item: {
 						count: 1
-						id: "create:rotation_speed_controller"
-					}
-				}
-			]
-		}
-		{
-			id: "36D3CDC938993368"
-			x: 12.0d
-			y: 1.19d
-			dependencies: [
-				"1DC74AF5D155D3AE"
-			]
-			shape: "hexagon"
-			tasks: [
-				{
-					id: "38AA3961CFBEB1AE"
-					type: "item"
-					item: {
-						count: 1
-						id: "sta:reactor_heat_pipe"
-					}
-					count: 16L
-				}
-				{
-					id: "18C6873E324AE8B0"
-					type: "item"
-					item: {
-						count: 1
-						id: "sta:reinforced_tank"
-					}
-					count: 4L
-				}
-			]
-			rewards: [
-				{
-					id: "3EDCCAF7AA71FA92"
-					type: "item"
-					item: {
-						count: 1
-						id: "sta:reactor_heat_pipe"
+						id: "create:copper_sheet"
 					}
 					count: 16
-				}
-				{
-					id: "338EE7433024E774"
-					type: "item"
-					item: {
-						count: 1
-						id: "sta:reinforced_fluid_pipe"
-					}
-					count: 16
-				}
-				{
-					id: "3269C2B59C09748B"
-					type: "item"
-					item: {
-						count: 1
-						id: "bottledsun:sealed_patent"
-					}
 				}
 			]
 		}
 		{
 			id: "15A9D9E0E47BC7D0"
-			x: 2.4d
+			x: 5.25d
 			y: 0.0d
 			dependencies: [
-				"13FCB9034BE75123"
+				"1370F8FD09020424"
+				"3A10FCAFF9D379AA"
 			]
 			shape: "hexagon"
 			tasks: [
@@ -277,50 +213,9 @@
 			]
 		}
 		{
-			id: "3FB0F0464EEEF5A1"
-			x: 4.8d
-			y: 0.95d
-			dependencies: [
-				"15A9D9E0E47BC7D0"
-			]
-			optional: true
-			shape: "circle"
-			tasks: [
-				{
-					id: "3AC500AA1358A258"
-					type: "item"
-					item: {
-						count: 1
-						id: "sta:cooling_tower_basin"
-					}
-					count: 16L
-				}
-				{
-					id: "1743CF6D127E17FE"
-					type: "item"
-					item: {
-						count: 1
-						id: "sta:cooling_tower_spray"
-					}
-					count: 16L
-				}
-			]
-			rewards: [
-				{
-					id: "343E1D5585DB89C3"
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:light_gray_concrete"
-					}
-					count: 64
-				}
-			]
-		}
-		{
 			id: "3FEA3F5D4F4B282F"
-			x: 4.8d
-			y: -0.95d
+			x: 6.95d
+			y: -0.75d
 			dependencies: [
 				"15A9D9E0E47BC7D0"
 			]
@@ -365,9 +260,365 @@
 			]
 		}
 		{
+			id: "36486BF3040D4FD7"
+			x: 8.65d
+			y: -1.5d
+			dependencies: [
+				"3FEA3F5D4F4B282F"
+			]
+			shape: "hexagon"
+			icon: {
+				count: 1
+				id: "sta:electric_generator"
+			}
+			tasks: [
+				{
+					id: "31B1785FFC849100"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "39A26AAC5222A1FC"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:blaze_cake"
+					}
+					count: 4
+				}
+				{
+					id: "1398015E2B57B89B"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:insulated_cable"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "1D389063B010AE08"
+			x: 10.35d
+			y: -1.5d
+			dependencies: [
+				"36486BF3040D4FD7"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "193A98862524BF98"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:steel_vat"
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "31AC2D78B0DE5EEF"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:ingot_steel"
+					}
+					count: 32
+				}
+			]
+		}
+		{
+			id: "3D2C1C730BA44157"
+			x: 12.05d
+			y: -1.5d
+			dependencies: [
+				"1D389063B010AE08"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "35B66AF376F7E462"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:steel_vat"
+					}
+					count: 90L
+				}
+			]
+			rewards: [
+				{
+					id: "397E7D3DF8A3BE94"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:steel_vat"
+					}
+					count: 16
+				}
+				{
+					id: "1B04053A1D03DE98"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:reactor_glass_casing"
+					}
+					count: 8
+				}
+				{
+					id: "323577FB604B2D2C"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:sealed_patent"
+					}
+				}
+			]
+		}
+		{
+			id: "3B2217631E175B8B"
+			x: 13.75d
+			y: -3.0d
+			dependencies: [
+				"3D2C1C730BA44157"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "130FC8635BE91A60"
+					type: "observation"
+					timer: 0L
+					observation_type: "block"
+					to_observe: "sta:fuel_rod"
+					icon: {
+						count: 1
+						id: "sta:fuel_rod"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1D8BF93C6496FD8A"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:zirconium_ingot"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1C092C430FA33B81"
+			x: 15.45d
+			y: -3.25d
+			dependencies: [
+				"3B2217631E175B8B"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "35CB2C0BB4498E00"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:control_rod"
+					}
+					count: 4L
+				}
+				{
+					id: "339BA53302789D43"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:control_rod_guide"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1AE1E77159D663CB"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:rope_pulley"
+					}
+				}
+				{
+					id: "38C7D8CC219F84C7"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:gearshift"
+					}
+				}
+			]
+		}
+		{
+			id: "1DC74AF5D155D3AE"
+			x: 13.75d
+			y: -1.5d
+			dependencies: [
+				"3D2C1C730BA44157"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "390A9C3D1AB160C0"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:pressuriser"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1A4A2565D520D931"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:rotation_speed_controller"
+					}
+				}
+			]
+		}
+		{
+			id: "1F63847E684DD6A7"
+			x: 13.75d
+			y: 0.0d
+			dependencies: [
+				"3D2C1C730BA44157"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1DED57F1AED12D62"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:industrial_pump"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "1FFBFF12A02A6AC3"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:reinforced_fluid_pipe"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "36D3CDC938993368"
+			x: 15.45d
+			y: -1.0d
+			dependencies: [
+				"1DC74AF5D155D3AE"
+				"1F63847E684DD6A7"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "38AA3961CFBEB1AE"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:reactor_heat_pipe"
+					}
+					count: 16L
+				}
+				{
+					id: "18C6873E324AE8B0"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:reinforced_tank"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "3EDCCAF7AA71FA92"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:reactor_heat_pipe"
+					}
+					count: 16
+				}
+				{
+					id: "338EE7433024E774"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:reinforced_fluid_pipe"
+					}
+					count: 16
+				}
+				{
+					id: "3269C2B59C09748B"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:sealed_patent"
+					}
+				}
+			]
+		}
+		{
+			id: "3FB0F0464EEEF5A1"
+			x: 6.95d
+			y: 0.75d
+			dependencies: [
+				"15A9D9E0E47BC7D0"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "3AC500AA1358A258"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:cooling_tower_basin"
+					}
+					count: 16L
+				}
+				{
+					id: "1743CF6D127E17FE"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:cooling_tower_spray"
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "343E1D5585DB89C3"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:light_gray_concrete"
+					}
+					count: 64
+				}
+			]
+		}
+		{
 			id: "348A9B5B1E515A46"
-			x: 7.199999999999999d
-			y: -1.66d
+			x: 8.65d
+			y: 0.0d
 			dependencies: [
 				"3FEA3F5D4F4B282F"
 			]
@@ -412,13 +663,137 @@
 			]
 		}
 		{
-			id: "1358941FDF704DA0"
-			x: 14.399999999999999d
-			y: -0.16d
+			id: "3DD0B96988EE849E"
+			x: 17.15d
+			y: -3.25d
 			dependencies: [
 				"1C092C430FA33B81"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1C24E1F9FFC47833"
+					type: "observation"
+					timer: 0L
+					observation_type: "block"
+					to_observe: "sta:control_rod"
+					icon: {
+						count: 1
+						id: "sta:control_rod"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3F11B4A368BDDFD1"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:control_rod"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "360712B0C512A659"
+			x: 18.85d
+			y: -2.12d
+			dependencies: [
 				"36D3CDC938993368"
-				"3FEA3F5D4F4B282F"
+				"3DD0B96988EE849E"
+			]
+			shape: "hexagon"
+			icon: {
+				count: 1
+				id: "sta:reactor_heat_pipe"
+			}
+			tasks: [
+				{
+					id: "32DC2D547867E4AC"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3C100AC38EF1CE49"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:reactor_heat_pipe"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "14561C2EC1F19307"
+			x: 17.15d
+			y: -1.0d
+			dependencies: [
+				"36D3CDC938993368"
+			]
+			shape: "hexagon"
+			icon: {
+				count: 1
+				id: "sta:condenser"
+			}
+			tasks: [
+				{
+					id: "1AEE49EFD888C34D"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "348A44E064D95C7B"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:reinforced_fluid_pipe"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "144BC2BB3ECC0767"
+			x: 15.45d
+			y: 0.5d
+			dependencies: [
+				"1F63847E684DD6A7"
+			]
+			shape: "hexagon"
+			icon: {
+				count: 1
+				id: "minecraft:water_bucket"
+			}
+			tasks: [
+				{
+					id: "1C4CC51A22B4B06D"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "11BC2A3E3A7FAC1F"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:mechanical_pump"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "1358941FDF704DA0"
+			x: 20.95d
+			y: -0.87d
+			dependencies: [
+				"360712B0C512A659"
+				"14561C2EC1F19307"
+				"144BC2BB3ECC0767"
 			]
 			shape: "gear"
 			size: 2.0d
@@ -432,6 +807,10 @@
 					type: "advancement"
 					advancement: "sta:reactor/doctor_manhattan"
 					criterion: ""
+					icon: {
+						count: 1
+						id: "sta:fuel_rod"
+					}
 				}
 			]
 			rewards: [
@@ -453,8 +832,8 @@
 		}
 		{
 			id: "1705F8B059903F85"
-			x: 16.8d
-			y: -0.16d
+			x: 23.05d
+			y: -0.87d
 			dependencies: [
 				"1358941FDF704DA0"
 			]
@@ -484,8 +863,8 @@
 		}
 		{
 			id: "17572DD4AB607BE3"
-			x: 16.8d
-			y: 1.74d
+			x: 23.05d
+			y: 0.63d
 			dependencies: [
 				"1358941FDF704DA0"
 			]
@@ -513,12 +892,74 @@
 			]
 		}
 		{
-			id: "38B5C6902017EDD2"
-			x: 16.8d
-			y: -2.06d
+			id: "3A1AF7B7B425FF40"
+			x: 23.05d
+			y: -2.37d
 			dependencies: [
 				"1358941FDF704DA0"
 				"16A324CD10961041"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1E40999AA12E05CA"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:fissile_core"
+					}
+				}
+				{
+					id: "123C7664AAE744B3"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:cherenkov_crystal"
+					}
+				}
+				{
+					id: "380641739670D6A1"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:accumulator"
+					}
+				}
+				{
+					id: "123A1C35F32D3DD8"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:electric_generator"
+					}
+				}
+				{
+					id: "3A237FF9B694A354"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:seal_6"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "155B877BED70C908"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "38B5C6902017EDD2"
+			x: 25.15d
+			y: -2.37d
+			dependencies: [
+				"3A1AF7B7B425FF40"
 			]
 			shape: "gear"
 			size: 2.0d
@@ -550,11 +991,118 @@
 			]
 		}
 		{
-			id: "1A358DC24DE6F367"
-			x: 19.2d
-			y: -2.06d
+			id: "1B1FD222AB845091"
+			x: 27.25d
+			y: -2.37d
 			dependencies: [
 				"38B5C6902017EDD2"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "313507E875A76F26"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					count: 32L
+				}
+			]
+			rewards: [
+				{
+					id: "1C07444AC88B709D"
+					type: "item"
+					item: {
+						count: 1
+						id: "ae2:silicon"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "110E4F108F47D0D5"
+			x: 28.95d
+			y: -2.37d
+			dependencies: [
+				"1B1FD222AB845091"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1595DCEDAC900B83"
+					type: "item"
+					item: {
+						count: 1
+						id: "sta:steel_casing"
+					}
+					count: 64L
+				}
+			]
+			rewards: [
+				{
+					id: "1C813589F214DCD5"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:industrial_iron_block"
+					}
+					count: 32
+				}
+			]
+		}
+		{
+			id: "187A6A08597580C2"
+			x: 30.65d
+			y: -2.37d
+			dependencies: [
+				"110E4F108F47D0D5"
+			]
+			shape: "hexagon"
+			icon: {
+				count: 1
+				id: "minecraft:clock"
+			}
+			tasks: [
+				{
+					id: "3E384760D94A355F"
+					type: "advancement"
+					advancement: "bottledsun:order/half_7"
+					criterion: ""
+					icon: {
+						count: 1
+						id: "minecraft:clock"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1D6201D8F02246D3"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 2
+				}
+				{
+					id: "14D1B7D3D08119F0"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:ingot_steel"
+					}
+					count: 64
+				}
+			]
+		}
+		{
+			id: "1A358DC24DE6F367"
+			x: 32.62d
+			y: -2.37d
+			dependencies: [
+				"187A6A08597580C2"
 			]
 			shape: "diamond"
 			size: 1.75d
@@ -590,5 +1138,5 @@
 			]
 		}
 	]
-	autofocus_id: "13FCB9034BE75123"
+	autofocus_id: "15A9D9E0E47BC7D0"
 }

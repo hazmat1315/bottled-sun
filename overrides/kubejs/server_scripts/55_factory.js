@@ -395,9 +395,19 @@ const bfRound = (server, over, dt) => {
       else bfPad(server, over, q)
     } catch (x) { console.error('Bottled Sun machine ' + m.id + ': ' + x) }
   }
+  bfTick(server, F)
   F.mach = Object.keys(bsMach).map(k => [bsMach[k].id, bsMach[k].pos.getX(), bsMach[k].pos.getY(), bsMach[k].pos.getZ()])
   bfSave(server)
 }
+// quest book: the first delivery of order 1, and the halfway mark of each order
+const bfTick = (server, F) => server.players.forEach(p => {
+  let half = F.done < BSF.orders.length && F.prog * 2 >= bfUnits(F.done + 1), now = F.done * 4 + (half ? 2 : F.prog > 0 ? 1 : 0)
+  if (p.persistentData.getInt('bsOrd') >= now) return
+  let give = k => { try { p.unlockAdvancement('bottledsun:order/' + k) } catch (x) { console.warn('advancement ' + k + ': ' + x) } }
+  if (now > 0) give('start_1')
+  for (let n = 1; n <= F.done + (half ? 1 : 0); n++) give('half_' + n)
+  p.persistentData.putInt('bsOrd', now)
+})
 // the first unfinished quest on the main path. The list comes from book/build.py
 let bfBook = null
 const bfNext = server => {
@@ -405,10 +415,26 @@ const bfNext = server => {
     let p = server.players[0], file = Java.loadClass('dev.ftb.mods.ftbquests.quest.ServerQuestFile').INSTANCE; if (!p || !file) return null
     if (!bfBook) {
       let by = {}; file.forAllQuests(q => { by[String(q.getCodeString())] = q })
-      bfBook = (JsonIO.read('kubejs/config/bottledsun_goal.json') || { list: [] }).list.map(q => ({ k: String(q.k), t: String(q.t), q: by[String(q.id)] })).filter(q => q.q != null)
+      // n: the places in this same list of whatever comes straight after a step
+      bfBook = (JsonIO.read('kubejs/config/bottledsun_goal.json') || { list: [] }).list.map(q => ({ id: String(q.id), k: String(q.k), t: String(q.t), step: q.n != null, after: q.n ? String(q.n).split(' ').map(x => parseInt(x)) : [], q: by[String(q.id)] }))
     }
-    let team = file.getOrCreateTeamData(p.uuid)
-    for (let i = 0; i < bfBook.length; i++) if (!team.isCompleted(bfBook[i].q)) return bfBook[i]
+    let team = file.getOrCreateTeamData(p.uuid), did = bfBook.map(q => q.q == null || !!team.isCompleted(q.q)), past = []
+    // the book only ticks a quest once everything before it is ticked, so one missed step would hold up the rest. Look at the tasks instead
+    let held = i => did[i] || bfBook[i].q != null && !!bfBook[i].q.allTasksCompleted(team)
+    // a step is behind you if something that comes after it is done. Worlds from before 2.2 have lots of these, so tick them off
+    let isPast = i => {
+      if (did[i] || !bfBook[i].step) return did[i]
+      if (past[i] === undefined) { past[i] = false; past[i] = bfBook[i].after.some(j => isPast(j) || held(j)) }
+      return past[i]
+    }
+    let next = null
+    for (let i = 0; i < bfBook.length; i++) {
+      if (did[i]) continue
+      // the book forgets to tick a finished quest when what came before it gets ticked this way, so do that too
+      if (isPast(i) || held(i) && team.areDependenciesComplete(bfBook[i].q)) server.runCommandSilent('ftbquests change_progress ' + p.username + ' complete ' + bfBook[i].id)
+      else if (!next) next = bfBook[i]
+    }
+    return next
   } catch (x) { if (bfBook !== false) console.warn('Goal line: ' + x) }
   return null
 }

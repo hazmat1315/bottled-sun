@@ -62,7 +62,7 @@ ServerEvents.recipes(event => {
   line('pressure_core', 'tfmg:heavy_machinery_casing', [BS + 'deep_core', 'tfmg:steel_mechanism', '#c:plates/steel', BS + 'seal_3', 'press'], BS + 'pressure_core', 2, ['tfmg:steel_mechanism'])
   rm(['tfmg:crafting/materials/pumpjack_base', 'createdieselgenerators:crafting/pumpjack_bearing', 'createdieselgenerators:crafting/distillation_controller', 'tfmg:crafting/materials/steel_distillation_controller'])
   event.shaped('tfmg:pumpjack_base', ['STS', 'MKM', 'OQO'], { S: '#c:strings', T: 'tfmg:steel_fluid_tank', M: 'tfmg:steel_mechanism', K: BS + 'pressure_core', O: 'tfmg:steel_pipe', Q: 'tfmg:industrial_pipe' }).id(R_ID('gate/tfmg_pumpjack_base'))
-  event.shaped('createdieselgenerators:pumpjack_bearing', ['AZA', 'KBK', 'AZA'], { A: 'create:andesite_alloy', Z: '#c:ingots/zinc', K: BS + 'pressure_core', B: 'create:mechanical_bearing' }).id(R_ID('gate/cdg_pumpjack_bearing'))
+  event.shaped('2x createdieselgenerators:pumpjack_bearing', ['AZA', 'KBK', 'AZA'], { A: 'create:andesite_alloy', Z: '#c:ingots/zinc', K: BS + 'pressure_core', B: 'create:mechanical_bearing' }).id(R_ID('gate/cdg_pumpjack_bearing'))
   event.shaped('createdieselgenerators:distillation_controller', ['PCP', 'SKS'], { P: 'create:fluid_pipe', C: 'minecraft:clock', S: '#c:plates/steel', K: BS + 'pressure_core' }).id(R_ID('gate/cdg_distillation'))
   event.shaped('tfmg:steel_distillation_controller', ['SPS', 'EKE', 'MHM'], { S: '#c:plates/lead', P: 'tfmg:industrial_pipe', E: 'create:electron_tube', K: BS + 'pressure_core', M: 'tfmg:steel_mechanism', H: 'tfmg:heavy_machinery_casing' }).id(R_ID('gate/tfmg_distillation'))
 

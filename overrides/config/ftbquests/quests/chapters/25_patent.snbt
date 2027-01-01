@@ -82,6 +82,10 @@
 				"3A0906C9AF32A65D"
 			]
 			optional: true
+			icon: {
+				count: 1
+				id: "bottledsun:sealed_patent"
+			}
 			tasks: [
 				{
 					id: "32D81CE999A09534"

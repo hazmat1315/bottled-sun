@@ -44,11 +44,78 @@
 			]
 		}
 		{
-			id: "311721A07CAA03F5"
-			x: 2.4d
-			y: -0.95d
+			id: "14BC8349EF62D57D"
+			x: 1.9d
+			y: -2.25d
 			dependencies: [
 				"3A61E4785DBE2EB7"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "16B6774CD65F3D75"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:ingot_refined_obsidian"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "3E51F63ABC18D814"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:ingot_osmium"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "19C169EAB55CA860"
+			x: 1.9d
+			y: -0.75d
+			dependencies: [
+				"3A61E4785DBE2EB7"
+			]
+			shape: "hexagon"
+			icon: {
+				count: 1
+				id: "minecraft:clock"
+			}
+			tasks: [
+				{
+					id: "3B98C810F18D4F05"
+					type: "advancement"
+					advancement: "bottledsun:order/half_9"
+					criterion: ""
+					icon: {
+						count: 1
+						id: "minecraft:clock"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "324983566CF2D0FD"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "311721A07CAA03F5"
+			x: 3.75d
+			y: -0.82d
+			dependencies: [
+				"19C169EAB55CA860"
 			]
 			shape: "hexagon"
 			size: 1.5d
@@ -84,11 +151,42 @@
 			]
 		}
 		{
-			id: "36D1DDBAAD9668F7"
-			x: 2.4d
-			y: 0.95d
+			id: "37564832DBFB78E9"
+			x: 1.9d
+			y: 0.75d
 			dependencies: [
 				"3A61E4785DBE2EB7"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "12D7068BF4817A26"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:sps_casing"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "37108EE19C41291C"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:hdpe_sheet"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "36D1DDBAAD9668F7"
+			x: 3.75d
+			y: 0.82d
+			dependencies: [
+				"37564832DBFB78E9"
 			]
 			shape: "hexagon"
 			tasks: [
@@ -124,11 +222,103 @@
 			]
 		}
 		{
-			id: "1B8AD1C2E79EB749"
-			x: 4.8d
-			y: 0.95d
+			id: "1721653B74B9D538"
+			x: 1.9d
+			y: 2.25d
+			dependencies: [
+				"3A61E4785DBE2EB7"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3E9669114ABCD656"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:structural_glass"
+					}
+					count: 123L
+				}
+			]
+			rewards: [
+				{
+					id: "1A6DBFF28F8159BB"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:ingot_steel"
+					}
+					count: 32
+				}
+			]
+		}
+		{
+			id: "1F5AC48208D8CC28"
+			x: 5.6d
+			y: 0.07d
 			dependencies: [
 				"36D1DDBAAD9668F7"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "172E4151C9225F59"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:supercharged_coil"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "18B06568AF8358E4"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:laser"
+					}
+				}
+			]
+		}
+		{
+			id: "1CEC66358BDA42AC"
+			x: 5.6d
+			y: 1.57d
+			dependencies: [
+				"36D1DDBAAD9668F7"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "33AC9429BD08F171"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:sps_port"
+					}
+					count: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "144CBD0A55FF00D7"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:configurator"
+					}
+				}
+			]
+		}
+		{
+			id: "1B8AD1C2E79EB749"
+			x: 7.3d
+			y: 1.3d
+			dependencies: [
+				"1721653B74B9D538"
+				"1F5AC48208D8CC28"
+				"1CEC66358BDA42AC"
 			]
 			shape: "hexagon"
 			tasks: [
@@ -163,12 +353,76 @@
 			]
 		}
 		{
+			id: "3EE26F6A3EE1ACD3"
+			x: 9.0d
+			y: 1.3d
+			dependencies: [
+				"1B8AD1C2E79EB749"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "15415E89642573C7"
+					type: "observation"
+					timer: 0L
+					observation_type: "block"
+					to_observe: "mekanism:sps_port"
+					icon: {
+						count: 1
+						id: "mekanism:sps_port"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "35959F64D1E75454"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:basic_pressurized_tube"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3C3A32C99522CDDD"
+			x: 10.7d
+			y: -0.47d
+			dependencies: [
+				"3EE26F6A3EE1ACD3"
+				"14BC8349EF62D57D"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "36F502E987A2F19F"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:chemical_crystallizer"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "15FBED4A3AD6DA35"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_speed"
+					}
+				}
+			]
+		}
+		{
 			id: "349B766236A70163"
-			x: 7.199999999999999d
-			y: 0.95d
+			x: 12.5d
+			y: 0.42d
 			dependencies: [
 				"1B8AD1C2E79EB749"
 				"3D6F2856F347B058"
+				"3C3A32C99522CDDD"
 			]
 			dependency_requirement: "one_completed"
 			shape: "diamond"
@@ -201,5 +455,5 @@
 			]
 		}
 	]
-	autofocus_id: "3A61E4785DBE2EB7"
+	autofocus_id: "1F5AC48208D8CC28"
 }

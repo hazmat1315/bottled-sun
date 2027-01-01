@@ -22,6 +22,10 @@
 			shape: "gear"
 			size: 1.6d
 			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "create:brass_casing"
+			}
 			tasks: [
 				{
 					id: "1258D6B007466CC1"
@@ -132,7 +136,7 @@
 		}
 		{
 			id: "3A9D37606DA7C125"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: -8.02d
 			dependencies: [
 				"3B1EF83087DA664F"
@@ -182,7 +186,7 @@
 		}
 		{
 			id: "30214D3C070DE57D"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: -6.12d
 			dependencies: [
 				"3B1EF83087DA664F"
@@ -406,7 +410,7 @@
 		}
 		{
 			id: "358D985EBE49EE86"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: -4.22d
 			dependencies: [
 				"39ED655EA666E74F"
@@ -497,7 +501,7 @@
 		}
 		{
 			id: "3C66FA09B425AC50"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: -2.32d
 			dependencies: [
 				"3ABA37572CF3D053"
@@ -676,7 +680,7 @@
 		}
 		{
 			id: "1D17F33261AF6A34"
-			x: 14.399999999999999d
+			x: 14.4d
 			y: -3.16d
 			dependencies: [
 				"1FFA883FED4958DF"
@@ -793,7 +797,7 @@
 		}
 		{
 			id: "1EA9B8BDA1D1DDFB"
-			x: 14.399999999999999d
+			x: 14.4d
 			y: -1.26d
 			dependencies: [
 				"1FFA883FED4958DF"
@@ -933,7 +937,7 @@
 		}
 		{
 			id: "303FD1EA46D46F8E"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: -0.42d
 			dependencies: [
 				"11CEA32C082467EC"
@@ -983,7 +987,7 @@
 		}
 		{
 			id: "3D867407E4EB312C"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: 1.48d
 			dependencies: [
 				"11CEA32C082467EC"
@@ -1032,7 +1036,7 @@
 		}
 		{
 			id: "16B72CED0BA2654F"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: 3.38d
 			dependencies: [
 				"11CEA32C082467EC"
@@ -1114,7 +1118,7 @@
 		}
 		{
 			id: "17AA1C8652DC125A"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: 5.28d
 			dependencies: [
 				"11CEA32C082467EC"
@@ -1284,7 +1288,7 @@
 		}
 		{
 			id: "11101F9F50E1E759"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: 7.18d
 			dependencies: [
 				"149FC045BC89CEE0"

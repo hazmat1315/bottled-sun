@@ -12,11 +12,114 @@
 	quest_links: [ ]
 	quests: [
 		{
-			id: "117DB44F3052B1DD"
+			id: "184E7F51EB6B3E0A"
 			x: 0.0d
+			y: -0.75d
+			dependencies: [
+				"3A61E4785DBE2EB7"
+			]
+			shape: "hexagon"
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "3814E2714DB415C7"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:benthium_ingot"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "187563C5DE48DB64"
+					type: "item"
+					item: {
+						count: 1
+						id: "northstar:titanium_ingot"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "3470279A42F906C8"
+			x: 1.7d
+			y: -0.75d
+			dependencies: [
+				"184E7F51EB6B3E0A"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "38CF2A4B3FCC8162"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:pressure_alloy"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "14AEC98AEA1A072A"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:blaze_cake"
+					}
+				}
+			]
+		}
+		{
+			id: "34D44555A704E2F7"
+			x: 0.0d
+			y: 0.75d
+			dependencies: [
+				"3A61E4785DBE2EB7"
+			]
+			shape: "hexagon"
+			hide_until_deps_complete: true
+			tasks: [
+				{
+					id: "1AA411B8C60636B3"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+					count: 2L
+				}
+				{
+					id: "175AC95E1B757365"
+					type: "item"
+					item: {
+						count: 1
+						id: "northstar:titanium_sheet"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "17C7543DDD7FC659"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:fire_charge"
+					}
+				}
+			]
+		}
+		{
+			id: "117DB44F3052B1DD"
+			x: 3.6d
 			y: 0.0d
 			dependencies: [
 				"311721A07CAA03F5"
+				"3470279A42F906C8"
+				"34D44555A704E2F7"
 			]
 			shape: "gear"
 			size: 1.6d
@@ -50,8 +153,8 @@
 		}
 		{
 			id: "342F830D6F74AFDA"
-			x: 2.4d
-			y: -0.95d
+			x: 5.5d
+			y: -0.75d
 			dependencies: [
 				"117DB44F3052B1DD"
 			]
@@ -116,13 +219,17 @@
 		}
 		{
 			id: "12AAC54F5242BE66"
-			x: 2.4d
-			y: 0.95d
+			x: 5.5d
+			y: 0.75d
 			dependencies: [
 				"117DB44F3052B1DD"
 			]
 			optional: true
 			shape: "circle"
+			icon: {
+				count: 1
+				id: "minecraft:feather"
+			}
 			tasks: [
 				{
 					id: "3414FE833341DF86"
@@ -142,8 +249,8 @@
 		}
 		{
 			id: "1173CD4DC2C3EA0D"
-			x: 4.8d
-			y: -1.9d
+			x: 7.2d
+			y: -3.75d
 			dependencies: [
 				"342F830D6F74AFDA"
 			]
@@ -172,11 +279,134 @@
 			]
 		}
 		{
-			id: "1795DA8C49A8CE49"
-			x: 4.8d
-			y: 0.0d
+			id: "134889098F71F477"
+			x: 7.2d
+			y: -2.25d
 			dependencies: [
 				"342F830D6F74AFDA"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "31A363922C4FF5D0"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:notes_3"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "10C38289A189827F"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "3443BF33BF8566F1"
+			x: 7.2d
+			y: -0.75d
+			dependencies: [
+				"342F830D6F74AFDA"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3166093DD2CDDA71"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:notes_5"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3E71EED7EB069C29"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "168A3691105E029F"
+			x: 7.2d
+			y: 0.75d
+			dependencies: [
+				"342F830D6F74AFDA"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1434F855CE290D9B"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:notes_7"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1DF1D56D0BBE3C0F"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "3E5FA4400BD49836"
+			x: 7.2d
+			y: 2.25d
+			dependencies: [
+				"342F830D6F74AFDA"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1D6EDC8D3F0E0450"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:notes_8"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3EA6A4B676815F67"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "1795DA8C49A8CE49"
+			x: 8.9d
+			y: 0.0d
+			dependencies: [
+				"134889098F71F477"
+				"3443BF33BF8566F1"
+				"168A3691105E029F"
+				"3E5FA4400BD49836"
 			]
 			shape: "hexagon"
 			tasks: [
@@ -232,8 +462,8 @@
 		}
 		{
 			id: "1185C3155DCE6040"
-			x: 7.199999999999999d
-			y: -0.95d
+			x: 10.9d
+			y: -1.88d
 			dependencies: [
 				"1795DA8C49A8CE49"
 				"1173CD4DC2C3EA0D"
@@ -276,5 +506,5 @@
 			]
 		}
 	]
-	autofocus_id: "117DB44F3052B1DD"
+	autofocus_id: "342F830D6F74AFDA"
 }

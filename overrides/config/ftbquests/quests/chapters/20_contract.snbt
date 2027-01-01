@@ -21,6 +21,10 @@
 			optional: true
 			shape: "hexagon"
 			hide_until_deps_complete: true
+			icon: {
+				count: 1
+				id: "bottledsun:works_token"
+			}
 			tasks: [
 				{
 					id: "37E57C38032B1684"
@@ -176,7 +180,7 @@
 		}
 		{
 			id: "193437474292B6FD"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: -6.44d
 			dependencies: [
 				"394B6EE9A0DBF86D"
@@ -513,7 +517,7 @@
 		}
 		{
 			id: "1320DA08F1FBEED4"
-			x: 7.199999999999999d
+			x: 7.2d
 			y: 4.96d
 			dependencies: [
 				"3FE21927FB5A1D92"

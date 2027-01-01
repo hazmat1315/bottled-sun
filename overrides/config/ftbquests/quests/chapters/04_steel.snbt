@@ -56,11 +56,126 @@
 			]
 		}
 		{
-			id: "1F5A8B0EE715BCF3"
-			x: 2.4d
-			y: -0.95d
+			id: "319A65346A4E281A"
+			x: 1.85d
+			y: -1.5d
 			dependencies: [
 				"113E015CE0BA9D92"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "31A43A937E44A63B"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:cast_iron_sheet"
+					}
+					count: 8L
+				}
+				{
+					id: "1753551FCFF80ED3"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:cast_iron_pipe"
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "160EA466AD0F8538"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:cast_iron_ingot"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "399C4A17B954CD72"
+			x: 3.55d
+			y: -1.5d
+			dependencies: [
+				"319A65346A4E281A"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3F8E00433BA8B492"
+					type: "observation"
+					timer: 0L
+					observation_type: "block"
+					to_observe: "tfmg:coke_oven"
+					icon: {
+						count: 1
+						id: "tfmg:coke_oven"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3C575BBE416F17AF"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					count: 32
+				}
+				{
+					id: "1D9F5C09F599C18A"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:cast_iron_mechanical_pump"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "3A909D8730269F03"
+			x: 5.25d
+			y: -2.25d
+			dependencies: [
+				"399C4A17B954CD72"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "113055FC32090719"
+					type: "observation"
+					timer: 0L
+					observation_type: "block"
+					to_observe: "tfmg:exhaust"
+					icon: {
+						count: 1
+						id: "tfmg:exhaust"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "373F64F5A83D206F"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:cast_iron_pipe"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "1F5A8B0EE715BCF3"
+			x: 6.95d
+			y: -2.25d
+			dependencies: [
+				"3A909D8730269F03"
 			]
 			shape: "hexagon"
 			tasks: [
@@ -104,11 +219,42 @@
 			]
 		}
 		{
-			id: "3480B0FBDD1BC9F1"
-			x: 2.4d
-			y: 0.95d
+			id: "112DB2297FE9617E"
+			x: 1.85d
+			y: 0.0d
 			dependencies: [
 				"113E015CE0BA9D92"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "38BE66D1E246B807"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:fireclay_ball"
+					}
+					count: 32L
+				}
+			]
+			rewards: [
+				{
+					id: "359630C6A5F5AAFD"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:clay_ball"
+					}
+					count: 32
+				}
+			]
+		}
+		{
+			id: "3480B0FBDD1BC9F1"
+			x: 3.55d
+			y: 0.0d
+			dependencies: [
+				"112DB2297FE9617E"
 			]
 			shape: "hexagon"
 			tasks: [
@@ -135,12 +281,138 @@
 			]
 		}
 		{
-			id: "310EDB0EEDEC2DEE"
-			x: 4.8d
-			y: 0.47d
+			id: "1978B6B243200E25"
+			x: 8.65d
+			y: -3.0d
 			dependencies: [
 				"1F5A8B0EE715BCF3"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "38A22CD720A8459E"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:creosote_bucket"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "16CD5A3A603B4D25"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:cast_iron_fluid_tank"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "3F62D371AF34C08E"
+			x: 5.25d
+			y: 0.75d
+			dependencies: [
 				"3480B0FBDD1BC9F1"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "16E3BD4C1A7631FC"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:fireproof_brick_reinforcement"
+					}
+					count: 12L
+				}
+			]
+			rewards: [
+				{
+					id: "10E2DB2A1D5BF210"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:fireproof_bricks"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "1EE0A5BD60F9FB67"
+			x: 1.85d
+			y: 1.5d
+			dependencies: [
+				"113E015CE0BA9D92"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1F4925DEC0CB9CEE"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:limesand"
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "1E7DDF0CC8083345"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:limestone"
+					}
+					count: 32
+				}
+			]
+		}
+		{
+			id: "3213761A70739116"
+			x: 5.25d
+			y: -0.75d
+			dependencies: [
+				"319A65346A4E281A"
+				"3480B0FBDD1BC9F1"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1B4AB041D8B48B88"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:blast_stove"
+					}
+					count: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "1CD104FFF7003876"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:propeller"
+					}
+					count: 3
+				}
+			]
+		}
+		{
+			id: "310EDB0EEDEC2DEE"
+			x: 10.5d
+			y: -0.38d
+			dependencies: [
+				"1978B6B243200E25"
+				"3F62D371AF34C08E"
+				"1EE0A5BD60F9FB67"
+				"3213761A70739116"
 			]
 			shape: "hexagon"
 			size: 1.5d
@@ -202,9 +474,205 @@
 			]
 		}
 		{
+			id: "1195F58C93BA6E7A"
+			x: 12.35d
+			y: -0.38d
+			dependencies: [
+				"310EDB0EEDEC2DEE"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1C37CCED31497B33"
+					type: "observation"
+					timer: 0L
+					observation_type: "block"
+					to_observe: "tfmg:blast_furnace_output"
+					icon: {
+						count: 1
+						id: "tfmg:blast_furnace_output"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3767E636DE1F4D25"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:cast_iron_pipe"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "1B3B3F7F36E4474D"
+			x: 14.05d
+			y: -0.38d
+			dependencies: [
+				"1195F58C93BA6E7A"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1CC759CB234875AE"
+					type: "observation"
+					timer: 0L
+					observation_type: "block"
+					to_observe: "tfmg:air_intake"
+					icon: {
+						count: 1
+						id: "tfmg:air_intake"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "30D6776B85DDD33A"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:cast_iron_pipe"
+					}
+					count: 8
+				}
+				{
+					id: "3955CDBE518ADB3B"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:rotation_speed_controller"
+					}
+				}
+				{
+					id: "354F6DD35ECC22E1"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:exhaust"
+					}
+				}
+			]
+		}
+		{
+			id: "175A423D7C57162C"
+			x: 15.75d
+			y: -0.38d
+			dependencies: [
+				"1B3B3F7F36E4474D"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "12DA3469A3E4963E"
+					type: "observation"
+					timer: 0L
+					observation_type: "block"
+					to_observe: "tfmg:blast_stove"
+					icon: {
+						count: 1
+						id: "tfmg:blast_stove"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "11579FFC29D3D8A6"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:cast_iron_mechanical_pump"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "390E2A99A4868110"
+			x: 17.45d
+			y: -0.38d
+			dependencies: [
+				"175A423D7C57162C"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "36E8934D25C82EE2"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:molten_steel_bucket"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3052CD9DE15AE0EA"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:smart_fluid_pipe"
+					}
+					count: 4
+				}
+				{
+					id: "197DB04DEDA47F66"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:casting_basin"
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "162ED3995BB53FBA"
+			x: 19.15d
+			y: -0.38d
+			dependencies: [
+				"390E2A99A4868110"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1D037EBDFD31BEB9"
+					type: "observation"
+					timer: 0L
+					observation_type: "block"
+					to_observe: "tfmg:casting_basin"
+					icon: {
+						count: 1
+						id: "tfmg:casting_basin"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1EC27D947A5A3022"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:cast_iron_fluid_tank"
+					}
+					count: 2
+				}
+				{
+					id: "15CCFBC7139A5841"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:coal_coke"
+					}
+					count: 16
+				}
+			]
+		}
+		{
 			id: "1C4025A05E17349B"
-			x: 4.8d
-			y: -1.42d
+			x: 8.65d
+			y: -1.5d
 			dependencies: [
 				"1F5A8B0EE715BCF3"
 			]
@@ -234,10 +702,10 @@
 		}
 		{
 			id: "100D7D4C7C11777B"
-			x: 7.199999999999999d
-			y: -0.47d
+			x: 21.0d
+			y: -0.94d
 			dependencies: [
-				"310EDB0EEDEC2DEE"
+				"162ED3995BB53FBA"
 				"1C4025A05E17349B"
 			]
 			dependency_requirement: "one_completed"
@@ -270,11 +738,78 @@
 			]
 		}
 		{
-			id: "11BA52E3C80318ED"
-			x: 9.6d
-			y: -3.32d
+			id: "3AAC55655303F561"
+			x: 22.85d
+			y: -4.82d
 			dependencies: [
 				"100D7D4C7C11777B"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "14C8CE456C9E9552"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:plates/steel)"
+						}
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "3DE7E0E23545C614"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:ingot_steel"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "3EC88DD82F21BC09"
+			x: 22.85d
+			y: -6.32d
+			dependencies: [
+				"100D7D4C7C11777B"
+				"1978B6B243200E25"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "17BB38D7C599629D"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:hardened_planks"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "1A238451A441C6EB"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:oak_planks"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "11BA52E3C80318ED"
+			x: 24.55d
+			y: -5.57d
+			dependencies: [
+				"3AAC55655303F561"
+				"3EC88DD82F21BC09"
 			]
 			shape: "hexagon"
 			tasks: [
@@ -301,11 +836,164 @@
 			]
 		}
 		{
-			id: "331725C006CF6E1C"
-			x: 9.6d
-			y: -1.42d
+			id: "355FA4FF42A57708"
+			x: 22.85d
+			y: -3.32d
 			dependencies: [
 				"100D7D4C7C11777B"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3128919C4762BFC6"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:heavy_plate"
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "1E246286D3A0DA83"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:ingot_steel"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "17D3DF3B100375B2"
+			x: 22.85d
+			y: -1.82d
+			dependencies: [
+				"100D7D4C7C11777B"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3C75929CF4462538"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:steel_cogwheel"
+					}
+					count: 4L
+				}
+				{
+					id: "3B6D5967D0341549"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:large_steel_cogwheel"
+					}
+					count: 4L
+				}
+				{
+					id: "1FF4DA42A98FC0F9"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:screw"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "11648EEEA0C0BA4C"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:shaft"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "10D623A8594DB7E4"
+			x: 22.85d
+			y: -0.32d
+			dependencies: [
+				"100D7D4C7C11777B"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1DC0498CC593A13F"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:nickel_sheet"
+					}
+					count: 4L
+				}
+				{
+					id: "3AD4B185828564F0"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:lead_sheet"
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "13831C438C923EFB"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 8
+				}
+			]
+		}
+		{
+			id: "105E8C3892E52269"
+			x: 22.85d
+			y: 1.18d
+			dependencies: [
+				"100D7D4C7C11777B"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1269969759C96F62"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:screwdriver"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "36CAAA75DC55C597"
+					type: "item"
+					item: {
+						count: 1
+						id: "create:deployer"
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "331725C006CF6E1C"
+			x: 24.55d
+			y: -1.07d
+			dependencies: [
+				"355FA4FF42A57708"
+				"17D3DF3B100375B2"
+				"10D623A8594DB7E4"
+				"105E8C3892E52269"
 			]
 			shape: "hexagon"
 			tasks: [
@@ -333,8 +1021,8 @@
 		}
 		{
 			id: "1A5885D63DCFCE71"
-			x: 9.6d
-			y: 0.48d
+			x: 22.85d
+			y: 2.68d
 			dependencies: [
 				"100D7D4C7C11777B"
 			]
@@ -372,8 +1060,8 @@
 		}
 		{
 			id: "3B4D9809B4A0E91B"
-			x: 9.6d
-			y: 2.38d
+			x: 22.85d
+			y: 4.18d
 			dependencies: [
 				"100D7D4C7C11777B"
 			]
@@ -406,13 +1094,78 @@
 			]
 		}
 		{
-			id: "160D3B03BA7A9D4D"
-			x: 12.0d
-			y: -2.37d
+			id: "3E3606DCBFBAFD49"
+			x: 26.25d
+			y: -3.32d
 			dependencies: [
 				"11BA52E3C80318ED"
 				"331725C006CF6E1C"
 				"114A429E84DF4828"
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "35F44957A8EBD4F5"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:heavy_machinery_casing"
+					}
+				}
+				{
+					id: "38AA1FE4D9C4799C"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:deep_core"
+					}
+				}
+				{
+					id: "1DCCD21DB4B78562"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:steel_mechanism"
+					}
+				}
+				{
+					id: "300F4405EF84758E"
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:plates/steel)"
+						}
+					}
+				}
+				{
+					id: "3E5E9AD3BC2D1487"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:seal_3"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "11106497BE8422CB"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "160D3B03BA7A9D4D"
+			x: 28.35d
+			y: -3.32d
+			dependencies: [
+				"3E3606DCBFBAFD49"
 			]
 			shape: "gear"
 			size: 2.0d
@@ -452,11 +1205,57 @@
 			]
 		}
 		{
-			id: "195CB54EE03B5EF1"
-			x: 14.399999999999999d
-			y: -2.37d
+			id: "19C5598868987257"
+			x: 30.45d
+			y: -1.85d
 			dependencies: [
 				"160D3B03BA7A9D4D"
+				"162ED3995BB53FBA"
+			]
+			shape: "hexagon"
+			icon: {
+				count: 1
+				id: "minecraft:clock"
+			}
+			tasks: [
+				{
+					id: "1A0D8149EA01F08C"
+					type: "advancement"
+					advancement: "bottledsun:order/half_4"
+					criterion: ""
+					icon: {
+						count: 1
+						id: "minecraft:clock"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "38B2208206EB1E11"
+					type: "item"
+					item: {
+						count: 1
+						id: "bottledsun:works_token"
+					}
+					count: 2
+				}
+				{
+					id: "1F254C98C01712D1"
+					type: "item"
+					item: {
+						count: 1
+						id: "tfmg:cast_iron_ingot"
+					}
+					count: 32
+				}
+			]
+		}
+		{
+			id: "195CB54EE03B5EF1"
+			x: 32.43d
+			y: -1.85d
+			dependencies: [
+				"19C5598868987257"
 			]
 			shape: "diamond"
 			size: 1.75d
@@ -492,5 +1291,5 @@
 			]
 		}
 	]
-	autofocus_id: "113E015CE0BA9D92"
+	autofocus_id: "3213761A70739116"
 }

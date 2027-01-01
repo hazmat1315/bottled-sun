@@ -1,3 +1,22 @@
+# 2.2.0
+
+You can carry on with the world you've got.
+
+## The quest book, step by step
+- The main chapters are broken into small steps: gather this, place that, look at it, turn it on. There are over 170 new quests, and each gives you something for the next one.
+- Chapters 1 to 9 got the most. The blast furnace, the oil tower, plastic, the reactor and the fusion reactor now walk you through each part.
+- Every big order has a step for its halfway mark, with Works Tokens in it.
+- If you've already got past a step, it ticks itself off and you still get its rewards.
+- Quests that showed a picture of wheat have proper icons.
+- Lots of corrections. A terminal drive needs two engineering processors, the smallest reactor vessel is exactly 90 blocks, and the cold loop needs two pumps.
+
+## Changed
+- The Diesel Generators pumpjack bearing recipe makes two, because a pumpjack needs two.
+- The pumpjack quest gives 72 steel tanks, enough for the whole oil tower.
+
+## Fixed
+- A crash on Macs a few minutes into a game. It came from spark, the performance tool, watching the game in the background. That's switched off now. You can still run spark yourself.
+
 # 2.1.0
 
 **Start a new world to see the new landscape.** Old worlds still load, but new land won't line up with the old.
