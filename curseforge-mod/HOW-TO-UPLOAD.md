@@ -17,25 +17,25 @@ On the CurseForge Authors site, create a project for **Minecraft** and choose **
 | Source link | https://github.com/hazmat1315/bottled-sun |
 | Issues link | https://github.com/hazmat1315/bottled-sun/issues |
 
-**Licence.** MIT lets anyone use and change it as long as they credit you. All Rights Reserved means nobody can without asking. CurseForge can host it either way.
+**Licence.** MIT lets anyone use and change it as long as they credit you. All Rights Reserved means nobody can without asking. CurseForge can host it either way. Tell Claude which one you picked, so the GitHub page and the file say the same.
 
 ## 2. Add pictures
-Put the five in `pictures/` in the gallery, collider first. They're all real screenshots.
+Put the five in `pictures/` in the gallery, collider first. They're all from the game.
 
 ## 3. Upload the file
 | Box | What to put |
 | --- | --- |
 | File | `haldenworks-1.1.0.jar` |
-| Display name | Halden Works 1.0.0 |
+| Display name | Halden Works 1.1.0 |
 | Release type | Release |
 | Game version | 1.21.1 |
 | Mod loader | NeoForge |
 | Java | 21 |
 | Environment | Client and server |
 | Changelog | `CHANGELOG.md` |
-| Related projects | Create: required. JEI and Create Aeronautics: optional |
+| Related projects | Create: required. JEI, Create Aeronautics and Create: Deep Seas: optional |
 
 Send it for review.
 
 ## 4. When it's approved
-Send Claude the project link. The pack then downloads the mod from CurseForge, and its zip can go up for review too.
+Send Claude the project link. You'll get a pack zip that downloads the mod from CurseForge, and then you can start on the pack's own kit.
