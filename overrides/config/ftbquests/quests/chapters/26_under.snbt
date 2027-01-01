@@ -13,14 +13,14 @@
 	quests: [
 		{
 			id: "1995115728954A45"
-			x: 0.0d
-			y: 0.0d
+			x: -1.69d
+			y: -0.81d
 			dependencies: [
 				"3399561B51E88A8B"
 			]
 			optional: true
 			shape: "gear"
-			size: 1.5d
+			size: 1.25d
 			hide_until_deps_complete: true
 			tasks: [
 				{
@@ -51,8 +51,8 @@
 		}
 		{
 			id: "34B4AA80197AF639"
-			x: 2.4d
-			y: 0.0d
+			x: 0.0d
+			y: -0.81d
 			dependencies: [
 				"1995115728954A45"
 			]
@@ -82,8 +82,8 @@
 		}
 		{
 			id: "35DD085753DCB71A"
-			x: 4.8d
-			y: -1.9d
+			x: 1.69d
+			y: -0.81d
 			dependencies: [
 				"34B4AA80197AF639"
 			]
@@ -112,8 +112,8 @@
 		}
 		{
 			id: "3BF75CDDE53A051E"
-			x: 4.8d
-			y: 0.0d
+			x: 0.0d
+			y: 0.81d
 			dependencies: [
 				"34B4AA80197AF639"
 			]
@@ -143,8 +143,8 @@
 		}
 		{
 			id: "3FBAA06C8532AAAB"
-			x: 4.8d
-			y: 1.9d
+			x: -1.69d
+			y: 0.81d
 			dependencies: [
 				"34B4AA80197AF639"
 			]
@@ -175,15 +175,15 @@
 		}
 		{
 			id: "3D05DE850155741B"
-			x: 7.2d
-			y: -0.95d
+			x: 1.69d
+			y: 0.81d
 			dependencies: [
 				"35DD085753DCB71A"
 				"3BF75CDDE53A051E"
 			]
 			optional: true
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.25d
 			tasks: [
 				{
 					id: "192A14B4902C84E3"
@@ -220,5 +220,4 @@
 			]
 		}
 	]
-	autofocus_id: "1995115728954A45"
 }

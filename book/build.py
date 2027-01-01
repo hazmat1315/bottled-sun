@@ -1,6 +1,6 @@
 import sys,os,json,hashlib,re,random
 HERE=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,HERE); os.chdir(os.path.dirname(HERE))
-import dsl,ch_a,ch_b,ch_c,ch_d,ch_e,ch_f,ch_k,ch_m,ch_z
+import layout,dsl,ch_a,ch_b,ch_c,ch_d,ch_e,ch_f,ch_k,ch_m,ch_z
 CH=dsl.CH
 from icons import ICON
 main=[c for c in CH if c["group"]=="main"]; side=[c for c in CH if c["group"]!="main"]
@@ -51,30 +51,12 @@ _n=[q['key'] for c in CH for q in c['q']]
 for _k in {k for k in _n if _n.count(k)>1}: err.append('duplicate key '+_k)
 for c in CH:
     qs=c["q"]; by={q["key"]:q for q in qs}
-    # ---- layered layout
-    depth={}
-    def dep(k):
-        if k not in depth: depth[k]=1+max([dep(d) for d in by[k]["deps"] if d in by] or [-1])
-        return depth[k]
-    for k in by: dep(k)
-    lay={}
-    for k in by: lay.setdefault(depth[k],[]).append(k)
-    pos={}; stepped=any(q.get("step") for q in qs); X=0; last=None
-    size=lambda k: float(by[k]["size"] or 1)
-    for d in sorted(lay):
-        ks=lay[d]
-        def bary(k):
-            ps=[pos[x][1] for x in by[k]["deps"] if x in pos]; return sum(ps)/len(ps) if ps else 0
-        want={k:bary(k) for k in ks}
-        ks.sort(key=lambda k:(want[k],by[k]["opt"]))
-        gap=1.3 if c["key"]=="start" else 1.5 if stepped else 1.9; n=len(ks)
-        ys=[]
-        for i,k in enumerate(ks): ys.append(max(want[k],ys[-1]+max(gap,(size(k)+size(ks[i-1]))/2+0.4)) if ys else want[k])
-        sh=sum(ys)/n-sum(want.values())/n
-        wide=max(size(k) for k in ks)
-        if last is not None: X+=max(1.7,(wide+last)/2+0.6) if stepped else 2.4
-        last=wide
-        for k,y in zip(ks,ys): pos[k]=(round(X,2),round(y-sh,2))
+    # ---- the whole chapter on one screen, see layout.py
+    stepped=any(q.get("step") for q in qs)
+    for q in qs:                                   # steps small, Cores and big moments a bit bigger, everything else the same
+        if q.get("step"): q["size"]=0.85
+        elif q["size"]: q["size"]=1.5 if q["size"]>=2 else 1.25
+    pos=layout.place(c["key"],[q["key"] for q in qs],[(d,q["key"]) for q in qs for d in q["deps"] if d in by],[q["key"] for q in qs if (q["size"] or 1)>1])
     # wrap wide side books: fan out roots with many children is fine
     qout=[]
     lang[f"chapter.{hid('ch/'+c['key'])}.title"]=c["title"]; lang[f"chapter.{hid('ch/'+c['key'])}.chapter_subtitle"]=[c["sub"]]
@@ -157,7 +139,7 @@ if __name__=="__main__":
     open(OUT+"chapter_groups.snbt","w").write(snb({"chapter_groups":[{"id":groups["main"]},{"id":groups["side"]}]})+"\n")
     lang[f"chapter_group.{groups['main']}.title"]="&6The Works"; lang[f"chapter_group.{groups['side']}.title"]="&bSide Books"
     for n,c in enumerate(CH):
-        open(OUT+f"chapters/{n:02d}_{c['key']}.snbt","w").write(snb({"default_hide_dependency_lines":False,"default_quest_shape":"","filename":f"{n:02d}_{c['key']}","group":groups[c["group"]],"icon":item(c["icon"]),"id":hid("ch/"+c["key"]),"order_index":n,"quest_links":[],"quests":c["_out"],"autofocus_id":hid("q/"+(min(c["_pos"],key=lambda k:abs(c["_pos"][k][0]-5)+abs(c["_pos"][k][1])*.5) if any(q.get("step") for q in c["q"]) else c["q"][0]["key"]))})+"\n")
+        open(OUT+f"chapters/{n:02d}_{c['key']}.snbt","w").write(snb({"default_hide_dependency_lines":False,"default_quest_shape":"","filename":f"{n:02d}_{c['key']}","group":groups[c["group"]],"icon":item(c["icon"]),"id":hid("ch/"+c["key"]),"order_index":n,"quest_links":[],"quests":c["_out"]})+"\n")
     open(OUT+"lang/en_us.snbt","w").write(snb(dict(sorted(lang.items())))+"\n")
     os.makedirs("overrides/kubejs/config",exist_ok=True); json.dump({"quests":[hid("q/"+q["key"]) for c in CH for q in c["q"] if any(isinstance(t,tuple) and t[0]=="kill" for t in q["tasks"])]},open("overrides/kubejs/config/bottledsun_kills.json","w"),indent=1)
     goal=[q for c in CH if c["group"]=="main" and c["key"] not in("ch10","ch11","ch12","dark") for q in c["q"] if not q["opt"] and q["key"] not in("howto","jei","bottle0")]

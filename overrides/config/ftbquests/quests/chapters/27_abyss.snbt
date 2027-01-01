@@ -13,14 +13,14 @@
 	quests: [
 		{
 			id: "34F1CA1D2B0C833B"
-			x: 0.0d
-			y: 0.0d
+			x: -2.54d
+			y: -1.62d
 			dependencies: [
 				"160D3B03BA7A9D4D"
 			]
 			optional: true
 			shape: "gear"
-			size: 1.5d
+			size: 1.25d
 			hide_until_deps_complete: true
 			tasks: [
 				{
@@ -51,8 +51,8 @@
 		}
 		{
 			id: "19EE8BD12D9EBE82"
-			x: 2.4d
-			y: -0.95d
+			x: -0.85d
+			y: -1.62d
 			dependencies: [
 				"34F1CA1D2B0C833B"
 			]
@@ -84,8 +84,8 @@
 		}
 		{
 			id: "1B4C3561388566BB"
-			x: 2.4d
-			y: 0.95d
+			x: -2.54d
+			y: 0.0d
 			dependencies: [
 				"34F1CA1D2B0C833B"
 			]
@@ -114,8 +114,8 @@
 		}
 		{
 			id: "3F62541D6A2D714C"
-			x: 4.8d
-			y: -2.85d
+			x: 0.85d
+			y: 0.0d
 			dependencies: [
 				"19EE8BD12D9EBE82"
 			]
@@ -145,8 +145,8 @@
 		}
 		{
 			id: "1011D6760DDCC283"
-			x: 4.8d
-			y: -0.95d
+			x: -0.85d
+			y: 0.0d
 			dependencies: [
 				"19EE8BD12D9EBE82"
 			]
@@ -184,8 +184,8 @@
 		}
 		{
 			id: "1AA0B6151049EA16"
-			x: 4.8d
-			y: 0.95d
+			x: 0.85d
+			y: -1.62d
 			dependencies: [
 				"19EE8BD12D9EBE82"
 			]
@@ -219,8 +219,8 @@
 		}
 		{
 			id: "3080F83FDAA32B99"
-			x: 7.2d
-			y: 0.63d
+			x: 2.54d
+			y: -1.62d
 			dependencies: [
 				"1AA0B6151049EA16"
 			]
@@ -249,8 +249,8 @@
 		}
 		{
 			id: "39161A5AD2FB0B46"
-			x: 7.2d
-			y: -3.17d
+			x: 0.85d
+			y: 1.62d
 			dependencies: [
 				"3F62541D6A2D714C"
 			]
@@ -289,8 +289,8 @@
 		}
 		{
 			id: "39F93AA53D9D7B6A"
-			x: 9.6d
-			y: -3.17d
+			x: 2.54d
+			y: 1.62d
 			dependencies: [
 				"39161A5AD2FB0B46"
 			]
@@ -320,8 +320,8 @@
 		}
 		{
 			id: "3BA32F701D1E223C"
-			x: 9.6d
-			y: -1.27d
+			x: 2.54d
+			y: 0.0d
 			dependencies: [
 				"3080F83FDAA32B99"
 				"39161A5AD2FB0B46"
@@ -351,15 +351,15 @@
 		}
 		{
 			id: "17E5169564AFE396"
-			x: 7.2d
-			y: -1.27d
+			x: -0.85d
+			y: 1.62d
 			dependencies: [
 				"1011D6760DDCC283"
 				"3F62541D6A2D714C"
 			]
 			optional: true
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.25d
 			tasks: [
 				{
 					id: "13202B3BAA80871F"
@@ -396,5 +396,4 @@
 			]
 		}
 	]
-	autofocus_id: "34F1CA1D2B0C833B"
 }

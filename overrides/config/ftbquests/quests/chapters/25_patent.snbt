@@ -13,14 +13,14 @@
 	quests: [
 		{
 			id: "3501609802849B99"
-			x: 0.0d
-			y: 0.0d
+			x: -0.85d
+			y: -0.81d
 			dependencies: [
 				"307AFC66454DFE8D"
 			]
 			optional: true
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.25d
 			hide_until_deps_complete: true
 			tasks: [
 				{
@@ -46,8 +46,8 @@
 		}
 		{
 			id: "3A0906C9AF32A65D"
-			x: 2.4d
-			y: 0.0d
+			x: 0.85d
+			y: -0.81d
 			dependencies: [
 				"3501609802849B99"
 			]
@@ -76,8 +76,8 @@
 		}
 		{
 			id: "3927B5C0763988DC"
-			x: 4.8d
-			y: -0.95d
+			x: 0.85d
+			y: 0.81d
 			dependencies: [
 				"3A0906C9AF32A65D"
 			]
@@ -106,8 +106,8 @@
 		}
 		{
 			id: "189495D5EBC32FE3"
-			x: 4.8d
-			y: 0.95d
+			x: -0.85d
+			y: 0.81d
 			dependencies: [
 				"3A0906C9AF32A65D"
 			]
@@ -136,5 +136,4 @@
 			]
 		}
 	]
-	autofocus_id: "3501609802849B99"
 }

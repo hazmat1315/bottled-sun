@@ -13,8 +13,8 @@
 	quests: [
 		{
 			id: "18EBC432960C880A"
-			x: 0.0d
-			y: 0.0d
+			x: -4.23d
+			y: -1.62d
 			dependencies: [
 				"307AFC66454DFE8D"
 			]
@@ -44,8 +44,8 @@
 		}
 		{
 			id: "389A1FB31A5718C6"
-			x: 2.4d
-			y: -0.95d
+			x: -2.54d
+			y: -1.62d
 			dependencies: [
 				"18EBC432960C880A"
 			]
@@ -74,8 +74,8 @@
 		}
 		{
 			id: "1003FA76A3BEE61E"
-			x: 4.8d
-			y: -1.9d
+			x: -2.54d
+			y: 0.0d
 			dependencies: [
 				"389A1FB31A5718C6"
 			]
@@ -105,8 +105,8 @@
 		}
 		{
 			id: "146252DA1BB8D3B6"
-			x: 4.8d
-			y: 0.0d
+			x: -0.85d
+			y: -1.62d
 			dependencies: [
 				"389A1FB31A5718C6"
 			]
@@ -139,8 +139,8 @@
 		}
 		{
 			id: "3C510DA103E64006"
-			x: 7.2d
-			y: -0.63d
+			x: 0.85d
+			y: -1.62d
 			dependencies: [
 				"146252DA1BB8D3B6"
 			]
@@ -169,8 +169,8 @@
 		}
 		{
 			id: "3C29E9135950BA5B"
-			x: 7.2d
-			y: 1.27d
+			x: -0.85d
+			y: 0.0d
 			dependencies: [
 				"146252DA1BB8D3B6"
 			]
@@ -200,8 +200,8 @@
 		}
 		{
 			id: "112FE075D78E7FC5"
-			x: 9.6d
-			y: 0.8d
+			x: 0.85d
+			y: 0.0d
 			dependencies: [
 				"3C510DA103E64006"
 				"3C29E9135950BA5B"
@@ -232,8 +232,8 @@
 		}
 		{
 			id: "1D6EFB5BA2818BBA"
-			x: 9.6d
-			y: -1.1d
+			x: 2.54d
+			y: -1.62d
 			dependencies: [
 				"3C510DA103E64006"
 			]
@@ -262,8 +262,8 @@
 		}
 		{
 			id: "39836EFBA3BBE5C7"
-			x: 12.0d
-			y: -1.1d
+			x: 4.23d
+			y: -1.62d
 			dependencies: [
 				"1D6EFB5BA2818BBA"
 			]
@@ -293,8 +293,8 @@
 		}
 		{
 			id: "13189236423C9AF4"
-			x: 14.4d
-			y: -1.1d
+			x: 4.23d
+			y: 0.0d
 			dependencies: [
 				"39836EFBA3BBE5C7"
 			]
@@ -323,8 +323,8 @@
 		}
 		{
 			id: "1361BEDE92E8A760"
-			x: 16.8d
-			y: -2.05d
+			x: 2.54d
+			y: 0.0d
 			dependencies: [
 				"13189236423C9AF4"
 			]
@@ -354,14 +354,14 @@
 		}
 		{
 			id: "3D5A2BE1C11A85B4"
-			x: 2.4d
-			y: 0.95d
+			x: -4.23d
+			y: 0.0d
 			dependencies: [
 				"18EBC432960C880A"
 			]
 			optional: true
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.25d
 			tasks: [
 				{
 					id: "1E607373405115AC"
@@ -386,8 +386,8 @@
 		}
 		{
 			id: "3DC2B7D79D333967"
-			x: 7.2d
-			y: -2.53d
+			x: -2.54d
+			y: 1.62d
 			dependencies: [
 				"1003FA76A3BEE61E"
 			]
@@ -420,8 +420,8 @@
 		}
 		{
 			id: "1F7D9295B154B4D4"
-			x: 16.8d
-			y: -0.15d
+			x: 4.23d
+			y: 1.62d
 			dependencies: [
 				"13189236423C9AF4"
 			]
@@ -449,5 +449,4 @@
 			]
 		}
 	]
-	autofocus_id: "18EBC432960C880A"
 }

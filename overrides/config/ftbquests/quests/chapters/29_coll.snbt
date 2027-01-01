@@ -13,8 +13,8 @@
 	quests: [
 		{
 			id: "32E43E8B3ACE6832"
-			x: 0.0d
-			y: 0.0d
+			x: -2.54d
+			y: -0.81d
 			dependencies: [
 				"3A61E4785DBE2EB7"
 			]
@@ -73,8 +73,8 @@
 		}
 		{
 			id: "3E4F21D4A4213292"
-			x: 2.4d
-			y: -0.95d
+			x: -0.85d
+			y: -0.81d
 			dependencies: [
 				"32E43E8B3ACE6832"
 			]
@@ -114,8 +114,8 @@
 		}
 		{
 			id: "15B7C5F16A5CF86B"
-			x: 2.4d
-			y: 0.95d
+			x: -2.54d
+			y: 0.81d
 			dependencies: [
 				"32E43E8B3ACE6832"
 			]
@@ -155,8 +155,8 @@
 		}
 		{
 			id: "3D6F2856F347B058"
-			x: 4.8d
-			y: 0.0d
+			x: 0.85d
+			y: -0.81d
 			dependencies: [
 				"3E4F21D4A4213292"
 				"15B7C5F16A5CF86B"
@@ -202,8 +202,8 @@
 		}
 		{
 			id: "17067C778D6BF912"
-			x: 7.2d
-			y: -1.9d
+			x: 2.54d
+			y: -0.81d
 			dependencies: [
 				"3D6F2856F347B058"
 			]
@@ -239,8 +239,8 @@
 		}
 		{
 			id: "3E611D525A739975"
-			x: 7.2d
-			y: 0.0d
+			x: 0.85d
+			y: 0.81d
 			dependencies: [
 				"3D6F2856F347B058"
 			]
@@ -279,8 +279,8 @@
 		}
 		{
 			id: "17F83917F3C1B0EC"
-			x: 7.2d
-			y: 1.9d
+			x: 2.54d
+			y: 0.81d
 			dependencies: [
 				"3D6F2856F347B058"
 			]
@@ -311,14 +311,14 @@
 		}
 		{
 			id: "174420BFA8680BA0"
-			x: 9.6d
-			y: 0.0d
+			x: -0.85d
+			y: 0.81d
 			dependencies: [
 				"3E611D525A739975"
 			]
 			optional: true
 			shape: "gear"
-			size: 1.6d
+			size: 1.25d
 			icon: {
 				count: 1
 				id: "haldencollider:strange_matter"
@@ -365,5 +365,4 @@
 			]
 		}
 	]
-	autofocus_id: "32E43E8B3ACE6832"
 }

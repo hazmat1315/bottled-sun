@@ -1,3 +1,16 @@
+# 2.3.0
+
+**Start a new world to get the new land.** An old world still loads, but anything you explore from now on won't line up with what's already there.
+
+## The Overworld
+- Terralith joins Biomes O' Plenty: basalt cliffs, yellow hot springs, highland lakes, blossom valleys and lots more.
+- Biomes are bigger, so you get proper forests instead of patches.
+- New worlds start you somewhere with trees when there's a good spot near water.
+- Better graphics out of the box: see-through leaves, clouds, all particles and softer grass colours. If you've played before, your own settings are kept, so change these in Video Settings.
+
+## The quest book
+- Every chapter fits on one screen. No more scrolling along a line.
+
 # 2.2.0
 
 You can carry on with the world you've got.

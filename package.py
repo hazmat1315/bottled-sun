@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build and verify the Bottled Sun CurseForge-format modpack zip.
 
-    python3 package.py      builds dist/Bottled-Sun-2.2.0.zip, reopens it, checks it
+    python3 package.py      builds dist/Bottled-Sun-2.3.0.zip, reopens it, checks it
 
 Reads mods.json, overrides/ and (for the checks) mods/ and client/. Changes nothing
 outside dist/. Exits 1 if any check fails. Needs Node for the KubeJS texture check.
@@ -9,7 +9,7 @@ outside dist/. Exits 1 if any check fails. Needs Node for the KubeJS texture che
 import fnmatch, glob, html, json, os, re, shutil, subprocess, sys, tomllib, urllib.request, zipfile
 from collections import Counter
 
-NAME, VERSION, AUTHOR = "Bottled Sun", "2.2.0", "Halden Works"
+NAME, VERSION, AUTHOR = "Bottled Sun", "2.3.0", "Halden Works"
 MC, LOADER = "1.21.1", "neoforge-21.1.269"
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ROOT, "overrides")

@@ -13,13 +13,13 @@
 	quests: [
 		{
 			id: "1E570FC3776F388A"
-			x: 0.0d
-			y: 0.0d
+			x: -4.23d
+			y: -2.44d
 			dependencies: [
 				"3AB80B82A17D312E"
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.25d
 			tasks: [
 				{
 					id: "1CC05EEEB8D283A2"
@@ -43,12 +43,13 @@
 		}
 		{
 			id: "178BB5C6D8BBF5F1"
-			x: 1.85d
-			y: -1.5d
+			x: -2.54d
+			y: -2.44d
 			dependencies: [
 				"1E570FC3776F388A"
 			]
 			shape: "hexagon"
+			size: 0.85d
 			tasks: [
 				{
 					id: "3FE83E328C51880A"
@@ -73,12 +74,13 @@
 		}
 		{
 			id: "145D5E994BCF10E0"
-			x: 1.85d
-			y: 0.0d
+			x: -2.54d
+			y: -0.81d
 			dependencies: [
 				"1E570FC3776F388A"
 			]
 			shape: "hexagon"
+			size: 0.85d
 			tasks: [
 				{
 					id: "35AC22C9CE567928"
@@ -136,14 +138,14 @@
 		}
 		{
 			id: "1EC07841F9185913"
-			x: 3.7d
-			y: -0.75d
+			x: -0.85d
+			y: -2.44d
 			dependencies: [
 				"178BB5C6D8BBF5F1"
 				"145D5E994BCF10E0"
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.25d
 			tasks: [
 				{
 					id: "39EB46924822BEA3"
@@ -185,12 +187,13 @@
 		}
 		{
 			id: "1EA5BCD3BAD12CF1"
-			x: 5.55d
-			y: -1.25d
+			x: 0.85d
+			y: -2.44d
 			dependencies: [
 				"1EC07841F9185913"
 			]
 			shape: "hexagon"
+			size: 0.85d
 			tasks: [
 				{
 					id: "1015EEDCBF2B7F80"
@@ -227,12 +230,13 @@
 		}
 		{
 			id: "36526A295BB787AB"
-			x: 7.25d
-			y: -2.75d
+			x: 2.54d
+			y: -2.44d
 			dependencies: [
 				"1EA5BCD3BAD12CF1"
 			]
 			shape: "hexagon"
+			size: 0.85d
 			tasks: [
 				{
 					id: "34E420095A9E9691"
@@ -258,8 +262,8 @@
 		}
 		{
 			id: "192C75F7D7BF38A4"
-			x: 7.25d
-			y: -1.25d
+			x: 0.85d
+			y: -0.81d
 			dependencies: [
 				"1EA5BCD3BAD12CF1"
 			]
@@ -300,12 +304,13 @@
 		}
 		{
 			id: "324C61D554E959F8"
-			x: 1.85d
-			y: 1.5d
+			x: -4.23d
+			y: -0.81d
 			dependencies: [
 				"1E570FC3776F388A"
 			]
 			shape: "hexagon"
+			size: 0.85d
 			tasks: [
 				{
 					id: "37A42C36E28353FA"
@@ -348,8 +353,8 @@
 		}
 		{
 			id: "3CE89E4E85B4251E"
-			x: 3.7d
-			y: 1.5d
+			x: -2.54d
+			y: 0.81d
 			dependencies: [
 				"324C61D554E959F8"
 			]
@@ -394,12 +399,13 @@
 		}
 		{
 			id: "1B30D9CFCC8CA15A"
-			x: 5.55d
-			y: 1.0d
+			x: -0.85d
+			y: 0.81d
 			dependencies: [
 				"3CE89E4E85B4251E"
 			]
 			shape: "hexagon"
+			size: 0.85d
 			icon: {
 				count: 1
 				id: "create:steam_engine"
@@ -438,8 +444,8 @@
 		}
 		{
 			id: "300DD83667AC0E15"
-			x: 5.55d
-			y: 2.5d
+			x: -4.23d
+			y: 0.81d
 			dependencies: [
 				"3CE89E4E85B4251E"
 			]
@@ -478,8 +484,8 @@
 		}
 		{
 			id: "1A44BFD5DD217392"
-			x: 7.25d
-			y: 0.25d
+			x: 2.54d
+			y: -0.81d
 			dependencies: [
 				"1EA5BCD3BAD12CF1"
 			]
@@ -517,12 +523,13 @@
 		}
 		{
 			id: "1F149802AC954DEA"
-			x: 8.95d
-			y: -3.25d
+			x: 4.23d
+			y: -2.44d
 			dependencies: [
 				"36526A295BB787AB"
 			]
 			shape: "hexagon"
+			size: 0.85d
 			tasks: [
 				{
 					id: "305F970F068235AC"
@@ -555,8 +562,8 @@
 		}
 		{
 			id: "36CF630FC7A58F7A"
-			x: 10.65d
-			y: -3.25d
+			x: 4.23d
+			y: -0.81d
 			dependencies: [
 				"1F149802AC954DEA"
 			]
@@ -586,8 +593,8 @@
 		}
 		{
 			id: "348FCB71FD6AE2E8"
-			x: 8.95d
-			y: -1.75d
+			x: -0.85d
+			y: -0.81d
 			dependencies: [
 				"192C75F7D7BF38A4"
 			]
@@ -618,8 +625,8 @@
 		}
 		{
 			id: "133970BA2064CB8B"
-			x: 12.35d
-			y: -3.25d
+			x: 4.23d
+			y: 0.81d
 			dependencies: [
 				"36CF630FC7A58F7A"
 			]
@@ -666,8 +673,8 @@
 		}
 		{
 			id: "3CD4745B6DDDF1A3"
-			x: 8.95d
-			y: -0.25d
+			x: 0.85d
+			y: 0.81d
 			dependencies: [
 				"192C75F7D7BF38A4"
 			]
@@ -698,14 +705,15 @@
 		}
 		{
 			id: "16548E4110B4FD47"
-			x: 12.35d
-			y: -1.5d
+			x: 2.54d
+			y: 0.81d
 			dependencies: [
 				"1A44BFD5DD217392"
 				"36CF630FC7A58F7A"
 				"17D7B8F744DC9B90"
 			]
 			shape: "hexagon"
+			size: 0.85d
 			tasks: [
 				{
 					id: "1EF3B634D6C99351"
@@ -762,13 +770,13 @@
 		}
 		{
 			id: "3399561B51E88A8B"
-			x: 14.45d
-			y: -1.5d
+			x: 2.54d
+			y: 2.44d
 			dependencies: [
 				"16548E4110B4FD47"
 			]
 			shape: "gear"
-			size: 2.0d
+			size: 1.5d
 			tasks: [
 				{
 					id: "1292A4B9E4A8E114"
@@ -798,13 +806,14 @@
 		}
 		{
 			id: "18BF028EAC3A9F2A"
-			x: 16.55d
-			y: -0.25d
+			x: 0.85d
+			y: 2.44d
 			dependencies: [
 				"3399561B51E88A8B"
 				"1B30D9CFCC8CA15A"
 			]
 			shape: "hexagon"
+			size: 0.85d
 			tasks: [
 				{
 					id: "14989383080D6587"
@@ -837,12 +846,13 @@
 		}
 		{
 			id: "1DECE599DB76EDE0"
-			x: 18.25d
-			y: -0.25d
+			x: -0.85d
+			y: 2.44d
 			dependencies: [
 				"18BF028EAC3A9F2A"
 			]
 			shape: "hexagon"
+			size: 0.85d
 			tasks: [
 				{
 					id: "339FA947F8FE083E"
@@ -877,12 +887,13 @@
 		}
 		{
 			id: "16625924EE76BCA0"
-			x: 19.95d
-			y: -0.25d
+			x: -2.54d
+			y: 2.44d
 			dependencies: [
 				"1DECE599DB76EDE0"
 			]
 			shape: "hexagon"
+			size: 0.85d
 			icon: {
 				count: 1
 				id: "minecraft:clock"
@@ -922,13 +933,13 @@
 		}
 		{
 			id: "114A429E84DF4828"
-			x: 21.93d
-			y: -0.25d
+			x: -4.23d
+			y: 2.44d
 			dependencies: [
 				"16625924EE76BCA0"
 			]
 			shape: "diamond"
-			size: 1.75d
+			size: 1.25d
 			icon: {
 				count: 1
 				id: "bottledsun:seal_3"
@@ -961,5 +972,4 @@
 			]
 		}
 	]
-	autofocus_id: "1B30D9CFCC8CA15A"
 }

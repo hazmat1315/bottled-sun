@@ -13,10 +13,10 @@
 	quests: [
 		{
 			id: "31B99C548EA3040F"
-			x: 0.0d
-			y: 0.0d
+			x: -2.54d
+			y: -1.62d
 			shape: "gear"
-			size: 2.0d
+			size: 1.5d
 			icon: {
 				count: 1
 				id: "bottledsun:bottled_sun"
@@ -82,8 +82,8 @@
 		}
 		{
 			id: "195974293D38B4EA"
-			x: 2.1d
-			y: -0.7d
+			x: -0.85d
+			y: 0.0d
 			dependencies: [
 				"31B99C548EA3040F"
 			]
@@ -111,8 +111,8 @@
 		}
 		{
 			id: "1EB19C109C123B6A"
-			x: 3.8d
-			y: -3.97d
+			x: 0.85d
+			y: 0.0d
 			dependencies: [
 				"195974293D38B4EA"
 			]
@@ -141,8 +141,8 @@
 		}
 		{
 			id: "11EF987042B2971C"
-			x: 2.1d
-			y: 0.7d
+			x: -0.85d
+			y: -1.62d
 			dependencies: [
 				"31B99C548EA3040F"
 			]
@@ -183,12 +183,13 @@
 		}
 		{
 			id: "386C5B9626D0985F"
-			x: 3.8d
-			y: 3.03d
+			x: 0.85d
+			y: -1.62d
 			dependencies: [
 				"11EF987042B2971C"
 			]
 			shape: "hexagon"
+			size: 0.85d
 			tasks: [
 				{
 					id: "16800FFD24001EEB"
@@ -229,12 +230,13 @@
 		}
 		{
 			id: "12233F2EE43743D2"
-			x: 5.5d
-			y: 3.03d
+			x: 2.54d
+			y: -1.62d
 			dependencies: [
 				"386C5B9626D0985F"
 			]
 			shape: "hexagon"
+			size: 0.85d
 			tasks: [
 				{
 					id: "35BADA956ABD68E7"
@@ -276,12 +278,13 @@
 		}
 		{
 			id: "3EF1DC308CB9DBEF"
-			x: 7.2d
-			y: 3.03d
+			x: 2.54d
+			y: 0.0d
 			dependencies: [
 				"12233F2EE43743D2"
 			]
 			shape: "hexagon"
+			size: 0.85d
 			tasks: [
 				{
 					id: "33A5CACF65B00D09"
@@ -334,12 +337,13 @@
 		}
 		{
 			id: "1517E691569140C3"
-			x: 8.9d
-			y: 3.03d
+			x: 2.54d
+			y: 1.62d
 			dependencies: [
 				"3EF1DC308CB9DBEF"
 			]
 			shape: "hexagon"
+			size: 0.85d
 			tasks: [
 				{
 					id: "1575FE6D48D5FD2E"
@@ -374,8 +378,8 @@
 		}
 		{
 			id: "1D5AF0142391487A"
-			x: 3.8d
-			y: -2.57d
+			x: -2.54d
+			y: 1.62d
 			dependencies: [
 				"195974293D38B4EA"
 			]
@@ -405,8 +409,8 @@
 		}
 		{
 			id: "1CCF27C098EA902F"
-			x: 3.8d
-			y: -1.17d
+			x: -2.54d
+			y: 0.0d
 			dependencies: [
 				"195974293D38B4EA"
 			]
@@ -435,8 +439,8 @@
 		}
 		{
 			id: "15CAA7D874E76AA0"
-			x: 3.8d
-			y: 0.23d
+			x: 0.85d
+			y: 1.62d
 			dependencies: [
 				"195974293D38B4EA"
 			]
@@ -466,8 +470,8 @@
 		}
 		{
 			id: "159D07F854399A8E"
-			x: 3.8d
-			y: 1.63d
+			x: -0.85d
+			y: 1.62d
 			dependencies: [
 				"195974293D38B4EA"
 			]
@@ -496,5 +500,4 @@
 			]
 		}
 	]
-	autofocus_id: "15CAA7D874E76AA0"
 }

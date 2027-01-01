@@ -13,13 +13,13 @@
 	quests: [
 		{
 			id: "3A61E4785DBE2EB7"
-			x: 0.0d
-			y: 0.0d
+			x: -3.38d
+			y: -1.62d
 			dependencies: [
 				"1F4B9C5BE92AF27C"
 			]
 			shape: "gear"
-			size: 1.6d
+			size: 1.25d
 			hide_until_deps_complete: true
 			tasks: [
 				{
@@ -45,12 +45,13 @@
 		}
 		{
 			id: "14BC8349EF62D57D"
-			x: 1.9d
-			y: -2.25d
+			x: -1.69d
+			y: 0.0d
 			dependencies: [
 				"3A61E4785DBE2EB7"
 			]
 			shape: "hexagon"
+			size: 0.85d
 			tasks: [
 				{
 					id: "16B6774CD65F3D75"
@@ -76,12 +77,13 @@
 		}
 		{
 			id: "19C169EAB55CA860"
-			x: 1.9d
-			y: -0.75d
+			x: -3.38d
+			y: 0.0d
 			dependencies: [
 				"3A61E4785DBE2EB7"
 			]
 			shape: "hexagon"
+			size: 0.85d
 			icon: {
 				count: 1
 				id: "minecraft:clock"
@@ -112,13 +114,13 @@
 		}
 		{
 			id: "311721A07CAA03F5"
-			x: 3.75d
-			y: -0.82d
+			x: -3.38d
+			y: 1.62d
 			dependencies: [
 				"19C169EAB55CA860"
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.25d
 			icon: {
 				count: 1
 				id: "bottledsun:seal_9"
@@ -152,12 +154,13 @@
 		}
 		{
 			id: "37564832DBFB78E9"
-			x: 1.9d
-			y: 0.75d
+			x: -1.69d
+			y: -1.62d
 			dependencies: [
 				"3A61E4785DBE2EB7"
 			]
 			shape: "hexagon"
+			size: 0.85d
 			tasks: [
 				{
 					id: "12D7068BF4817A26"
@@ -183,8 +186,8 @@
 		}
 		{
 			id: "36D1DDBAAD9668F7"
-			x: 3.75d
-			y: 0.82d
+			x: 0.0d
+			y: -1.62d
 			dependencies: [
 				"37564832DBFB78E9"
 			]
@@ -223,12 +226,13 @@
 		}
 		{
 			id: "1721653B74B9D538"
-			x: 1.9d
-			y: 2.25d
+			x: 0.0d
+			y: 0.0d
 			dependencies: [
 				"3A61E4785DBE2EB7"
 			]
 			shape: "hexagon"
+			size: 0.85d
 			tasks: [
 				{
 					id: "3E9669114ABCD656"
@@ -254,12 +258,13 @@
 		}
 		{
 			id: "1F5AC48208D8CC28"
-			x: 5.6d
-			y: 0.07d
+			x: 1.69d
+			y: -1.62d
 			dependencies: [
 				"36D1DDBAAD9668F7"
 			]
 			shape: "hexagon"
+			size: 0.85d
 			tasks: [
 				{
 					id: "172E4151C9225F59"
@@ -283,12 +288,13 @@
 		}
 		{
 			id: "1CEC66358BDA42AC"
-			x: 5.6d
-			y: 1.57d
+			x: 3.38d
+			y: 0.0d
 			dependencies: [
 				"36D1DDBAAD9668F7"
 			]
 			shape: "hexagon"
+			size: 0.85d
 			tasks: [
 				{
 					id: "33AC9429BD08F171"
@@ -313,8 +319,8 @@
 		}
 		{
 			id: "1B8AD1C2E79EB749"
-			x: 7.3d
-			y: 1.3d
+			x: 1.69d
+			y: 0.0d
 			dependencies: [
 				"1721653B74B9D538"
 				"1F5AC48208D8CC28"
@@ -354,12 +360,13 @@
 		}
 		{
 			id: "3EE26F6A3EE1ACD3"
-			x: 9.0d
-			y: 1.3d
+			x: -1.69d
+			y: 1.62d
 			dependencies: [
 				"1B8AD1C2E79EB749"
 			]
 			shape: "hexagon"
+			size: 0.85d
 			tasks: [
 				{
 					id: "15415E89642573C7"
@@ -387,13 +394,14 @@
 		}
 		{
 			id: "3C3A32C99522CDDD"
-			x: 10.7d
-			y: -0.47d
+			x: 0.0d
+			y: 1.62d
 			dependencies: [
 				"3EE26F6A3EE1ACD3"
 				"14BC8349EF62D57D"
 			]
 			shape: "hexagon"
+			size: 0.85d
 			tasks: [
 				{
 					id: "36F502E987A2F19F"
@@ -417,8 +425,8 @@
 		}
 		{
 			id: "349B766236A70163"
-			x: 12.5d
-			y: 0.42d
+			x: 1.69d
+			y: 1.62d
 			dependencies: [
 				"1B8AD1C2E79EB749"
 				"3D6F2856F347B058"
@@ -426,7 +434,7 @@
 			]
 			dependency_requirement: "one_completed"
 			shape: "diamond"
-			size: 1.4d
+			size: 1.25d
 			hide_until_deps_complete: true
 			tasks: [
 				{
@@ -455,5 +463,4 @@
 			]
 		}
 	]
-	autofocus_id: "1F5AC48208D8CC28"
 }
