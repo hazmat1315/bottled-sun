@@ -1,0 +1,2 @@
+# Jars that may be inside the pack zip. Only add one that is on CurseForge's approved Non-CurseForge mods list.
+# One exact file name on each line.

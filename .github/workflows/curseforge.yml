@@ -1,0 +1,42 @@
+# Publish a GitHub release with the zip the CurseForge app exported, and this sends it to CurseForge.
+# Set up once: secret CURSEFORGE_TOKEN and variable CURSEFORGE_PROJECT_ID. See curseforge/HOW-TO-UPLOAD.md.
+name: CurseForge
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release to send, for example 2.2.0
+        required: true
+      upload:
+        description: Really upload it (leave off to only check)
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency: curseforge
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TAG: ${{ github.event.release.tag_name || inputs.tag }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.release.tag_name || inputs.tag }}
+          persist-credentials: false
+      - name: Get the zip from the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir release
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern '*.zip' --dir release
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json isPrerelease --jq .isPrerelease > prerelease.txt
+      - name: Check it and send it to CurseForge
+        env:
+          CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
+          CURSEFORGE_PROJECT_ID: ${{ vars.CURSEFORGE_PROJECT_ID }}
+          UPLOAD: ${{ github.event_name == 'release' || inputs.upload }}
+        run: python3 tools/send_to_curseforge.py release "$TAG"
