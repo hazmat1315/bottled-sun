@@ -315,6 +315,17 @@
 	]
 	quest.114A429E84DF4828.quest_subtitle: "Crushed ore, lots of it"
 	quest.114A429E84DF4828.title: "The deep order"
+	quest.11563C204FBB3FB2.quest_desc: [
+		"On &bstarter_car&r, put a Steering Wheel on the floor in front of the seat, facing it. Assemble the car on the path, pointing the way the path goes, with coal in the engine."
+		""
+		"Put a mob on a lead and right-click the seat to sit it down. Any mob will do."
+		""
+		"Right-click the air with a Vehicle Schedule, add both stations and save. Then right-click the driver with it. An empty hand gets it back."
+		""
+		"In a car of your own, put a clutch between the engine and the wheels so it can stop."
+	]
+	quest.11563C204FBB3FB2.quest_subtitle: "You'll need a driver"
+	quest.11563C204FBB3FB2.title: "A car that drives itself"
 	quest.11728CEDF7155B82.quest_desc: [
 		"Gates heat each other up if they're less than seven cells apart. A Heat Sink next to a gate takes off 8 degrees. Two is the most that helps."
 		""
@@ -2019,6 +2030,13 @@
 	]
 	quest.1DAB33217438856F.quest_subtitle: "Tank, controller, outputs"
 	quest.1DAB33217438856F.title: "Put the tower together"
+	quest.1DB9A30B39953BF5.quest_desc: [
+		"Hold one and the paths show up. Right-click the spot on the path where the car should stop, then put the station within &b16 blocks&r of it."
+		""
+		"Right-click the station to name it and set how long the car waits. You need at least 2 for a route."
+	]
+	quest.1DB9A30B39953BF5.quest_subtitle: "Tells the car where to stop"
+	quest.1DB9A30B39953BF5.title: "Vehicle Station"
 	quest.1DC74AF5D155D3AE.quest_desc: [
 		"Put it on the hot side of the first loop and run it at about &b170 RPM&r."
 		""
@@ -2163,6 +2181,15 @@
 	]
 	quest.1EA84691C7828679.quest_subtitle: "A 5x5x5 box with the corners missing"
 	quest.1EA84691C7828679.title: "The reactor frame"
+	quest.1EA860884C795370.quest_desc: [
+		"Put one on the side of the car, touching a barrel. Where the car stops, put another on the ground side facing it, with &b2 blocks&r of air between them."
+		""
+		"Stick a Vehicle Station Redstone Emitter to the ground one and join it to the station with casings, up to &b7 blocks&r. That switches it on when the car's in. The car's own hatch switches itself on."
+		""
+		"A funnel on the ground hatch fills or empties the barrel, and a pump does the same for a tank. If they miss each other, press Show on the station to see where the car stops."
+	]
+	quest.1EA860884C795370.quest_subtitle: "Loads and unloads the car"
+	quest.1EA860884C795370.title: "Cargo Hatch Interface"
 	quest.1EA896F2012AACF2.quest_desc: [
 		"Pump naphtha or LPG into the vat with the mixer turning. It needs heat level 2, which is two fed blaze burners under a wide vat, or one on blaze cake."
 		""
@@ -2575,6 +2602,15 @@
 	]
 	quest.31C1AA5B0B73E6E3.quest_subtitle: "Two ways to make them"
 	quest.31C1AA5B0B73E6E3.title: "Books of Answers"
+	quest.31DAD2FBA897BCA5.quest_desc: [
+		"Right-click the ground where the road starts, then right-click where it goes next. It's free, and each new piece carries on from the last. Paths are one way, so bring yours round and join it back to the start."
+		""
+		"It needs 5 blocks wide and 4 high, with solid ground and no water. Turning right round takes &b18 blocks&r."
+		""
+		"Press &bV&r for straight pieces and &bX&r to remove them."
+	]
+	quest.31DAD2FBA897BCA5.quest_subtitle: "Draws a road that cars can follow"
+	quest.31DAD2FBA897BCA5.title: "Path Planner"
 	quest.31EAEE429415B85D.quest_desc: [
 		"A shaft, an andesite casing and a block of iron. Turn it with a shaft from your wheel."
 		""
@@ -4536,6 +4572,7 @@
 	task.322CDF03D7442DC6.title: "Look at a waste barrel you've placed"
 	task.325D158989301D45.title: "Read all five engravings"
 	task.326AC0C060F13C55.title: "Any one of these"
+	task.326E03FC15B1229D.title: "The car's driving itself between two stations"
 	task.3288145114E31BD3.title: "Okay"
 	task.329FAF41EC654834.title: "Any Steel Ingot"
 	task.32C5325ADFC9CD03.title: "Fill half the order"
