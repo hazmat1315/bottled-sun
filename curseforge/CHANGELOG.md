@@ -1,3 +1,14 @@
+# 2.4.1
+
+You can carry on with the world you've got. Back it up first, same as always.
+
+## Cars that drive themselves
+- Create: Vehicle Path is in. Draw a road, put stations along it, sit a mob behind the steering wheel and hand it a schedule. The car does the rest.
+- Cargo Hatches load and unload the car at a station, items and fluids both.
+- 4 new quests in Airships and Cars, straight after your first car. The Path Planner and the stations need an Andesite Core, and the hatches need brass.
+- To go easy on laptops, no more than 6 cars per world are kept loaded while you're away. Up to 24 more that are far off are only tracked along the path, with no physics.
+- With the planner in your hand, V switches between curved and straight. The mod uses M, which is the map here.
+
 # 2.4.0
 
 **Back up your world first.** You can carry on with it, but this version adds a physics engine, and worlds don't like going back. Platinum ore only turns up in land you haven't explored yet.

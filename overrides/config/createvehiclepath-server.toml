@@ -1,0 +1,79 @@
+#Create: Vehicle Path. Cars that drive themselves, tuned for a laptop. Changed from the mod's own settings: maxVirtualVehicles (200) and maxForceLoadedVehicles (20).
+#Vehicle Path geometry, speed and clearance rules (single path type).
+[path]
+	#Minimum turn radius in blocks (default 9.0: 18-block U-turn, 9-block 90-degree corner).
+	minTurnRadius = 9.0
+	#Maximum path speed cap in blocks/s (default 19.2 = 69 km/h).
+	maxSpeed = 19.2
+	#Maximum vertical rise per horizontal block (default 1.0 = 1 block rise per 1 block, e.g. stairs and 1-block steps).
+	maxGradient = 1.0
+	#Required horizontal path clearance width in blocks (default 5.0).
+	clearanceWidth = 5.0
+	#Required vertical path clearance height in blocks (default 4.0).
+	clearanceHeight = 4.0
+#Autopilot path-following, cornering and recovery settings.
+[autopilot]
+	#Optional last-resort reposition back upright onto the path if flipped or stuck after retries (off by default).
+	allowLastResortReposition = false
+	#Number of reverse-and-retry attempts before reporting a deadlock.
+	maxRecoveryRetries = 3
+	#Cornering lateral acceleration limit in blocks/s^2 (higher = faster corners).
+	cornerLateralAccel = 3.5
+	#Fallback ticks to pause at a command-only stop without a Vehicle Station block.
+	stopDwellTicks = 60
+	#Maximum horizontal position error in blocks for precise station docking (default 0.5).
+	dockPositionTolerance = 0.5
+	#Maximum heading error in degrees for precise station docking (default 5.0).
+	dockHeadingToleranceDeg = 5.0
+	#Ticks vehicles must remain in a circular traffic wait before reporting a deadlock (default 100 = 5 s).
+	trafficDeadlockTicks = 100
+#Unloaded-area vehicle operation and just-in-time station dock chunk loading.
+[unloaded]
+	#Keep active autopilot vehicles operating when no players are nearby (default true).
+	#Leave this on while enableVirtualTransit is on. Cars that are away as numbers need it to load back in at a station.
+	enableUnloadedOperation = true
+	#Cars far from any player become a few numbers moving along the path, with no chunks loaded and no physics. This is the cheap mode.
+	enableVirtualTransit = true
+	#Distance in blocks at which a nearby player wakes a virtual-transit vehicle back into real physics (default 96.0).
+	virtualWakeDistance = 96.0
+	#Distance in blocks beyond which an active on-road vehicle suspends into virtual transit (default 128.0; clamped >= virtualWakeDistance + 16).
+	virtualSleepDistance = 128.0
+	#Maximum simultaneously virtual-simulated autopilot vehicles per dimension (default 200).
+	maxVirtualVehicles = 24
+	#Maximum simultaneously force-loaded physical autopilot vehicles per dimension (0 disables force-loading, default 20).
+	#Cars near you count too. Any over the limit are not kept loaded once you walk away.
+	maxForceLoadedVehicles = 6
+	#Chunk radius around a Vehicle Station kept ticking while a vehicle approaches or docks (default 1 = 3x3 chunks, 0 = station chunk only).
+	dockLoadRadiusChunks = 1
+	#Distance in blocks from the target station at which just-in-time dock chunk loading starts (default 32.0).
+	dockApproachLoadDistance = 32.0
+#Multiplayer permissions for editing Vehicle Paths.
+[permissions]
+	#Minimum vanilla permission level required to place or dismantle Vehicle Paths (0 = all players, 2 = ops).
+	pathEditPermissionLevel = 0
+#Cargo Hatch Interface docking settings.
+[hatch]
+	#Maximum gap distance in blocks between mating faces of two Hatch Interfaces (default 2.0).
+	maxConnectDistance = 2.0
+	#Maximum lateral misalignment in blocks perpendicular to the dock facing axis (default 0.75).
+	maxLateralOffset = 0.75
+	#Minimum opposite-facing alignment cosine (default 0.9).
+	minFacingDot = 0.9
+	#Warm-up delay in ticks while both interfaces remain powered and aligned before transfer begins (default 10).
+	connectDelayTicks = 10
+	#Require redstone power on BOTH the dock-side and ship-side Hatch Interfaces to connect and stay connected (default true).
+	requireBothRedstone = true
+	#Allow two Hatch Interfaces on different Sable sub-levels to pair directly (default false).
+	allowShipToShip = false
+	#Enable Aeronautics-style magnetic attraction and Sable FixedConstraint physical locking while docked (default true).
+	enableMagneticDocking = true
+	#Maximum tip-to-tip distance in blocks at which two extended powered Hatch Interfaces magnetically attract each other (default 4.0).
+	magnetRange = 4.0
+	#Maximum tip-to-tip distance in blocks at which two extended Hatch Interfaces clamp and physically lock (default 0.75).
+	lockDistance = 0.75
+	#Proportional magnetic attraction stiffness in s^-2 (mass-normalized, default 18.0).
+	magnetStrength = 18.0
+	#Optional item throughput cap per tick per Cargo Hatch Interface (0 = unlimited, default 0).
+	maxItemsPerTick = 0
+	#Optional fluid throughput cap in mB per tick per Cargo Hatch Interface (0 = unlimited, default 0).
+	maxFluidMbPerTick = 0

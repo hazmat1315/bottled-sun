@@ -17,6 +17,7 @@ b("keybinds.combat_roll.roll","z"); b("key.tacz.refit.desc","semicolon"); b("key
 # flying and driving
 b("key.jetpack.toggle_active.description","j"); b("key.jetpack.toggle_hover.description","k"); b("key.immersive_aircraft.boost","left.control"); b("key.immersive_aircraft.dismount","j","ALT"); b("key.immersive_aircraft.mouse_control","m","ALT")
 b("tfmg.keyinfo.transmission_shift_up","right.bracket"); b("tfmg.keyinfo.transmission_shift_down","left.bracket"); b("tfmg.keyinfo.custom_button","i","ALT")
+b("key.createvehiclepath.cycle_mode","v")   # M is the map
 # Mekanism suit: Option plus a letter
 b("key.mekanism.head_mode","v","ALT"); b("key.mekanism.chest_mode","g","ALT"); b("key.mekanism.legs_mode","h","ALT"); b("key.mekanism.feet_mode","b","ALT"); b("key.mekanism.key_hud",""); b("key.mekanism.module_tweaker","k","ALT")
 # never needed, and all of them fought over good keys

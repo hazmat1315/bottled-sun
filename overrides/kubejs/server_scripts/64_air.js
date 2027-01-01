@@ -31,6 +31,12 @@ ServerEvents.recipes(event => {
   // chapter 2: one Andesite Core makes the pair of engines a ship needs
   rm(['simulated:red_portable_engine'])
   event.shaped('2x simulated:red_portable_engine', ['GKG', 'EBE'], { G: '#c:plates/iron', K: CORE + 'andesite_core', E: 'simulated:engine_assembly', B: 'minecraft:blast_furnace' }).id('bottledsun:air/portable_engine')
+  // and after the car, roads it drives by itself. The mod makes all of this from gold and lapis, so it needed a Core too
+  let ROAD = 'createvehiclepath:'
+  rm([ROAD + 'path_planner', ROAD + 'vehicle_station', ROAD + 'cargo_hatch_interface'])
+  event.shaped(ROAD + 'path_planner', ['GGL', 'SKR'], { G: '#c:plates/gold', L: '#c:gems/lapis', S: '#c:rods/wooden', K: CORE + 'andesite_core', R: '#c:dusts/redstone' }).id('bottledsun:air/path_planner')
+  event.shaped('4x ' + ROAD + 'vehicle_station', ['GNG', 'CKC'], { G: '#c:plates/gold', N: 'minecraft:compass', C: 'create:andesite_casing', K: CORE + 'andesite_core' }).id('bottledsun:air/vehicle_station')
+  event.shapeless('2x ' + ROAD + 'cargo_hatch_interface', ['create:portable_storage_interface', 'create:portable_fluid_interface', '#c:plates/brass', '#c:dusts/redstone']).id('bottledsun:air/cargo_hatch_interface')
   // chapter 3
   rm(['offroad:borehead_bearing'])
   event.shaped('offroad:borehead_bearing', [' S ', 'BKB', ' I '], { S: '#minecraft:wooden_slabs', B: 'create:gearbox', K: CORE + 'brass_core', I: 'create:industrial_iron_block' }).id('bottledsun:air/borehead_bearing')

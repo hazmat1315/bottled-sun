@@ -311,3 +311,7 @@ key_key.entityculling.toggle:key.keyboard.unknown:NONE
 key_keybinds.combat_roll.roll:key.keyboard.z:NONE
 key_key.haldensub.dive:key.keyboard.left.alt:NONE
 key_key.haldensub.boost:key.keyboard.r:NONE
+key_key.createvehiclepath.toggle_paths:key.keyboard.r:NONE
+key_key.createvehiclepath.cycle_mode:key.keyboard.v:NONE
+key_key.createvehiclepath.toggle_dismantle:key.keyboard.x:NONE
+key_key.createvehiclepath.toggle_hud:key.keyboard.h:NONE

@@ -4,13 +4,13 @@ A Minecraft 1.21.1 NeoForge factory modpack. Start with a wooden water wheel, pu
 
 ![The particle collider](docs/collider.png)
 
-- Thirteen chapters, 629 quests and four difficulties, picked from the title screen
+- Thirteen chapters, 633 quests and four difficulties, picked from the title screen
 - Combat can be switched off completely, also from the title screen
 - A big Overworld: Terralith and Biomes O' Plenty on Tectonic's mountains and valleys, and you start on level ground near water
 - Create, Create Aeronautics, TFMG, Create: Split the Atom, Applied Energistics 2, Mekanism, Northstar, Ballistix, ComputerCraft and more
 - Factory orders: every Core after the first needs a seal that only a real production line can earn
 - Our own places: the Underworks, the Deep, the Crater, the Small, the Long Dark, and thirteen wrecks and stations in space
-- Ships made of blocks: airships, cars, submarines, cargo planes and jets, with six blueprints
+- Ships made of blocks: airships, cars, submarines, cargo planes and jets, with six blueprints, and roads that cars drive along by themselves
 - Our own machines: a particle collider up to 95 blocks across, submarines and ships, chip design, living computers, and a replay of your whole factory
 
 | | |
@@ -31,7 +31,7 @@ You need Python 3.11 or newer and Node.js (used by the build checks).
 ```
 python3 fetch_mods.py     # downloads the mods, about 400 MB
 python3 book/build.py     # rebuilds the quest book
-python3 package.py        # makes dist/Bottled-Sun-2.4.0.zip
+python3 package.py        # makes dist/Bottled-Sun-2.4.1.zip
 ```
 
 ## What is where

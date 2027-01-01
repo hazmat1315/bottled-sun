@@ -1350,5 +1350,13 @@
   "url": "https://mediafilez.forgecdn.net/files/9928/627/smart_bounds-1.1.0.jar",
   "size": 132904,
   "ok": true
+ },
+ {
+  "project": 1861266,
+  "file": 10789226,
+  "name": "createvehiclepath-0.2.3-neoforge-mc-1.21.1.jar",
+  "url": "https://mediafilez.forgecdn.net/files/10789/226/createvehiclepath-0.2.3-neoforge-mc-1.21.1.jar",
+  "size": 1009306,
+  "ok": true
  }
 ]

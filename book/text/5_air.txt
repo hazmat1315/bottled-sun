@@ -54,6 +54,22 @@ Right-click a mount with a tire to fit it. Redstone on top of a mount is the bra
 Build &bstarter_car&r, fit the tires and put coal in the engine. Let the back lever go and it drives off, so be sitting in it.
 The two levers on the front wheels are brakes. Pull the left one to turn left.
 If a car pulls to one side, that side is heavier.
+--- af_path | Path Planner | Draws a road that cars can follow
+Right-click the ground where the road starts, then right-click where it goes next. It's free, and each new piece carries on from the last. Paths are one way, so bring yours round and join it back to the start.
+It needs 5 blocks wide and 4 high, with solid ground and no water. Turning right round takes &b18 blocks&r.
+Press &bV&r for straight pieces and &bX&r to remove them.
+--- af_stop | Vehicle Station | Tells the car where to stop
+Hold one and the paths show up. Right-click the spot on the path where the car should stop, then put the station within &b16 blocks&r of it.
+Right-click the station to name it and set how long the car waits. You need at least 2 for a route.
+--- af_auto | A car that drives itself | You'll need a driver
+On &bstarter_car&r, put a Steering Wheel on the floor in front of the seat, facing it. Assemble the car on the path, pointing the way the path goes, with coal in the engine.
+Put a mob on a lead and right-click the seat to sit it down. Any mob will do.
+Right-click the air with a Vehicle Schedule, add both stations and save. Then right-click the driver with it. An empty hand gets it back.
+In a car of your own, put a clutch between the engine and the wheels so it can stop.
+--- af_hatch | Cargo Hatch Interface | Loads and unloads the car
+Put one on the side of the car, touching a barrel. Where the car stops, put another on the ground side facing it, with &b2 blocks&r of air between them.
+Stick a Vehicle Station Redstone Emitter to the ground one and join it to the station with casings, up to &b7 blocks&r. That switches it on when the car's in. The car's own hatch switches itself on.
+A funnel on the ground hatch fills or empties the barrel, and a pump does the same for a tank. If they miss each other, press Show on the station to see where the car stops.
 --- af_bore | A drill you can drive | Cuts a tunnel its own size
 Put Rock Cutting Wheels on the front of a Borehead Bearing and a vault on the drill for what it digs up. Get it against a wall and it eats its way in.
 More blocks at once is slower. Empty it from the bearing, or it stops when the vault's full.

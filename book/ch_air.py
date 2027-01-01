@@ -22,6 +22,11 @@ q("dock",["2 "+S+"docking_connector",("adv",S+"a_calculated_connection","Dock tw
 q("nav",[S+"navigation_table"],["2 create:redstone_link","minecraft:compass"],["af_ship"],2)
 q("wheel",["4 "+O+"wheel_mount","4 "+O+"tire"],["2 create:clutch","4 create:shaft"],["af_start"],1)
 q("car",[S+"red_portable_engine"],["4 "+O+"large_tire","xp 100"],["af_wheel","core1"],2,icon=O+"large_tire")
+V="createvehiclepath:"
+q("path",[V+"path_planner"],["minecraft:compass","2 create:andesite_casing"],["af_car"],2)
+q("stop",["2 "+V+"vehicle_station"],["minecraft:lead","4 minecraft:paper"],["af_path"],2)
+q("auto",[V+"vehicle_schedule",S+"steering_wheel",("check","The car's driving itself between two stations")],["32 minecraft:coal","4 bottledsun:works_token","xp 200"],["af_stop"],2,shape="gear",size=1.25)
+q("hatch",["2 "+V+"cargo_hatch_interface",V+"station_redstone_emitter"],["2 create:brass_funnel","2 "+V+"vehicle_station"],["af_auto","+b_bcase"],2)
 q("bore",[O+"borehead_bearing","4 "+O+"rockcutting_wheel"],["create:item_vault","4 "+S+"auger_shaft"],["af_car","core2","wheels"],3)
 q("heli",[A+"gyroscopic_propeller_bearing"],["16 create:white_sail"],["af_ship","hmc"],4)
 q("gun",[A+"mounted_potato_cannon"],["64 minecraft:potato"],["af_ship"],2)
