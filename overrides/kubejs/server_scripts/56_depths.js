@@ -16,6 +16,8 @@ const BD = {
 }
 let bdRec = null, bdHeat = {}, bdRad = {}, bdFight = null, bdLast = {}
 const bdGet = server => { if (!bdRec) { try { bdRec = JSON.parse(String(server.persistentData.getString('bsdepth') || '{}')) } catch (x) { bdRec = {} } ;['m', 'homes', 'pads', 'seen', 'maps'].forEach(k => { if (!bdRec[k]) bdRec[k] = {} }); if (!bdRec.notes) bdRec.notes = [] } return bdRec }
+let bdShip = null
+const bdHull = p => { if (bdShip === null) { try { bdShip = Java.loadClass('works.halden.sub.DryHull') } catch (x) { bdShip = false } } return bdShip && bdShip.dry(p) && bdShip.carries(p, 'bottledsun:habitat_core', 8) }
 const bdSave = server => { if (bdRec) server.persistentData.putString('bsdepth', JSON.stringify(bdRec)) }
 ServerEvents.loaded(e => { bdRec = null; bdHeat = {}; bdRad = {}; bdFight = null; bdLast = {} })
 const bdDim = p => String(p.level.dimension)
@@ -107,6 +109,8 @@ const bdPlayers = (server, t) => server.players.forEach(p => {
   let calm = p.isCreative(), pad = bdNear(server, dim, p), atPad = pad && Math.hypot(pad[0] - p.x, pad[1] - p.y, pad[2] - p.z) < 9
   if (dim === BD.deep) {
     let depth = Math.max(0, Math.round(BD.sea - p.y)), v = p.vehicle, sub = v && String(v.type) === 'haldensub:submarine', dry = bdSafe(server, dim, 'bottledsun:habitat_core', p.x, p.y, p.z, 8.5), R = Math.max(30, bdRate(p))
+    // a submarine you built yourself: a sealed hull keeps you breathing, and a Habitat Core on board holds the pressure off
+    if (!sub && !dry && bdHull(p)) { bdMeter(p, 'Hull holding, ' + depth + ' m', 100, 0x7CE3E3); return }
     if (atPad || dry || sub) { bdFx(p, 'water_breathing', 12); if (!sub) bdMeter(p, dry ? 'Habitat ' + Math.round(dry.hp) + '%' : 'Depth ' + depth + ' m', dry ? dry.hp : 0, 0x7CE3E3); else bdMeter(p, '', 0, 0); return }
     let k = depth / R; bdMeter(p, 'Depth ' + depth + ' / ' + R + ' m', Math.min(100, k * 100), k > 1 ? 0xFF4B4B : k > 0.85 ? 0xFFB84D : 0x7CC8FF)
     if (calm) return

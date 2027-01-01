@@ -10,6 +10,7 @@ Set it to 64 and it'll keep ordering until you have 64. It's a way to autocraft 
 Build a port and give it an address. Send a parcel to your own player name and a bee flies it to you, wherever you are.
 --- l_train | Trains with a timetable | Stations and signals
 Put a station at each end and give the train a schedule. If you're running more than one train, you need signals so they don't hit each other.
+An airship with a Docking Connector does the same job with no track. See &bAirships and Cars&r.
 --- l_esc | Escalators | From Create: Escalated
 Moving stairs. They run on rotation, like a belt.
 --- l_me | Storage network plumbing | Import, export and interface
@@ -41,8 +42,9 @@ They hold more, and you can add filters and stack upgrades. Use them until your 
 --- c_jet | Jetpack | Flies on compressed air
 It needs an elytra, so you have to beat the dragon first. Fill the air in a backtank.
 You'll get to fly near your Bottle after the Yellow Order, and anywhere in the Overworld after First Light, so this is mostly for the Nether or if you can't wait.
---- c_plane | Planes and airships | From Immersive Aircraft
+--- c_plane | Ready-made planes | From Immersive Aircraft
 The biplane is the most fun. The airship is slow and easy. The gyrodyne needs you to pedal.
+You craft these whole. To build your own out of blocks, see &bAirships and Cars&r.
 --- c_enchant | Enchanting by machine | Liquid XP
 You can store experience as a liquid and have a blaze enchant things with it. There's a printer that copies enchanted books too.
 
@@ -99,6 +101,7 @@ It'll empty a chest of ammo quicker than you'd think, so automate the ammo first
 --- g_cannon | Big cannons | You cast them yourself
 Pour the barrel, drill it out, put it on a mount and load it. Start with cast iron.
 Don't put in more powder than the metal can take. It blows up, and you're standing next to it.
+They work on airships too.
 --- g_autocannon | Autocannon | Smaller, faster, eats from a box
 You need a barrel, a breech, a mount and an ammo box. Put one behind your wall.
 --- g_radar | Radar | Finds missiles and camps
@@ -229,7 +232,7 @@ A MacBook Air slows itself down when it gets hot. Put it on a desk, not a blanke
 === smog | The Night Shift | Smoke, raids and how to stop them
 --- n0 | Smoke brings raids | How it works
 Burning things makes &bsmog&r. When there's enough of it, the people who used to work here come back and attack, day or night.
-The word in the corner of your screen is how bad the air is. The bar under it shows how close the next raid is. &b/smog&r gives you the details.
+A line in the corner of your screen tells you when there's smog. If there's nothing there, the air's clean. The bar under it shows how close the next raid is. &b/smog&r gives you the details, and &b/smog hide&r gets rid of the line.
 Water, wind and solar are clean. Blaze burners, coke ovens, blast furnaces and diesel aren't.
 Raids come from camps in the hills. You can go and destroy them. &cThe War Room&r book opens after the Brass Core and shows how.
 With Combat off there are no raids. You get a few tokens each morning the sky's clear.

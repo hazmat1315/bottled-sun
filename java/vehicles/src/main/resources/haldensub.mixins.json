@@ -1,0 +1,8 @@
+{
+  "required": false,
+  "package": "works.halden.sub.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["CreateCollisionMixin", "EntityDryMixin", "RapierPipelineMixin"],
+  "client": ["CameraDryMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

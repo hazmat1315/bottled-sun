@@ -131,6 +131,10 @@
 		"Parcels, trains, storage and computers"
 	]
 	chapter.3BC52E9F53572522.title: "Moving Things"
+	chapter.3FEE590EBFB4515E.chapter_subtitle: [
+		"Build it from blocks, then fly it"
+	]
+	chapter.3FEE590EBFB4515E.title: "Airships and Cars"
 	chapter_group.1A9336C56FCF6978.title: "&6The Works"
 	chapter_group.3AE68615B6C7B912.title: "&bSide Books"
 	file.0000000000000001.title: "Bottled Sun"
@@ -162,6 +166,20 @@
 	]
 	quest.1011D6760DDCC283.quest_subtitle: "A dry base"
 	quest.1011D6760DDCC283.title: "Habitat Core"
+	quest.1016E27AE9FBB630.quest_desc: [
+		"A normal propeller pointing up tips you over. This one keeps its blades level while the ship leans under them, so you don't need a balloon."
+	]
+	quest.1016E27AE9FBB630.quest_subtitle: "Blades that stay level"
+	quest.1016E27AE9FBB630.title: "Helicopters"
+	quest.101A7395FE05FBF6.quest_desc: [
+		"Crush end stone, mix it with infused alloy and water, pour it out and touch it with a torch. The whole puddle sets, and it pulls up whatever it's attached to."
+		""
+		"&cOnce it's set you can't pick it up again&r, so pour it where you want it."
+		""
+		"It holds a ship up but it won't lift it. You still need something to push you higher."
+	]
+	quest.101A7395FE05FBF6.quest_subtitle: "Stone that floats"
+	quest.101A7395FE05FBF6.title: "Levitite"
 	quest.1029A21CF26E9819.quest_desc: [
 		"Turns rotation into electricity. Wire it to an &bEnergy Acceptor&r and it runs your storage network without coal."
 		""
@@ -243,6 +261,13 @@
 	]
 	quest.111C52AF4DDBA497.quest_subtitle: "Nothing above them"
 	quest.111C52AF4DDBA497.title: "Put them in the sun"
+	quest.112096818A318F89.quest_desc: [
+		"Right-click it with coal and the shaft turns at &b32 RPM&r. One engine has power to spare for a few propellers."
+		""
+		"You need an Andesite Core for a pair."
+	]
+	quest.112096818A318F89.quest_subtitle: "Burns whatever a furnace burns"
+	quest.112096818A318F89.title: "Portable Engine"
 	quest.11244DFCC1716DC1.quest_desc: [
 		"Run a belt with deployers and presses above it, one for each step, in order. The item remembers how far it's got, so if the recipe repeats, loop the belt back round."
 		""
@@ -417,6 +442,13 @@
 	]
 	quest.1202F3A645EB527E.quest_subtitle: "Deuterium comes out of one side"
 	quest.1202F3A645EB527E.title: "Split the water"
+	quest.1212D81D1D919032.quest_desc: [
+		"Turn an Optical Source and it makes a beam. Mirrors bend it. Point it at a Beam Focuser over a belt and it can etch coated circuit boards, and later cut wafers with less waste than a saw."
+		""
+		"How fast you turn it decides what kind of beam you get, and JEI shows which one a recipe wants. &cThe fastest one hurts.&r"
+	]
+	quest.1212D81D1D919032.quest_subtitle: "Etch circuit boards without acid"
+	quest.1212D81D1D919032.title: "Lasers"
 	quest.12233F2EE43743D2.quest_desc: [
 		"Dig down in steps, never straight down. Eight cobblestone makes a furnace, and it's worth making two or three."
 	]
@@ -500,6 +532,11 @@
 	]
 	quest.12C7D4AC95EF30C1.quest_subtitle: "Everyone you rescue"
 	quest.12C7D4AC95EF30C1.title: "Your crew"
+	quest.12D26D89B6857EB3.quest_desc: [
+		"They run on diesel, petrol or kerosene, so you've already got the fuel."
+	]
+	quest.12D26D89B6857EB3.quest_subtitle: "Somewhere to put the petrol"
+	quest.12D26D89B6857EB3.title: "Jet engines"
 	quest.12D303C1A1EDE80A.quest_desc: [
 		"Mix 2 nickel, 2 steel and a silicon ingot over heat for 2 magnetic alloy. Then press each one with a redstone block in a basin over heat."
 		""
@@ -646,6 +683,20 @@
 	]
 	quest.13C0E50CB5EDDAF2.quest_subtitle: "In a flask"
 	quest.13C0E50CB5EDDAF2.title: "Catch a solar flare"
+	quest.13CA28CA13127D3D.quest_desc: [
+		"Put sails on the front of it and turn it. More sails push harder. If you go backwards, wrench it."
+		""
+		"Propellers push three times as hard in this pack as they usually do, so a design you find online will be quicker here."
+	]
+	quest.13CA28CA13127D3D.quest_subtitle: "Pushes when it spins"
+	quest.13CA28CA13127D3D.title: "Propeller Bearing"
+	quest.13F0AEDA48F5B23C.quest_desc: [
+		"These burn whatever your refinery makes. Petrol pushes hardest and diesel lasts longest. Pump it into the back."
+		""
+		"8 in a cube or 27 in a cube join into one big engine that pushes more and burns less. Liquid Vector Thrusters do the same and can swivel."
+	]
+	quest.13F0AEDA48F5B23C.quest_subtitle: "Kerosene, diesel or petrol"
+	quest.13F0AEDA48F5B23C.title: "Real jets"
 	quest.13FCB9034BE75123.quest_desc: [
 		"The reactor has &bthree loops of water&r, and they must never touch each other."
 		""
@@ -842,6 +893,13 @@
 	]
 	quest.153F7C9622D048E8.quest_subtitle: "Wind some wire"
 	quest.153F7C9622D048E8.title: "Resistors"
+	quest.1555D5BA64DC5282.quest_desc: [
+		"Glue some blocks together, put this on them, and the whole thing comes loose and obeys gravity. That's how you make airships, cars and cranes."
+		""
+		"Hold right-click on its lever and push the mouse &bup&r until the lever reaches the top, then let go. Pull it down to turn everything back into blocks, which only works when it's nearly still and not in mid air."
+	]
+	quest.1555D5BA64DC5282.quest_subtitle: "Makes your build move"
+	quest.1555D5BA64DC5282.title: "Physics Assembler"
 	quest.1571D654CF7ADAA8.quest_desc: [
 		"Your wheel turns at 8 RPM, which is slow for machines. Put a large cog on its shaft, then a small cog touching it at the corner. The small one spins at 16."
 		""
@@ -1048,6 +1106,11 @@
 	]
 	quest.16AB5285C210693D.quest_subtitle: "And a teleportation core"
 	quest.16AB5285C210693D.title: "Two more answers"
+	quest.16B488F9556B561E.quest_desc: [
+		"You can have a balloon in the air before your first Core. It's all wool, sticks and iron. The &bAirships and Cars&r book takes you through it."
+	]
+	quest.16B488F9556B561E.quest_subtitle: "A hot air balloon, if you have the wool"
+	quest.16B488F9556B561E.title: "Build something that flies"
 	quest.16B72CED0BA2654F.quest_desc: [
 		"You get &bRare Mud&r from Leach Residue, from leached uranium, and from the Red Mud an arc vat makes out of bauxite and fluoride. Mix 4 Red Mud and 1 coke dust over heat for 1 or 2 Rare Mud."
 		""
@@ -1069,6 +1132,13 @@
 	]
 	quest.16E2C7DBBED87AD0.quest_subtitle: "They join into one big screen"
 	quest.16E2C7DBBED87AD0.title: "Monitors"
+	quest.16E35DA088BAACF4.quest_desc: [
+		"If the nose tips up when you speed up, the bottom is too light. Stone is heavy, planks are light, and fences and envelope weigh next to nothing. The starter airship has 38 stone under its deck for this."
+		""
+		"Right-click a ship with a Contraption Diagram and it draws every force on it."
+	]
+	quest.16E35DA088BAACF4.quest_subtitle: "Put the heavy blocks at the bottom"
+	quest.16E35DA088BAACF4.title: "Keeping it level"
 	quest.16E3C9B2AEBFF751.quest_desc: [
 		"A depot is a small table for items. It's one alloy and one casing. Put it two blocks below the press, so there's one empty block between them, and click an ingot onto it."
 		""
@@ -1200,6 +1270,11 @@
 	]
 	quest.17D3DF3B100375B2.quest_subtitle: "From a shaft, and from a stonecutter"
 	quest.17D3DF3B100375B2.title: "Steel cogs and screws"
+	quest.17D582B2B30A8510.quest_desc: [
+		"Two engines, two propellers and a balloon make an airship. It beats walking to the Nether portal. See &bAirships and Cars&r."
+	]
+	quest.17D582B2B30A8510.quest_subtitle: "Brass makes it steer"
+	quest.17D582B2B30A8510.title: "Go somewhere in it"
 	quest.17D647EE396C479F.quest_desc: [
 		"A normal cable carries &b8&r devices and a dense one carries &b32&r. Without a controller the whole network only gets 8."
 		""
@@ -1239,6 +1314,8 @@
 	quest.17FD562B815C72C5.title: "Go to the Nether"
 	quest.17FDF124206881FD.quest_desc: [
 		"Put a station at each end and give the train a schedule. If you're running more than one train, you need signals so they don't hit each other."
+		""
+		"An airship with a Docking Connector does the same job with no track. See &bAirships and Cars&r."
 	]
 	quest.17FDF124206881FD.quest_subtitle: "Stations and signals"
 	quest.17FDF124206881FD.title: "Trains with a timetable"
@@ -1301,6 +1378,11 @@
 	]
 	quest.18AAABA04400B7E9.quest_subtitle: "Burns what you just made"
 	quest.18AAABA04400B7E9.title: "Huge diesel engine"
+	quest.18B418573EBFAAA0.quest_desc: [
+		"Click it into a thruster and the push always goes through the middle of the ship, wherever the thruster is. It wears out. A Gyroscopic Mechanism fixes it."
+	]
+	quest.18B418573EBFAAA0.quest_subtitle: "Stops a thruster twisting you"
+	quest.18B418573EBFAAA0.title: "Vector Core"
 	quest.18BF028EAC3A9F2A.quest_desc: [
 		"The order wants iron, copper and core samples. On Medium that's 540 crushed iron, 360 crushed copper and 90 samples. Leave your first drill on the Deep Vein and make two more, one for each metal."
 	]
@@ -1334,6 +1416,11 @@
 	]
 	quest.18F00DB077728607.quest_subtitle: "Washes, smokes and smelts"
 	quest.18F00DB077728607.title: "Encased fan"
+	quest.18FD07C625E0F41E.quest_desc: [
+		"No fuel, only FE. They work where there's no air at all, so this is how you move something on the Moon."
+	]
+	quest.18FD07C625E0F41E.quest_subtitle: "Electric, and they work in space"
+	quest.18FD07C625E0F41E.title: "Ion thrusters"
 	quest.1907DAC9B8BBCF06.quest_desc: [
 		"Is the fuel piped in? Is there a full hohlraum in the controller? Is the amplifier charged to 1 GJ and pointing at the focus matrix? Is the injection rate on 2? (It's on the controller's screen.)"
 		""
@@ -1352,6 +1439,15 @@
 	]
 	quest.1907E47F12868304.quest_subtitle: "How power gets around"
 	quest.1907E47F12868304.title: "Shafts and cogs"
+	quest.190D34AB5F30FD4F.quest_desc: [
+		"Build &bstarter_car&r, fit the tires and put coal in the engine. Let the back lever go and it drives off, so be sitting in it."
+		""
+		"The two levers on the front wheels are brakes. Pull the left one to turn left."
+		""
+		"If a car pulls to one side, that side is heavier."
+	]
+	quest.190D34AB5F30FD4F.quest_subtitle: "About 8 blocks a second"
+	quest.190D34AB5F30FD4F.title: "Your first car"
 	quest.1914E41EBB1E1AA5.quest_desc: [
 		"A computer ran this one. One day it asked what the light was for, and nobody could tell it."
 		""
@@ -1546,6 +1642,13 @@
 	]
 	quest.1A5885D63DCFCE71.quest_subtitle: "Practice for the reactor"
 	quest.1A5885D63DCFCE71.title: "Steam turbine"
+	quest.1A6DF26509A77287.quest_desc: [
+		"It's wool and sticks. Leave the bottom of the balloon open and close everything else, because one gap lets the hot air out."
+		""
+		"Right-click it with dye to paint it. The starter balloon needs 133 and the airship needs 253."
+	]
+	quest.1A6DF26509A77287.quest_subtitle: "The balloon part"
+	quest.1A6DF26509A77287.title: "Envelope"
 	quest.1A6EDEEE5F58F17B.quest_desc: [
 		"Find a Nether fortress with the &bExplorer's Compass&r, then right-click a Blaze with your &bempty blaze burner&r. That's how you get proper heat."
 		""
@@ -1574,6 +1677,13 @@
 	]
 	quest.1AD4696C415CC131.quest_subtitle: "One for each fuel"
 	quest.1AD4696C415CC131.title: "Six outputs"
+	quest.1AED4EAAD313B0CA.quest_desc: [
+		"Put Rock Cutting Wheels on the front of a Borehead Bearing and a vault on the drill for what it digs up. Get it against a wall and it eats its way in."
+		""
+		"More blocks at once is slower. Empty it from the bearing, or it stops when the vault's full."
+	]
+	quest.1AED4EAAD313B0CA.quest_subtitle: "Cuts a tunnel its own size"
+	quest.1AED4EAAD313B0CA.title: "A drill you can drive"
 	quest.1AEF49390877EE0D.quest_desc: [
 		"If you took an old line apart, you'll need it back. It wants steel casings as well, 240 on Medium. &bGrade A&r and &bGrade B&r chips count as basic circuits."
 		""
@@ -1583,6 +1693,13 @@
 	]
 	quest.1AEF49390877EE0D.quest_subtitle: "A bit of everything you've ever made"
 	quest.1AEF49390877EE0D.title: "First Light"
+	quest.1AF6229F767A6290.quest_desc: [
+		"Click one corner, then the opposite corner, and every block in the box sticks together. Take in everything from the bottom of the hull to the top of the balloon."
+		""
+		"Keep the box off the ground, or a piece of the ground comes with you. If you have super glue already, this is super glue and an iron sheet."
+	]
+	quest.1AF6229F767A6290.quest_subtitle: "Glue a whole ship in two clicks"
+	quest.1AF6229F767A6290.title: "Honey Glue"
 	quest.1B1FD222AB845091.quest_desc: [
 		"Each engineering processor uses one diamond, and on Medium the order wants 120 processors. Put any drill on a diamond vein, then cut the raw diamonds with a mechanical saw."
 		""
@@ -1614,6 +1731,13 @@
 	]
 	quest.1B4C3561388566BB.quest_subtitle: "Swim faster"
 	quest.1B4C3561388566BB.title: "Sea scooter"
+	quest.1B60D310B3B61EB7.quest_desc: [
+		"Put a winch on one thing and a connector on another, and join them with a Rope Coupling. Turn the winch to pull the rope in. It reaches 40 blocks."
+		""
+		"Hang a platform off an airship and you can pick things up without landing."
+	]
+	quest.1B60D310B3B61EB7.quest_subtitle: "Lifting and towing"
+	quest.1B60D310B3B61EB7.title: "Ropes"
 	quest.1B8AD1C2E79EB749.quest_desc: [
 		"A hollow ball, 7 blocks wide. Casings go on the edges, structural glass and ports go in the faces, and the corners stay empty."
 		""
@@ -1630,6 +1754,13 @@
 	]
 	quest.1B8C729DD30AE2E4.quest_subtitle: "1.08% uranium-235"
 	quest.1B8C729DD30AE2E4.title: "Uranium hexafluoride"
+	quest.1BA7F8CCC1A82F9D.quest_desc: [
+		"It goes under the opening. Put an &bAnalog Lever&r next to it: more power is more hot air."
+		""
+		"The number on the front is the most air it makes. Set it to about what your balloon holds, or the top half of the lever does nothing."
+	]
+	quest.1BA7F8CCC1A82F9D.quest_subtitle: "Runs on redstone, not fuel"
+	quest.1BA7F8CCC1A82F9D.title: "Hot Air Burner"
 	quest.1BC1FD3050719770.quest_desc: [
 		"Raiders sometimes drop papers. Right-click them to learn where a camp is."
 		""
@@ -1780,6 +1911,13 @@
 	]
 	quest.1D17F33261AF6A34.quest_subtitle: "Nearly three times as many"
 	quest.1D17F33261AF6A34.title: "Quasicrystals: grow them"
+	quest.1D26D4CF7A8B7ADB.quest_desc: [
+		"Put one on the ship and one on the ground, power both, and bring them together. They line themselves up and lock."
+		""
+		"Items, fluids and power all go through. Use a funnel or a pump on each side."
+	]
+	quest.1D26D4CF7A8B7ADB.quest_subtitle: "Load a ship without carrying anything"
+	quest.1D26D4CF7A8B7ADB.title: "Docking"
 	quest.1D27E1D1E24B547F.quest_desc: [
 		"Fill the tank with an oxygen filler before you leave."
 	]
@@ -1996,6 +2134,17 @@
 	]
 	quest.1E8E384C489872D2.quest_subtitle: "Just add water"
 	quest.1E8E384C489872D2.title: "Recycle coolant"
+	quest.1E9BB31C8C343D3F.quest_desc: [
+		"Build &bstarter_cargo_plane&r on flat ground with about 60 blocks clear in front. Fit the tires, fill the 3 engines with coal, and have both front levers on while you assemble it, because that stops the propellers."
+		""
+		"Turn both levers off and it rolls, then lifts. It climbs until the air's too thin and stays there. It does about 24 blocks a second."
+		""
+		"Left engine off turns left, right engine off turns right. Both off and it glides down level."
+		""
+		"Keep propellers a block away from the wings, or they'll take the wings with them."
+	]
+	quest.1E9BB31C8C343D3F.quest_subtitle: "Wings only work when you're moving"
+	quest.1E9BB31C8C343D3F.title: "The cargo plane"
 	quest.1EA5BCD3BAD12CF1.quest_desc: [
 		"Stand where the finder told you, place the machine and click it with the drill. It has to turn at &b32 RPM&r or faster."
 		""
@@ -2156,6 +2305,15 @@
 	]
 	quest.1F9B99E1D532FDD6.quest_subtitle: "Where plastic starts"
 	quest.1F9B99E1D532FDD6.title: "A chemical vat"
+	quest.1F9C80A4369850C0.quest_desc: [
+		"Most blocks weigh the same as the water they push out of the way, so a hull of copper and glass stays where you leave it. Stone sinks and wood floats. Use those to trim it."
+		""
+		"Seal it and shut the hatch, and it's dry inside even under water. A gap leaks, and so does anything water can sit in, like a bare shaft through the wall."
+		""
+		"Build &bstarter_sub&r above the water and let it drop in. The levers wash off if you build it wet."
+	]
+	quest.1F9C80A4369850C0.quest_subtitle: "Glass and metal hang in the water"
+	quest.1F9C80A4369850C0.title: "Your own submarine"
 	quest.1FA91D696E7F5B88.quest_desc: [
 		"It can't see, but it can hear you. You can sneak past it. Killing it takes something big."
 	]
@@ -2195,6 +2353,13 @@
 	]
 	quest.300562AFF2A826E9.quest_subtitle: "Fires them at the sun"
 	quest.300562AFF2A826E9.title: "The railgun"
+	quest.3005C443FBE19424.quest_desc: [
+		"Turn it to charge it, then give it redstone. It fires anything a Potato Cannon does, and hoppers can feed it."
+		""
+		"Big Cannons work on ships too. They kick, so a small ship goes backwards."
+	]
+	quest.3005C443FBE19424.quest_subtitle: "And bigger things"
+	quest.3005C443FBE19424.title: "Potatoes at altitude"
 	quest.300DD83667AC0E15.quest_desc: [
 		"You don't need oil for this one. Mix plant oil and ethanol to get biodiesel, and both of those come from farming."
 		""
@@ -2280,6 +2445,18 @@
 	]
 	quest.30BA4A0F5BD4073D.quest_subtitle: "One for each sun"
 	quest.30BA4A0F5BD4073D.title: "A star in a jar"
+	quest.30BEB3655BD9E3DE.quest_desc: [
+		"Put it anywhere on the ship and turn it. It pushes back whenever the ship tips, so you can get away with a lopsided build."
+		""
+		"Faster is stronger, up to &b128 RPM&r. A big ship wants more than one."
+	]
+	quest.30BEB3655BD9E3DE.quest_subtitle: "Keeps you level"
+	quest.30BEB3655BD9E3DE.title: "Gyroscope"
+	quest.30C1886B1F6AFB56.quest_desc: [
+		"Your oil is probably a long way from home. Put tanks on an airship and a Docking Connector at each end, and fly it back."
+	]
+	quest.30C1886B1F6AFB56.quest_subtitle: "Instead of a mile of pipe"
+	quest.30C1886B1F6AFB56.title: "Oil by air"
 	quest.30CDC3E945C1F2C3.quest_desc: [
 		"A 3x3 tank, nine blaze burners, and an arm to feed them. Nine engines on normal fuel, eighteen on blaze cakes."
 	]
@@ -2287,9 +2464,11 @@
 	quest.30CDC3E945C1F2C3.title: "Full steam boiler"
 	quest.30EF9BB44CAE4012.quest_desc: [
 		"The biplane is the most fun. The airship is slow and easy. The gyrodyne needs you to pedal."
+		""
+		"You craft these whole. To build your own out of blocks, see &bAirships and Cars&r."
 	]
 	quest.30EF9BB44CAE4012.quest_subtitle: "From Immersive Aircraft"
-	quest.30EF9BB44CAE4012.title: "Planes and airships"
+	quest.30EF9BB44CAE4012.title: "Ready-made planes"
 	quest.30F5DDBE19A4999E.quest_desc: [
 		"Everyone's first base is a cobblestone box. When you want something better, search the recipe list for &bchisel&r, &bdecor&r, &bfactory&r, &bcopycat&r or &brechiseled&r."
 	]
@@ -2308,6 +2487,17 @@
 	]
 	quest.310EDB0EEDEC2DEE.quest_subtitle: "The proper way to make steel"
 	quest.310EDB0EEDEC2DEE.title: "Blast furnace"
+	quest.31100811E4441E28.quest_desc: [
+		"Build &bstarter_jet&r. Put coal in the 4 barrels and the engine, fit the tires and assemble it."
+		""
+		"&cLift first.&r Flip the lever behind your left shoulder and wait until you're a few blocks up. Then push the front lever, and turn the lift off once you're moving."
+		""
+		"The two levers beside you turn it. To land, turn the front one off, turn lift on and let it settle."
+		""
+		"If you hit both on the ground it trips over its own wheels."
+	]
+	quest.31100811E4441E28.quest_subtitle: "50 blocks a second"
+	quest.31100811E4441E28.title: "The jump jet"
 	quest.311721A07CAA03F5.quest_desc: [
 		"HDPE, atomic alloy, steel, precision mechanisms, zirconium and electron tubes. The seal opens the way to the crater."
 		""
@@ -2328,6 +2518,11 @@
 	]
 	quest.3125FED2F0F8AE3D.quest_subtitle: "And a little gold can to start it"
 	quest.3125FED2F0F8AE3D.title: "Fuel for the reactor"
+	quest.314876AF6C5E590E.quest_desc: [
+		"Steel casings let rockets burn coal without melting. Four of them and a small wing make a jet that takes off straight up. See &bAirships and Cars&r."
+	]
+	quest.314876AF6C5E590E.quest_subtitle: "For a jump jet"
+	quest.314876AF6C5E590E.title: "Coal rockets"
 	quest.31677A5918985437.quest_desc: [
 		"Start with a gold sheet. A deployer adds a small cog, the next adds a large cog, the next an iron nugget, and it all goes round &btwice&r."
 		""
@@ -2349,6 +2544,11 @@
 	]
 	quest.319A65346A4E281A.quest_subtitle: "You need a pile of pipes"
 	quest.319A65346A4E281A.title: "Cast iron sheets and pipes"
+	quest.319ED52A276C2073.quest_desc: [
+		"Copy a section with this and it repeats as you drag it. Put it on a train or a gantry and it'll build a bridge as it goes."
+	]
+	quest.319ED52A276C2073.quest_subtitle: "One piece of wall, 200 times"
+	quest.319ED52A276C2073.title: "Repeating blueprints"
 	quest.31B11226F6EE1CB0.quest_desc: [
 		"It plays the last thing they recorded, then shows you a place you haven't been to yet."
 	]
@@ -2404,6 +2604,13 @@
 	]
 	quest.32399F64BAE19A73.quest_subtitle: "Four ways"
 	quest.32399F64BAE19A73.title: "Using a flare"
+	quest.323F3B634466B85C.quest_desc: [
+		"A &bPassive Gauge&r only makes a part when something else needs it, so long lines don't fill up. An &bOverflow Gauge&r bins the extra."
+		""
+		"There are also ones for counting and logic, if you like wiring."
+	]
+	quest.323F3B634466B85C.quest_subtitle: "For when one gauge isn't enough"
+	quest.323F3B634466B85C.title: "Smarter gauges"
 	quest.32435989F1C6297A.quest_desc: [
 		"Point the front somewhere safe first, because it burns through blocks and people. Then open it and set the minimum to &b400000000&r. That's 1 GJ in FE, so it waits until it has that much and then fires by itself."
 		""
@@ -2411,6 +2618,15 @@
 	]
 	quest.32435989F1C6297A.quest_subtitle: "Set the minimum first"
 	quest.32435989F1C6297A.title: "Charge an amplifier"
+	quest.32470A0569DB5AD7.quest_desc: [
+		"No air, no lift: balloons, propellers and wings do nothing on the &bMoon&r, on &bMercury&r, in orbit or in the &bLong Dark&r, and next to nothing on &bMars&r. Rockets don't care."
+		""
+		"The &bCrater&r has half the air and a third of the weight. The &bUnderworks&r is hot and thin, so bring a bigger balloon. The &bSmall&r has thick air and everything's light."
+		""
+		"In the &bDeep&r you need a sub. Your own works if it's sealed and there's a &bHabitat Core&r on board to hold the pressure."
+	]
+	quest.32470A0569DB5AD7.quest_subtitle: "It depends on the air"
+	quest.32470A0569DB5AD7.title: "Flying somewhere else"
 	quest.324C61D554E959F8.quest_desc: [
 		"A tank is a barrel and two copper sheets. A pump is a cog on a pipe, and its arrow shows which way the water goes. Click it with a wrench to flip it."
 	]
@@ -2543,6 +2759,11 @@
 	]
 	quest.3367C9366212BDA7.quest_subtitle: "They have to turn towards each other"
 	quest.3367C9366212BDA7.title: "Start crushing"
+	quest.3379980489BD84E6.quest_desc: [
+		"Give it a compass or a map and it puts out redstone on the side that faces your target. Wire that to your engines and it can steer itself."
+	]
+	quest.3379980489BD84E6.quest_subtitle: "Points at where you're going"
+	quest.3379980489BD84E6.title: "Navigation Table"
 	quest.337E85A2958A96F7.quest_desc: [
 		"Connect Pad A to the Amp with Trace, then connect the Amp to Pad Q. Right-click with the Probe to test it, and watch the light go down the wire."
 		""
@@ -2639,6 +2860,15 @@
 	]
 	quest.342DD42BA6435370.quest_subtitle: "Four logic, two engineering"
 	quest.342DD42BA6435370.title: "Six processors"
+	quest.342DEB8ECB4C6F7B.quest_desc: [
+		"Pull both engine levers before you assemble it, so the propellers are stopped. Then put coal in the engines, climb with the middle lever and let both engine levers go."
+		""
+		"To turn left, stop the left engine. To turn right, stop the right one."
+		""
+		"&cFloor the height lever in a hurry and you come down hard.&r"
+	]
+	quest.342DEB8ECB4C6F7B.quest_subtitle: "About 6 blocks a second"
+	quest.342DEB8ECB4C6F7B.title: "Your first airship"
 	quest.342F830D6F74AFDA.quest_desc: [
 		"The purple &5dose&r bar goes up for every piece you're not wearing. Either mod's hazmat suit works, and so does a MekaSuit."
 		""
@@ -2702,6 +2932,8 @@
 		"Pour the barrel, drill it out, put it on a mount and load it. Start with cast iron."
 		""
 		"Don't put in more powder than the metal can take. It blows up, and you're standing next to it."
+		""
+		"They work on airships too."
 	]
 	quest.348D5262B834D886.quest_subtitle: "You cast them yourself"
 	quest.348D5262B834D886.title: "Big cannons"
@@ -2849,6 +3081,11 @@
 	]
 	quest.3564CBAA5069A119.quest_subtitle: "Moves items between machines"
 	quest.3564CBAA5069A119.title: "Mechanical arm"
+	quest.357FD8E7A34D35CB.quest_desc: [
+		"Steel makes blades that stay level by themselves. It's much smaller than an airship, and it parks on a roof."
+	]
+	quest.357FD8E7A34D35CB.quest_subtitle: "No balloon needed"
+	quest.357FD8E7A34D35CB.title: "Helicopter blades"
 	quest.358A5F2E55E144F2.quest_desc: [
 		"This is the grey one from Mekanism. One Core makes &beight&r."
 	]
@@ -3009,6 +3246,11 @@
 	]
 	quest.3717E9624389DFD1.quest_subtitle: "With a Culture Nursery"
 	quest.3717E9624389DFD1.title: "Breed better ones"
+	quest.371A1EC246E88D8E.quest_desc: [
+		"A Bottler on a tank fills jars, and they travel with your parcels on the same chains. Fluid gauges keep a tank topped up or send fluid to a recipe."
+	]
+	quest.371A1EC246E88D8E.quest_subtitle: "Parcels, for liquids"
+	quest.371A1EC246E88D8E.title: "Fluids in jars"
 	quest.3723F1C1A294E61F.quest_desc: [
 		"Once you've been somewhere, a drone can go instead. Put a &6Drone Pad&r on a barrel with a &bdrone&r and &b4 firework rockets&r inside. Right-click the pad to pick a place. It's back in six minutes, with the cargo in the same barrel."
 		""
@@ -3099,6 +3341,11 @@
 	]
 	quest.382D629A0FCE63C5.quest_subtitle: "Crush it before you smelt it"
 	quest.382D629A0FCE63C5.title: "More metal from your ore"
+	quest.38353523A1A4FCB3.quest_desc: [
+		"The drilling machine sits still. This one goes on the front of a vehicle and cuts a tunnel as it drives. See &bAirships and Cars&r."
+	]
+	quest.38353523A1A4FCB3.quest_subtitle: "When you need a tunnel"
+	quest.38353523A1A4FCB3.title: "A drill you can drive"
 	quest.383DAF28D12D96D0.quest_desc: [
 		"Put the pump on top of water, open its upgrade tab and put the filter in. Without the filter you only get ordinary water."
 	]
@@ -3184,6 +3431,11 @@
 	]
 	quest.38DA8D899CBDF623.quest_subtitle: "Flies on compressed air"
 	quest.38DA8D899CBDF623.title: "Jetpack"
+	quest.38E44B46A8398B6A.quest_desc: [
+		"It's the quickest way to shift a lot of stuff this early. &bAirships and Cars&r has the blueprint."
+	]
+	quest.38E44B46A8398B6A.quest_subtitle: "A gyroscope makes planes easy"
+	quest.38E44B46A8398B6A.title: "Cargo plane"
 	quest.38E800F1028AA01B.quest_desc: [
 		"Good in tunnels, and at your front gate."
 	]
@@ -3205,6 +3457,11 @@
 	]
 	quest.390E2A99A4868110.quest_subtitle: "A bucket of it"
 	quest.390E2A99A4868110.title: "Liquid steel"
+	quest.39102204A7DA535E.quest_desc: [
+		"Bind keys to redstone links and the ship answers to your keyboard. Sneak and right-click it to set the keys, then right-click to take over and again to stop."
+	]
+	quest.39102204A7DA535E.quest_subtitle: "A typewriter full of redstone links"
+	quest.39102204A7DA535E.title: "Flying from the keyboard"
 	quest.39161A5AD2FB0B46.quest_desc: [
 		"Submarines, the Crater Gate and the railguns all need it."
 		""
@@ -3249,6 +3506,15 @@
 	]
 	quest.396C339ACB7702A0.quest_subtitle: "Short fixes"
 	quest.396C339ACB7702A0.title: "When something's wrong"
+	quest.3976924F015449C8.quest_desc: [
+		"The pack comes with &bstarter_balloon&r, &bstarter_airship&r, &bstarter_car&r, &bstarter_sub&r, &bstarter_cargo_plane&r and &bstarter_jet&r. Put an Empty Schematic in the table, pick one from the list and take it out."
+		""
+		"Right-click the ground with it and you get a see-through copy to build over. A &bSchematicannon&r will build it for you if you give it the blocks and some gunpowder."
+		""
+		"Change them as much as you like."
+	]
+	quest.3976924F015449C8.quest_subtitle: "Six ships to start from"
+	quest.3976924F015449C8.title: "Blueprints"
 	quest.39772578C9418173.quest_desc: [
 		"{image:bottledsun:textures/gui/lines/chips.png width:300 height:108 align:center}"
 		""
@@ -3282,6 +3548,13 @@
 	]
 	quest.399C4A17B954CD72.quest_subtitle: "One Core makes four"
 	quest.399C4A17B954CD72.title: "Place a coke oven"
+	quest.39B5D5C0E9CF6EA4.quest_desc: [
+		"An autocannon under the nose, or a Mounted Potato Cannon if you're still poor. Put them in pairs, one each side, so the kick doesn't turn you."
+		""
+		"Guns are heavy. If the nose drops, move the wing forward a block."
+	]
+	quest.39B5D5C0E9CF6EA4.quest_subtitle: "Guns go anywhere"
+	quest.39B5D5C0E9CF6EA4.title: "Make it a fighter"
 	quest.39C9CD12C906878B.quest_desc: [
 		"&bBe quick, stay far away and put something in between.&r Iron, steel and copper block the most. Concrete and obsidian are next, then stone. Two blocks are better than one."
 		""
@@ -3468,6 +3741,13 @@
 	]
 	quest.3B2217631E175B8B.quest_subtitle: "Rods in the middle"
 	quest.3B2217631E175B8B.title: "Load the fuel"
+	quest.3B224E4D812EF093.quest_desc: [
+		"Click control modules onto a Control Desk, then sneak and right-click it to choose keys and redstone link frequencies. Right-click to take over and press Escape to let go."
+		""
+		"The cargo plane listens on &bwhite wool&r for the left engine and &bred wool&r for the right."
+	]
+	quest.3B224E4D812EF093.quest_subtitle: "Joystick, pedals and a throttle"
+	quest.3B224E4D812EF093.title: "A cockpit"
 	quest.3B28A2ACCAA5E4BC.quest_desc: [
 		"Set it to 64 and it'll keep ordering until you have 64. It's a way to autocraft without AE2."
 	]
@@ -3543,6 +3823,13 @@
 	]
 	quest.3BF75CDDE53A051E.quest_subtitle: "Better than coal"
 	quest.3BF75CDDE53A051E.title: "Cinder"
+	quest.3C03F87E4D3B1D93.quest_desc: [
+		"It turns a shaft as far as you turn the wheel. Connect it to a &bSwivel Bearing&r with symmetric sails on it and you've got a rudder."
+		""
+		"Rudders only work when you're moving."
+	]
+	quest.3C03F87E4D3B1D93.quest_subtitle: "Hold it and move the mouse"
+	quest.3C03F87E4D3B1D93.title: "A proper steering wheel"
 	quest.3C29E9135950BA5B.quest_desc: [
 		"{image:bottledsun:textures/gui/lines/oil.png width:300 height:86 align:center}"
 		""
@@ -3590,6 +3877,16 @@
 	]
 	quest.3C66FA09B425AC50.quest_subtitle: "They don't melt"
 	quest.3C66FA09B425AC50.title: "Refractory Tiles"
+	quest.3C700C03A6D1B087.quest_desc: [
+		"Infused alloy and crushed end stone make a rock that doesn't fall. See &bAirships and Cars&r."
+	]
+	quest.3C700C03A6D1B087.quest_subtitle: "Stone that floats"
+	quest.3C700C03A6D1B087.title: "Levitite"
+	quest.3C8002782B963608.quest_desc: [
+		"Cargo ships that never need fuel, and the only sensible engine where there's no air. See &bAirships and Cars&r."
+	]
+	quest.3C8002782B963608.quest_subtitle: "Runs on electricity"
+	quest.3C8002782B963608.title: "Ion thruster"
 	quest.3C80EAC6589438F0.quest_desc: [
 		"Give the infuser power, put redstone in the left slot and copper in the middle."
 		""
@@ -3647,7 +3944,7 @@
 	quest.3CF91B87B62782D1.quest_desc: [
 		"Burning things makes &bsmog&r. When there's enough of it, the people who used to work here come back and attack, day or night."
 		""
-		"The word in the corner of your screen is how bad the air is. The bar under it shows how close the next raid is. &b/smog&r gives you the details."
+		"A line in the corner of your screen tells you when there's smog. If there's nothing there, the air's clean. The bar under it shows how close the next raid is. &b/smog&r gives you the details, and &b/smog hide&r gets rid of the line."
 		""
 		"Water, wind and solar are clean. Blaze burners, coke ovens, blast furnaces and diesel aren't."
 		""
@@ -3657,6 +3954,15 @@
 	]
 	quest.3CF91B87B62782D1.quest_subtitle: "How it works"
 	quest.3CF91B87B62782D1.title: "Smoke brings raids"
+	quest.3CFDAEDE4742E8C3.quest_desc: [
+		"Stand on board and click the lever up a few notches. It takes a few seconds to fill, then you're flying."
+		""
+		"Air gets thinner as you go up, so every notch has a height where the balloon stops by itself. The starter one tops out around &b230&r."
+		""
+		"You land slowly if you take it down a notch at a time. This balloon goes up and down and nowhere else."
+	]
+	quest.3CFDAEDE4742E8C3.quest_subtitle: "Right-click up, sneak and right-click down"
+	quest.3CFDAEDE4742E8C3.title: "Take off"
 	quest.3D04554922269828.quest_desc: [
 		"Craft a &bschematic and quill&r, mark two corners and save. Put an &bempty schematic&r in a &bschematic table&r and pick your file. Hold it and right-click to place the outline, then put it in a &bschematicannon&r with gunpowder, next to a chest of blocks."
 		""
@@ -3771,6 +4077,15 @@
 	]
 	quest.3DC2B7D79D333967.quest_subtitle: "Slow, but it never runs out"
 	quest.3DC2B7D79D333967.title: "Metal from cobblestone"
+	quest.3DC67CEDD45B5F00.quest_desc: [
+		"Put a barrel of coal behind one, open its hatch with a wrench and give it redstone. Each lump burns for 10 seconds, and &cyou can't stop it until that lump's gone&r."
+		""
+		"The little RCS nozzles only need redstone. They turn you."
+		""
+		"Don't stand behind it."
+	]
+	quest.3DC67CEDD45B5F00.quest_subtitle: "Push from anywhere"
+	quest.3DC67CEDD45B5F00.title: "Coal rockets"
 	quest.3DD0B96988EE849E.quest_desc: [
 		"Put a control rod right beside the fuel, as tall as the fuel, and leave it there for good. In the smallest vessel it goes in the middle, where it touches all four."
 		""
@@ -3992,6 +4307,11 @@
 	]
 	quest.3F75A4070996E727.quest_subtitle: "Two scanners, either one works"
 	quest.3F75A4070996E727.title: "Find some oil"
+	quest.3F7D0AF42050257B.quest_desc: [
+		"Right-click a mount with a tire to fit it. Redstone on top of a mount is the brake, and redstone from the side steers that wheel."
+	]
+	quest.3F7D0AF42050257B.quest_subtitle: "Mounts take power from behind"
+	quest.3F7D0AF42050257B.title: "Wheels"
 	quest.3F7D68600403F7C2.quest_desc: [
 		"Five certus dust and four glass make four. Two go in the storage cell, three in the terminal's screen and four in the thing that powers it all."
 		""
@@ -4139,6 +4459,7 @@
 	task.150D1BF48F3F86AC.title: "Any one of these"
 	task.15415E89642573C7.title: "Look at a port you've placed"
 	task.1587C747F0CF2464.title: "Any one of these"
+	task.15AD28834E69B000.title: "Mine floats and the inside is dry"
 	task.1605FFCF1A7F7776.title: "Any one of these"
 	task.163B47EBFE847BA0.title: "Survey all of Mercury"
 	task.16564CCAC21D9C1F.title: "Any one of these"
@@ -4146,8 +4467,10 @@
 	task.16B7EC28BD08A7B2.title: "Sit through a meteor shower"
 	task.16CB48BF76379E8C.title: "Got it"
 	task.171106E6A9903877.title: "Any one of these"
+	task.1788493183957B36.title: "Any one of these"
 	task.17AAD0598EDB8A8B.title: "Have a fusion reactor burning nearby"
 	task.17CD6D18CA957A0C.title: "The swarm is at 25%"
+	task.1803F1CC9E967D8F.title: "Fill a balloon with hot air"
 	task.189FB7E9FCF81909.title: "Survey all of Mars"
 	task.18CD41DF99016A26.title: "Place some crafters and power them"
 	task.18D54AC9CAAA4BB2.title: "Open a buried crate"
@@ -4156,16 +4479,19 @@
 	task.198249FCADE2C503.title: "Place two crushing wheels and power them"
 	task.198FDDA311FCE123.title: "Fixed it"
 	task.1997BB86A30A01C5.title: "Better"
+	task.19C3A3F25B60500D.title: "It has guns on it now"
 	task.19D8F6FB462788A4.title: "Tritium's coming out"
 	task.1A0D8149EA01F08C.title: "Fill half the order"
 	task.1A22CDA00D6C6CA5.title: "Place a deployer and power it"
 	task.1A80DA7DFFBCC7D9.title: "Any one of these"
+	task.1AB5040FD714E5A7.title: "Dock two Docking Connectors"
 	task.1ACB0FA0EFE57413.title: "Look at an activator"
 	task.1AEE49EFD888C34D.title: "The steam loop goes all the way round"
 	task.1B1C12B7F0714C04.title: "Make a water wheel turn"
 	task.1BC0BA34DA5EA3B2.title: "See something strange"
 	task.1BCC40497F280DAF.title: "Okay"
 	task.1C24E1F9FFC47833.title: "Look at a control rod next to the fuel"
+	task.1C25FA8505ECDFC8.title: "The cargo plane is flying"
 	task.1C37CCED31497B33.title: "Look at your blast furnace"
 	task.1C453DDF57D23861.title: "It was nine"
 	task.1C4CC51A22B4B06D.title: "Cold water goes through the condensers"
@@ -4176,6 +4502,7 @@
 	task.1CC759CB234875AE.title: "Look at your air intakes"
 	task.1CC7920F61D89C58.title: "Beat all three of Halden's numbers at once"
 	task.1CEF50C44B77B5A8.title: "Any one of these"
+	task.1CFB237C15379829.title: "I took off straight up and landed the same way"
 	task.1D037EBDFD31BEB9.title: "Look at a casting basin"
 	task.1D23E4B445A98876.title: "Any Steel Ingot"
 	task.1D366A6286F3DE57.title: "Any one of these"
@@ -4232,6 +4559,7 @@
 	task.35AB07522E532AF6.title: "Any one of these"
 	task.35F4F7D2DD8D93A1.title: "Got it"
 	task.363BB2ACD87F48FB.title: "Any one of these"
+	task.3645CD208B6C67E1.title: "Any one of these"
 	task.366468D5325DBC99.title: "Any Concrete"
 	task.367186FF5FA4A344.title: "Any one of these"
 	task.367EE5EC1C32FCAA.title: "Okay"
@@ -4272,6 +4600,7 @@
 	task.3DD83AA17B89DD9B.title: "Get the Doorbell working"
 	task.3DE2DAD9F39016F0.title: "Survey all of the Moon"
 	task.3E384760D94A355F.title: "Fill half the order"
+	task.3E407F73248D1649.title: "Spin up a Propeller Bearing"
 	task.3E4698B28DFD3E89.title: "I've backed up my world"
 	task.3E6D90F68ED7E586.title: "Be nearby when a reactor lights up"
 	task.3E9D88C9B59392C3.title: "Look at your separator"
@@ -4279,6 +4608,7 @@
 	task.3EC331B7FAC7FDB5.title: "Mix something in the mixer"
 	task.3ECDA84071F4381C.title: "Okay"
 	task.3EFEF1F00F7FE0CC.title: "Any one of these"
+	task.3F56291516BF3198.title: "Set Levitite Blend into Levitite"
 	task.3F8E00433BA8B492.title: "Look at a coke oven you've placed"
 	task.3FCC424BC6295145.title: "Got it"
 	task.3FDD12D3A91BCA77.title: "Breed a culture"

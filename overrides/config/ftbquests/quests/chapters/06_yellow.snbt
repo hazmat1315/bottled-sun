@@ -304,7 +304,7 @@
 		}
 		{
 			id: "3D76521946A6DA6E"
-			x: 0.0d
+			x: 1.69d
 			y: -0.81d
 			dependencies: [
 				"1DEE55D648E6B13F"
@@ -335,7 +335,7 @@
 		}
 		{
 			id: "11E2FD5964BF894F"
-			x: 1.69d
+			x: 3.38d
 			y: -0.81d
 			dependencies: [
 				"3D76521946A6DA6E"
@@ -399,7 +399,7 @@
 		{
 			id: "3251B532927E8F84"
 			x: 3.38d
-			y: -0.81d
+			y: 0.81d
 			dependencies: [
 				"11E2FD5964BF894F"
 				"3F08A7134716C590"
@@ -439,7 +439,7 @@
 		}
 		{
 			id: "31929340AB933626"
-			x: 3.38d
+			x: 1.69d
 			y: 0.81d
 			dependencies: [
 				"3251B532927E8F84"
@@ -472,7 +472,7 @@
 		}
 		{
 			id: "1B8C729DD30AE2E4"
-			x: 5.07d
+			x: 0.0d
 			y: 0.81d
 			dependencies: [
 				"31929340AB933626"
@@ -513,8 +513,8 @@
 		}
 		{
 			id: "33C134464530754C"
-			x: 5.07d
-			y: 2.44d
+			x: -1.69d
+			y: -0.81d
 			dependencies: [
 				"1B8C729DD30AE2E4"
 			]
@@ -562,7 +562,7 @@
 		{
 			id: "36148A976923DA8B"
 			x: 1.69d
-			y: 0.81d
+			y: 2.44d
 			dependencies: [
 				"31929340AB933626"
 			]
@@ -590,8 +590,8 @@
 		}
 		{
 			id: "1E42613CB08A3349"
-			x: 3.38d
-			y: 2.44d
+			x: -3.38d
+			y: -0.81d
 			dependencies: [
 				"33C134464530754C"
 			]
@@ -621,8 +621,8 @@
 		}
 		{
 			id: "123EA27247156586"
-			x: 1.69d
-			y: 2.44d
+			x: -3.38d
+			y: 0.81d
 			dependencies: [
 				"1E42613CB08A3349"
 			]
@@ -652,7 +652,7 @@
 		}
 		{
 			id: "11A597F907BAEA89"
-			x: -1.69d
+			x: 0.0d
 			y: -0.81d
 			dependencies: [
 				"1DEE55D648E6B13F"
@@ -684,7 +684,7 @@
 		}
 		{
 			id: "3DD5F72D99F1A463"
-			x: 0.0d
+			x: -1.69d
 			y: 0.81d
 			dependencies: [
 				"123EA27247156586"
@@ -858,8 +858,8 @@
 		}
 		{
 			id: "1443C988D2BD6764"
-			x: -3.38d
-			y: 0.81d
+			x: -5.07d
+			y: 2.44d
 			dependencies: [
 				"1001BF79D6925575"
 			]
@@ -905,7 +905,7 @@
 		{
 			id: "16A324CD10961041"
 			x: -5.07d
-			y: 2.44d
+			y: 0.81d
 			dependencies: [
 				"1443C988D2BD6764"
 			]
@@ -939,6 +939,37 @@
 					id: "1C06739DB065B91C"
 					type: "xp"
 					xp: 200
+				}
+			]
+		}
+		{
+			id: "3C8002782B963608"
+			x: 3.38d
+			y: 2.44d
+			dependencies: [
+				"146763CD068FBDD2"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "14DA26088341859E"
+					type: "item"
+					item: {
+						count: 1
+						id: "createpropulsion:ion_thruster"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3C640652C616754B"
+					type: "item"
+					item: {
+						count: 1
+						id: "createpropulsion:cable"
+					}
+					count: 8
 				}
 			]
 		}

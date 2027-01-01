@@ -1,0 +1,146 @@
+=== air | Airships and Cars | Build it from blocks, then fly it
+--- af_start | Physics Assembler | Makes your build move
+Glue some blocks together, put this on them, and the whole thing comes loose and obeys gravity. That's how you make airships, cars and cranes.
+Hold right-click on its lever and push the mouse &bup&r until the lever reaches the top, then let go. Pull it down to turn everything back into blocks, which only works when it's nearly still and not in mid air.
+--- af_print | Blueprints | Six ships to start from
+The pack comes with &bstarter_balloon&r, &bstarter_airship&r, &bstarter_car&r, &bstarter_sub&r, &bstarter_cargo_plane&r and &bstarter_jet&r. Put an Empty Schematic in the table, pick one from the list and take it out.
+Right-click the ground with it and you get a see-through copy to build over. A &bSchematicannon&r will build it for you if you give it the blocks and some gunpowder.
+Change them as much as you like.
+--- af_glue | Honey Glue | Glue a whole ship in two clicks
+Click one corner, then the opposite corner, and every block in the box sticks together. Take in everything from the bottom of the hull to the top of the balloon.
+Keep the box off the ground, or a piece of the ground comes with you. If you have super glue already, this is super glue and an iron sheet.
+--- af_env | Envelope | The balloon part
+It's wool and sticks. Leave the bottom of the balloon open and close everything else, because one gap lets the hot air out.
+Right-click it with dye to paint it. The starter balloon needs 133 and the airship needs 253.
+--- af_burn | Hot Air Burner | Runs on redstone, not fuel
+It goes under the opening. Put an &bAnalog Lever&r next to it: more power is more hot air.
+The number on the front is the most air it makes. Set it to about what your balloon holds, or the top half of the lever does nothing.
+--- af_up | Take off | Right-click up, sneak and right-click down
+Stand on board and click the lever up a few notches. It takes a few seconds to fill, then you're flying.
+Air gets thinner as you go up, so every notch has a height where the balloon stops by itself. The starter one tops out around &b230&r.
+You land slowly if you take it down a notch at a time. This balloon goes up and down and nowhere else.
+@ Fill a balloon with hot air
+--- af_rope | Ropes | Lifting and towing
+Put a winch on one thing and a connector on another, and join them with a Rope Coupling. Turn the winch to pull the rope in. It reaches 40 blocks.
+Hang a platform off an airship and you can pick things up without landing.
+--- af_eng | Portable Engine | Burns whatever a furnace burns
+Right-click it with coal and the shaft turns at &b32 RPM&r. One engine has power to spare for a few propellers.
+You need an Andesite Core for a pair.
+--- af_prop | Propeller Bearing | Pushes when it spins
+Put sails on the front of it and turn it. More sails push harder. If you go backwards, wrench it.
+Propellers push three times as hard in this pack as they usually do, so a design you find online will be quicker here.
+--- af_ship | Your first airship | About 6 blocks a second
+Pull both engine levers before you assemble it, so the propellers are stopped. Then put coal in the engines, climb with the middle lever and let both engine levers go.
+To turn left, stop the left engine. To turn right, stop the right one.
+&cFloor the height lever in a hurry and you come down hard.&r
+@ Spin up a Propeller Bearing
+--- af_keel | Keeping it level | Put the heavy blocks at the bottom
+If the nose tips up when you speed up, the bottom is too light. Stone is heavy, planks are light, and fences and envelope weigh next to nothing. The starter airship has 38 stone under its deck for this.
+Right-click a ship with a Contraption Diagram and it draws every force on it.
+--- af_steer | A proper steering wheel | Hold it and move the mouse
+It turns a shaft as far as you turn the wheel. Connect it to a &bSwivel Bearing&r with symmetric sails on it and you've got a rudder.
+Rudders only work when you're moving.
+--- af_keys | Flying from the keyboard | A typewriter full of redstone links
+Bind keys to redstone links and the ship answers to your keyboard. Sneak and right-click it to set the keys, then right-click to take over and again to stop.
+--- af_dock | Docking | Load a ship without carrying anything
+Put one on the ship and one on the ground, power both, and bring them together. They line themselves up and lock.
+Items, fluids and power all go through. Use a funnel or a pump on each side.
+@ Dock two Docking Connectors
+--- af_nav | Navigation Table | Points at where you're going
+Give it a compass or a map and it puts out redstone on the side that faces your target. Wire that to your engines and it can steer itself.
+--- af_wheel | Wheels | Mounts take power from behind
+Right-click a mount with a tire to fit it. Redstone on top of a mount is the brake, and redstone from the side steers that wheel.
+--- af_car | Your first car | About 8 blocks a second
+Build &bstarter_car&r, fit the tires and put coal in the engine. Let the back lever go and it drives off, so be sitting in it.
+The two levers on the front wheels are brakes. Pull the left one to turn left.
+If a car pulls to one side, that side is heavier.
+--- af_bore | A drill you can drive | Cuts a tunnel its own size
+Put Rock Cutting Wheels on the front of a Borehead Bearing and a vault on the drill for what it digs up. Get it against a wall and it eats its way in.
+More blocks at once is slower. Empty it from the bearing, or it stops when the vault's full.
+--- af_heli | Helicopters | Blades that stay level
+A normal propeller pointing up tips you over. This one keeps its blades level while the ship leans under them, so you don't need a balloon.
+--- af_gun | Potatoes at altitude | And bigger things
+Turn it to charge it, then give it redstone. It fires anything a Potato Cannon does, and hoppers can feed it.
+Big Cannons work on ships too. They kick, so a small ship goes backwards.
+--- af_lev | Levitite | Stone that floats
+Crush end stone, mix it with infused alloy and water, pour it out and touch it with a torch. The whole puddle sets, and it pulls up whatever it's attached to.
+&cOnce it's set you can't pick it up again&r, so pour it where you want it.
+It holds a ship up but it won't lift it. You still need something to push you higher.
+@ Set Levitite Blend into Levitite
+--- af_where | Flying somewhere else | It depends on the air
+No air, no lift: balloons, propellers and wings do nothing on the &bMoon&r, on &bMercury&r, in orbit or in the &bLong Dark&r, and next to nothing on &bMars&r. Rockets don't care.
+The &bCrater&r has half the air and a third of the weight. The &bUnderworks&r is hot and thin, so bring a bigger balloon. The &bSmall&r has thick air and everything's light.
+In the &bDeep&r you need a sub. Your own works if it's sealed and there's a &bHabitat Core&r on board to hold the pressure.
+--- af_sub | Your own submarine | Glass and metal hang in the water
+Most blocks weigh the same as the water they push out of the way, so a hull of copper and glass stays where you leave it. Stone sinks and wood floats. Use those to trim it.
+Seal it and shut the hatch, and it's dry inside even under water. A gap leaks, and so does anything water can sit in, like a bare shaft through the wall.
+Build &bstarter_sub&r above the water and let it drop in. The levers wash off if you build it wet.
+--- af_gyro | Gyroscope | Keeps you level
+Put it anywhere on the ship and turn it. It pushes back whenever the ship tips, so you can get away with a lopsided build.
+Faster is stronger, up to &b128 RPM&r. A big ship wants more than one.
+--- af_cargo | The cargo plane | Wings only work when you're moving
+Build &bstarter_cargo_plane&r on flat ground with about 60 blocks clear in front. Fit the tires, fill the 3 engines with coal, and have both front levers on while you assemble it, because that stops the propellers.
+Turn both levers off and it rolls, then lifts. It climbs until the air's too thin and stays there. It does about 24 blocks a second.
+Left engine off turns left, right engine off turns right. Both off and it glides down level.
+Keep propellers a block away from the wings, or they'll take the wings with them.
+--- af_desk | A cockpit | Joystick, pedals and a throttle
+Click control modules onto a Control Desk, then sneak and right-click it to choose keys and redstone link frequencies. Right-click to take over and press Escape to let go.
+The cargo plane listens on &bwhite wool&r for the left engine and &bred wool&r for the right.
+--- af_rocket | Coal rockets | Push from anywhere
+Put a barrel of coal behind one, open its hatch with a wrench and give it redstone. Each lump burns for 10 seconds, and &cyou can't stop it until that lump's gone&r.
+The little RCS nozzles only need redstone. They turn you.
+Don't stand behind it.
+--- af_jet | The jump jet | 50 blocks a second
+Build &bstarter_jet&r. Put coal in the 4 barrels and the engine, fit the tires and assemble it.
+&cLift first.&r Flip the lever behind your left shoulder and wait until you're a few blocks up. Then push the front lever, and turn the lift off once you're moving.
+The two levers beside you turn it. To land, turn the front one off, turn lift on and let it settle.
+If you hit both on the ground it trips over its own wheels.
+--- af_fighter | Make it a fighter | Guns go anywhere
+An autocannon under the nose, or a Mounted Potato Cannon if you're still poor. Put them in pairs, one each side, so the kick doesn't turn you.
+Guns are heavy. If the nose drops, move the wing forward a block.
+--- af_thr | Real jets | Kerosene, diesel or petrol
+These burn whatever your refinery makes. Petrol pushes hardest and diesel lasts longest. Pump it into the back.
+8 in a cube or 27 in a cube join into one big engine that pushes more and burns less. Liquid Vector Thrusters do the same and can swivel.
+--- af_ion | Ion thrusters | Electric, and they work in space
+No fuel, only FE. They work where there's no air at all, so this is how you move something on the Moon.
+--- af_vcore | Vector Core | Stops a thruster twisting you
+Click it into a thruster and the push always goes through the middle of the ship, wherever the thruster is. It wears out. A Gyroscopic Mechanism fixes it.
+
+=== gears | 1. First Gears | Water wheels, presses and your first belt
+--- m_balloon | Build something that flies | A hot air balloon, if you have the wool
+You can have a balloon in the air before your first Core. It's all wool, sticks and iron. The &bAirships and Cars&r book takes you through it.
+=== brass | 2. Brass and Bytes | A trip to the Nether, brass, and a storage network
+--- m_airship | Go somewhere in it | Brass makes it steer
+Two engines, two propellers and a balloon make an airship. It beats walking to the Nether portal. See &bAirships and Cars&r.
+--- m_cargo | Cargo plane | A gyroscope makes planes easy
+It's the quickest way to shift a lot of stuff this early. &bAirships and Cars&r has the blueprint.
+=== deep | 3. The Deep Dig | Drills that never run out, and steam
+--- m_bore | A drill you can drive | When you need a tunnel
+The drilling machine sits still. This one goes on the front of a vehicle and cuts a tunnel as it drives. See &bAirships and Cars&r.
+=== steel | 4. Heavy Industry | Coke, blast furnaces and steel
+--- m_heli | Helicopter blades | No balloon needed
+Steel makes blades that stay level by themselves. It's much smaller than an airship, and it parks on a roof.
+--- m_jet | Coal rockets | For a jump jet
+Steel casings let rockets burn coal without melting. Four of them and a small wing make a jet that takes off straight up. See &bAirships and Cars&r.
+=== oil | 5. Oil and Silicon | Pumpjacks, plastic and circuit boards
+--- m_tanker | Oil by air | Instead of a mile of pipe
+Your oil is probably a long way from home. Put tanks on an airship and a Docking Connector at each end, and fly it back.
+--- m_thr | Jet engines | Somewhere to put the petrol
+They run on diesel, petrol or kerosene, so you've already got the fuel.
+--- m_laser | Lasers | Etch circuit boards without acid
+Turn an Optical Source and it makes a beam. Mirrors bend it. Point it at a Beam Focuser over a belt and it can etch coated circuit boards, and later cut wafers with less waste than a saw.
+How fast you turn it decides what kind of beam you get, and JEI shows which one a recipe wants. &cThe fastest one hurts.&r
+=== yellow | 6. Yellowcake | Uranium, and how not to get sick from it
+--- m_ion | Ion thruster | Runs on electricity
+Cargo ships that never need fuel, and the only sensible engine where there's no air. See &bAirships and Cars&r.
+=== physics | 8. New Physics | Mekanism, polonium and lasers
+--- m_lev | Levitite | Stone that floats
+Infused alloy and crushed end stone make a rock that doesn't fall. See &bAirships and Cars&r.
+=== logi | Moving Things | Parcels, trains, storage and computers
+--- l_jar | Fluids in jars | Parcels, for liquids
+A Bottler on a tank fills jars, and they travel with your parcels on the same chains. Fluid gauges keep a tank topped up or send fluid to a recipe.
+--- l_gauges | Smarter gauges | For when one gauge isn't enough
+A &bPassive Gauge&r only makes a part when something else needs it, so long lines don't fill up. An &bOverflow Gauge&r bins the extra.
+There are also ones for counting and logic, if you like wiring.
+--- l_pattern | Repeating blueprints | One piece of wall, 200 times
+Copy a section with this and it repeats as you drag it. Put it on a train or a gantry and it'll build a bridge as it goes.

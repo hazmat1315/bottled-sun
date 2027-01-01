@@ -1,11 +1,11 @@
 // For people without the client jars that build.sh wants. Run: gradle build (Gradle 8.8 or newer)
-// The jar lands in build/libs/haldensub-1.1.0.jar
+// The jar lands in build/libs/haldensub-1.2.0.jar
 plugins {
     id 'java-library'
     id 'net.neoforged.moddev' version '2.0.107'
 }
 
-version = '1.1.0'
+version = '1.2.0'
 group = 'works.halden'
 base { archivesName = 'haldensub' }
 
@@ -20,3 +20,6 @@ neoForge {
         server { server(); programArgument '--nogui' }
     }
 }
+
+// Sable, to compile DryHull: put sable-neoforge-1.21.1-2.0.7.jar and the jars from its META-INF/jarjar folder in libs/
+dependencies { compileOnly fileTree(dir: 'libs', include: '*.jar') }

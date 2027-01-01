@@ -4,12 +4,13 @@ A Minecraft 1.21.1 NeoForge factory modpack. Start with a wooden water wheel, pu
 
 ![The particle collider](docs/collider.png)
 
-- Thirteen chapters, 583 quests and four difficulties, picked from the title screen
+- Thirteen chapters, 629 quests and four difficulties, picked from the title screen
 - Combat can be switched off completely, also from the title screen
 - A big Overworld: Terralith and Biomes O' Plenty on Tectonic's mountains and valleys, and you start on level ground near water
-- Create, TFMG, Create: Split the Atom, Applied Energistics 2, Mekanism, Northstar, Ballistix, ComputerCraft and more
+- Create, Create Aeronautics, TFMG, Create: Split the Atom, Applied Energistics 2, Mekanism, Northstar, Ballistix, ComputerCraft and more
 - Factory orders: every Core after the first needs a seal that only a real production line can earn
 - Our own places: the Underworks, the Deep, the Crater, the Small, the Long Dark, and thirteen wrecks and stations in space
+- Ships made of blocks: airships, cars, submarines, cargo planes and jets, with six blueprints
 - Our own machines: a particle collider up to 95 blocks across, submarines and ships, chip design, living computers, and a replay of your whole factory
 
 | | |
@@ -30,7 +31,7 @@ You need Python 3.11 or newer and Node.js (used by the build checks).
 ```
 python3 fetch_mods.py     # downloads the mods, about 400 MB
 python3 book/build.py     # rebuilds the quest book
-python3 package.py        # makes dist/Bottled-Sun-2.3.0.zip
+python3 package.py        # makes dist/Bottled-Sun-2.4.0.zip
 ```
 
 ## What is where
@@ -42,12 +43,13 @@ python3 package.py        # makes dist/Bottled-Sun-2.3.0.zip
 | `overrides/kubejs/client_scripts` | Title screen buttons and the on-screen display |
 | `overrides/kubejs/data` | Our dimensions, biomes, structures and loot |
 | `overrides/config` | Mod settings, default controls and the built quest book |
-| `overrides/mods` | Our own four mods, built from `java/` |
+| `halden/` | Our own four mods, built from `java/`. `tools/bundle.py` packs them into `overrides/mods/haldenworks-1.0.0.jar` |
 | `java/` | Source of those mods: `vehicles`, `collider`, `ponder`, `replay` |
 | `book/` | The quest book source. Later files override earlier ones, and `ch_z.py` has the last word |
+| `ships/` | The six blueprints, written as code, and the physics test that flies them |
 | `tools/` | Art and world generators, the no-skip checker, and cost and pacing tools. Run them from the main folder |
 | `data/` | Item lists and chapter tiers that the quest builder checks against |
-| `curseforge/` | Page text, pictures and upload steps |
+| `curseforge/`, `curseforge-mod/` | Page text, pictures and upload steps, for the pack and for our own mod |
 
 Edit quests in `book/`, not in `overrides/config/ftbquests`, because the build replaces that folder. The same goes for structures, which come from `tools/worlds.py`, `space2.py`, `longdark.py` and `small.py`.
 

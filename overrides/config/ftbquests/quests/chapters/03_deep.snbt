@@ -13,7 +13,7 @@
 	quests: [
 		{
 			id: "1E570FC3776F388A"
-			x: -4.23d
+			x: -5.07d
 			y: -2.44d
 			dependencies: [
 				"3AB80B82A17D312E"
@@ -43,7 +43,7 @@
 		}
 		{
 			id: "178BB5C6D8BBF5F1"
-			x: -2.54d
+			x: -3.38d
 			y: -2.44d
 			dependencies: [
 				"1E570FC3776F388A"
@@ -74,7 +74,7 @@
 		}
 		{
 			id: "145D5E994BCF10E0"
-			x: -2.54d
+			x: -3.38d
 			y: -0.81d
 			dependencies: [
 				"1E570FC3776F388A"
@@ -138,7 +138,7 @@
 		}
 		{
 			id: "1EC07841F9185913"
-			x: -0.85d
+			x: -1.69d
 			y: -2.44d
 			dependencies: [
 				"178BB5C6D8BBF5F1"
@@ -187,7 +187,7 @@
 		}
 		{
 			id: "1EA5BCD3BAD12CF1"
-			x: 0.85d
+			x: 1.69d
 			y: -2.44d
 			dependencies: [
 				"1EC07841F9185913"
@@ -230,7 +230,7 @@
 		}
 		{
 			id: "36526A295BB787AB"
-			x: 2.54d
+			x: 3.38d
 			y: -2.44d
 			dependencies: [
 				"1EA5BCD3BAD12CF1"
@@ -262,7 +262,7 @@
 		}
 		{
 			id: "192C75F7D7BF38A4"
-			x: 0.85d
+			x: 0.0d
 			y: -0.81d
 			dependencies: [
 				"1EA5BCD3BAD12CF1"
@@ -304,7 +304,7 @@
 		}
 		{
 			id: "324C61D554E959F8"
-			x: -4.23d
+			x: -5.07d
 			y: -0.81d
 			dependencies: [
 				"1E570FC3776F388A"
@@ -353,7 +353,7 @@
 		}
 		{
 			id: "3CE89E4E85B4251E"
-			x: -2.54d
+			x: -3.38d
 			y: 0.81d
 			dependencies: [
 				"324C61D554E959F8"
@@ -399,7 +399,7 @@
 		}
 		{
 			id: "1B30D9CFCC8CA15A"
-			x: -0.85d
+			x: -1.69d
 			y: 0.81d
 			dependencies: [
 				"3CE89E4E85B4251E"
@@ -444,7 +444,7 @@
 		}
 		{
 			id: "300DD83667AC0E15"
-			x: -4.23d
+			x: -5.07d
 			y: 0.81d
 			dependencies: [
 				"3CE89E4E85B4251E"
@@ -484,7 +484,7 @@
 		}
 		{
 			id: "1A44BFD5DD217392"
-			x: 2.54d
+			x: 1.69d
 			y: -0.81d
 			dependencies: [
 				"1EA5BCD3BAD12CF1"
@@ -523,8 +523,8 @@
 		}
 		{
 			id: "1F149802AC954DEA"
-			x: 4.23d
-			y: -2.44d
+			x: 5.07d
+			y: -0.81d
 			dependencies: [
 				"36526A295BB787AB"
 			]
@@ -562,7 +562,7 @@
 		}
 		{
 			id: "36CF630FC7A58F7A"
-			x: 4.23d
+			x: 3.38d
 			y: -0.81d
 			dependencies: [
 				"1F149802AC954DEA"
@@ -593,8 +593,8 @@
 		}
 		{
 			id: "348FCB71FD6AE2E8"
-			x: -0.85d
-			y: -0.81d
+			x: 0.0d
+			y: 0.81d
 			dependencies: [
 				"192C75F7D7BF38A4"
 			]
@@ -625,7 +625,7 @@
 		}
 		{
 			id: "133970BA2064CB8B"
-			x: 4.23d
+			x: 5.07d
 			y: 0.81d
 			dependencies: [
 				"36CF630FC7A58F7A"
@@ -673,7 +673,7 @@
 		}
 		{
 			id: "3CD4745B6DDDF1A3"
-			x: 0.85d
+			x: 1.69d
 			y: 0.81d
 			dependencies: [
 				"192C75F7D7BF38A4"
@@ -705,7 +705,7 @@
 		}
 		{
 			id: "16548E4110B4FD47"
-			x: 2.54d
+			x: 3.38d
 			y: 0.81d
 			dependencies: [
 				"1A44BFD5DD217392"
@@ -770,7 +770,7 @@
 		}
 		{
 			id: "3399561B51E88A8B"
-			x: 2.54d
+			x: 1.69d
 			y: 2.44d
 			dependencies: [
 				"16548E4110B4FD47"
@@ -806,7 +806,7 @@
 		}
 		{
 			id: "18BF028EAC3A9F2A"
-			x: 0.85d
+			x: 0.0d
 			y: 2.44d
 			dependencies: [
 				"3399561B51E88A8B"
@@ -846,7 +846,7 @@
 		}
 		{
 			id: "1DECE599DB76EDE0"
-			x: -0.85d
+			x: -1.69d
 			y: 2.44d
 			dependencies: [
 				"18BF028EAC3A9F2A"
@@ -887,7 +887,7 @@
 		}
 		{
 			id: "16625924EE76BCA0"
-			x: -2.54d
+			x: -3.38d
 			y: 2.44d
 			dependencies: [
 				"1DECE599DB76EDE0"
@@ -933,7 +933,7 @@
 		}
 		{
 			id: "114A429E84DF4828"
-			x: -4.23d
+			x: -5.07d
 			y: 2.44d
 			dependencies: [
 				"16625924EE76BCA0"
@@ -968,6 +968,37 @@
 					id: "3462F2279EBA7A74"
 					type: "xp"
 					xp: 200
+				}
+			]
+		}
+		{
+			id: "38353523A1A4FCB3"
+			x: -1.69d
+			y: -0.81d
+			dependencies: [
+				"1EC07841F9185913"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "3C476E7D815BB433"
+					type: "item"
+					item: {
+						count: 1
+						id: "offroad:borehead_bearing"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1013A304689F794A"
+					type: "item"
+					item: {
+						count: 1
+						id: "offroad:rockcutting_wheel"
+					}
+					count: 2
 				}
 			]
 		}
