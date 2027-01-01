@@ -1,0 +1,9 @@
+{
+  "dimension": "bottledsun:crater",
+  "base_gravity": [
+    0.0,
+    -3.9,
+    0.0
+  ],
+  "base_pressure": 0.5
+}

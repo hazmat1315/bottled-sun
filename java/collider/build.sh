@@ -2,14 +2,14 @@
 # Builds Halden Collider with plain javac against the jars of an installed NeoForge 21.1.269 client.
 # Needs a Java 21 JDK. Settings, all optional:
 #   HALDENCOLLIDER_LIBS  folder with the client's libraries (default: ../client/libraries)
-#   HALDENCOLLIDER_OUT   jar to write (default: ../overrides/mods/haldencollider-1.0.0.jar)
+#   HALDENCOLLIDER_OUT   jar to write (default: ../halden/haldencollider-1.0.0.jar)
 #   JAVAC, JAR      the tools to use
 #   HALDENCOLLIDER_JEI   the JEI jar, only needed to compile the recipe page (default: the one in ../mods)
 set -euo pipefail
 MOD="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PACK="$(dirname "$(dirname "$MOD")")"
 LIBS="${HALDENCOLLIDER_LIBS:-$PACK/client/libraries}"
-OUT="${HALDENCOLLIDER_OUT:-$PACK/overrides/mods/haldencollider-1.0.0.jar}"
+OUT="${HALDENCOLLIDER_OUT:-$PACK/halden/haldencollider-1.0.0.jar}"
 JEI="${HALDENCOLLIDER_JEI:-$(find "$PACK/mods" "$PACK/overrides/mods" -name 'jei-*.jar' 2>/dev/null | head -1)}"
 JAVAC="${JAVAC:-javac}"; JAR="${JAR:-jar}"
 [ -d "$LIBS/net/neoforged/neoforge" ] || { echo "No NeoForge jars in $LIBS (set HALDENCOLLIDER_LIBS)" >&2; exit 1; }

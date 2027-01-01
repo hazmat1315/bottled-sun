@@ -654,7 +654,7 @@
 		}
 		{
 			id: "1FECEBC53F41A258"
-			x: 3.38d
+			x: 5.07d
 			y: 1.62d
 			dependencies: [
 				"34CFE4A49558A657"
@@ -687,7 +687,7 @@
 		}
 		{
 			id: "12AFC2D7658D69AC"
-			x: 1.69d
+			x: 3.38d
 			y: 1.62d
 			dependencies: [
 				"111C52AF4DDBA497"
@@ -746,8 +746,8 @@
 		}
 		{
 			id: "3CE36A290B425481"
-			x: -1.69d
-			y: 1.62d
+			x: 0.0d
+			y: 0.0d
 			dependencies: [
 				"3D28A81DDC6DFB30"
 				"358A5F2E55E144F2"
@@ -788,8 +788,8 @@
 		}
 		{
 			id: "18E4FF402A516245"
-			x: -3.38d
-			y: 3.25d
+			x: -1.69d
+			y: 1.62d
 			dependencies: [
 				"39D8EA6DECE43491"
 				"3CE36A290B425481"
@@ -829,8 +829,8 @@
 		}
 		{
 			id: "19A16CA3D6A9FC57"
-			x: 0.0d
-			y: 0.0d
+			x: 1.69d
+			y: 1.62d
 			dependencies: [
 				"3D28A81DDC6DFB30"
 			]
@@ -859,8 +859,8 @@
 		}
 		{
 			id: "1127EE5F18B2CFF1"
-			x: 0.0d
-			y: 1.62d
+			x: 3.38d
+			y: 3.25d
 			dependencies: [
 				"12AFC2D7658D69AC"
 			]
@@ -889,8 +889,8 @@
 		}
 		{
 			id: "32435989F1C6297A"
-			x: -1.69d
-			y: 3.25d
+			x: 0.0d
+			y: 1.62d
 			dependencies: [
 				"18E4FF402A516245"
 			]
@@ -923,7 +923,7 @@
 		}
 		{
 			id: "39962017AD72F8A5"
-			x: 0.0d
+			x: 1.69d
 			y: 3.25d
 			dependencies: [
 				"12AFC2D7658D69AC"
@@ -996,7 +996,7 @@
 		}
 		{
 			id: "3770EE82366DDFEC"
-			x: 1.69d
+			x: 0.0d
 			y: 3.25d
 			dependencies: [
 				"39962017AD72F8A5"
@@ -1031,7 +1031,7 @@
 		}
 		{
 			id: "3743BFE2A30EBF54"
-			x: 3.38d
+			x: -1.69d
 			y: 3.25d
 			dependencies: [
 				"3770EE82366DDFEC"
@@ -1111,7 +1111,7 @@
 		}
 		{
 			id: "125CF41659266E8A"
-			x: 5.07d
+			x: -3.38d
 			y: 3.25d
 			dependencies: [
 				"3743BFE2A30EBF54"
@@ -1157,8 +1157,8 @@
 		}
 		{
 			id: "1AEF49390877EE0D"
-			x: 5.07d
-			y: 1.62d
+			x: -5.07d
+			y: 3.25d
 			dependencies: [
 				"125CF41659266E8A"
 			]
@@ -1192,6 +1192,37 @@
 					id: "3C35BB842A43B718"
 					type: "xp"
 					xp: 200
+				}
+			]
+		}
+		{
+			id: "3C700C03A6D1B087"
+			x: -5.07d
+			y: -1.62d
+			dependencies: [
+				"340989AF69A689A8"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "10B7DB5229727EB9"
+					type: "item"
+					item: {
+						count: 1
+						id: "aeronautics:levitite_blend_bucket"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "11CA38F5D0940632"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:end_stone"
+					}
+					count: 16
 				}
 			]
 		}

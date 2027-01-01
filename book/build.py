@@ -1,6 +1,6 @@
 import sys,os,json,hashlib,re,random
 HERE=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,HERE); os.chdir(os.path.dirname(HERE))
-import layout,dsl,ch_a,ch_b,ch_c,ch_d,ch_e,ch_f,ch_k,ch_m,ch_z
+import layout,dsl,ch_a,ch_b,ch_c,ch_d,ch_e,ch_f,ch_k,ch_m,ch_air,ch_z
 CH=dsl.CH
 from icons import ICON
 main=[c for c in CH if c["group"]=="main"]; side=[c for c in CH if c["group"]!="main"]

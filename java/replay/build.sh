@@ -2,13 +2,13 @@
 # Builds Halden Works Replay with plain javac against the jars of an installed NeoForge 21.1.269 client.
 # Needs a Java 21 JDK. Settings, all optional:
 #   HALDENREPLAY_LIBS  folder with the client's libraries (default: ../client/libraries)
-#   HALDENREPLAY_OUT   jar to write (default: ../overrides/mods/haldenreplay-1.0.0.jar)
+#   HALDENREPLAY_OUT   jar to write (default: ../halden/haldenreplay-1.0.0.jar)
 #   JAVAC, JAR      the tools to use
 set -euo pipefail
 MOD="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PACK="$(dirname "$(dirname "$MOD")")"
 LIBS="${HALDENREPLAY_LIBS:-$PACK/client/libraries}"
-OUT="${HALDENREPLAY_OUT:-$PACK/overrides/mods/haldenreplay-1.0.0.jar}"
+OUT="${HALDENREPLAY_OUT:-$PACK/halden/haldenreplay-1.0.0.jar}"
 JAVAC="${JAVAC:-javac}"; JAR="${JAR:-jar}"
 [ -d "$LIBS/net/neoforged/neoforge" ] || { echo "No NeoForge jars in $LIBS (set HALDENREPLAY_LIBS)" >&2; exit 1; }
 # the "slim" client jar is the obfuscated original; everything else is wanted

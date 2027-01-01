@@ -1262,5 +1262,93 @@
   "url": "https://mediafilez.forgecdn.net/files/8222/737/Terralith_1.21.x_v2.6.2.jar",
   "size": 2814865,
   "ok": true
+ },
+ {
+  "project": 676721,
+  "file": 9711672,
+  "name": "create-aeronautics-bundled-1.21.1-1.3.3.jar",
+  "url": "https://mediafilez.forgecdn.net/files/9711/672/create-aeronautics-bundled-1.21.1-1.3.3.jar",
+  "size": 33133981,
+  "ok": true
+ },
+ {
+  "project": 1312371,
+  "file": 10459668,
+  "name": "sable-neoforge-1.21.1-2.0.7.jar",
+  "url": "https://mediafilez.forgecdn.net/files/10459/668/sable-neoforge-1.21.1-2.0.7.jar",
+  "size": 13035732,
+  "ok": true
+ },
+ {
+  "project": 1522736,
+  "file": 9949658,
+  "name": "createpropulsion-2.1.jar",
+  "url": "https://mediafilez.forgecdn.net/files/9949/658/createpropulsion-2.1.jar",
+  "size": 2185379,
+  "ok": true
+ },
+ {
+  "project": 1522473,
+  "file": 8743051,
+  "name": "aeroworks-1.5.0.jar",
+  "url": "https://mediafilez.forgecdn.net/files/8743/51/aeroworks-1.5.0.jar",
+  "size": 790152,
+  "ok": true
+ },
+ {
+  "project": 1218807,
+  "file": 10538280,
+  "name": "create_factory_logistics-1.21.1-1.6.2-all.jar",
+  "url": "https://mediafilez.forgecdn.net/files/10538/280/create_factory_logistics-1.21.1-1.6.2-all.jar",
+  "size": 1303128,
+  "ok": true
+ },
+ {
+  "project": 1263228,
+  "file": 10583264,
+  "name": "extra_gauges-2.5.0.jar",
+  "url": "https://mediafilez.forgecdn.net/files/10583/264/extra_gauges-2.5.0.jar",
+  "size": 1341443,
+  "ok": true
+ },
+ {
+  "project": 1516421,
+  "file": 10753766,
+  "name": "deployer-1.5.0.jar",
+  "url": "https://mediafilez.forgecdn.net/files/10753/766/deployer-1.5.0.jar",
+  "size": 2218625,
+  "ok": true
+ },
+ {
+  "project": 1072349,
+  "file": 7155413,
+  "name": "create_pattern_schematics-2.0.10.jar",
+  "url": "https://mediafilez.forgecdn.net/files/7155/413/create_pattern_schematics-2.0.10.jar",
+  "size": 221764,
+  "ok": true
+ },
+ {
+  "project": 1007714,
+  "file": 8036048,
+  "name": "create_optical-0.4.2.jar",
+  "url": "https://mediafilez.forgecdn.net/files/8036/48/create_optical-0.4.2.jar",
+  "size": 8003762,
+  "ok": true
+ },
+ {
+  "project": 1528764,
+  "file": 9733043,
+  "name": "climbable_ropes-2.2.3.jar",
+  "url": "https://mediafilez.forgecdn.net/files/9733/43/climbable_ropes-2.2.3.jar",
+  "size": 104389,
+  "ok": true
+ },
+ {
+  "project": 1300292,
+  "file": 9928627,
+  "name": "smart_bounds-1.1.0.jar",
+  "url": "https://mediafilez.forgecdn.net/files/9928/627/smart_bounds-1.1.0.jar",
+  "size": 132904,
+  "ok": true
  }
 ]

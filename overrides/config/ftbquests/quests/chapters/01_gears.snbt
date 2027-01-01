@@ -102,7 +102,7 @@
 		}
 		{
 			id: "1514EFCFFA66B3E5"
-			x: -1.69d
+			x: 0.0d
 			y: -3.25d
 			dependencies: [
 				"1907E47F12868304"
@@ -151,7 +151,7 @@
 		}
 		{
 			id: "138B6F3C1698A0E4"
-			x: 0.0d
+			x: 1.69d
 			y: -3.25d
 			dependencies: [
 				"1514EFCFFA66B3E5"
@@ -185,7 +185,7 @@
 		}
 		{
 			id: "1BC78E8497578332"
-			x: 1.69d
+			x: 3.38d
 			y: -3.25d
 			dependencies: [
 				"138B6F3C1698A0E4"
@@ -238,7 +238,7 @@
 		}
 		{
 			id: "3DA2451BDF8A240E"
-			x: 0.0d
+			x: 1.69d
 			y: -1.62d
 			dependencies: [
 				"1514EFCFFA66B3E5"
@@ -269,8 +269,8 @@
 		}
 		{
 			id: "1D8A34B95D72AC5B"
-			x: 1.69d
-			y: -1.62d
+			x: 5.07d
+			y: -3.25d
 			dependencies: [
 				"1BC78E8497578332"
 			]
@@ -301,7 +301,7 @@
 		{
 			id: "1571D654CF7ADAA8"
 			x: 3.38d
-			y: -3.25d
+			y: -1.62d
 			dependencies: [
 				"1BC78E8497578332"
 			]
@@ -347,7 +347,7 @@
 		{
 			id: "31EAEE429415B85D"
 			x: 3.38d
-			y: -1.62d
+			y: 0.0d
 			dependencies: [
 				"1571D654CF7ADAA8"
 			]
@@ -385,8 +385,8 @@
 		}
 		{
 			id: "16E3C9B2AEBFF751"
-			x: 1.69d
-			y: 0.0d
+			x: 3.38d
+			y: 1.62d
 			dependencies: [
 				"31EAEE429415B85D"
 			]
@@ -430,8 +430,8 @@
 		}
 		{
 			id: "3FFE550D1E37C46B"
-			x: 0.0d
-			y: 0.0d
+			x: 1.69d
+			y: 1.62d
 			dependencies: [
 				"16E3C9B2AEBFF751"
 			]
@@ -479,8 +479,8 @@
 		}
 		{
 			id: "331858A04E9AD9E9"
-			x: -1.69d
-			y: -1.62d
+			x: 1.69d
+			y: 0.0d
 			dependencies: [
 				"3FFE550D1E37C46B"
 			]
@@ -518,7 +518,7 @@
 		}
 		{
 			id: "3FBCDDA9960A2CB2"
-			x: -3.38d
+			x: 0.0d
 			y: -1.62d
 			dependencies: [
 				"331858A04E9AD9E9"
@@ -564,8 +564,8 @@
 		}
 		{
 			id: "17636E41A657B97C"
-			x: 3.38d
-			y: 0.0d
+			x: 5.07d
+			y: 1.62d
 			dependencies: [
 				"31EAEE429415B85D"
 			]
@@ -633,8 +633,8 @@
 		}
 		{
 			id: "3627E96490FB3583"
-			x: -3.38d
-			y: 0.0d
+			x: -1.69d
+			y: -1.62d
 			dependencies: [
 				"3FBCDDA9960A2CB2"
 			]
@@ -679,8 +679,8 @@
 		}
 		{
 			id: "1935259E7495F34C"
-			x: -3.38d
-			y: 1.62d
+			x: -1.69d
+			y: 0.0d
 			dependencies: [
 				"3627E96490FB3583"
 			]
@@ -725,7 +725,7 @@
 		{
 			id: "3FACBA3B3B7E597F"
 			x: -1.69d
-			y: 3.25d
+			y: 1.62d
 			dependencies: [
 				"1935259E7495F34C"
 			]
@@ -770,8 +770,8 @@
 		}
 		{
 			id: "18F00DB077728607"
-			x: -5.07d
-			y: 1.62d
+			x: 0.0d
+			y: 0.0d
 			dependencies: [
 				"1935259E7495F34C"
 			]
@@ -800,8 +800,8 @@
 		}
 		{
 			id: "382D629A0FCE63C5"
-			x: -5.07d
-			y: 3.25d
+			x: 0.0d
+			y: 1.62d
 			dependencies: [
 				"18F00DB077728607"
 			]
@@ -849,8 +849,8 @@
 		}
 		{
 			id: "1C4B03EB06AC2192"
-			x: -1.69d
-			y: 0.0d
+			x: -3.38d
+			y: -1.62d
 			dependencies: [
 				"3627E96490FB3583"
 			]
@@ -913,8 +913,8 @@
 		}
 		{
 			id: "14673C20CFC9B1E5"
-			x: -1.69d
-			y: 1.62d
+			x: -3.38d
+			y: 0.0d
 			dependencies: [
 				"1935259E7495F34C"
 				"1C4B03EB06AC2192"
@@ -958,8 +958,8 @@
 		}
 		{
 			id: "3DB361C0F6D45F16"
-			x: 0.0d
-			y: 3.25d
+			x: -3.38d
+			y: 1.62d
 			dependencies: [
 				"3FACBA3B3B7E597F"
 				"14673C20CFC9B1E5"
@@ -1009,7 +1009,7 @@
 		}
 		{
 			id: "18A1996C8F21AE00"
-			x: 0.0d
+			x: -5.07d
 			y: 1.62d
 			dependencies: [
 				"14673C20CFC9B1E5"
@@ -1049,8 +1049,8 @@
 		}
 		{
 			id: "358F96EF2EB7A952"
-			x: 1.69d
-			y: 1.62d
+			x: -5.07d
+			y: 3.25d
 			dependencies: [
 				"18A1996C8F21AE00"
 			]
@@ -1101,7 +1101,7 @@
 		}
 		{
 			id: "18C356BBBF27583D"
-			x: 1.69d
+			x: -3.38d
 			y: 3.25d
 			dependencies: [
 				"3DB361C0F6D45F16"
@@ -1139,7 +1139,7 @@
 		}
 		{
 			id: "1CBD76E44811EE1E"
-			x: 3.38d
+			x: -1.69d
 			y: 3.25d
 			dependencies: [
 				"18C356BBBF27583D"
@@ -1185,7 +1185,7 @@
 		}
 		{
 			id: "307AFC66454DFE8D"
-			x: 5.07d
+			x: 0.0d
 			y: 3.25d
 			dependencies: [
 				"1CBD76E44811EE1E"
@@ -1242,8 +1242,8 @@
 		}
 		{
 			id: "11FD2A85E8586906"
-			x: -3.38d
-			y: 3.25d
+			x: -5.07d
+			y: 0.0d
 			dependencies: [
 				"14673C20CFC9B1E5"
 			]
@@ -1268,6 +1268,37 @@
 						id: "bottledsun:works_lamp"
 					}
 					count: 8
+				}
+			]
+		}
+		{
+			id: "16B488F9556B561E"
+			x: 1.69d
+			y: 3.25d
+			dependencies: [
+				"3FFE550D1E37C46B"
+			]
+			optional: true
+			shape: "circle"
+			tasks: [
+				{
+					id: "13B4337F4D19E012"
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:physics_assembler"
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "356921DA8CE153D1"
+					type: "item"
+					item: {
+						count: 1
+						id: "aeronautics:white_envelope"
+					}
+					count: 32
 				}
 			]
 		}

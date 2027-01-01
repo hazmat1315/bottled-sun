@@ -1,3 +1,31 @@
+# 2.4.0
+
+**Back up your world first.** You can carry on with it, but this version adds a physics engine, and worlds don't like going back. Platinum ore only turns up in land you haven't explored yet.
+
+## Build your own ships
+- Create Aeronautics is in. Glue blocks together, put a Physics Assembler on them, and they fly, drive, float or fall over.
+- Six blueprints in the Schematic Table: a balloon, an airship, a car, a submarine, a cargo plane and a jump jet that takes off straight up.
+- A new quest book, Airships and Cars, with 32 quests. The main chapters point at it when something in it is useful.
+- Parts unlock with the chapters: balloons and wheels in 1, engines and planes in 2, a drill you can drive in 3, helicopters and coal rockets in 4, real jet engines in 5, ion thrusters in 6, floating stone in 8.
+- Jets burn the diesel, petrol and kerosene from your refinery. Ion thrusters run on electricity and work in space.
+- Every world flies differently. The Moon has no air, the Crater has little gravity, and the Deep is thick.
+- A submarine you build yourself is dry inside if it's sealed. With a Habitat Core on board it holds the pressure in the Deep too.
+
+## New Create add-ons
+- **Lasers** (Create Optical). Etch circuit boards without acid, and get more chips out of a wafer.
+- **Fluids in jars** (Create Factory Logistics). Send liquids around with your parcels.
+- **Smarter gauges** (Create: Extra Gauges). Make parts only when something needs them, and bin the extra.
+- **Repeating blueprints** (Create: Pattern Schematics), for walls, bridges and long lines.
+- **Cockpits and gyroscopes** (Create: Aeroworks), and ropes you can climb.
+
+## Changed
+- The smog line only shows when there's smog. `/smog hide` gets rid of it, `/smog show` keeps it on.
+- Platinum is a new ore. You need it for ion thrusters that swivel, and for power cables.
+
+## Fixed
+- A crash in Create itself, when something sat dead centre in a moving machine. A rope pulley with a drill quarry could do it, and the world would crash again every time you loaded it.
+- A crash when a cannon shell blew up a flying ship.
+
 # 2.3.0
 
 **Start a new world to get the new land.** An old world still loads, but anything you explore from now on won't line up with what's already there.

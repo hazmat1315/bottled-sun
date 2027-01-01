@@ -8,6 +8,7 @@ LootJS.modifiers(event => {
   let more = (c, id, n) => event.addTableModifier(LootType.CHEST).randomChance(c).addLoot(LootEntry.of(id).setCount(n))
   more(0.18, 'bottledsun:sealed_patent', [1, 1]); more(0.02, 'bottledsun:sunshard', [1, 1])
   more(0.45, 'bottledsun:salvage', [2, 6]); more(0.35, 'bottledsun:works_token', [1, 3]); more(0.3, 'minecraft:amethyst_shard', [3, 8]); more(0.3, 'create:raw_zinc', [4, 12]); more(0.25, 'minecraft:quartz', [4, 10]); more(0.12, 'minecraft:diamond', [1, 2])
+  more(0.06, 'simulated:engine_assembly', [1, 2]); more(0.1, 'aeronautics:white_envelope', [8, 24]); more(0.03, 'aeronautics:aviators_goggles', [1, 1])
   // bunkers were stocked by people who knew something
   let bunk = (c, id, n) => event.addTableModifier(/.*bunker.*/).randomChance(c).addLoot(LootEntry.of(id).setCount(n))
   bunk(0.7, 'minecraft:gunpowder', [4, 12]); bunk(0.5, 'sta:potassium_iodide', [1, 4]); bunk(0.35, 'sta:geiger_counter', [1, 1]); bunk(0.5, 'bottledsun:carbon_filter', [4, 12]); bunk(0.4, 'cgs:paper_cartridge', [8, 24])

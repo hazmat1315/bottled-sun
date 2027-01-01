@@ -2,14 +2,14 @@
 # Builds Halden Works Ponders with plain javac against jars that are already on disk. Never starts the game.
 # Needs a Java 21 JDK, python3 and nbtlib. Settings, all optional:
 #   HALDENPONDER_LIBS  folder with the client's libraries (default: ../client/libraries)
-#   HALDENPONDER_OUT   jar to write (default: ../overrides/mods/haldenponder-1.0.0.jar)
+#   HALDENPONDER_OUT   jar to write (default: ../halden/haldenponder-1.0.0.jar)
 #   JAVAC, JAR         the tools to use
 # Create carries the Ponder library inside itself. It is unpacked into build/libs, which can be deleted at any time.
 set -euo pipefail
 MOD="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PACK="$(dirname "$(dirname "$MOD")")"
 LIBS="${HALDENPONDER_LIBS:-$PACK/client/libraries}"
-OUT="${HALDENPONDER_OUT:-$PACK/overrides/mods/haldenponder-1.0.0.jar}"
+OUT="${HALDENPONDER_OUT:-$PACK/halden/haldenponder-1.0.0.jar}"
 JAVAC="${JAVAC:-javac}"; JAR="${JAR:-jar}"
 [ -d "$LIBS/net/neoforged/neoforge" ] || { echo "No NeoForge jars in $LIBS (set HALDENPONDER_LIBS)" >&2; exit 1; }
 CREATE="$(ls "$PACK"/mods/create-1.21.1-*.jar | head -1)"

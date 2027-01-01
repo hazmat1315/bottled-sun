@@ -31,9 +31,9 @@ NativeEvents.onEvent('net.neoforged.neoforge.client.event.ScreenEvent$Init$Post'
   ev.addListener(c)
 })
 
-NetworkEvents.dataReceived('bottledsun_hud', e => { bsHud = { smog: e.data.getInt('smog'), waste: e.data.getInt('waste'), threat: e.data.getInt('threat'), raid: e.data.getInt('raid'), sun: e.data.getBoolean('sun'), calm: e.data.getBoolean('calm'), goal: e.data.getString('goal'), eta: e.data.getInt('eta') }; bsHudAt = Date.now() })
+NetworkEvents.dataReceived('bottledsun_hud', e => { bsHud = { air: e.data.getInt('air'), smog: e.data.getInt('smog'), waste: e.data.getInt('waste'), threat: e.data.getInt('threat'), raid: e.data.getInt('raid'), sun: e.data.getBoolean('sun'), calm: e.data.getBoolean('calm'), goal: e.data.getString('goal'), eta: e.data.getInt('eta') }; bsHudAt = Date.now() })
 NetworkEvents.dataReceived('bottledsun_meter', e => { let t = String(e.data.getString('t')); bsMeter = t ? { t: t, v: e.data.getInt('v'), c: e.data.getInt('c') } : null; bsMeterAt = Date.now() })
-const BSN = ['Clear skies', 'Hazy', 'Smoggy', 'Choking', 'Pea Souper'], BSL = [0x7CE38B, 0xE8E27A, 0xFFB84D, 0xFF6B4A, 0xC23B3B]
+const BSN = ['Clear skies', 'hazy', 'thick', 'choking', 'pea souper'], BSL = [0x7CE38B, 0xE8E27A, 0xFFB84D, 0xFF6B4A, 0xC23B3B]
 // always a Component and always whole numbers, so there is only one drawString it could mean
 // long lines shrink until they fit beside the hearts
 const bsText = (g, f, t, x, y, c) => {
@@ -73,14 +73,16 @@ const bsDrawHud = ev => {
     if (bsHud.goal) bsText(g, f, bsHud.goal, 5, y - 11, 0xFFD25A | 0); return
   }
   if (!home || bsHud.sun && bsHud.calm) { if (bsHud.goal) bsText(g, f, bsHud.goal, 5, y, 0xFFD25A | 0); return }
-  bsText(g, f, 'Air: ' + BSN[bsHud.smog], 5, y, BSL[bsHud.smog] | 0)
+  // clean air is nothing to report. /smog hide, show and auto change it
   let near = !bsHud.calm && (bsHud.threat > 0 || bsHud.raid > 0 || bsHud.eta > 0 && bsHud.eta < 100)   // an empty bar with no name helps nobody
+  let air = bsHud.air === 2 || bsHud.air !== 1 && bsHud.smog > 0
   if (near) g.fill(5, y + 10, 65, y + 13, 0x90000000 | 0)
   if (near) g.fill(5, y + 10, 5 + Math.round(60 * Math.min(100, bsHud.threat) / 100), y + 13, (bsHud.raid > 0 ? 0xFFFF3030 : 0xFFFF9A3D) | 0)
-  let extra = bsHud.raid > 0 ? 'Raiders: ' + bsHud.raid : (bsHud.waste > 0 ? 'Waste: ' + bsHud.waste : '')
   if (bsHud.raid < 1 && bsHud.eta > 0 && bsHud.eta < 100) bsText(g, f, 'raid in ~' + bsHud.eta + ' min', 69, y + 7, 0xBBBBBB | 0)
-  if (extra) bsText(g, f, extra, 5, y - 11, (bsHud.raid > 0 ? 0xFF6B4A : 0x9BE37C) | 0)
-  if (bsHud.goal) bsText(g, f, bsHud.goal, 5, y - (extra ? 22 : 11), 0xFFD25A | 0)
+  if (air) { bsText(g, f, bsHud.smog > 0 ? 'Smog: ' + BSN[bsHud.smog] : BSN[0], 5, y, BSL[bsHud.smog] | 0); y -= 11 }
+  let extra = bsHud.raid > 0 ? 'Raiders: ' + bsHud.raid : (bsHud.waste > 0 && bsHud.air !== 1 ? 'Waste: ' + bsHud.waste : '')
+  if (extra) { bsText(g, f, extra, 5, y, (bsHud.raid > 0 ? 0xFF6B4A : 0x9BE37C) | 0); y -= 11 }
+  if (bsHud.goal) bsText(g, f, bsHud.goal, 5, y, 0xFFD25A | 0)
 }
 
 // "New Recipes Unlocked" pops up for every item in a pack this size and covers what you are crafting

@@ -127,7 +127,7 @@ const bsMinute = (server, over, t, dt) => {
   let stage0 = d.getInt('stage'), gain0 = stage0 < 1 || bsPeace(over) || (!sun && d.getBoolean('siege')) || (sun && !d.getBoolean('siege')) ? 0 : Math.min(BS_FASTEST, bsGain(server, d, lvl, w) * BSD.raid), goal = bfGoal(server)
   let eta = gain0 > 0 ? Math.ceil((30 - d.getDouble('threat')) / gain0) : -1
   server.players.forEach(p => {
-    let tag = { goal: p.persistentData.getBoolean('bsNoGoal') ? '' : goal, eta: eta, smog: lvl, waste: Math.round(w), threat: Math.round(Math.min(100, d.getDouble('threat') * 100 / 30)), raid: bsRaiders.length, sun: sun, calm: bsPeace(over) || sun && !d.getBoolean('siege'), diff: BSD.name }
+    let tag = { air: p.persistentData.getInt('bsAir'), goal: p.persistentData.getBoolean('bsNoGoal') ? '' : goal, eta: eta, smog: lvl, waste: Math.round(w), threat: Math.round(Math.min(100, d.getDouble('threat') * 100 / 30)), raid: bsRaiders.length, sun: sun, calm: bsPeace(over) || sun && !d.getBoolean('siege'), diff: BSD.name }
     p.sendData('bottledsun_hud', tag)
   })
   if (sun && !d.getBoolean('siege')) return
@@ -351,9 +351,15 @@ PlayerEvents.loggedIn(e => {
     e.player.give('ftbquests:book')
     e.player.tell(Text.of('Halden Works, day one. Open the book. Mind the crater.').gold())
   }
-  e.player.tell(Text.of('Difficulty: ' + BSD.name + (BSD.combat ? '' : ', combat off') + '. Change it on the title screen. Type /smog for an air report.').gray())
+  e.player.tell(Text.of('Difficulty: ' + BSD.name + (BSD.combat ? '' : ', combat off') + '. Change it on the title screen. Type /smog for an air report, or /smog hide to get it off your screen.').gray())
 })
 ServerEvents.basicPublicCommand('smog', e => {
+  let want = String(e.input || '').trim().toLowerCase(), pick = ['auto', 'hide', 'show'].indexOf(want)
+  if (want && e.player) {
+    if (pick < 0) { e.respond(Text.of('Try /smog hide, /smog show or /smog auto.').gray()); return }
+    e.player.persistentData.putInt('bsAir', pick)
+    e.respond(Text.of(['The smog line shows up only when there is smog.', 'The smog line is hidden. You still get warned about raids.', 'The smog line is always on.'][pick]).gray()); return
+  }
   let d = bsData(e.server), l = bsLevel(d.getDouble('smog'))
   e.respond(Text.of('Air: ' + BSW.names[l] + ' (' + Math.round(d.getDouble('smog')) + ')').color(BSW.colours[l]))
   let em = 0; for (let k in bsChunks) em += bsChunks[k].e
