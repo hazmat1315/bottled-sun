@@ -43,7 +43,7 @@ python3 package.py        # makes dist/Bottled-Sun-2.5.0.zip
 | `overrides/kubejs/client_scripts` | Title screen buttons and the on-screen display |
 | `overrides/kubejs/data` | Our dimensions, biomes, structures and loot |
 | `overrides/config` | Mod settings, default controls and the built quest book |
-| `halden/` | Our own four mods, built from `java/`. `tools/bundle.py` packs them into `overrides/mods/haldenworks-1.1.0.jar` |
+| `halden/` | Our own four mods, built from `java/`. `tools/bundle.py` packs them into `overrides/mods/haldenworks-1.1.1.jar` |
 | `java/` | Source of those mods: `vehicles`, `collider`, `ponder`, `replay` |
 | `book/` | The quest book source. Later files override earlier ones, and `ch_z.py` has the last word |
 | `ships/` | The six blueprints, written as code, and the physics test that flies them |
@@ -60,3 +60,7 @@ Edit quests in `book/`, not in `overrides/config/ftbquests`, because the build r
 Other people's mods are not included here. They belong to their authors and are downloaded from CurseForge and Modrinth. Submarines, boats and underwater light come from Create: Deep Seas by Maxenonyme, with Cogfly and Zinc Studios. The code that fits it to this pack (`DeepSeas.java`, the recipes and the settings) is ours, and isn't made or endorsed by them. Music is by C418 and ships with Minecraft. The pack is not affiliated with Mojang or Microsoft.
 
 Made with help from Claude.
+
+## Licence
+
+Everything we made for the pack is under the [MIT licence](LICENSE): the scripts, quests, art, structures, blueprints and the Halden Works mods. Use it, change it, put it in your own pack, as long as you keep the credit. Other people's mods keep their own licences.

@@ -1,3 +1,7 @@
+# 1.1.1
+
+- Now under the MIT licence. Nothing in the game changed.
+
 # 1.1.0
 
 - Modpacks can ask whether somebody's in a dry hull from Create: Deep Seas, how deep that hull can go, and set how deep each block holds. This is our own code. It isn't made or endorsed by the author of Create: Deep Seas.
