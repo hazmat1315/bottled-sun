@@ -1,14 +1,15 @@
 """Packs our own mods from halden/ into one jar, overrides/mods/haldenworks-<version>.jar, so there is one thing to upload. python3 bundle.py"""
 import zipfile,json,glob,os,re,tomllib
-VERSION="1.1.0"; HERE=os.path.dirname(os.path.abspath(__file__)); ROOT=HERE if os.path.isdir(HERE+"/halden") else os.path.dirname(HERE)
-jars=sorted(glob.glob(ROOT+"/halden/halden*.jar")); out=f"{ROOT}/overrides/mods/haldenworks-{VERSION}.jar"; D=(2026,12,31,0,0,0); meta=[]
+VERSION="1.1.1"; HERE=os.path.dirname(os.path.abspath(__file__)); ROOT=HERE if os.path.isdir(HERE+"/halden") else os.path.dirname(HERE)
+jars=sorted(glob.glob(ROOT+"/halden/halden*.jar")); out=f"{ROOT}/overrides/mods/haldenworks-{VERSION}.jar"; D=(2027,1,2,0,0,0); meta=[]
 def put(z,n,b): i=zipfile.ZipInfo(n,D); i.compress_type=zipfile.ZIP_DEFLATED; z.writestr(i,b)
 for f in glob.glob(ROOT+"/overrides/mods/haldenworks-*.jar"): os.remove(f)
 with zipfile.ZipFile(out,"w") as z:
     put(z,"META-INF/MANIFEST.MF",f"Manifest-Version: 1.0\nImplementation-Title: Halden Works\nImplementation-Version: {VERSION}\n")
+    put(z,"META-INF/LICENSE",open(ROOT+"/LICENSE").read())
     put(z,"META-INF/neoforge.mods.toml",f'''modLoader = "lowcodefml"
 loaderVersion = "[1,)"
-license = "See the Bottled Sun repository"
+license = "MIT"
 issueTrackerURL = "https://github.com/hazmat1315/bottled-sun/issues"
 
 [[mods]]

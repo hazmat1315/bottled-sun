@@ -35,3 +35,5 @@ These are the machines made for the **Bottled Sun** modpack, all in one file.
 Made by hazmat, with help from Claude (AI) for the code, art and text. The source is at https://github.com/hazmat1315/bottled-sun in the `java` folder.
 
 Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
+
+Halden Works is under the MIT licence.

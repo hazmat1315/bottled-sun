@@ -13,11 +13,9 @@ On the CurseForge Authors site, create a project for **Minecraft** and choose **
 | Logo | `logo-400.png` |
 | Main category | Technology |
 | More categories | Create, Transportation, if they're offered |
-| Licence | Your choice, see below |
+| Licence | MIT License |
 | Source link | https://github.com/hazmat1315/bottled-sun |
 | Issues link | https://github.com/hazmat1315/bottled-sun/issues |
-
-**Licence.** MIT lets anyone use and change it as long as they credit you. All Rights Reserved means nobody can without asking. CurseForge can host it either way. Tell Claude which one you picked, so the GitHub page and the file say the same.
 
 ## 2. Add pictures
 Put the five in `pictures/` in the gallery, collider first. They're all from the game.
@@ -25,8 +23,8 @@ Put the five in `pictures/` in the gallery, collider first. They're all from the
 ## 3. Upload the file
 | Box | What to put |
 | --- | --- |
-| File | `haldenworks-1.1.0.jar` |
-| Display name | Halden Works 1.1.0 |
+| File | `haldenworks-1.1.1.jar` |
+| Display name | Halden Works 1.1.1 |
 | Release type | Release |
 | Game version | 1.21.1 |
 | Mod loader | NeoForge |

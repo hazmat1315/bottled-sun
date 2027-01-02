@@ -1,6 +1,6 @@
 modLoader = "javafml"
 loaderVersion = "[4,)"
-license = "See the Bottled Sun repository"
+license = "MIT"
 
 [[mods]]
 modId = "haldensub"
